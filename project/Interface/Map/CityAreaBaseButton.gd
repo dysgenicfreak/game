@@ -10,7 +10,7 @@ func _ready() -> void :
 	
 	var p_entity = GameData.get_entity("player")
 	if p_entity != null:
-		disabled = not (area_code in p_entity.discovered_areas)
+		disabled = not Player.sandbox_mode and not (area_code in p_entity.discovered_areas)
 		if GameData.DEBUG_VERBOSE:
 			print(p_entity.discovered_areas)
 

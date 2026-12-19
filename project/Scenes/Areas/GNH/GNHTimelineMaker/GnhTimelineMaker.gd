@@ -43,7 +43,8 @@ func _on_StartButton_pressed() -> void :
 		else:
 			gnh_manager.current_sex_success_ratio = total_rights / total_dems
 	
-	Player.energy -= 5
+	if not Player.sandbox_mode:
+		Player.energy -= 5
 	GameData.emit_signal("update_counters")
 
 

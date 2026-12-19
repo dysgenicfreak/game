@@ -131,7 +131,7 @@ func serve_client_at(room_number: int):
 	if lana == null:
 		return
 	
-	if lana.accepted_at_gnh == false:
+	if not Player.sandbox_mode and lana.accepted_at_gnh == false:
 		
 		DialogueManager._start_dialogue("hotelroom_not_accepted")
 		return
@@ -164,7 +164,7 @@ func serve_client_at(room_number: int):
 		return
 	
 	
-	if Player.energy < 5:
+	if not Player.sandbox_mode and Player.energy < 5:
 		DialogueManager._start_dialogue("not_enough_energy")
 		return
 		

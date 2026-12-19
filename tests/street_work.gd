@@ -111,7 +111,7 @@ func exercise():
 	assert(player.energy == energy_before, "Declining must not cost energy")
 	print("DECLINE PASS")
 
-	# --- Street pay equals 0.7 of hotel pay for the same client ---
+	# --- Sandbox mode keeps the full hotel pay (hotel cut and fines bypassed) ---
 	player.sandbox_mode = true
 	pl.performance_multiplier = 1.0
 	var client = load("res://Scripts/Customer.gd").new()
@@ -135,7 +135,21 @@ func exercise():
 	street_work._on_service_finished(result[0], result[1], result[2], result[3])
 	var street_pay = player.money - street_start
 	assert(hotel_pay > 0, "Hotel pay should be positive")
-	assert(abs(street_pay - 0.7 * hotel_pay) < 0.01, "Street pay should be 0.7 of hotel pay")
+	assert(abs(street_pay - hotel_pay) < 0.01, "Sandbox street pay should keep the full hotel pay")
+	print("SANDBOX PAY PASS")
+
+	# --- Normal mode keeps 0.7 of hotel pay (hotel cut applies) ---
+	player.sandbox_mode = false
+	player.money = 1000
+	player.sex_partner = client
+	gnh_manager.current_sex_success_ratio = 1.0
+	street_work.client = client
+	seed(4242)
+	street_start = player.money
+	result = gnh_manager.reward_calcualtor()
+	street_work._on_service_finished(result[0], result[1], result[2], result[3])
+	street_pay = player.money - street_start
+	assert(abs(street_pay - 0.7 * hotel_pay) < 0.01, "Street pay should be 0.7 of hotel pay in normal mode")
 	player.sandbox_mode = false
 	print("PAY PASS")
 
