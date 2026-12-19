@@ -71,6 +71,10 @@ func _on_Cheats_pressed() -> void :
 	show_screen(1)
 
 
+func _on_Preferences_pressed() -> void :
+	show_screen(8)
+
+
 func _on_BackButton_pressed() -> void :
 	var tasks_screen = get_child(5)
 	if tasks_screen.visible:

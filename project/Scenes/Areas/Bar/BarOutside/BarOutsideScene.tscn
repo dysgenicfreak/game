@@ -1,10 +1,13 @@
-[gd_scene load_steps=6 format=2]
+[gd_scene load_steps=9 format=2]
 
 [ext_resource path="res://Scenes/Areas/Bar/BarOutside/BarOutsideScene.gd" type="Script" id=1]
 [ext_resource path="res://Scenes/Areas/Bar/BarOutside/BG.tscn" type="PackedScene" id=2]
 [ext_resource path="res://Scenes/Areas/Common/DetailedActionButton.tscn" type="PackedScene" id=3]
 [ext_resource path="res://Resources/Items/Icons/bar_tv_antenna.png" type="Texture" id=4]
 [ext_resource path="res://Scenes/Areas/Bar/BarOutside/TVAntennaItem.gd" type="Script" id=5]
+[ext_resource path="res://Scripts/InteractiveTextureButton.gd" type="Script" id=6]
+[ext_resource path="res://Scenes/Areas/Bar/BarOutside/gfx/buttons/DoorButtonNormal.png" type="Texture" id=7]
+[ext_resource path="res://Scenes/Areas/Bar/BarOutside/gfx/buttons/DoorButtonHover.png" type="Texture" id=8]
 
 [node name="BarOutsideScene" type="Node2D"]
 script = ExtResource( 1 )
@@ -31,8 +34,39 @@ margin_top = 971.845
 margin_right = 1879.94
 margin_bottom = 1031.85
 text = "City"
+
+[node name="AlleyButton" type="TextureButton" parent="BarOutsideBG/BG/ButtonsContainers"]
+margin_left = 1080.64
+margin_top = 437.762
+margin_right = 1231.64
+margin_bottom = 829.762
+texture_normal = ExtResource( 7 )
+texture_pressed = ExtResource( 7 )
+texture_hover = ExtResource( 8 )
+script = ExtResource( 6 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Alley"
+
+[node name="LookIntoAlleyButton" type="TextureButton" parent="BarOutsideBG/BG/ButtonsContainers"]
+visible = false
+margin_left = 850.64
+margin_top = 437.762
+margin_right = 1001.64
+margin_bottom = 829.762
+texture_normal = ExtResource( 7 )
+texture_pressed = ExtResource( 7 )
+texture_hover = ExtResource( 8 )
+script = ExtResource( 6 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Look into the alley"
 [connection signal="pressed" from="BarOutsideBG/BG/ButtonsContainers/BarDoor" to="." method="_on_BarDoor_pressed"]
 [connection signal="pressed" from="BarOutsideBG/BG/ButtonsContainers/ChristyButton/InteractiveButton" to="." method="_on_ChristyButton_pressed"]
+[connection signal="pressed" from="BarOutsideBG/BG/ButtonsContainers/AlleyButton" to="." method="_on_AlleyButton_pressed"]
+[connection signal="pressed" from="BarOutsideBG/BG/ButtonsContainers/LookIntoAlleyButton" to="." method="_on_LookIntoAlleyButton_pressed"]
 [connection signal="pressed" from="DetailedActionButton" to="." method="_on_DetailedActionButton_pressed"]
 
 [editable path="BarOutsideBG"]

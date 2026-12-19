@@ -483,6 +483,7 @@ locations = {
 "GNHElevator": "res://Scenes/Areas/GNH/GNHElevator/GNHElevatoScene.tscn",
 "GNHEntrance": "res://Scenes/Areas/GNH/GNHEntrance/GNHEnranceScene.tscn",
 "GNHFloor1": "res://Scenes/Areas/GNH/GNHFloor1/GNHFloor1Scene.tscn",
+"GNHFloor2": "res://Scenes/Areas/GNH/GNHFloor2/GNHFloor2Scene.tscn",
 "GNHVIPFloor": "res://Scenes/Areas/GNH/GNHVIPFloor/GNHFloorVIPScene.tscn"
 }
 
