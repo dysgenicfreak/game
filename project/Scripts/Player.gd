@@ -176,6 +176,8 @@ var sex_timeline: = SexTimeline.new()
 
 var character: CustomCharacter
 var sex_partner: Customer
+var sandbox_mode: = false
+var partner_weights: = {"0": 1, "1": 1, "2": 1, "3": 1, "4": 1}
 
 
 
@@ -635,6 +637,8 @@ func save_game():
 		"bills": bills.encode(), 
 		"definitions": DialogicSingleton.get_definitions(), 
 		"char_names": char_names, 
+		"sandbox_mode": sandbox_mode,
+		"partner_weights": partner_weights,
 	}
 	return save_dict
 
@@ -691,6 +695,8 @@ func new_game_data():
 		"no_sleep_hours": 0, 
 		"bills": bills.encode(), 
 		"char_names": char_names, 
+		"sandbox_mode": false,
+		"partner_weights": {"0": 1, "1": 1, "2": 1, "3": 1, "4": 1},
 	}
 	return save_dict
 
@@ -715,6 +721,8 @@ func load_game(save_dict):
 	my_area = GameData.read_dict(save_dict, "my_area", 0)
 	prev_area = GameData.read_dict(save_dict, "prev_area", 0)
 	my_area_scene = GameData.read_dict(save_dict, "my_area_scene", "")
+	sandbox_mode = GameData.read_dict(save_dict, "sandbox_mode", false)
+	partner_weights = GameData.read_dict(save_dict, "partner_weights", {"0": 1, "1": 1, "2": 1, "3": 1, "4": 1})
 
 	ambushed_today = GameData.read_dict(save_dict, "ambushed", false)
 	auto_continue_walking = GameData.read_dict(save_dict, "continue_walking", false)
