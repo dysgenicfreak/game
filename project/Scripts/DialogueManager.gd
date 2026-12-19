@@ -6,7 +6,7 @@ func _ready() -> void :
 	pass
 
 
-func _start_dialogue(dialogue: String, reset = false, custom_data = null):
+func _start_dialogue(dialogue: String, reset = false, custom_data = null, start_event = 0):
 	GameData.save_game()
 	
 	
@@ -18,6 +18,8 @@ func _start_dialogue(dialogue: String, reset = false, custom_data = null):
 	
 	
 	var d = Dialogic.start(dialogue, reset)
+	if start_event > 0:
+		d.dialog_node.start_source_event = start_event
 	if custom_data != null:
 		d.set_dialog_script(custom_data)
 	add_child(d)

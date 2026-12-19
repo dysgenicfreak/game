@@ -2,6 +2,7 @@ extends CanvasLayer
 
 
 func _ready() -> void :
+	find_node("TestingButton").visible = get_parent().has_node("Playtest")
 	set("z", 900)
 	pause()
 	
@@ -37,3 +38,8 @@ func _on_QuitButton_pressed() -> void :
 
 func _on_SettingsButton_pressed() -> void :
 	find_node("SettingsView").visible = true
+
+func _on_TestingButton_pressed():
+	var tools = get_parent().get_node("Playtest")
+	unpause()
+	tools.open_menu()

@@ -11,3 +11,5 @@ Recovered Godot 3 source for the V0.2.2 alpha Windows build, with working TV, co
 ## License
 
 The owner licenses the original GoodNightHotel game code and accompanying development documentation under the [MIT License](LICENSE). Third-party code and dependencies retain their respective licenses. Art, audio, fonts, names and other media are outside this grant. The game credits RedXGames as creator and identifies Dialogic separately.
+
+[Testing, story selection, resource grants and incremental releases](docs/TESTING.md)

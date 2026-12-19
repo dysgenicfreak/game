@@ -1,0 +1,60 @@
+[gd_scene load_steps=2 format=2]
+
+[ext_resource path="res://Interface/Playtest/Playtest.gd" type="Script" id=1]
+
+[node name="Playtest" type="CanvasLayer"]
+pause_mode = 2
+layer = 110
+script = ExtResource( 1 )
+
+[node name="Menu" type="PopupPanel" parent="."]
+popup_exclusive = true
+
+[node name="Rows" type="VBoxContainer" parent="Menu"]
+
+[node name="Title" type="Label" parent="Menu/Rows"]
+text = "Story & cheats"
+
+[node name="Enable" type="CheckButton" parent="Menu/Rows"]
+text = "Enable cheats for this session"
+
+[node name="Info" type="Label" parent="Menu/Rows"]
+text = "Changes autosave to the active slot. Use a spare slot for testing."
+
+[node name="TimelineLabel" type="Label" parent="Menu/Rows"]
+text = "Story timeline"
+
+[node name="Timeline" type="OptionButton" parent="Menu/Rows"]
+
+[node name="Event" type="OptionButton" parent="Menu/Rows"]
+
+[node name="Jump" type="Button" parent="Menu/Rows"]
+text = "Jump to event"
+
+[node name="GrantLabel" type="Label" parent="Menu/Rows"]
+text = "Resource and quantity"
+
+[node name="GrantRow" type="HBoxContainer" parent="Menu/Rows"]
+
+[node name="Resource" type="OptionButton" parent="Menu/Rows/GrantRow"]
+size_flags_horizontal = 3
+
+[node name="Quantity" type="SpinBox" parent="Menu/Rows/GrantRow"]
+min_value = 1.0
+max_value = 1000000.0
+value = 1000.0
+
+[node name="Grant" type="Button" parent="Menu/Rows/GrantRow"]
+text = "Grant"
+
+[node name="Status" type="Label" parent="Menu/Rows"]
+
+[node name="Close" type="Button" parent="Menu/Rows"]
+text = "Close"
+
+[connection signal="toggled" from="Menu/Rows/Enable" to="." method="_set_enabled"]
+[connection signal="item_selected" from="Menu/Rows/Timeline" to="." method="_show_events"]
+[connection signal="pressed" from="Menu/Rows/Jump" to="." method="_jump"]
+[connection signal="pressed" from="Menu/Rows/GrantRow/Grant" to="." method="_grant"]
+[connection signal="pressed" from="Menu/Rows/Close" to="Menu" method="hide"]
+[connection signal="popup_hide" from="Menu" to="." method="_closed"]
