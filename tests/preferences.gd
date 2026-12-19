@@ -45,7 +45,7 @@ func exercise():
 	assert(fresh["partner_weights"].size() == expected_weights.size())
 	for key in expected_weights.keys():
 		assert(fresh["partner_weights"][key] == expected_weights[key])
-	var appearance = preferences.get_node("VBoxContainer/CenterContainer/VBoxContainer/AppearanceContainer")
+	var appearance = preferences.get_node("VBoxContainer/CenterContainer/VBoxContainer/AppearanceScroll/AppearanceContainer")
 	assert(appearance.get_node("AppearanceCaption") != null)
 	for i in range(5):
 		var row = appearance.get_node("ToneRow" + str(i))

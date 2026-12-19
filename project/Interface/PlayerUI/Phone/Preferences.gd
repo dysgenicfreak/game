@@ -4,7 +4,7 @@ const TONE_NAMES = ["Rare", "Normal", "Often", "Favorite"]
 const TONE_WEIGHTS = [0.3, 1.0, 3.0, 8.0]
 
 onready var sandbox_toggle = $VBoxContainer/CenterContainer/VBoxContainer/SandboxMode
-onready var appearance_container = $VBoxContainer/CenterContainer/VBoxContainer/AppearanceContainer
+onready var appearance_container = $VBoxContainer/CenterContainer/VBoxContainer/AppearanceScroll/AppearanceContainer
 
 var tone_selectors = []
 var tone_chance_labels = []
