@@ -1,5 +1,6 @@
-[gd_scene load_steps=41 format=2]
+[gd_scene load_steps=42 format=2]
 
+[ext_resource path="res://Interface/Playtest/Playtest.tscn" type="PackedScene" id=41]
 [ext_resource path="res://Interface/Interface.tscn" type="PackedScene" id=1]
 [ext_resource path="res://Scenes/MainScreen.gd" type="Script" id=2]
 [ext_resource path="res://Scenes/Areas/PhotoStudio/Manager/PhotoStudioAreaManager.tscn" type="PackedScene" id=3]
@@ -509,6 +510,8 @@ locations = {
 [node name="GameResultContainer" parent="." instance=ExtResource( 5 )]
 visible = false
 theme = ExtResource( 8 )
+[node name="Playtest" parent="." instance=ExtResource( 41 )]
+
 [connection signal="render_character" from="Interface" to="." method="_on_Interface_render_character"]
 [connection signal="pressed" from="NotificationNamager/OkayNotification/VBoxContainer/OkayButton" to="NotificationNamager/OkayNotification" method="_on_OkayButton_pressed"]
 [connection signal="animation_finished" from="DayAnnouncer/PanelContainer/AnimationPlayer" to="DayAnnouncer" method="_on_AnimationPlayer_animation_finished"]

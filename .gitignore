@@ -5,3 +5,5 @@
 *.exe
 *.pck
 *.bundle
+
+/project/override.cfg

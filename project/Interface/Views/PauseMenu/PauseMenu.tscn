@@ -71,6 +71,9 @@ margin_right = 327.0
 margin_bottom = 173.0
 text = "SETTINGS"
 
+[node name="TestingButton" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer"]
+text = "STORY & CHEATS"
+
 [node name="MainMenuButton" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer"]
 margin_top = 177.0
 margin_right = 327.0
@@ -97,3 +100,4 @@ size_flags_vertical = 4
 [connection signal="pressed" from="CenterContainer/PanelContainer/VBoxContainer/SettingsButton" to="." method="_on_SettingsButton_pressed"]
 [connection signal="pressed" from="CenterContainer/PanelContainer/VBoxContainer/MainMenuButton" to="." method="_on_MainMenuButton_pressed"]
 [connection signal="pressed" from="CenterContainer/PanelContainer/VBoxContainer/QuitButton" to="." method="_on_QuitButton_pressed"]
+[connection signal="pressed" from="CenterContainer/PanelContainer/VBoxContainer/TestingButton" to="." method="_on_TestingButton_pressed"]

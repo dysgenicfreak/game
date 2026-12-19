@@ -1,0 +1,25 @@
+name: Godot gameplay checks
+on:
+  pull_request:
+    paths:
+      - 'project/**'
+      - 'tests/**'
+      - 'tools/run_checks.py'
+      - '.github/workflows/game-tests.yml'
+permissions:
+  contents: read
+jobs:
+  gameplay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install the tested Godot build
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl --fail --location --retry 3 -o godot.zip https://github.com/godotengine/godot-builds/releases/download/3.2.3-stable/Godot_v3.2.3-stable_linux_headless.64.zip
+          echo '60f06c53c6aeb1b8a8194c86dcdcec8e4b7c3e2e85c242111ca08c984fec993a  godot.zip' | sha256sum --check
+          unzip -q godot.zip
+          chmod +x Godot_v3.2.3-stable_linux_headless.64
+      - name: Test with disposable saves
+        run: python3 tools/run_checks.py "$RUNNER_TEMP/Godot_v3.2.3-stable_linux_headless.64"

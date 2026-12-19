@@ -4,6 +4,8 @@ extends Control
 var last_mouse_mode = null
 var input_next: String = "ui_accept"
 var dialog_index: int = 0
+var start_source_event = 0
+var initial_parsed_event = 0
 var finished: bool = false
 var waiting_for_answer: bool = false
 var waiting_for_input: bool = false
@@ -157,6 +159,11 @@ func load_dialog():
 	else:
 		dialog_script = parse_characters(dialog_script)
 	
+	# Count dialogue lines using the same parser as the full timeline.
+	if start_source_event > 0:
+		var prefix = dialog_script["events"].slice(0, start_source_event - 1)
+		initial_parsed_event = parse_text_lines({"events": prefix})["events"].size()
+		start_source_event = 0
 	dialog_script = parse_text_lines(dialog_script)
 	dialog_script = parse_branches(dialog_script)
 	return dialog_script
@@ -463,7 +470,8 @@ func on_timeline_end():
 
 
 func _init_dialog():
-	dialog_index = 0
+	dialog_index = initial_parsed_event
+	initial_parsed_event = 0
 	_load_event()
 
 
