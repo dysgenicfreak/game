@@ -2,6 +2,7 @@ extends Node2D
 
 
 var sex_scenes_timeline = []
+var street_work = null
 
 func start_timeline(timeline: Array):
 	sex_scenes_timeline = timeline
@@ -68,6 +69,12 @@ func _on_sex_scene_ended(type, id, replay: bool = false):
 			start_sex_scene(sex_scenes_timeline[0])
 			sex_scenes_timeline.pop_front()
 		else:
+			if street_work != null:
+				var street = street_work
+				street_work = null
+				end_sex_scene()
+				street.on_street_service_finished()
+				return
 			end_sex_scene()
 			
 			var hotel_maanger = GameData.get_area_manager("gnh")

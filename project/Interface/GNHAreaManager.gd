@@ -210,7 +210,7 @@ func room_is_empty(room: int):
 	return true
 
 
-func reward_calcualtor():
+func reward_calcualtor(pay_multiplier = 1.0, std_multiplier = 1.0, street = false):
 	var client = Player.sex_partner as Customer
 	var pl = GameData.get_entity("player")
 	
@@ -235,19 +235,24 @@ func reward_calcualtor():
 						tip = ceil(rand_range(2 * base_tip / 3, base_tip))
 	
 	money += tip
+	var paid_money = float(money)
+	var paid_tip = float(tip)
+	if pay_multiplier != 1.0:
+		paid_money = float(money) * pay_multiplier
+		paid_tip = float(tip) * pay_multiplier
 	
-	Player.money += money * pl.performance_multiplier
+	Player.money += paid_money * pl.performance_multiplier
 	
 	var points_multiplier = (current_sex_success_ratio - 0.5) * 2
 	var points_gained = BASE_PP * points_multiplier
-	if promotion_delay <= 0:
+	if not street and promotion_delay <= 0:
 		promotion_points += points_gained
 		promotion_points = clamp(promotion_points, 0, promotion_levels[player_ranking])
 		
 		if promotion_points >= promotion_levels[player_ranking]:
 			promotion_delay = 3
 			generate_customers()
-	else:
+	elif not street:
 		
 		if current_sex_success_ratio >= 1:
 			
@@ -274,7 +279,7 @@ func reward_calcualtor():
 	if pl.has_effect(Effects.ID.WEAK):
 		chance -= 10
 	print("Sick Chance:" + str(chance) + "-Client:" + str(client.sick_chance))
-	if chance <= client.sick_chance:
+	if chance <= client.sick_chance * std_multiplier:
 		sick = true
 		
 		if pl != null:
@@ -290,4 +295,4 @@ func reward_calcualtor():
 	
 	Player.increace_time(client.max_poses)
 	
-	return [money - tip, tip, points_gained, sick]
+	return [paid_money - paid_tip, paid_tip, points_gained, sick]

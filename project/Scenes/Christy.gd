@@ -8,6 +8,8 @@ const DEAL_PRICE = 50
 var know_deals: = false
 var deals_done = 0
 var current_deal = null
+var side_hustle_seen: = 0
+var side_hustle_day: = - 1
 
 
 func _ready() -> void :
@@ -131,6 +133,8 @@ func save() -> Dictionary:
 	data["know_deals"] = know_deals
 	data["current_deal"] = current_deal
 	data["deals_done"] = deals_done
+	data["side_hustle_seen"] = side_hustle_seen
+	data["side_hustle_day"] = side_hustle_day
 	
 	return data
 
@@ -140,3 +144,5 @@ func load(data: Dictionary):
 	know_deals = GameData.read_dict(data, "know_deals", false)
 	current_deal = GameData.read_dict(data, "current_deal", null)
 	deals_done = GameData.read_dict(data, "deals_done", 0)
+	side_hustle_seen = GameData.read_dict(data, "side_hustle_seen", 0)
+	side_hustle_day = GameData.read_dict(data, "side_hustle_day", - 1)
