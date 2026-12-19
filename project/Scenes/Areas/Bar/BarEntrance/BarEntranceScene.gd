@@ -44,6 +44,8 @@ func _on_TvButton_pressed() -> void :
 		return
 	if lilly.tv_fixed:
 		OkayDialgue.render("TV", "You watch the broadcast for a while.")
+	elif lilly.first_meeting:
+		OkayDialgue.render("TV", "The TV is broken. Talk to Lilly first.")
 	else:
 		lilly.tv_quest()
 
@@ -52,10 +54,18 @@ func _on_StaffDoorButton_pressed() -> void :
 	var manager = get_manager()
 	if manager == null:
 		return
-	var hours = "Open daily from %d:00 to %d:00" % [int(manager.open_time), int(manager.close_time)]
-	var shift_status = "You have already worked today." if manager.worked_today else "You have not worked today yet."
-	var energy_status = "You have %d energy. A shift requires 6 energy." % int(Player.energy)
-	var board = hours + "\n" + shift_status + "\n" + energy_status
+	var lilly = GameData.get_entity("lilly")
+	var board = "Open daily from %d:00 to %d:00" % [int(manager.open_time), int(manager.close_time)]
+	if lilly == null or not lilly.need_help:
+		board += "\nLilly has not offered you the job yet. Talk to her first."
+	elif not manager.is_open():
+		board += "\nThe bar is closed right now."
+	elif manager.worked_today:
+		board += "\nYou have already worked today."
+	elif Player.energy < 6:
+		board += "\nYou need 6 energy to work (you have %d)." % int(Player.energy)
+	else:
+		board += "\nYou can work now! Use the Work button to start your shift."
 	OkayDialgue.render("Shift board", board)
 
 
