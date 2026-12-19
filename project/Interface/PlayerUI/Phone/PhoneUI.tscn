@@ -1625,7 +1625,10 @@ valign = 1
 visible = false
 anchor_right = 1.0
 anchor_bottom = 1.0
-margin_right = -2.0
+margin_left = 8.0
+margin_top = 8.0
+margin_right = -8.0
+margin_bottom = -8.0
 theme = ExtResource( 17 )
 custom_styles/panel = SubResource( 3 )
 script = ExtResource( 56 )
@@ -1636,7 +1639,13 @@ __meta__ = {
 [node name="VBoxContainer" type="VBoxContainer" parent="Screen/Preferences"]
 margin_right = 405.0
 margin_bottom = 592.0
-custom_constants/separation = 50
+custom_constants/separation = 4
+
+[node name="HeaderPlaceholder" type="ColorRect" parent="Screen/Preferences/VBoxContainer"]
+margin_right = 300.0
+margin_bottom = 32.0
+rect_min_size = Vector2( 300, 32 )
+color = Color( 0.164, 0.176, 0.247, 1 )
 
 [node name="AppName" type="Label" parent="Screen/Preferences/VBoxContainer"]
 margin_right = 405.0
@@ -1663,10 +1672,15 @@ custom_constants/separation = 10
 margin_right = 300.0
 text = "Sandbox mode"
 
-[node name="SandboxDescription" type="Label" parent="Screen/Preferences/VBoxContainer/CenterContainer/VBoxContainer"]
-margin_top = 46.0
+[node name="SandboxDescriptionClip" type="Control" parent="Screen/Preferences/VBoxContainer/CenterContainer/VBoxContainer"]
 margin_right = 300.0
-margin_bottom = 92.0
+margin_bottom = 46.0
+rect_min_size = Vector2( 300, 46 )
+rect_clip_content = true
+
+[node name="SandboxDescription" type="Label" parent="Screen/Preferences/VBoxContainer/CenterContainer/VBoxContainer/SandboxDescriptionClip"]
+margin_right = 300.0
+margin_bottom = 46.0
 autowrap = true
 text = "Open hotel and street work at any time, no client limits, all tiers allowed."
 
@@ -1675,9 +1689,16 @@ margin_top = 102.0
 margin_right = 300.0
 text = "Appearance"
 
-[node name="AppearanceContainer" type="VBoxContainer" parent="Screen/Preferences/VBoxContainer/CenterContainer/VBoxContainer"]
+[node name="AppearanceScroll" type="ScrollContainer" parent="Screen/Preferences/VBoxContainer/CenterContainer/VBoxContainer"]
 margin_top = 128.0
 margin_right = 300.0
+margin_bottom = 308.0
+rect_min_size = Vector2( 300, 180 )
+size_flags_vertical = 3
+
+[node name="AppearanceContainer" type="VBoxContainer" parent="Screen/Preferences/VBoxContainer/CenterContainer/VBoxContainer/AppearanceScroll"]
+margin_right = 300.0
+size_flags_horizontal = 3
 
 [node name="HomeButton" type="TextureButton" parent="."]
 margin_left = 235.05
