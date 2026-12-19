@@ -1,0 +1,50 @@
+name: Publish recovered GoodNightHotel
+on:
+  push:
+    branches: [publish-recovered-game]
+    paths: ['publication-parts.txt']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Verify the transfer, publish the source, and attach both Windows files
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GITHUB_REPOSITORY/contents/publication-parts.txt?ref=$GITHUB_SHA" > parts
+          while read -r sha; do
+            [[ "$sha" =~ ^[0-9a-f]{40}$ ]]
+            gh api "repos/$GITHUB_REPOSITORY/git/blobs/$sha" --jq .content | base64 -d >> transfer.zst
+          done < parts
+          echo '443a3dc27b6a821c1ebd4f26305303bc94ca645e1e1ea2070c275686283d06c8  transfer.zst' | sha256sum -c
+          zstd -qd --long=29 -c transfer.zst | tar xf -
+          sha256sum -c <<'HASHES'
+          9e4b26dd84a6ad2d371ef3192e317fe3d64afd1458711f067e92b68d805c953a  GoodNightHotel.exe
+          8940c17a303b566cef46bbbc93a55f14cdc4abd0c4d9db605bbe09b9517e5cd7  GoodNightHotel.pck
+          HASHES
+          mkdir game
+          tar xf source.tar -C game
+          cd game
+          git init -q -b main
+          git add -f .
+          tree=$(git write-tree)
+          test "$tree" = d27279c7f4e83119099ba745b0118e5a60b3c86b
+          gh auth setup-git
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git fetch origin main
+          base=$(git rev-parse FETCH_HEAD)
+          if [ "$(git rev-parse "$base^{tree}")" = "$tree" ]; then
+            commit=$base
+          else
+            test "$base" = 221735c3f7591c20b330753193f743027d656445
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            commit=$(git commit-tree "$tree" -p "$base" -m 'Publish recovered GoodNightHotel project source')
+            git push origin "$commit:refs/heads/main"
+          fi
+          gh release create v0.2.2-home.1 ../GoodNightHotel.exe ../GoodNightHotel.pck --repo "$GITHUB_REPOSITORY" --target "$commit" --title 'GoodNightHotel V0.2.2 alpha — home actions' --notes 'Place GoodNightHotel.exe and GoodNightHotel.pck in the same folder and launch the EXE.'
