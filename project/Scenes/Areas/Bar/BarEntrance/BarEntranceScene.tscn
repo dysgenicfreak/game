@@ -78,7 +78,7 @@ script = ExtResource( 2 )
 __meta__ = {
 "_edit_use_anchors_": false
 }
-title = "Work in progress"
+title = "Shift board"
 
 [node name="LillyButton" type="Node2D" parent="Illuminator"]
 position = Vector2( 576.068, 962.085 )
@@ -116,7 +116,7 @@ script = ExtResource( 2 )
 __meta__ = {
 "_edit_use_anchors_": false
 }
-title = "Work in progress"
+title = "Take a break"
 
 [node name="FrontTable" type="Sprite" parent="Illuminator"]
 position = Vector2( 1488.59, 941.08 )
@@ -134,7 +134,7 @@ script = ExtResource( 2 )
 __meta__ = {
 "_edit_use_anchors_": false
 }
-title = "Work in progress"
+title = "Watch TV"
 
 [node name="TvScreen" type="AnimatedSprite" parent="Illuminator/TvButton"]
 position = Vector2( 97.6252, 122.23 )
@@ -211,5 +211,7 @@ text = "Work"
 script = ExtResource( 24 )
 [connection signal="pressed" from="Illuminator/LillyButton/idle" to="." method="_on_LillyButton_pressed"]
 [connection signal="pressed" from="Illuminator/TvButton" to="." method="_on_TvButton_pressed"]
+[connection signal="pressed" from="Illuminator/StaffDoorButton" to="." method="_on_StaffDoorButton_pressed"]
+[connection signal="pressed" from="Illuminator/TableButton" to="." method="_on_TableButton_pressed"]
 [connection signal="pressed" from="ExitButton" to="." method="_on_ExitButton_pressed"]
 [connection signal="pressed" from="WorkButton" to="." method="_on_WorkButton_pressed"]
