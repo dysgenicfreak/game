@@ -141,7 +141,7 @@ var states_base_values = {
 
 var energy: = 20.0
 var max_energy: = 20
-var money: = 25
+var money: = 25.0
 var xp: = 0
 var rating: = 1.0
 var days: = 1

@@ -1,10 +1,14 @@
-[gd_scene load_steps=6 format=2]
+[gd_scene load_steps=10 format=2]
 
 [ext_resource path="res://Scenes/Areas/Bar/BarOutside/BarOutsideScene.gd" type="Script" id=1]
 [ext_resource path="res://Scenes/Areas/Bar/BarOutside/BG.tscn" type="PackedScene" id=2]
 [ext_resource path="res://Scenes/Areas/Common/DetailedActionButton.tscn" type="PackedScene" id=3]
 [ext_resource path="res://Resources/Items/Icons/bar_tv_antenna.png" type="Texture" id=4]
 [ext_resource path="res://Scenes/Areas/Bar/BarOutside/TVAntennaItem.gd" type="Script" id=5]
+[ext_resource path="res://Scenes/Areas/Bar/BarOutside/gfx/buttons/DoorButtonNormal.png" type="Texture" id=6]
+[ext_resource path="res://Scenes/Areas/Bar/BarOutside/gfx/buttons/DoorButtonHover.png" type="Texture" id=7]
+[ext_resource path="res://Scripts/InteractiveTextureButton.gd" type="Script" id=8]
+[ext_resource path="res://Scenes/Areas/Bar/BarOutside/StreetWork.gd" type="Script" id=9]
 
 [node name="BarOutsideScene" type="Node2D"]
 script = ExtResource( 1 )
@@ -25,14 +29,61 @@ __meta__ = {
 }
 item_id = 7
 
+[node name="Alley" type="TextureButton" parent="BarOutsideBG/BG/ButtonsContainers"]
+margin_left = 1080.0
+margin_top = 600.0
+margin_right = 1230.0
+margin_bottom = 990.0
+texture_normal = ExtResource( 6 )
+texture_pressed = ExtResource( 6 )
+texture_hover = ExtResource( 7 )
+script = ExtResource( 8 )
+title = "Alley"
+tooltip_text = "Alley"
+
+[node name="Label" type="Label" parent="BarOutsideBG/BG/ButtonsContainers/Alley"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+text = "Alley"
+align = 1
+valign = 1
+
+[node name="LookIntoAlley" type="TextureButton" parent="BarOutsideBG/BG/ButtonsContainers"]
+visible = false
+margin_left = 850.0
+margin_top = 600.0
+margin_right = 1000.0
+margin_bottom = 990.0
+texture_normal = ExtResource( 6 )
+texture_pressed = ExtResource( 6 )
+texture_hover = ExtResource( 7 )
+script = ExtResource( 8 )
+title = "Look into the alley"
+tooltip_text = "Look into the alley"
+
+[node name="Label" type="Label" parent="BarOutsideBG/BG/ButtonsContainers/LookIntoAlley"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+text = "Look into the alley"
+align = 1
+valign = 1
+
 [node name="DetailedActionButton" parent="." instance=ExtResource( 3 )]
 margin_left = 1479.94
 margin_top = 971.845
 margin_right = 1879.94
 margin_bottom = 1031.85
 text = "City"
+
+[node name="StreetWork" type="Node" parent="."]
+script = ExtResource( 9 )
+
 [connection signal="pressed" from="BarOutsideBG/BG/ButtonsContainers/BarDoor" to="." method="_on_BarDoor_pressed"]
 [connection signal="pressed" from="BarOutsideBG/BG/ButtonsContainers/ChristyButton/InteractiveButton" to="." method="_on_ChristyButton_pressed"]
+[connection signal="pressed" from="BarOutsideBG/BG/ButtonsContainers/Alley" to="." method="_on_Alley_pressed"]
+[connection signal="pressed" from="BarOutsideBG/BG/ButtonsContainers/LookIntoAlley" to="." method="_on_LookIntoAlley_pressed"]
 [connection signal="pressed" from="DetailedActionButton" to="." method="_on_DetailedActionButton_pressed"]
 
 [editable path="BarOutsideBG"]

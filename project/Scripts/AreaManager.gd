@@ -49,7 +49,7 @@ func switch_location(new_location: String):
 	if new_location in locations.keys():
 		var n_scene = (load(locations[new_location]) as PackedScene).instance()
 		Player.my_area_scene = new_location
-		n_scene.area = area_code
+		n_scene.area = int(area_code)
 		add_child(n_scene)
 	else:
 		printerr("ERR:Location not found" + new_location)

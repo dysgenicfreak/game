@@ -3,6 +3,7 @@ extends PanelContainer
 var max_poses = 3
 var total_dems = 0
 var total_rights = 0
+var street_work = null
 
 
 func _ready() -> void :
@@ -31,9 +32,14 @@ func _on_StartButton_pressed() -> void :
 			return
 	if ids.empty():
 		return
+	if street_work != null:
+		_on_BackButton_pressed()
+		street_work.on_positions_chosen(ids, total_rights, total_dems)
+		return
 	if Player.sandbox_mode:
 		Player.sex_partner.max_poses = ids.size()
 	_on_BackButton_pressed()
+	GameData.sex_scene_player().street_work = null
 	GameData.sex_scene_player().start_timeline(ids)
 	
 	var gnh_manager = GameData.get_area_manager("gnh")
