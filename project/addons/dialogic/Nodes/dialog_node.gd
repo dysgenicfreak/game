@@ -6,6 +6,8 @@ var input_next: String = "ui_accept"
 var dialog_index: int = 0
 var start_source_event = 0
 var initial_parsed_event = 0
+var catch_up_events = []
+var catch_up_running = false
 var finished: bool = false
 var waiting_for_answer: bool = false
 var waiting_for_input: bool = false
@@ -163,10 +165,31 @@ func load_dialog():
 	if start_source_event > 0:
 		var prefix = dialog_script["events"].slice(0, start_source_event - 1)
 		initial_parsed_event = parse_text_lines({"events": prefix})["events"].size()
+		catch_up_events = find_catch_up_events(prefix)
 		start_source_event = 0
 	dialog_script = parse_text_lines(dialog_script)
 	dialog_script = parse_branches(dialog_script)
 	return dialog_script
+
+
+func find_catch_up_events(events: Array):
+	var background_event = {}
+	var music_event = {}
+	for i in range(events.size() - 1, -1, -1):
+		var event = events[i]
+		var event_id = event.get("event_id", "")
+		if background_event.empty() and event_id == "dialogic_021":
+			background_event = event
+		if music_event.empty() and (event_id == "dialogic_030" or event_id == "dialogic_031"):
+			music_event = event
+		if not background_event.empty() and not music_event.empty():
+			break
+	var result = []
+	if not background_event.empty():
+		result.append(background_event)
+	if not music_event.empty():
+		result.append(music_event)
+	return result
 
 
 func parse_characters(dialog_script):
@@ -470,6 +493,11 @@ func on_timeline_end():
 
 
 func _init_dialog():
+	catch_up_running = true
+	for event in catch_up_events:
+		event_handler(event)
+	catch_up_running = false
+	catch_up_events = []
 	dialog_index = initial_parsed_event
 	initial_parsed_event = 0
 	_load_event()
@@ -481,6 +509,8 @@ func _load_event_at_index(index: int):
 
 
 func _load_next_event():
+	if catch_up_running:
+		return
 	dialog_index += 1
 	_load_event()
 

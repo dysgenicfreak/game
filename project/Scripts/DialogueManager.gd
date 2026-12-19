@@ -6,6 +6,26 @@ func _ready() -> void :
 	pass
 
 
+func prepare_for_jump():
+	get_tree().paused = false
+	var sex_scenes = GameData.sex_scene_player()
+	if sex_scenes != null:
+		sex_scenes.purge_all_sex_scenes()
+	restore_world_visibility()
+	for child in get_children():
+		remove_child(child)
+		child.queue_free()
+
+
+func restore_world_visibility():
+	var game_node = get_node_or_null("/root/Game")
+	if game_node != null:
+		game_node.visible = true
+	var areas_node = get_node_or_null("/root/Game/Areas")
+	if areas_node != null:
+		areas_node.visible = true
+
+
 func _start_dialogue(dialogue: String, reset = false, custom_data = null, start_event = 0):
 	GameData.save_game()
 	
