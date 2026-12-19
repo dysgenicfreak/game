@@ -1,0 +1,205 @@
+[
+	{
+		"id": "game_start",
+		"group": "Story",
+		"label": "Game start",
+		"description": "Scalar new-game defaults and initial story flags.",
+		"area": "PlayersRoom",
+		"timeline": "",
+		"event_index": 0,
+		"player": {
+			"my_area": 0,
+			"my_area_scene": "PlayersRoom",
+			"time": 7.0,
+			"level": 1,
+			"money": 25,
+			"xp": 0,
+			"energy": 20,
+			"rating": 1.0,
+			"days": 1,
+			"sick": false,
+			"fitness": 80,
+			"health": 80,
+			"happiness": 80,
+			"hunger": 50,
+			"day_count": 31,
+			"month_count": 1,
+			"year_count": 2021
+		},
+		"entities": {
+			"lilly": {
+				"first_meeting": true,
+				"gave_you_100_bucks": false,
+				"tv_fixed": false,
+				"need_help": false,
+				"current_story_index": 0
+			},
+			"lana": {
+				"first_meeting": true,
+				"accepted_at_gnh": false,
+				"current_story_index": 0
+			},
+			"aurora": {
+				"current_story_index": 0
+			}
+		}
+	},
+	{
+		"id": "meeting_lilly",
+		"group": "Story",
+		"label": "Meeting Lilly (before job proposition)",
+		"description": "Lilly first meeting at the bar; starts the job-proposition timeline.",
+		"area": "BarEntrance",
+		"timeline": "lillys_job_suggestion",
+		"event_index": 4,
+		"player": {
+			"my_area": 6,
+			"my_area_scene": "BarEntrance",
+			"time": 12.0
+		},
+		"entities": {
+			"lilly": {
+				"first_meeting": true,
+				"gave_you_100_bucks": false,
+				"tv_fixed": false,
+				"need_help": false,
+				"current_story_index": 0
+			},
+			"lana": {
+				"first_meeting": true,
+				"accepted_at_gnh": false,
+				"current_story_index": 0
+			},
+			"aurora": {
+				"current_story_index": 0
+			}
+		}
+	},
+	{
+		"id": "after_lilly_proposition",
+		"group": "Story",
+		"label": "After Lilly's job proposition",
+		"description": "Lilly first meeting complete; the money choice is preserved.",
+		"area": "PlayersRoom",
+		"timeline": "",
+		"event_index": 0,
+		"player": {
+			"my_area": 0,
+			"my_area_scene": "PlayersRoom",
+			"time": 8.0
+		},
+		"entities": {
+			"lilly": {
+				"first_meeting": false,
+				"tv_fixed": false,
+				"need_help": false,
+				"current_story_index": 0
+			},
+			"lana": {
+				"first_meeting": true,
+				"accepted_at_gnh": false,
+				"current_story_index": 0
+			},
+			"aurora": {
+				"current_story_index": 0
+			}
+		}
+	},
+	{
+		"id": "hotel_job_accepted",
+		"group": "Story",
+		"label": "Hotel job accepted (Lana accepted_at_gnh)",
+		"description": "Lana is registered and accepted at the hotel.",
+		"area": "GNHEntrance",
+		"timeline": "",
+		"event_index": 0,
+		"player": {
+			"my_area": 1,
+			"my_area_scene": "GNHEntrance"
+		},
+		"entities": {
+			"lilly": {
+				"first_meeting": false
+			},
+			"lana": {
+				"first_meeting": false,
+				"accepted_at_gnh": true,
+				"current_story_index": 1
+			},
+			"aurora": {
+				"current_story_index": 0
+			}
+		}
+	},
+	{
+		"id": "bar_tv_not_fixed",
+		"group": "Story",
+		"label": "Bar TV not yet fixed",
+		"description": "Lilly's TV quest is available but not completed.",
+		"area": "BarEntrance",
+		"timeline": "bar_tv_not_fixed",
+		"event_index": 3,
+		"player": {
+			"my_area": 6,
+			"my_area_scene": "BarEntrance",
+			"time": 12.0
+		},
+		"entities": {
+			"lilly": {
+				"first_meeting": false,
+				"tv_fixed": false,
+				"need_help": false,
+				"known_tasks": [],
+				"completed_tasks": [],
+				"current_story_index": 0
+			}
+		}
+	},
+	{
+		"id": "bar_tv_fixed",
+		"group": "Story",
+		"label": "Bar TV fixed",
+		"description": "Lilly's TV quest is completed and her story index is 1.",
+		"area": "BarEntrance",
+		"timeline": "bar_tv_fixed",
+		"event_index": 3,
+		"player": {
+			"my_area": 6,
+			"my_area_scene": "BarEntrance",
+			"time": 12.0
+		},
+		"entities": {
+			"lilly": {
+				"first_meeting": false,
+				"tv_fixed": true,
+				"need_help": true,
+				"known_tasks": ["task1"],
+				"completed_tasks": ["task1"],
+				"current_story_index": 1
+			}
+		}
+	},
+	{
+		"id": "hotel_aurora_scene",
+		"group": "Story",
+		"label": "Hotel Aurora scene",
+		"description": "Aurora is in room 301; the existing room trigger supplies the scene dialogue.",
+		"area": "GNHVIPFloor",
+		"timeline": "",
+		"event_index": 0,
+		"player": {
+			"my_area": 1,
+			"my_area_scene": "GNHVIPFloor"
+		},
+		"entities": {
+			"lana": {
+				"first_meeting": false,
+				"accepted_at_gnh": true,
+				"current_story_index": 1
+			},
+			"aurora": {
+				"current_story_index": 0
+			}
+		}
+	}
+]

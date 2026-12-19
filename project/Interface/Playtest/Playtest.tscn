@@ -21,14 +21,38 @@ text = "Enable cheats for this session"
 [node name="Info" type="Label" parent="Menu/Rows"]
 text = "Changes autosave to the active slot. Use a spare slot for testing."
 
+[node name="Checkpoints" type="ItemList" parent="Menu/Rows"]
+rect_min_size = Vector2( 480, 180 )
+
+[node name="Description" type="Label" parent="Menu/Rows"]
+autowrap = true
+
+[node name="CheckpointButtons" type="HBoxContainer" parent="Menu/Rows"]
+
+[node name="CheckpointJump" type="Button" parent="Menu/Rows/CheckpointButtons"]
+text = "Jump"
+
+[node name="Bookmark" type="Button" parent="Menu/Rows/CheckpointButtons"]
+text = "Bookmark current state"
+
+[node name="DeleteBookmark" type="Button" parent="Menu/Rows/CheckpointButtons"]
+text = "Delete bookmark"
+
+[node name="AdvancedToggle" type="CheckBox" parent="Menu/Rows"]
+text = "Advanced"
+
 [node name="TimelineLabel" type="Label" parent="Menu/Rows"]
+visible = false
 text = "Story timeline"
 
 [node name="Timeline" type="OptionButton" parent="Menu/Rows"]
+visible = false
 
 [node name="Event" type="OptionButton" parent="Menu/Rows"]
+visible = false
 
 [node name="Jump" type="Button" parent="Menu/Rows"]
+visible = false
 text = "Jump to event"
 
 [node name="GrantLabel" type="Label" parent="Menu/Rows"]
@@ -47,14 +71,39 @@ value = 1000.0
 [node name="Grant" type="Button" parent="Menu/Rows/GrantRow"]
 text = "Grant"
 
+[node name="SetEnergyMax" type="Button" parent="Menu/Rows/GrantRow"]
+text = "Set energy to max"
+
+[node name="SetEnergyZero" type="Button" parent="Menu/Rows/GrantRow"]
+text = "Set energy to 0"
+
 [node name="Status" type="Label" parent="Menu/Rows"]
 
 [node name="Close" type="Button" parent="Menu/Rows"]
 text = "Close"
 
+[node name="BookmarkDialog" type="ConfirmationDialog" parent="."]
+pause_mode = 2
+window_title = "Bookmark current state"
+
+[node name="Name" type="LineEdit" parent="BookmarkDialog"]
+margin_left = 20.0
+margin_top = 20.0
+margin_right = 420.0
+margin_bottom = 50.0
+placeholder_text = "Bookmark name"
+
 [connection signal="toggled" from="Menu/Rows/Enable" to="." method="_set_enabled"]
+[connection signal="item_selected" from="Menu/Rows/Checkpoints" to="." method="_on_checkpoint_selected"]
+[connection signal="pressed" from="Menu/Rows/CheckpointButtons/CheckpointJump" to="." method="_jump_checkpoint"]
+[connection signal="pressed" from="Menu/Rows/CheckpointButtons/Bookmark" to="." method="_bookmark_requested"]
+[connection signal="pressed" from="Menu/Rows/CheckpointButtons/DeleteBookmark" to="." method="_delete_bookmark"]
+[connection signal="toggled" from="Menu/Rows/AdvancedToggle" to="." method="_toggle_advanced"]
 [connection signal="item_selected" from="Menu/Rows/Timeline" to="." method="_show_events"]
 [connection signal="pressed" from="Menu/Rows/Jump" to="." method="_jump"]
 [connection signal="pressed" from="Menu/Rows/GrantRow/Grant" to="." method="_grant"]
+[connection signal="pressed" from="Menu/Rows/GrantRow/SetEnergyMax" to="." method="_set_energy_max"]
+[connection signal="pressed" from="Menu/Rows/GrantRow/SetEnergyZero" to="." method="_set_energy_zero"]
 [connection signal="pressed" from="Menu/Rows/Close" to="Menu" method="hide"]
 [connection signal="popup_hide" from="Menu" to="." method="_closed"]
+[connection signal="confirmed" from="BookmarkDialog" to="." method="_bookmark_confirmed"]
