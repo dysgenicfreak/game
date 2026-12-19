@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://Scenes/Areas/Common/OutsideDayGradient.tres" type="Gradient" id=1]
+[ext_resource path="res://Dialogues/Backgrounds/SceneIlluminator.gd" type="Script" id=2]
+
+[node name="illuminator" type="Node2D"]
+script = ExtResource( 2 )
+light_gradient = ExtResource( 1 )

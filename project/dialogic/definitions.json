@@ -1,0 +1,206 @@
+{
+	"glossary": [
+		{
+			"extra": "",
+			"id": "1626189927-702",
+			"name": "Good Night Hotel",
+			"text": "",
+			"title": "The Good Night Hotel",
+			"type": 1
+		}
+	],
+	"variables": [
+		{
+			"id": "1626698544-991",
+			"name": "IntroPlayed",
+			"type": 0,
+			"value": "0"
+		},
+		{
+			"id": "1626130630-922",
+			"name": "PlayerHasPepperSpray",
+			"type": 0,
+			"value": "0"
+		},
+		{
+			"id": "1626130510-429",
+			"name": "PlayerMoney",
+			"type": 0,
+			"value": "200"
+		},
+		{
+			"id": "1628088227-648",
+			"name": "PlayerTime",
+			"type": 0,
+			"value": "0"
+		},
+		{
+			"id": "1628088694-787",
+			"name": "lilly_accept_help",
+			"type": 0,
+			"value": "0"
+		},
+		{
+			"id": "1626175409-499",
+			"name": "CHAR_LILLY",
+			"type": 0,
+			"value": "Lilly"
+		},
+		{
+			"id": "1629930641-934",
+			"name": "New value",
+			"type": 0,
+			"value": ""
+		},
+		{
+			"id": "1628088843-366",
+			"name": "lilly_has_100_bucks",
+			"type": 0,
+			"value": "1"
+		},
+		{
+			"id": "1630773899-648",
+			"name": "naked_pic_taken",
+			"type": 0,
+			"value": "0"
+		},
+		{
+			"id": "1630788797-787",
+			"name": "accepted_at_gnh",
+			"type": 0,
+			"value": "0"
+		},
+		{
+			"id": "1629384624-787",
+			"name": "matt_expression",
+			"type": 0,
+			"value": "face=neutral body=idle  head=normal"
+		},
+		{
+			"id": "1629931290-648",
+			"name": "player_expression",
+			"type": 0,
+			"value": ""
+		},
+		{
+			"id": "1632608036-648",
+			"name": "mandy_expression",
+			"type": 0,
+			"value": ""
+		},
+		{
+			"id": "1633379481-648",
+			"name": "amber_expression",
+			"type": 0,
+			"value": "body=idle"
+		},
+		{
+			"id": "1633528764-648",
+			"name": "clark_expression",
+			"type": 0,
+			"value": ""
+		},
+		{
+			"id": "1633818916-648",
+			"name": "judith_expression",
+			"type": 0,
+			"value": ""
+		},
+		{
+			"id": "1626175428-795",
+			"name": "CHAR_LANDLORD",
+			"type": 0,
+			"value": "Jim"
+		},
+		{
+			"id": "1626175441-691",
+			"name": "CHAR_LANA",
+			"type": 0,
+			"value": "Lana"
+		},
+		{
+			"id": "1626175471-655",
+			"name": "CHAR_SHOP_MANAGER",
+			"type": 0,
+			"value": "Richard"
+		},
+		{
+			"id": "1634321134-787",
+			"name": "CHAR_JUDITH",
+			"type": 0,
+			"value": "Judith"
+		},
+		{
+			"id": "1629365966-648",
+			"name": "CHAR_MATT",
+			"type": 0,
+			"value": "Matt"
+		},
+		{
+			"id": "1626184008-921",
+			"name": "CHAR_PLAYER",
+			"type": 0,
+			"value": "YOURNAME"
+		},
+		{
+			"id": "1634321115-648",
+			"name": "CHAR_AMBER",
+			"type": 0,
+			"value": "Amber"
+		},
+		{
+			"id": "1634321149-366",
+			"name": "CHAR_CLARK",
+			"type": 0,
+			"value": "Clark"
+		},
+		{
+			"id": "1634321171-146",
+			"name": "CHAR_MANDY",
+			"type": 0,
+			"value": "Mandy"
+		},
+		{
+			"id": "1636384830-648",
+			"name": "CHAR_CHRISTY",
+			"type": 0,
+			"value": "Christy"
+		},
+		{
+			"id": "1636385934-787",
+			"name": "christy_expression",
+			"type": 0,
+			"value": ""
+		},
+		{
+			"id": "1636481759-648",
+			"name": "HasWeed",
+			"type": 0,
+			"value": "0"
+		},
+		{
+			"id": "1626656643-648",
+			"name": "LearnedRoommate",
+			"type": 0,
+			"value": "0"
+		},
+		{
+			"id": "1636637285-648",
+			"name": "TUTORING_PURCHASED",
+			"type": 0,
+			"value": "0"
+		},
+		{
+			"id": "1637606796-648",
+			"name": "KNOW_WEED",
+			"type": 0,
+			"value": "0"
+		},
+		{
+			"id": "1637608827-787",
+			"name": "DEAL_LOCATION",
+			"type": 0,
+			"value": ""
+		}
+	]
+}

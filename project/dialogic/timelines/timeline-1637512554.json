@@ -1,0 +1,61 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/UniversalBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1633529097.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"definition": "1633528764-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=shirtless"
+		},
+		{
+			"character": "character-1633529097.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Ah Shit. It seems like the dev doesn't want us to keep training...\nmaybe the animations are not ready!"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "God damn it"
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1637512554.json",
+		"name": "private_lessons_lock"
+	}
+}

@@ -1,0 +1,44 @@
+[gd_scene load_steps=5 format=2]
+
+[ext_resource path="res://Theme/Fonts/counters_font.tres" type="DynamicFont" id=1]
+[ext_resource path="res://Interface/Views/DaySlot.gd" type="Script" id=2]
+[ext_resource path="res://Interface/gfx/Cross.png" type="Texture" id=3]
+
+[sub_resource type="StyleBoxFlat" id=1]
+bg_color = Color( 0.901961, 0.901961, 0.901961, 1 )
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color( 0.121569, 0.121569, 0.121569, 1 )
+
+[node name="DaySlot" type="PanelContainer"]
+margin_right = 66.0
+margin_bottom = 66.0
+rect_min_size = Vector2( 66, 66 )
+custom_styles/panel = SubResource( 1 )
+script = ExtResource( 2 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Label" type="Label" parent="."]
+margin_left = 2.0
+margin_top = 11.0
+margin_right = 64.0
+margin_bottom = 54.0
+custom_fonts/font = ExtResource( 1 )
+custom_colors/font_color = Color( 0.1, 0.1, 0.1, 1 )
+align = 1
+valign = 1
+
+[node name="Cross" type="TextureRect" parent="."]
+visible = false
+self_modulate = Color( 1, 1, 1, 0.811765 )
+margin_left = 2.0
+margin_top = 2.0
+margin_right = 64.0
+margin_bottom = 64.0
+texture = ExtResource( 3 )
+expand = true
+stretch_mode = 4

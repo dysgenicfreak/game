@@ -1,0 +1,261 @@
+[gd_scene load_steps=18 format=2]
+
+[ext_resource path="res://Scenes/Areas/Gym/GymEntrance/GymEnranceScene.gd" type="Script" id=1]
+[ext_resource path="res://Scenes/Areas/Common/DetailedActionButton.tscn" type="PackedScene" id=2]
+[ext_resource path="res://Scenes/Areas/Gym/GymEntrance/GymCore.tscn" type="PackedScene" id=3]
+[ext_resource path="res://Theme/Fonts/Archivo-Bold.ttf" type="DynamicFontData" id=4]
+[ext_resource path="res://Scenes/Areas/Gym/GymEntrance/GFX/Buttons/LiftButton.png" type="Texture" id=5]
+[ext_resource path="res://Interface/gfx/Energy.png" type="Texture" id=6]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_pressed.tres" type="StyleBox" id=7]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_normal.tres" type="StyleBox" id=8]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_hover.tres" type="StyleBox" id=9]
+[ext_resource path="res://Scenes/Areas/Gym/GymEntrance/GymAction.gd" type="Script" id=10]
+
+[sub_resource type="StyleBoxFlat" id=2]
+content_margin_left = 20.0
+content_margin_right = 20.0
+content_margin_top = 20.0
+content_margin_bottom = 20.0
+bg_color = Color( 0.254902, 0.254902, 0.254902, 1 )
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+expand_margin_left = 8.0
+expand_margin_right = 8.0
+expand_margin_top = 8.0
+expand_margin_bottom = 8.0
+
+[sub_resource type="DynamicFont" id=1]
+size = 48
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="StyleBoxFlat" id=5]
+content_margin_left = 5.0
+content_margin_right = 5.0
+content_margin_top = 5.0
+content_margin_bottom = 5.0
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+
+[sub_resource type="DynamicFont" id=3]
+size = 40
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=4]
+size = 60
+outline_size = 2
+outline_color = Color( 0.0392157, 0.156863, 0.0235294, 1 )
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=6]
+size = 48
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=7]
+size = 48
+outline_size = 2
+outline_color = Color( 0.341176, 0.0313726, 0.0313726, 1 )
+use_filter = true
+font_data = ExtResource( 4 )
+
+[node name="GymEnranceScene" type="Node2D"]
+script = ExtResource( 1 )
+location_name = "GymEntrance"
+
+[node name="GymCore" parent="." instance=ExtResource( 3 )]
+
+[node name="ClarkButton" parent="GymCore/Buttons" index="4"]
+visible = true
+
+[node name="DetailedActionButton" parent="." instance=ExtResource( 2 )]
+margin_left = 1482.97
+margin_top = 974.733
+margin_right = 1882.97
+margin_bottom = 1034.74
+text = "Exit"
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+rect_min_size = Vector2( 1920, 1080 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="BG" type="ColorRect" parent="CenterContainer"]
+margin_right = 1920.0
+margin_bottom = 1080.0
+rect_min_size = Vector2( 1920, 1080 )
+color = Color( 0.0705882, 0.113725, 0.207843, 0.611765 )
+
+[node name="GymAction" type="PanelContainer" parent="CenterContainer"]
+margin_left = 760.0
+margin_top = 150.0
+margin_right = 1160.0
+margin_bottom = 930.0
+rect_min_size = Vector2( 400, 400 )
+custom_styles/panel = SubResource( 2 )
+script = ExtResource( 10 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/GymAction"]
+margin_left = 20.0
+margin_top = 20.0
+margin_right = 380.0
+margin_bottom = 760.0
+
+[node name="ActionName" type="Label" parent="CenterContainer/GymAction/VBoxContainer"]
+margin_right = 360.0
+margin_bottom = 54.0
+custom_fonts/font = SubResource( 1 )
+text = "Action Name"
+align = 1
+
+[node name="Space" type="HSeparator" parent="CenterContainer/GymAction/VBoxContainer"]
+modulate = Color( 1, 1, 1, 0 )
+margin_top = 58.0
+margin_right = 360.0
+margin_bottom = 83.0
+rect_min_size = Vector2( 0, 25 )
+
+[node name="IconContainer" type="PanelContainer" parent="CenterContainer/GymAction/VBoxContainer"]
+margin_top = 87.0
+margin_right = 360.0
+margin_bottom = 447.0
+custom_styles/panel = SubResource( 5 )
+
+[node name="ActionIcon" type="TextureRect" parent="CenterContainer/GymAction/VBoxContainer/IconContainer"]
+margin_left = 5.0
+margin_top = 5.0
+margin_right = 355.0
+margin_bottom = 355.0
+rect_min_size = Vector2( 350, 350 )
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource( 5 )
+expand = true
+stretch_mode = 6
+
+[node name="ActionTime" type="Label" parent="CenterContainer/GymAction/VBoxContainer"]
+margin_top = 451.0
+margin_right = 360.0
+margin_bottom = 496.0
+custom_fonts/font = SubResource( 3 )
+text = "Time : 2 Hours"
+align = 1
+
+[node name="Benefits" type="Label" parent="CenterContainer/GymAction/VBoxContainer"]
+margin_top = 500.0
+margin_right = 360.0
+margin_bottom = 545.0
+custom_fonts/font = SubResource( 3 )
+custom_colors/font_color = Color( 0.372549, 0.839216, 1, 1 )
+text = "+20 Health"
+align = 1
+
+[node name="Space2" type="HSeparator" parent="CenterContainer/GymAction/VBoxContainer"]
+modulate = Color( 1, 1, 1, 0 )
+margin_top = 549.0
+margin_right = 360.0
+margin_bottom = 574.0
+rect_min_size = Vector2( 0, 25 )
+
+[node name="Actions" type="VBoxContainer" parent="CenterContainer/GymAction/VBoxContainer"]
+margin_top = 578.0
+margin_right = 360.0
+margin_bottom = 740.0
+custom_constants/separation = 10
+
+[node name="StartButton" type="Button" parent="CenterContainer/GymAction/VBoxContainer/Actions"]
+margin_right = 360.0
+margin_bottom = 90.0
+rect_min_size = Vector2( 0, 90 )
+size_flags_horizontal = 3
+custom_styles/hover = ExtResource( 9 )
+custom_styles/pressed = ExtResource( 7 )
+custom_styles/normal = ExtResource( 8 )
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/GymAction/VBoxContainer/Actions/StartButton"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+alignment = 1
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="EnergyIcon" type="TextureRect" parent="CenterContainer/GymAction/VBoxContainer/Actions/StartButton/HBoxContainer"]
+margin_left = 30.0
+margin_right = 126.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 96, 96 )
+texture = ExtResource( 6 )
+expand = true
+stretch_mode = 6
+
+[node name="ActionCost" type="Label" parent="CenterContainer/GymAction/VBoxContainer/Actions/StartButton/HBoxContainer"]
+margin_left = 130.0
+margin_top = 15.0
+margin_right = 163.0
+margin_bottom = 81.0
+custom_fonts/font = SubResource( 4 )
+custom_colors/font_color = Color( 0.552941, 1, 0, 1 )
+text = "2"
+
+[node name="VSeparator" type="VSeparator" parent="CenterContainer/GymAction/VBoxContainer/Actions/StartButton/HBoxContainer"]
+modulate = Color( 1, 1, 1, 0 )
+margin_left = 167.0
+margin_right = 192.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 25, 0 )
+
+[node name="StartButton" type="Label" parent="CenterContainer/GymAction/VBoxContainer/Actions/StartButton/HBoxContainer"]
+margin_left = 196.0
+margin_top = 25.0
+margin_right = 329.0
+margin_bottom = 70.0
+custom_fonts/font = SubResource( 3 )
+text = "START"
+
+[node name="QuitBUtton" type="Button" parent="CenterContainer/GymAction/VBoxContainer/Actions"]
+margin_top = 100.0
+margin_right = 360.0
+margin_bottom = 162.0
+rect_min_size = Vector2( 90, 45 )
+custom_styles/hover = ExtResource( 9 )
+custom_styles/pressed = ExtResource( 7 )
+custom_styles/normal = ExtResource( 8 )
+custom_fonts/font = SubResource( 6 )
+custom_colors/font_color = Color( 1, 0.34902, 0.34902, 1 )
+text = "X"
+
+[node name="Error" type="Label" parent="CenterContainer/GymAction"]
+visible = false
+margin_left = 20.0
+margin_top = 363.0
+margin_right = 380.0
+margin_bottom = 417.0
+custom_fonts/font = SubResource( 7 )
+custom_colors/font_color = Color( 1, 0.0705882, 0.0705882, 1 )
+text = "Action Name"
+align = 1
+[connection signal="pressed" from="GymCore/Buttons/BathroomDoorButton" to="." method="_on_BathroomDoorButton_pressed"]
+[connection signal="pressed" from="GymCore/Buttons/YogaDoorButton" to="." method="_on_YogaDoorButton_pressed"]
+[connection signal="pressed" from="GymCore/Buttons/PullupButton" to="." method="_on_PullupButton_pressed"]
+[connection signal="pressed" from="GymCore/Buttons/LiftingButton" to="." method="_on_LiftingButton_pressed"]
+[connection signal="pressed" from="GymCore/Buttons/ClarkButton/idle/InteractiveButton" to="." method="_on_InteractiveButton_pressed"]
+[connection signal="pressed" from="GymCore/Buttons/ClarkButton/idle_shirtless/PrivateTutoring" to="." method="_on_PrivateTutoring_pressed"]
+[connection signal="pressed" from="GymCore/Buttons/MatriceButton" to="." method="_on_MatriceButton_pressed"]
+[connection signal="pressed" from="DetailedActionButton" to="." method="_on_DetailedActionButton_pressed"]
+[connection signal="pressed" from="CenterContainer/GymAction/VBoxContainer/Actions/StartButton" to="CenterContainer/GymAction" method="_on_Button_pressed"]
+[connection signal="pressed" from="CenterContainer/GymAction/VBoxContainer/Actions/QuitBUtton" to="CenterContainer/GymAction" method="_on_QuitBUtton_pressed"]
+
+[editable path="GymCore"]

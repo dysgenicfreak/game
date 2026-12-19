@@ -1,0 +1,12 @@
+[gd_resource type="Resource" load_steps=2 format=2]
+
+[ext_resource path="res://Scripts/Classes/Tasks.gd" type="Script" id=1]
+
+[resource]
+script = ExtResource( 1 )
+task_id = 2
+task_title = "Register as an Escort girl"
+task_instructinos = "Register as an Escort girl at the hotel."
+task_dialogue = ""
+task_location = 10
+task_urgent = false

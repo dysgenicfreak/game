@@ -1,0 +1,823 @@
+[gd_scene load_steps=64 format=2]
+
+[ext_resource path="res://CustomCharacter/FrontView1/lBoob.png" type="Texture" id=1]
+[ext_resource path="res://CustomCharacter/CharacterFrontViewFlat.gd" type="Script" id=2]
+[ext_resource path="res://CustomCharacter/FrontView1/BodyLines.png" type="Texture" id=3]
+[ext_resource path="res://CustomCharacter/FrontView1/Leg1.png" type="Texture" id=4]
+[ext_resource path="res://CustomCharacter/Face.tscn" type="PackedScene" id=5]
+[ext_resource path="res://CustomCharacter/FrontView1/Torso.png" type="Texture" id=6]
+[ext_resource path="res://CustomCharacter/FrontView1/rThigh.png" type="Texture" id=7]
+[ext_resource path="res://CustomCharacter/FrontView1/lThigh.png" type="Texture" id=8]
+[ext_resource path="res://CustomCharacter/FrontView1/Leg2.png" type="Texture" id=9]
+[ext_resource path="res://CustomCharacter/FrontView1/Hand1.png" type="Texture" id=10]
+[ext_resource path="res://CustomCharacter/FrontView1/Pecs.png" type="Texture" id=11]
+[ext_resource path="res://CustomCharacter/FrontView1/lArm.png" type="Texture" id=12]
+[ext_resource path="res://CustomCharacter/FrontView1/Hand2.png" type="Texture" id=13]
+[ext_resource path="res://CustomCharacter/FrontView1/rBoob.png" type="Texture" id=14]
+[ext_resource path="res://CustomCharacter/FrontView1/rArm.png" type="Texture" id=15]
+[ext_resource path="res://CustomCharacter/FrontView1/Pelvis.png" type="Texture" id=16]
+[ext_resource path="res://CustomCharacter/FrontView1/Bush/Bush.png" type="Texture" id=17]
+[ext_resource path="res://CustomCharacter/FrontView1/Bush/Bush2.png" type="Texture" id=18]
+[ext_resource path="res://CustomCharacter/BushContainer.gd" type="Script" id=19]
+[ext_resource path="res://CustomCharacter/BoobsContainer.gd" type="Script" id=20]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/2/Belt.png" type="Texture" id=21]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/2/Base.png" type="Texture" id=22]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/2/Leg1.png" type="Texture" id=23]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/2/Leg2.png" type="Texture" id=24]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/1/String.png" type="Texture" id=25]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/Top1/Shirt.png" type="Texture" id=26]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/Top1/Boobs.png" type="Texture" id=27]
+[ext_resource path="res://CustomCharacter/Outfit5-Animator.gd" type="Script" id=28]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/Top1/Highlights.png" type="Texture" id=29]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/Top2/band.png" type="Texture" id=30]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/Top2/Shirt1.png" type="Texture" id=31]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/Top2/TorsoPER.png" type="Texture" id=32]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/PatreonOutfit1Fishnet/rLegFill.png" type="Texture" id=33]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/PatreonOutfit1Fishnet/rLegFishnet.png" type="Texture" id=34]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/PatreonOutfit1Fishnet/rLegStripe.png" type="Texture" id=35]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/PatreonOutfit1Fishnet/rLeg.png" type="Texture" id=36]
+[ext_resource path="res://CustomCharacter/SkinReplacer.gd" type="Script" id=37]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/PatreonOutfit1Fishnet/Leg2/Leg2.png" type="Texture" id=38]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/PatreonOutfit1Fishnet/Leg2/leg2stripe.png" type="Texture" id=39]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/PatreonOutfit1Fishnet/Leg2/leg2fishnet.png" type="Texture" id=40]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/PatreonOutfit1Fishnet/Leg2/leg2Fill.png" type="Texture" id=41]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/PatreonOutfit1Fishnet/Torso/TrosoFill.png" type="Texture" id=42]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/PatreonOutfit1Fishnet/Torso/torsoStripes.png" type="Texture" id=43]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/PatreonOutfit1Fishnet/Pelvis/PelivsFill.png" type="Texture" id=44]
+[ext_resource path="res://Interface/DesireBubble.png" type="Texture" id=45]
+[ext_resource path="res://CustomCharacter/DesireBubble.gd" type="Script" id=46]
+[ext_resource path="res://Interface/Views/Shop/icons/Food/Beer.png" type="Texture" id=47]
+[ext_resource path="res://CustomCharacter/FrontView1/Tit.png" type="Texture" id=48]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/SupermarketUniform/Undertucked.png" type="Texture" id=49]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/SupermarketUniform/rArm copy.png" type="Texture" id=50]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/SupermarketUniform/Pecs.png" type="Texture" id=51]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/SupermarketUniform/lArm copy.png" type="Texture" id=52]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/SupermarketUniform/Skirt.png" type="Texture" id=53]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/SupermarketUniform/SleevesBack.png" type="Texture" id=54]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/SupermarketUniform/Torso copy.png" type="Texture" id=55]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/SupermarketUniform/sleevesFront.png" type="Texture" id=56]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/SupermarketUniform/Boobs1.png" type="Texture" id=57]
+[ext_resource path="res://CustomCharacter/FrontView1/_outfits/SupermarketUniform/Closeer.png" type="Texture" id=58]
+[ext_resource path="res://CustomCharacter/Outfit9.gd" type="Script" id=59]
+
+[sub_resource type="Animation" id=1]
+resource_name = "idle"
+length = 2.0
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath("rBoob:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 1.16592 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("rBoob:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.5, 1, 1.5 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1.02, 0.98 ), Vector2( 0.98, 1.02 ), Vector2( 1.02, 0.98 ) ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("lBoob:rotation_degrees")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, -1.97498 ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("lBoob:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0, 0.5, 1, 1.5 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1.02, 0.98 ), Vector2( 0.98, 1.02 ), Vector2( 1.02, 0.98 ) ]
+}
+
+[sub_resource type="Animation" id=2]
+resource_name = "idle"
+length = 2.0
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( -2, -2 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 0.95, 1.05 ) ]
+}
+
+[sub_resource type="Animation" id=3]
+length = 2.0
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath("ChestHolder:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 924, 710 ), Vector2( 924, 710 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("ChestHolder:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("ChestHolder:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( -2, -2 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1.005 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Face:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 896.374, 107.587 ), Vector2( 896.374, 101.93 ) ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Face:rotation_degrees")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("Face:scale")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=4]
+resource_name = "popup"
+length = 5.0
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.5, 4.5, 5 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 940.803, 199.179 ), Vector2( 940.803, 199.179 ), Vector2( 940.803, 199.179 ), Vector2( 940.803, 199.179 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.5, 4.5, 5 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0, 0.0, 0.0 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath(".:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 0.3, 0.4, 0.5, 4.5, 5 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, -2, -2 ),
+"update": 0,
+"values": [ Vector2( 1e-05, 1e-05 ), Vector2( 1, 1 ), Vector2( 0.9, 0.9 ), Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1e-05, 1e-05 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("DesireBubble:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0, 0.3, 4.5, 5 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0 ) ]
+}
+
+[node name="CharacterFrontView1" type="Node2D"]
+script = ExtResource( 2 )
+
+[node name="ChestHolder" type="Node2D" parent="."]
+position = Vector2( 924, 710 )
+scale = Vector2( 1, 1.00138 )
+
+[node name="Torso" type="Sprite" parent="ChestHolder" groups=[
+"female_skin",
+]]
+position = Vector2( -15.027, -370.957 )
+texture = ExtResource( 6 )
+
+[node name="OutfitConainer" type="Node2D" parent="ChestHolder/Torso"]
+
+[node name="Outfit6" type="Node2D" parent="ChestHolder/Torso/OutfitConainer" groups=[
+"outfit",
+"outfit6",
+]]
+visible = false
+
+[node name="TorsoPER" type="Sprite" parent="ChestHolder/Torso/OutfitConainer/Outfit6" groups=[
+"outfit_color_1",
+]]
+position = Vector2( 20.0706, 136.739 )
+texture = ExtResource( 32 )
+
+[node name="Outfit7" type="Node2D" parent="ChestHolder/Torso/OutfitConainer" groups=[
+"outfit",
+"outfit7",
+]]
+z_index = 1
+
+[node name="TrosoFill" type="Sprite" parent="ChestHolder/Torso/OutfitConainer/Outfit7" groups=[
+"outfit_color_1",
+"outfit_unlock_alpha",
+]]
+position = Vector2( 6.91846, 98.6347 )
+texture = ExtResource( 42 )
+
+[node name="torsoStripes" type="Sprite" parent="ChestHolder/Torso/OutfitConainer/Outfit7" groups=[
+"outfit_color_2",
+]]
+position = Vector2( 6.78644, -31.663 )
+texture = ExtResource( 43 )
+
+[node name="Outfit9" type="Node2D" parent="ChestHolder/Torso/OutfitConainer" groups=[
+"outfit",
+"outfit9",
+]]
+z_index = 1
+
+[node name="Torso copy" type="Sprite" parent="ChestHolder/Torso/OutfitConainer/Outfit9" groups=[
+"outfit_color_2",
+]]
+position = Vector2( 0.0287476, 24.7291 )
+texture = ExtResource( 55 )
+
+[node name="sleevesFront" type="Sprite" parent="ChestHolder/Torso/OutfitConainer/Outfit9/Torso copy" groups=[
+"outfit_color_2",
+]]
+position = Vector2( 5.65967, -97.6829 )
+texture = ExtResource( 56 )
+
+[node name="SleevesBack" type="Sprite" parent="ChestHolder/Torso/OutfitConainer/Outfit9" groups=[
+"outfit_color_2",
+]]
+position = Vector2( 7.04541, -125.276 )
+z_index = -2
+texture = ExtResource( 54 )
+
+[node name="Pelvis" type="Sprite" parent="ChestHolder" groups=[
+"female_hips",
+"female_skin",
+]]
+position = Vector2( -5.57703, -115.823 )
+texture = ExtResource( 16 )
+
+[node name="BushContainer" type="Node2D" parent="ChestHolder/Pelvis" groups=[
+"female_pubs_container",
+]]
+position = Vector2( 11.675, 95.379 )
+script = ExtResource( 19 )
+
+[node name="None" type="Node2D" parent="ChestHolder/Pelvis/BushContainer"]
+
+[node name="Bush1" type="Sprite" parent="ChestHolder/Pelvis/BushContainer" groups=[
+"female_hair",
+]]
+visible = false
+position = Vector2( -3.5636, 9.79993 )
+texture = ExtResource( 17 )
+
+[node name="Bush2" type="Sprite" parent="ChestHolder/Pelvis/BushContainer" groups=[
+"female_hair",
+]]
+position = Vector2( -2.67267, 9.79987 )
+texture = ExtResource( 18 )
+
+[node name="OutfitsContainer" type="Node2D" parent="ChestHolder/Pelvis"]
+z_index = 1
+
+[node name="Outfit1" type="Node2D" parent="ChestHolder/Pelvis/OutfitsContainer" groups=[
+"outfit",
+"outfit1",
+]]
+visible = false
+position = Vector2( -0.944946, 8.18945 )
+
+[node name="String" type="Sprite" parent="ChestHolder/Pelvis/OutfitsContainer/Outfit1" groups=[
+"outfit_color_1",
+]]
+position = Vector2( 10.077, 44.323 )
+texture = ExtResource( 25 )
+
+[node name="Outfit2" type="Node2D" parent="ChestHolder/Pelvis/OutfitsContainer" groups=[
+"outfit",
+"outfit2",
+]]
+visible = false
+position = Vector2( -3.37122, 6 )
+
+[node name="Base" type="Sprite" parent="ChestHolder/Pelvis/OutfitsContainer/Outfit2" groups=[
+"outfit_color_1",
+]]
+self_modulate = Color( 0.14902, 0.14902, 0.14902, 1 )
+position = Vector2( 2.48001, 62.5083 )
+scale = Vector2( 1.0059, 1 )
+texture = ExtResource( 22 )
+
+[node name="Belt" type="Sprite" parent="ChestHolder/Pelvis/OutfitsContainer/Outfit2/Base" groups=[
+"outfit_color_2",
+]]
+self_modulate = Color( 0.0862745, 0.0862745, 0.0862745, 1 )
+show_behind_parent = true
+position = Vector2( 4.68738, -59.9435 )
+texture = ExtResource( 21 )
+
+[node name="Outfit6" type="Node2D" parent="ChestHolder/Pelvis/OutfitsContainer" groups=[
+"outfit",
+"outfit6",
+]]
+visible = false
+z_index = -1
+
+[node name="band" type="Sprite" parent="ChestHolder/Pelvis/OutfitsContainer/Outfit6" groups=[
+"outfit_color_2",
+]]
+position = Vector2( 10.3522, -75.3747 )
+texture = ExtResource( 30 )
+
+[node name="Shirt1" type="Sprite" parent="ChestHolder/Pelvis/OutfitsContainer/Outfit6" groups=[
+"outfit_color_1",
+]]
+position = Vector2( 11.9084, -101.758 )
+scale = Vector2( 1.01818, 1.06849 )
+texture = ExtResource( 31 )
+
+[node name="Outfit7" type="Node2D" parent="ChestHolder/Pelvis/OutfitsContainer" groups=[
+"outfit",
+"outfit7",
+]]
+visible = false
+
+[node name="PelivsFill" type="Sprite" parent="ChestHolder/Pelvis/OutfitsContainer/Outfit7" groups=[
+"outfit_color_1",
+]]
+position = Vector2( -0.458191, 0.0310669 )
+texture = ExtResource( 44 )
+
+[node name="Outfit9" type="Node2D" parent="ChestHolder/Pelvis/OutfitsContainer" groups=[
+"outfit",
+"outfit9",
+]]
+
+[node name="Skirt" type="Sprite" parent="ChestHolder/Pelvis/OutfitsContainer/Outfit9" groups=[
+"outfit_color_1",
+]]
+position = Vector2( 35.3255, 132.13 )
+texture = ExtResource( 53 )
+
+[node name="Undertucked" type="Sprite" parent="ChestHolder/Pelvis/OutfitsContainer/Outfit9" groups=[
+"outfit_color_2",
+]]
+position = Vector2( 5.59906, -70.0754 )
+texture = ExtResource( 49 )
+
+[node name="Closeer" type="Sprite" parent="ChestHolder/Pelvis/OutfitsContainer/Outfit9" groups=[
+"outfit_color_1",
+]]
+position = Vector2( 14.577, -121.45 )
+texture = ExtResource( 58 )
+
+[node name="rThigh" type="Sprite" parent="ChestHolder/Pelvis" groups=[
+"base",
+"female_skin",
+]]
+position = Vector2( -146.917, 37.58 )
+rotation = -0.0521647
+z_index = -1
+texture = ExtResource( 7 )
+offset = Vector2( 43.239, 202.563 )
+
+[node name="Leg2" type="Sprite" parent="ChestHolder/Pelvis/rThigh" groups=[
+"female_skin",
+]]
+position = Vector2( 317.245, 424.429 )
+z_index = -1
+texture = ExtResource( 9 )
+
+[node name="OutfitContainer" type="Node2D" parent="ChestHolder/Pelvis/rThigh"]
+
+[node name="Outfit2" type="Node2D" parent="ChestHolder/Pelvis/rThigh/OutfitContainer" groups=[
+"outfit",
+"outfit2",
+]]
+visible = false
+position = Vector2( 0.0932007, -4.66187 )
+
+[node name="pants1" type="Sprite" parent="ChestHolder/Pelvis/rThigh/OutfitContainer/Outfit2" groups=[
+"outfit_color_1",
+]]
+position = Vector2( 43.5591, 207.992 )
+texture = ExtResource( 23 )
+
+[node name="Outfit7" type="Node2D" parent="ChestHolder/Pelvis/rThigh/OutfitContainer" groups=[
+"outfit",
+"outfit7",
+"replacer",
+]]
+visible = false
+position = Vector2( -1.71344, -2.7417 )
+script = ExtResource( 37 )
+part_to_hide = "rThigh"
+
+[node name="rLeg" type="Sprite" parent="ChestHolder/Pelvis/rThigh/OutfitContainer/Outfit7" groups=[
+"female_skin",
+]]
+position = Vector2( 44.6688, 204.585 )
+texture = ExtResource( 36 )
+
+[node name="rLegFill" type="Sprite" parent="ChestHolder/Pelvis/rThigh/OutfitContainer/Outfit7" groups=[
+"outfit_color_1",
+"outfit_unlock_alpha",
+]]
+self_modulate = Color( 0.258824, 0.258824, 0.258824, 0.780392 )
+position = Vector2( 45.759, 203.14 )
+texture = ExtResource( 33 )
+
+[node name="rLegFishnet" type="Sprite" parent="ChestHolder/Pelvis/rThigh/OutfitContainer/Outfit7" groups=[
+"outfit_color_3",
+"outfit_unlock_alpha",
+]]
+self_modulate = Color( 0.972549, 0.521569, 0.521569, 1 )
+position = Vector2( 45.1457, 283.983 )
+texture = ExtResource( 34 )
+
+[node name="rLegStripe" type="Sprite" parent="ChestHolder/Pelvis/rThigh/OutfitContainer/Outfit7" groups=[
+"outfit_color_2",
+]]
+self_modulate = Color( 0.972549, 0.521569, 0.521569, 1 )
+position = Vector2( 44.8393, 172.55 )
+texture = ExtResource( 35 )
+
+[node name="lThigh" type="Sprite" parent="ChestHolder/Pelvis" groups=[
+"base",
+"female_skin",
+]]
+position = Vector2( 142.982, 79.1199 )
+z_index = -1
+texture = ExtResource( 8 )
+offset = Vector2( -39.282, 163.505 )
+
+[node name="Leg1" type="Sprite" parent="ChestHolder/Pelvis/lThigh" groups=[
+"female_skin",
+]]
+position = Vector2( -210.778, 365.594 )
+z_index = -41
+texture = ExtResource( 4 )
+
+[node name="OutfitContaier" type="Node2D" parent="ChestHolder/Pelvis/lThigh"]
+
+[node name="Outfit2" type="Node2D" parent="ChestHolder/Pelvis/lThigh/OutfitContaier" groups=[
+"outfit",
+"outfit2",
+]]
+visible = false
+
+[node name="pants2" type="Sprite" parent="ChestHolder/Pelvis/lThigh/OutfitContaier/Outfit2" groups=[
+"outfit_color_1",
+]]
+position = Vector2( -38.905, 162.703 )
+texture = ExtResource( 24 )
+
+[node name="Outfit7" type="Node2D" parent="ChestHolder/Pelvis/lThigh/OutfitContaier" groups=[
+"outfit",
+"outfit7",
+"replacer",
+]]
+visible = false
+script = ExtResource( 37 )
+part_to_hide = "lThigh"
+
+[node name="Leg2" type="Sprite" parent="ChestHolder/Pelvis/lThigh/OutfitContaier/Outfit7" groups=[
+"female_skin",
+]]
+position = Vector2( -38.0381, 162.673 )
+texture = ExtResource( 38 )
+
+[node name="leg2Fill" type="Sprite" parent="ChestHolder/Pelvis/lThigh/OutfitContaier/Outfit7" groups=[
+"outfit_color_1",
+"outfit_unlock_alpha",
+]]
+position = Vector2( -20.3416, 170.645 )
+texture = ExtResource( 41 )
+
+[node name="leg2fishnet" type="Sprite" parent="ChestHolder/Pelvis/lThigh/OutfitContaier/Outfit7" groups=[
+"outfit_color_3",
+"outfit_unlock_alpha",
+]]
+self_modulate = Color( 0.054902, 0.054902, 0.054902, 1 )
+position = Vector2( -36.8389, 191.719 )
+texture = ExtResource( 40 )
+
+[node name="leg2stripe" type="Sprite" parent="ChestHolder/Pelvis/lThigh/OutfitContaier/Outfit7" groups=[
+"outfit_color_2",
+]]
+position = Vector2( -40.2822, 97.4587 )
+texture = ExtResource( 39 )
+
+[node name="rArm" type="Sprite" parent="ChestHolder" groups=[
+"base",
+"female_skin",
+]]
+position = Vector2( -166.847, -286.543 )
+texture = ExtResource( 15 )
+
+[node name="OutfitsContainer" type="Node2D" parent="ChestHolder/rArm"]
+z_index = 1
+
+[node name="outfit9" type="Node2D" parent="ChestHolder/rArm/OutfitsContainer" groups=[
+"outfit",
+"outfit9",
+]]
+position = Vector2( 7.93701, -13.078 )
+
+[node name="rArm copy" type="Sprite" parent="ChestHolder/rArm/OutfitsContainer/outfit9" groups=[
+"outfit_color_2",
+]]
+position = Vector2( 14.4481, -90.4994 )
+texture = ExtResource( 50 )
+
+[node name="lArm" type="Sprite" parent="ChestHolder" groups=[
+"base",
+"female_skin",
+]]
+position = Vector2( 139.94, -295.362 )
+texture = ExtResource( 12 )
+
+[node name="outfitcontainer" type="Node2D" parent="ChestHolder/lArm"]
+z_index = 1
+
+[node name="outfit9" type="Node2D" parent="ChestHolder/lArm/outfitcontainer" groups=[
+"outfit",
+"outfit9",
+]]
+
+[node name="lArm copy" type="Sprite" parent="ChestHolder/lArm/outfitcontainer/outfit9" groups=[
+"outfit_color_2",
+]]
+position = Vector2( -26.2844, -115.029 )
+texture = ExtResource( 52 )
+
+[node name="Pecs" type="Sprite" parent="ChestHolder" groups=[
+"base",
+"female_skin",
+]]
+position = Vector2( -8.09698, -375.997 )
+texture = ExtResource( 11 )
+
+[node name="outfitscontaienr" type="Node2D" parent="ChestHolder/Pecs"]
+z_index = 1
+
+[node name="Outfit9" type="Node2D" parent="ChestHolder/Pecs/outfitscontaienr" groups=[
+"outfit",
+"outfit9",
+"replacer",
+]]
+script = ExtResource( 37 )
+part_to_hide = "ChestHolder"
+unrelated = true
+parts = [ "BodyLines" ]
+
+[node name="Pecs" type="Sprite" parent="ChestHolder/Pecs/outfitscontaienr/Outfit9" groups=[
+"outfit_color_1",
+]]
+position = Vector2( 1.57172, 16.0905 )
+texture = ExtResource( 51 )
+
+[node name="BodyLines" type="Sprite" parent="ChestHolder" groups=[
+"base",
+"female_skin",
+]]
+position = Vector2( -10.617, -278.353 )
+z_index = 1
+texture = ExtResource( 3 )
+
+[node name="Face" parent="." instance=ExtResource( 5 )]
+position = Vector2( 896.374, 105.489 )
+
+[node name="Hand1" type="Sprite" parent="." groups=[
+"female_skin",
+]]
+position = Vector2( 794.32, 589.137 )
+z_index = 1
+texture = ExtResource( 10 )
+
+[node name="Hand2" type="Sprite" parent="." groups=[
+"female_skin",
+]]
+position = Vector2( 1033.08, 580.948 )
+z_index = 1
+texture = ExtResource( 13 )
+
+[node name="BoobsContainer" type="Node2D" parent="." groups=[
+"female_boobs_container",
+]]
+z_index = 1
+script = ExtResource( 20 )
+
+[node name="rBoob" type="Node2D" parent="BoobsContainer"]
+position = Vector2( 885.724, 368.527 )
+
+[node name="rBoob2" type="Sprite" parent="BoobsContainer/rBoob" groups=[
+"female_boob",
+"female_naked_boob",
+"female_skin",
+]]
+position = Vector2( -6.63641, 14.8662 )
+texture = ExtResource( 14 )
+offset = Vector2( -26.1809, 55.813 )
+
+[node name="Tit" type="Sprite" parent="BoobsContainer/rBoob/rBoob2" groups=[
+"female_naked_boob",
+"female_skin",
+]]
+position = Vector2( -33.6999, 73.7398 )
+texture = ExtResource( 48 )
+
+[node name="lBoob" type="Node2D" parent="BoobsContainer"]
+position = Vector2( 973.919, 362.857 )
+
+[node name="lBoob2" type="Sprite" parent="BoobsContainer/lBoob" groups=[
+"female_boob",
+"female_naked_boob",
+"female_skin",
+]]
+position = Vector2( -1.16876, 11.201 )
+texture = ExtResource( 1 )
+offset = Vector2( 22.5279, 64.5177 )
+
+[node name="Tit2" type="Sprite" parent="BoobsContainer/lBoob/lBoob2" groups=[
+"female_naked_boob",
+"female_skin",
+]]
+position = Vector2( 33.7749, 83.075 )
+scale = Vector2( -1, 1 )
+texture = ExtResource( 48 )
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="BoobsContainer"]
+anims/idle = SubResource( 1 )
+
+[node name="OutfitContainer" type="Node2D" parent="BoobsContainer"]
+position = Vector2( 917.495, 372.931 )
+
+[node name="Outfit5-Animator" type="Node2D" parent="BoobsContainer/OutfitContainer"]
+script = ExtResource( 28 )
+
+[node name="Outfit5" type="Node2D" parent="BoobsContainer/OutfitContainer/Outfit5-Animator" groups=[
+"female_boob",
+"outfit",
+"outfit5",
+"outfit6",
+"outfit7",
+"replacer",
+]]
+visible = false
+position = Vector2( -2.3811, -19.1707 )
+script = ExtResource( 37 )
+part_to_hide = "BoobsContainer"
+unrelated = true
+parts = [ "rBoob2", "lBoob2" ]
+
+[node name="Boobs" type="Sprite" parent="BoobsContainer/OutfitContainer/Outfit5-Animator/Outfit5" groups=[
+"female_skin",
+]]
+position = Vector2( 4.86945, 53.9041 )
+texture = ExtResource( 27 )
+
+[node name="Highlights" type="Sprite" parent="BoobsContainer/OutfitContainer/Outfit5-Animator/Outfit5/Boobs" groups=[
+"female_hl",
+]]
+visible = false
+position = Vector2( -2.16736, -28.6071 )
+texture = ExtResource( 29 )
+
+[node name="Shirt" type="Sprite" parent="BoobsContainer/OutfitContainer/Outfit5-Animator/Outfit5" groups=[
+"outfit_color_1",
+]]
+position = Vector2( 4.41962, 93.3719 )
+texture = ExtResource( 26 )
+
+[node name="Outfit9" type="Node2D" parent="BoobsContainer/OutfitContainer/Outfit5-Animator" groups=[
+"outfit",
+"outfit9",
+"replacer",
+]]
+position = Vector2( -1.05945, -48.7353 )
+script = ExtResource( 59 )
+part_to_hide = "BoobsContainer"
+unrelated = true
+parts = [ "rBoob2", "lBoob2", "Tit", "Tit2" ]
+
+[node name="Boobs1" type="Sprite" parent="BoobsContainer/OutfitContainer/Outfit5-Animator/Outfit9" groups=[
+"outfit_color_1",
+]]
+position = Vector2( -6.63855, -20.3376 )
+scale = Vector2( 1.02824, 1.16375 )
+texture = ExtResource( 57 )
+offset = Vector2( 9.81995, 67.5926 )
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="BoobsContainer/OutfitContainer/Outfit5-Animator"]
+anims/idle = SubResource( 2 )
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+anims/idle = SubResource( 3 )
+
+[node name="DesireBubble" type="Node2D" parent="."]
+position = Vector2( 940.803, 199.179 )
+scale = Vector2( 1e-05, 1e-05 )
+z_index = 10
+script = ExtResource( 46 )
+
+[node name="DesireBubble" type="Sprite" parent="DesireBubble"]
+modulate = Color( 1, 1, 1, 0 )
+position = Vector2( 59.139, 123.292 )
+texture = ExtResource( 45 )
+
+[node name="DesireIcon" type="TextureRect" parent="DesireBubble/DesireBubble"]
+margin_left = -60.3212
+margin_top = -38.0976
+margin_right = 59.6788
+margin_bottom = 81.9024
+rect_min_size = Vector2( 120, 120 )
+texture = ExtResource( 47 )
+expand = true
+stretch_mode = 6
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="DesireBubble"]
+anims/popup = SubResource( 4 )

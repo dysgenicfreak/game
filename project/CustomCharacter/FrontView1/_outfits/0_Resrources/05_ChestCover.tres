@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://Scripts/Classes/Outfit.gd" type="Script" id=1]
+[ext_resource path="res://CustomCharacter/OutfitIcons/ChestCover.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+id = 5
+outfit_group = "outfit5"
+icon = ExtResource( 2 )
+max_colors = 1
+outfit_name = "Top 1"
+outfit_price = 55
+type = 1
+patreon_only = false
+color_names = [ "Main Color" ]
+presets = [ [ Color( 0.905882, 0.192157, 0.192157, 1 ) ], [ Color( 0.105882, 0.309804, 0.694118, 1 ) ], [ Color( 0.858824, 0.439216, 0.831373, 1 ) ], [ Color( 0.862745, 0.827451, 0.266667, 1 ) ], [ Color( 0.94902, 0.584314, 0.368627, 1 ) ] ]

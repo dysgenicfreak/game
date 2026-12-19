@@ -1,0 +1,33 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://addons/GNHUtil/MainScreen/GNHMainScreen.gd" type="Script" id=1]
+[ext_resource path="res://addons/GNHUtil/MainScreen/MasterTree.gd" type="Script" id=2]
+
+[node name="GNHMainScreen" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="MasterTree" type="Tree" parent="HBoxContainer"]
+margin_right = 958.0
+margin_bottom = 1080.0
+rect_min_size = Vector2( 400, 100 )
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource( 2 )
+
+[node name="PanelContainer" type="PanelContainer" parent="HBoxContainer"]
+margin_left = 962.0
+margin_right = 1920.0
+margin_bottom = 1080.0
+size_flags_horizontal = 3

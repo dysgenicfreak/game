@@ -1,0 +1,138 @@
+[gd_scene load_steps=6 format=2]
+
+[ext_resource path="res://Resources/SexPositions/Icons/StrokenBlow.png" type="Texture" id=1]
+[ext_resource path="res://Interface/SexPositionButton.gd" type="Script" id=2]
+[ext_resource path="res://Interface/gfx/Cash.png" type="Texture" id=3]
+[ext_resource path="res://Interface/gfx/Rating.png" type="Texture" id=4]
+
+[sub_resource type="StyleBoxFlat" id=1]
+content_margin_left = 10.0
+content_margin_right = 10.0
+content_margin_top = 10.0
+content_margin_bottom = 10.0
+bg_color = Color( 1, 1, 1, 1 )
+
+[node name="SexPositionButton" type="PanelContainer"]
+margin_right = 1089.0
+margin_bottom = 220.0
+custom_styles/panel = SubResource( 1 )
+script = ExtResource( 2 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="SexPositionButtonElementsContaienr" type="HBoxContainer" parent="."]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 1079.0
+margin_bottom = 210.0
+custom_constants/separation = 10
+
+[node name="PositionIcon" type="TextureRect" parent="SexPositionButtonElementsContaienr"]
+margin_right = 200.0
+margin_bottom = 200.0
+rect_min_size = Vector2( 200, 200 )
+texture = ExtResource( 1 )
+expand = true
+stretch_mode = 6
+
+[node name="PositionInfo" type="VBoxContainer" parent="SexPositionButtonElementsContaienr"]
+margin_left = 210.0
+margin_right = 809.0
+margin_bottom = 200.0
+size_flags_horizontal = 3
+
+[node name="PositionnName" type="Label" parent="SexPositionButtonElementsContaienr/PositionInfo"]
+margin_right = 599.0
+margin_bottom = 14.0
+custom_colors/font_color = Color( 0.607843, 0.862745, 0.462745, 1 )
+text = "Position Name"
+
+[node name="PositionType" type="Label" parent="SexPositionButtonElementsContaienr/PositionInfo"]
+margin_top = 18.0
+margin_right = 599.0
+margin_bottom = 32.0
+custom_colors/font_color = Color( 0.835294, 0.929412, 0.537255, 1 )
+text = "1 on 1"
+
+[node name="TagsLabel" type="Label" parent="SexPositionButtonElementsContaienr/PositionInfo"]
+margin_top = 36.0
+margin_right = 599.0
+margin_bottom = 50.0
+text = "Tags :"
+
+[node name="TagsContaienr" type="Label" parent="SexPositionButtonElementsContaienr/PositionInfo"]
+margin_top = 54.0
+margin_right = 599.0
+margin_bottom = 68.0
+custom_colors/font_color = Color( 0.917647, 0.596078, 0.921569, 1 )
+text = "Anal, Foreplay"
+
+[node name="PurchaseInfo" type="VBoxContainer" parent="SexPositionButtonElementsContaienr"]
+margin_left = 819.0
+margin_right = 1069.0
+margin_bottom = 200.0
+rect_min_size = Vector2( 250, 0 )
+alignment = 1
+
+[node name="Buy_Price" type="VBoxContainer" parent="SexPositionButtonElementsContaienr/PurchaseInfo"]
+margin_right = 250.0
+margin_bottom = 104.0
+size_flags_vertical = 7
+alignment = 1
+
+[node name="RatingShower" type="HBoxContainer" parent="SexPositionButtonElementsContaienr/PurchaseInfo/Buy_Price"]
+margin_right = 250.0
+margin_bottom = 38.0
+
+[node name="TextureRect" type="TextureRect" parent="SexPositionButtonElementsContaienr/PurchaseInfo/Buy_Price/RatingShower"]
+margin_right = 38.0
+margin_bottom = 38.0
+rect_min_size = Vector2( 38, 38 )
+texture = ExtResource( 4 )
+expand = true
+stretch_mode = 6
+
+[node name="MinRatingLabel" type="Label" parent="SexPositionButtonElementsContaienr/PurchaseInfo/Buy_Price/RatingShower"]
+margin_left = 42.0
+margin_top = 12.0
+margin_right = 89.0
+margin_bottom = 26.0
+text = "Rating :"
+
+[node name="PriceShower" type="HBoxContainer" parent="SexPositionButtonElementsContaienr/PurchaseInfo/Buy_Price"]
+margin_top = 42.0
+margin_right = 250.0
+margin_bottom = 80.0
+
+[node name="TextureRect" type="TextureRect" parent="SexPositionButtonElementsContaienr/PurchaseInfo/Buy_Price/PriceShower"]
+margin_right = 38.0
+margin_bottom = 38.0
+rect_min_size = Vector2( 38, 38 )
+texture = ExtResource( 3 )
+expand = true
+stretch_mode = 6
+
+[node name="PricleLabel" type="Label" parent="SexPositionButtonElementsContaienr/PurchaseInfo/Buy_Price/PriceShower"]
+margin_left = 42.0
+margin_top = 12.0
+margin_right = 74.0
+margin_bottom = 26.0
+text = "120$"
+
+[node name="BuyButton" type="Button" parent="SexPositionButtonElementsContaienr/PurchaseInfo/Buy_Price"]
+margin_top = 84.0
+margin_right = 250.0
+margin_bottom = 104.0
+text = "Buy"
+
+[node name="OwnedLabel" type="Label" parent="SexPositionButtonElementsContaienr/PurchaseInfo"]
+margin_top = 147.0
+margin_right = 250.0
+margin_bottom = 161.0
+size_flags_vertical = 6
+text = "owned"
+align = 1
+valign = 1
+
+[connection signal="pressed" from="SexPositionButtonElementsContaienr/PurchaseInfo/Buy_Price/BuyButton" to="." method="_on_BuyButton_pressed"]

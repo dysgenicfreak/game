@@ -1,0 +1,81 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/BarEntranceBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Good news [b][CHAR_LILLY][/b]!, I found the antenna!"
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "Lilly_idle_smile",
+			"text": "OMG Really?\nThat's great! ... I ll put it on it's place.\nThis should bring back some clients to the bar."
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I bet it will."
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "Lilly_idle_smile",
+			"text": "Hey!, Feel free to help me when the bar gets crowded from now on if you want to make some extra money."
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Ofcourse! with pleasure."
+		},
+		{
+			"call_node": {
+				"arguments": [
+
+				],
+				"method_name": "fix_tv",
+				"target_node_path": "/root/Game/Entities/Characters/Lilly"
+			},
+			"event_id": "dialogic_042"
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1635543021.json",
+		"name": "bar_tv_fixed"
+	}
+}

@@ -1,0 +1,224 @@
+[gd_scene load_steps=17 format=2]
+
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_hover.tres" type="StyleBox" id=1]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_pressed.tres" type="StyleBox" id=2]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_normal.tres" type="StyleBox" id=3]
+[ext_resource path="res://Theme/Fonts/Archivo-Bold.ttf" type="DynamicFontData" id=4]
+[ext_resource path="res://Resources/Items/Icons/magazine_anal_1.png" type="Texture" id=5]
+[ext_resource path="res://Interface/Gallery/gfx/ScenesThumbnails/amber_01.png" type="Texture" id=6]
+[ext_resource path="res://Interface/PlayerUI/SexCatalogue/SexCatalogue.gd" type="Script" id=7]
+
+[sub_resource type="StyleBoxFlat" id=2]
+content_margin_left = 10.0
+content_margin_right = 10.0
+content_margin_top = 20.0
+content_margin_bottom = 10.0
+bg_color = Color( 0.0509804, 0.0509804, 0.0509804, 0.815686 )
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="DynamicFont" id=5]
+size = 48
+use_mipmaps = true
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=1]
+size = 48
+use_mipmaps = true
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="StyleBoxFlat" id=4]
+content_margin_left = 20.0
+content_margin_right = 20.0
+content_margin_top = 10.0
+content_margin_bottom = 10.0
+bg_color = Color( 0.290196, 0.145098, 0.313726, 1 )
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+
+[sub_resource type="DynamicFont" id=9]
+size = 32
+use_mipmaps = true
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=8]
+size = 24
+use_mipmaps = true
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=7]
+size = 24
+use_mipmaps = true
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=6]
+size = 32
+use_mipmaps = true
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=3]
+size = 32
+use_mipmaps = true
+use_filter = true
+font_data = ExtResource( 4 )
+
+[node name="SexCatalogue" type="PanelContainer"]
+margin_right = 688.0
+margin_bottom = 828.0
+size_flags_horizontal = 0
+size_flags_vertical = 0
+custom_styles/panel = SubResource( 2 )
+script = ExtResource( 7 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+margin_left = 10.0
+margin_top = 20.0
+margin_right = 678.0
+margin_bottom = 848.0
+custom_constants/separation = 20
+
+[node name="Title" type="Label" parent="VBoxContainer"]
+margin_right = 668.0
+margin_bottom = 54.0
+custom_fonts/font = SubResource( 5 )
+text = "Sex Catalgoue"
+align = 1
+
+[node name="HB" type="HBoxContainer" parent="VBoxContainer"]
+margin_top = 74.0
+margin_right = 668.0
+margin_bottom = 704.0
+custom_constants/separation = 20
+
+[node name="PrevButton" type="Button" parent="VBoxContainer/HB"]
+margin_top = 283.0
+margin_right = 64.0
+margin_bottom = 347.0
+rect_min_size = Vector2( 64, 64 )
+size_flags_vertical = 4
+custom_styles/hover = ExtResource( 1 )
+custom_styles/pressed = ExtResource( 2 )
+custom_styles/normal = ExtResource( 3 )
+custom_fonts/font = SubResource( 1 )
+text = "<"
+
+[node name="Page" type="PanelContainer" parent="VBoxContainer/HB"]
+margin_left = 84.0
+margin_right = 584.0
+margin_bottom = 630.0
+rect_min_size = Vector2( 500, 600 )
+size_flags_vertical = 0
+custom_styles/panel = SubResource( 4 )
+
+[node name="Background" type="TextureRect" parent="VBoxContainer/HB/Page"]
+margin_left = 20.0
+margin_top = 10.0
+margin_right = 480.0
+margin_bottom = 620.0
+
+[node name="Vbox" type="VBoxContainer" parent="VBoxContainer/HB/Page"]
+margin_left = 20.0
+margin_top = 10.0
+margin_right = 480.0
+margin_bottom = 620.0
+
+[node name="Name" type="Label" parent="VBoxContainer/HB/Page/Vbox"]
+margin_right = 460.0
+margin_bottom = 36.0
+custom_fonts/font = SubResource( 9 )
+custom_colors/font_color = Color( 0.960784, 0.917647, 0.176471, 1 )
+text = "Missionary Anal"
+align = 1
+
+[node name="PositionThumbnail" type="TextureRect" parent="VBoxContainer/HB/Page/Vbox"]
+margin_top = 40.0
+margin_right = 460.0
+margin_bottom = 360.0
+rect_min_size = Vector2( 0, 320 )
+texture = ExtResource( 6 )
+expand = true
+stretch_mode = 6
+
+[node name="Tags" type="Label" parent="VBoxContainer/HB/Page/Vbox"]
+margin_top = 364.0
+margin_right = 460.0
+margin_bottom = 392.0
+custom_fonts/font = SubResource( 8 )
+text = "Tags : Anal, Gape, Lick"
+align = 1
+
+[node name="Fitness" type="Label" parent="VBoxContainer/HB/Page/Vbox"]
+margin_top = 396.0
+margin_right = 460.0
+margin_bottom = 424.0
+custom_fonts/font = SubResource( 8 )
+custom_colors/font_color = Color( 0.333333, 0.941176, 0.956863, 1 )
+text = "Required Fitness : 60"
+align = 1
+
+[node name="Magazine" type="Label" parent="VBoxContainer/HB/Page/Vbox"]
+margin_top = 428.0
+margin_right = 460.0
+margin_bottom = 456.0
+custom_fonts/font = SubResource( 7 )
+align = 1
+
+[node name="MagazineIcon" type="TextureRect" parent="VBoxContainer/HB/Page/Vbox"]
+margin_top = 460.0
+margin_right = 460.0
+margin_bottom = 610.0
+rect_min_size = Vector2( 0, 150 )
+texture = ExtResource( 5 )
+expand = true
+stretch_mode = 6
+
+[node name="NextButton" type="Button" parent="VBoxContainer/HB"]
+margin_left = 604.0
+margin_top = 283.0
+margin_right = 668.0
+margin_bottom = 347.0
+rect_min_size = Vector2( 64, 64 )
+size_flags_vertical = 4
+custom_styles/hover = ExtResource( 1 )
+custom_styles/pressed = ExtResource( 2 )
+custom_styles/normal = ExtResource( 3 )
+custom_fonts/font = SubResource( 1 )
+text = ">"
+
+[node name="PageNumber" type="Label" parent="VBoxContainer"]
+margin_top = 724.0
+margin_right = 668.0
+margin_bottom = 760.0
+custom_fonts/font = SubResource( 6 )
+text = "1/5"
+align = 1
+
+[node name="BackButton" type="Button" parent="VBoxContainer"]
+margin_left = 234.0
+margin_top = 779.0
+margin_right = 434.0
+margin_bottom = 827.0
+rect_min_size = Vector2( 200, 48 )
+size_flags_horizontal = 4
+size_flags_vertical = 4
+custom_styles/hover = ExtResource( 1 )
+custom_styles/pressed = ExtResource( 2 )
+custom_styles/normal = ExtResource( 3 )
+custom_fonts/font = SubResource( 3 )
+text = "Exit"
+[connection signal="pressed" from="VBoxContainer/HB/PrevButton" to="." method="_on_PrevButton_pressed"]
+[connection signal="pressed" from="VBoxContainer/HB/NextButton" to="." method="_on_NextButton_pressed"]
+[connection signal="pressed" from="VBoxContainer/BackButton" to="." method="_on_BackButton_pressed"]

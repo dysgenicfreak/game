@@ -1,0 +1,76 @@
+[gd_scene load_steps=11 format=2]
+
+[ext_resource path="res://Dialogues/Characters/_COMMON/DialogueCharacter.gd" type="Script" id=1]
+[ext_resource path="res://Dialogues/Characters/Mandy/Reference.png" type="Texture" id=2]
+[ext_resource path="res://Dialogues/Characters/Mandy/gfx/Boobs.png" type="Texture" id=3]
+[ext_resource path="res://Dialogues/Characters/Mandy/gfx/Body.png" type="Texture" id=4]
+[ext_resource path="res://Dialogues/Characters/Mandy/gfx/Moutgidle.png" type="Texture" id=5]
+[ext_resource path="res://Dialogues/Characters/Mandy/gfx/Brows idle.png" type="Texture" id=6]
+[ext_resource path="res://Dialogues/Characters/Mandy/gfx/Eyes/Eyes_.png" type="Texture" id=7]
+[ext_resource path="res://Dialogues/Characters/Mandy/gfx/BackArmIdle.png" type="Texture" id=8]
+[ext_resource path="res://Dialogues/Characters/Mandy/gfx/Frontarmidle.png" type="Texture" id=9]
+[ext_resource path="res://Dialogues/Characters/_COMMON/SkinSetter.gd" type="Script" id=10]
+
+[node name="MandyDialogueCharacter" type="Node2D"]
+scale = Vector2( 0.827483, 0.827483 )
+script = ExtResource( 1 )
+character_definition = "mandy_expression"
+
+[node name="Controller" type="Node2D" parent="." groups=[
+"body",
+]]
+
+[node name="Body" type="Sprite" parent="Controller"]
+position = Vector2( -9.50916, -1.79694 )
+texture = ExtResource( 4 )
+offset = Vector2( 7.01038, -554.842 )
+
+[node name="Boobs" type="Sprite" parent="Controller/Body"]
+position = Vector2( -11.5398, -772.518 )
+z_index = 2
+texture = ExtResource( 3 )
+offset = Vector2( -4.42329, 72.7841 )
+
+[node name="Face" type="Node2D" parent="Controller/Body" groups=[
+"Face",
+]]
+script = ExtResource( 10 )
+
+[node name="idle" type="Node2D" parent="Controller/Body/Face"]
+
+[node name="Brows idle" type="Sprite" parent="Controller/Body/Face/idle"]
+position = Vector2( -35.5343, -1013.84 )
+texture = ExtResource( 6 )
+
+[node name="Moutgidle" type="Sprite" parent="Controller/Body/Face/idle"]
+position = Vector2( -38.3628, -918.38 )
+texture = ExtResource( 5 )
+
+[node name="Eyes" type="Node2D" parent="Controller/Body/Face"]
+
+[node name="Eyes_" type="Sprite" parent="Controller/Body/Face/Eyes"]
+position = Vector2( -31.6274, -995.516 )
+texture = ExtResource( 7 )
+
+[node name="FrontArm" type="Node2D" parent="Controller"]
+script = ExtResource( 10 )
+
+[node name="idle" type="Sprite" parent="Controller/FrontArm"]
+position = Vector2( 91.4995, -828.536 )
+texture = ExtResource( 9 )
+offset = Vector2( 5.80984, 255.691 )
+
+[node name="Backarm" type="Node2D" parent="Controller"]
+show_behind_parent = true
+script = ExtResource( 10 )
+
+[node name="idle" type="Sprite" parent="Controller/Backarm"]
+position = Vector2( -99.9737, -814.168 )
+texture = ExtResource( 8 )
+offset = Vector2( -38.3375, 247.162 )
+
+[node name="Reference" type="Sprite" parent="."]
+visible = false
+self_modulate = Color( 1, 1, 1, 0.356863 )
+position = Vector2( -2.73279, -557.831 )
+texture = ExtResource( 2 )

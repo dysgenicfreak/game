@@ -1,0 +1,17 @@
+[gd_scene load_steps=2 format=2]
+
+[ext_resource path="res://Interface/SupermarketAreaManager.gd" type="Script" id=1]
+
+[node name="SupermarketAreaManager" type="Node2D" groups=[
+"supermarket_area_manager",
+]]
+script = ExtResource( 1 )
+area_code = "3"
+area_name = "Supermarket"
+default_area = "SupermarketEntrance"
+GUID = "supermarket_area_manager"
+locations = {
+"SupermarketEntrance": "res://Scenes/Areas/Supermarket/Entrance/SupermarketEntranceScene.tscn",
+"SupermarketShift": "res://Scenes/Areas/Supermarket/SupermarketShift/SupermarketShiftScene.tscn",
+"SupermarketShop": "res://Scenes/Areas/Supermarket/SupermarketShop/SupermarketShopScene.tscn"
+}

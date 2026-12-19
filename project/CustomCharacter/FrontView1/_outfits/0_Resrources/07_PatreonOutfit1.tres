@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://Scripts/Classes/Outfit.gd" type="Script" id=1]
+[ext_resource path="res://CustomCharacter/OutfitIcons/PatreonOutfit.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+id = 7
+outfit_group = "outfit7"
+icon = ExtResource( 2 )
+max_colors = 3
+outfit_name = "Patreon Outfit"
+outfit_price = 0
+type = 0
+patreon_only = true
+color_names = [ "Main", "Stripes", "Fishnet" ]
+presets = [ [ Color( 0.976471, 0.407843, 0.329412, 0.686275 ), Color( 0.215686, 0.215686, 0.215686, 1 ), Color( 0.215686, 0.215686, 0.215686, 0.768627 ) ], [ Color( 0.976471, 0.407843, 0.329412, 0.686275 ), Color( 0.905882, 0.905882, 0.905882, 1 ), Color( 0.905882, 0.905882, 0.905882, 0.643137 ) ] ]

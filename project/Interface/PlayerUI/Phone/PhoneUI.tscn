@@ -1,0 +1,1637 @@
+[gd_scene load_steps=76 format=2]
+
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/Case.png" type="Texture" id=1]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/Glass.png" type="Texture" id=2]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/Tasks.png" type="Texture" id=3]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/Tasks Hover.png" type="Texture" id=4]
+[ext_resource path="res://Theme/Fonts/Archivo-SemiBold.ttf" type="DynamicFontData" id=5]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/ImagesHover.png" type="Texture" id=6]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/Images.png" type="Texture" id=7]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/Messages Hover.png" type="Texture" id=8]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/Messages.png" type="Texture" id=9]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/Achievements Hover.png" type="Texture" id=10]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/Achievements.png" type="Texture" id=11]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/GNH.png" type="Texture" id=12]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/GNH Hover.png" type="Texture" id=13]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/CheatCodes.png" type="Texture" id=14]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/CheatCodes Hover.png" type="Texture" id=15]
+[ext_resource path="res://Interface/PlayerUI/Phone/Screen.gd" type="Script" id=16]
+[ext_resource path="res://Theme/RXG-Theme/RXG-Theme.tres" type="Theme" id=17]
+[ext_resource path="res://Interface/PlayerUI/Phone/CheatScreen.gd" type="Script" id=18]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/HomeButton.png" type="Texture" id=19]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/BackButtonHover.png" type="Texture" id=20]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/BackButton.png" type="Texture" id=21]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/HomeButtonHover.png" type="Texture" id=22]
+[ext_resource path="res://Interface/PlayerUI/Phone/PhoneUI.gd" type="Script" id=23]
+[ext_resource path="res://Interface/PlayerUI/Phone/MessageContainer.tscn" type="PackedScene" id=24]
+[ext_resource path="res://Interface/PlayerUI/Phone/Tasks.gd" type="Script" id=25]
+[ext_resource path="res://Interface/PlayerUI/Phone/TaskContainer.tscn" type="PackedScene" id=26]
+[ext_resource path="res://Interface/PlayerUI/Phone/Achievements.gd" type="Script" id=27]
+[ext_resource path="res://Interface/PlayerUI/Phone/AchievementContainer.tscn" type="PackedScene" id=28]
+[ext_resource path="res://Interface/PlayerUI/Phone/GNHApp.gd" type="Script" id=29]
+[ext_resource path="res://Interface/PlayerUI/Phone/GnhCustomerContainer.tscn" type="PackedScene" id=30]
+[ext_resource path="res://Interface/PlayerUI/Phone/NotficationBubble.tscn" type="PackedScene" id=31]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/Renamer.png" type="Texture" id=32]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/RenamerHover.png" type="Texture" id=33]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/CharacterIcons/AmberIcon.png" type="Texture" id=34]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_normal.tres" type="StyleBox" id=35]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_hover.tres" type="StyleBox" id=36]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_pressed.tres" type="StyleBox" id=37]
+[ext_resource path="res://Interface/PlayerUI/Phone/CharacterRenamer.gd" type="Script" id=38]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/CharacterIcons/LillyIcon.png" type="Texture" id=39]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/CharacterIcons/LanaIcon.png" type="Texture" id=40]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/CharacterIcons/ClarkIcon.png" type="Texture" id=41]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/CharacterIcons/MattIcon.png" type="Texture" id=42]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/CharacterIcons/LandlordIcon.png" type="Texture" id=43]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/CharacterIcons/JudithIcon.png" type="Texture" id=44]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/CharacterIcons/MandyIcon.png" type="Texture" id=45]
+[ext_resource path="res://Interface/PlayerUI/Phone/NameTags.gd" type="Script" id=46]
+[ext_resource path="res://Theme/Fonts/Archivo-Bold.ttf" type="DynamicFontData" id=47]
+[ext_resource path="res://Interface/PlayerUI/Phone/TasksCat.gd" type="Script" id=48]
+[ext_resource path="res://Interface/PlayerUI/Phone/TasksData.gd" type="Script" id=49]
+[ext_resource path="res://Interface/PlayerUI/Phone/ViewsContainer.gd" type="Script" id=50]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/tasks_icon.png" type="Texture" id=51]
+[ext_resource path="res://Interface/PlayerUI/Phone/TaskInfoContainer.tscn" type="PackedScene" id=52]
+[ext_resource path="res://Scenes/Areas/GNH/Manager/GNHStats.tscn" type="PackedScene" id=53]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/CharacterIcons/ChristyIcon.png" type="Texture" id=54]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/CharacterIcons/AuroraIcon.png" type="Texture" id=55]
+
+[sub_resource type="StyleBoxFlat" id=1]
+bg_color = Color( 0.25098, 1, 0.752941, 1 )
+
+[sub_resource type="DynamicFont" id=2]
+size = 18
+outline_color = Color( 0.109804, 0.0823529, 0.415686, 1 )
+use_filter = true
+extra_spacing_char = 1
+font_data = ExtResource( 5 )
+
+[sub_resource type="StyleBoxFlat" id=3]
+bg_color = Color( 0.25098, 1, 0.419608, 1 )
+
+[sub_resource type="StyleBoxFlat" id=4]
+content_margin_left = 0.0
+content_margin_top = 10.0
+content_margin_bottom = 10.0
+bg_color = Color( 0.156863, 0.631373, 0.0588235, 1 )
+
+[sub_resource type="DynamicFont" id=5]
+size = 48
+outline_size = 1
+outline_color = Color( 0.168627, 0.168627, 0.168627, 1 )
+use_filter = true
+extra_spacing_char = 1
+font_data = ExtResource( 5 )
+
+[sub_resource type="DynamicFont" id=6]
+size = 32
+outline_color = Color( 0.109804, 0.0823529, 0.415686, 1 )
+use_filter = true
+extra_spacing_char = 1
+font_data = ExtResource( 5 )
+
+[sub_resource type="GDScript" id=7]
+script/source = "extends PanelContainer
+
+export(PackedScene) var message_container
+onready var messages_box = $VBoxContainer/ScrollContainer/Container
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	# Connect to the player entity 
+	var pl = GameData.get_entity('player')
+	if pl != null:
+		pl.connect(\"messages_updated\", self, 'populate')
+	populate()
+
+
+func populate():
+	for cild in messages_box.get_children():
+		cild.queue_free()
+	
+	var player_entity = GameData.get_entity('player')
+	if player_entity == null:
+		return
+	var messages = player_entity.phone_messages.duplicate(true)
+	messages.invert()
+	# get the player messages 
+	for msg in messages:
+		# get the message id
+		var msg_id = msg['id']
+		var msg_data = load(PhoneMessage.get_message_data(msg_id)) as PhoneMessage
+		var m = message_container.instance()
+		messages_box.add_child(m)
+		m.render_message(msg_data.sender_name, msg_data.message_text, msg_data.sender_icon)
+		
+"
+
+[sub_resource type="StyleBoxFlat" id=8]
+content_margin_top = 10.0
+content_margin_bottom = 10.0
+bg_color = Color( 0.968627, 0.968627, 0.968627, 1 )
+
+[sub_resource type="StyleBoxFlat" id=9]
+bg_color = Color( 1, 0.929412, 0.352941, 1 )
+
+[sub_resource type="StyleBoxFlat" id=10]
+content_margin_top = 10.0
+content_margin_bottom = 10.0
+bg_color = Color( 0.917647, 0.533333, 0, 1 )
+
+[sub_resource type="StyleBoxEmpty" id=11]
+content_margin_left = 5.0
+content_margin_right = 5.0
+content_margin_top = 10.0
+content_margin_bottom = 10.0
+
+[sub_resource type="DynamicFont" id=12]
+use_mipmaps = true
+use_filter = true
+font_data = ExtResource( 47 )
+
+[sub_resource type="StyleBoxFlat" id=13]
+content_margin_left = 5.0
+content_margin_right = 5.0
+content_margin_top = 5.0
+content_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxFlat" id=14]
+bg_color = Color( 0.635294, 1, 0.890196, 1 )
+
+[sub_resource type="StyleBoxFlat" id=15]
+content_margin_top = 10.0
+content_margin_bottom = 10.0
+bg_color = Color( 0, 0.054902, 0.917647, 1 )
+
+[sub_resource type="StyleBoxFlat" id=16]
+content_margin_left = 5.0
+content_margin_right = 5.0
+content_margin_top = 5.0
+content_margin_bottom = 5.0
+bg_color = Color( 0.6, 0.6, 0.6, 0 )
+
+[sub_resource type="StyleBoxFlat" id=17]
+bg_color = Color( 0.858824, 0.858824, 0.858824, 1 )
+
+[sub_resource type="StyleBoxFlat" id=18]
+content_margin_top = 10.0
+content_margin_bottom = 10.0
+bg_color = Color( 0.917647, 0, 0, 1 )
+
+[sub_resource type="StyleBoxFlat" id=19]
+content_margin_left = 10.0
+content_margin_right = 10.0
+content_margin_top = 10.0
+content_margin_bottom = 10.0
+bg_color = Color( 0.196078, 0.282353, 0.690196, 1 )
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color( 0.0666667, 0.0666667, 0.294118, 1 )
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id=20]
+content_margin_left = 5.0
+content_margin_right = 5.0
+content_margin_top = 5.0
+content_margin_bottom = 5.0
+bg_color = Color( 0.0745098, 0.0392157, 0.0392157, 0.639216 )
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[node name="PhoneUI" type="TextureRect"]
+margin_right = 40.0
+margin_bottom = 40.0
+mouse_filter = 0
+texture = ExtResource( 1 )
+script = ExtResource( 23 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Screen" type="TextureRect" parent="."]
+margin_left = 51.6721
+margin_top = 81.9627
+margin_right = 458.672
+margin_bottom = 673.963
+rect_clip_content = true
+texture = ExtResource( 2 )
+script = ExtResource( 16 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="MainScreen" type="PanelContainer" parent="Screen"]
+self_modulate = Color( 1, 1, 1, 0 )
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_right = -2.0
+custom_styles/panel = SubResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Screen/MainScreen"]
+margin_right = 405.0
+margin_bottom = 592.0
+custom_constants/separation = 50
+
+[node name="PanelContainer" type="PanelContainer" parent="Screen/MainScreen/VBoxContainer"]
+margin_right = 405.0
+margin_bottom = 28.0
+
+[node name="Top Panel" type="HBoxContainer" parent="Screen/MainScreen/VBoxContainer/PanelContainer"]
+margin_left = 7.0
+margin_top = 7.0
+margin_right = 398.0
+margin_bottom = 21.0
+
+[node name="Label" type="Label" parent="Screen/MainScreen/VBoxContainer/PanelContainer/Top Panel"]
+margin_right = 74.0
+margin_bottom = 14.0
+text = "01/01/2021"
+
+[node name="Label2" type="Label" parent="Screen/MainScreen/VBoxContainer/PanelContainer/Top Panel"]
+margin_left = 78.0
+margin_right = 391.0
+margin_bottom = 14.0
+size_flags_horizontal = 3
+text = "07:30 PM"
+align = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="Screen/MainScreen/VBoxContainer"]
+margin_top = 78.0
+margin_right = 405.0
+margin_bottom = 515.0
+
+[node name="AppsContainer" type="GridContainer" parent="Screen/MainScreen/VBoxContainer/CenterContainer"]
+margin_left = 7.0
+margin_right = 398.0
+margin_bottom = 437.0
+custom_constants/vseparation = 10
+custom_constants/hseparation = 23
+columns = 3
+
+[node name="TasksApp" type="VBoxContainer" parent="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer"]
+margin_right = 115.0
+margin_bottom = 139.0
+
+[node name="Tasks" type="TextureButton" parent="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer/TasksApp"]
+margin_right = 115.0
+margin_bottom = 115.0
+texture_normal = ExtResource( 3 )
+texture_pressed = ExtResource( 3 )
+texture_hover = ExtResource( 4 )
+
+[node name="Label" type="Label" parent="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer/TasksApp"]
+margin_top = 119.0
+margin_right = 115.0
+margin_bottom = 139.0
+custom_fonts/font = SubResource( 2 )
+custom_colors/font_color = Color( 0.113725, 0.113725, 0.113725, 1 )
+text = "Tasks"
+align = 1
+
+[node name="TasksBubble" parent="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer/TasksApp" instance=ExtResource( 31 )]
+position = Vector2( 68.9207, -11.7639 )
+
+[node name="GalleryApp" type="VBoxContainer" parent="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer"]
+margin_left = 138.0
+margin_right = 253.0
+margin_bottom = 139.0
+
+[node name="Gallery" type="TextureButton" parent="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer/GalleryApp"]
+margin_right = 115.0
+margin_bottom = 115.0
+texture_normal = ExtResource( 7 )
+texture_pressed = ExtResource( 7 )
+texture_hover = ExtResource( 6 )
+
+[node name="Label" type="Label" parent="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer/GalleryApp"]
+margin_top = 119.0
+margin_right = 115.0
+margin_bottom = 139.0
+custom_fonts/font = SubResource( 2 )
+custom_colors/font_color = Color( 0.113725, 0.113725, 0.113725, 1 )
+text = "Gallery"
+align = 1
+
+[node name="MessagesApp" type="VBoxContainer" parent="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer"]
+margin_left = 276.0
+margin_right = 391.0
+margin_bottom = 139.0
+
+[node name="Messasges" type="TextureButton" parent="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer/MessagesApp"]
+margin_right = 115.0
+margin_bottom = 115.0
+texture_normal = ExtResource( 9 )
+texture_pressed = ExtResource( 9 )
+texture_hover = ExtResource( 8 )
+
+[node name="Label" type="Label" parent="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer/MessagesApp"]
+margin_top = 119.0
+margin_right = 115.0
+margin_bottom = 139.0
+custom_fonts/font = SubResource( 2 )
+custom_colors/font_color = Color( 0.113725, 0.113725, 0.113725, 1 )
+text = "Messages"
+align = 1
+
+[node name="MessagesBubble" parent="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer/MessagesApp" instance=ExtResource( 31 )]
+position = Vector2( 67.9239, -9.51895 )
+
+[node name="AchievementsApp" type="VBoxContainer" parent="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer"]
+margin_top = 149.0
+margin_right = 115.0
+margin_bottom = 288.0
+
+[node name="Achievemets" type="TextureButton" parent="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer/AchievementsApp"]
+margin_right = 115.0
+margin_bottom = 115.0
+texture_normal = ExtResource( 11 )
+texture_pressed = ExtResource( 11 )
+texture_hover = ExtResource( 10 )
+
+[node name="Label" type="Label" parent="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer/AchievementsApp"]
+margin_top = 119.0
+margin_right = 115.0
+margin_bottom = 139.0
+custom_fonts/font = SubResource( 2 )
+custom_colors/font_color = Color( 0.113725, 0.113725, 0.113725, 1 )
+text = "Achieve..."
+align = 1
+
+[node name="GNHApp" type="VBoxContainer" parent="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer"]
+margin_left = 138.0
+margin_top = 149.0
+margin_right = 253.0
+margin_bottom = 288.0
+
+[node name="GNH" type="TextureButton" parent="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer/GNHApp"]
+margin_right = 115.0
+margin_bottom = 115.0
+texture_normal = ExtResource( 12 )
+texture_pressed = ExtResource( 12 )
+texture_hover = ExtResource( 13 )
+
+[node name="Label" type="Label" parent="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer/GNHApp"]
+margin_top = 119.0
+margin_right = 115.0
+margin_bottom = 139.0
+custom_fonts/font = SubResource( 2 )
+custom_colors/font_color = Color( 0.113725, 0.113725, 0.113725, 1 )
+text = "GNH"
+align = 1
+
+[node name="CheatCodesApp" type="VBoxContainer" parent="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer"]
+margin_left = 276.0
+margin_top = 149.0
+margin_right = 391.0
+margin_bottom = 288.0
+
+[node name="Cheats" type="TextureButton" parent="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer/CheatCodesApp"]
+margin_right = 115.0
+margin_bottom = 115.0
+texture_normal = ExtResource( 14 )
+texture_pressed = ExtResource( 14 )
+texture_hover = ExtResource( 15 )
+
+[node name="Label" type="Label" parent="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer/CheatCodesApp"]
+margin_top = 119.0
+margin_right = 115.0
+margin_bottom = 139.0
+custom_fonts/font = SubResource( 2 )
+custom_colors/font_color = Color( 0.113725, 0.113725, 0.113725, 1 )
+text = "Cheats"
+align = 1
+
+[node name="NameTagApp" type="VBoxContainer" parent="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer"]
+margin_top = 298.0
+margin_right = 115.0
+margin_bottom = 437.0
+
+[node name="Renamer" type="TextureButton" parent="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer/NameTagApp"]
+margin_right = 115.0
+margin_bottom = 115.0
+texture_normal = ExtResource( 32 )
+texture_pressed = ExtResource( 32 )
+texture_hover = ExtResource( 33 )
+
+[node name="Label" type="Label" parent="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer/NameTagApp"]
+margin_top = 119.0
+margin_right = 115.0
+margin_bottom = 139.0
+custom_fonts/font = SubResource( 2 )
+custom_colors/font_color = Color( 0.113725, 0.113725, 0.113725, 1 )
+text = "Nametags"
+align = 1
+
+[node name="CheatScreen" type="PanelContainer" parent="Screen"]
+visible = false
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_right = -2.0
+theme = ExtResource( 17 )
+custom_styles/panel = SubResource( 3 )
+script = ExtResource( 18 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Screen/CheatScreen"]
+margin_right = 405.0
+margin_bottom = 592.0
+custom_constants/separation = 50
+
+[node name="AppName" type="Label" parent="Screen/CheatScreen/VBoxContainer"]
+margin_right = 405.0
+margin_bottom = 74.0
+custom_styles/normal = SubResource( 4 )
+custom_fonts/font = SubResource( 5 )
+custom_colors/font_color = Color( 0.909804, 0.909804, 0.909804, 1 )
+text = "Cheat Codes"
+align = 1
+
+[node name="CenterContainer" type="CenterContainer" parent="Screen/CheatScreen/VBoxContainer"]
+margin_top = 124.0
+margin_right = 405.0
+margin_bottom = 324.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Screen/CheatScreen/VBoxContainer/CenterContainer"]
+margin_left = 52.0
+margin_right = 352.0
+margin_bottom = 200.0
+rect_min_size = Vector2( 300, 200 )
+custom_constants/separation = 10
+
+[node name="CheatCodeLabel" type="LineEdit" parent="Screen/CheatScreen/VBoxContainer/CenterContainer/VBoxContainer"]
+margin_right = 300.0
+margin_bottom = 46.0
+size_flags_horizontal = 3
+custom_fonts/font = SubResource( 6 )
+max_length = 15
+placeholder_text = "***********"
+
+[node name="ApplyButton" type="Button" parent="Screen/CheatScreen/VBoxContainer/CenterContainer/VBoxContainer"]
+margin_top = 56.0
+margin_right = 300.0
+margin_bottom = 109.0
+size_flags_horizontal = 3
+text = "Apply"
+
+[node name="Gallery" type="PanelContainer" parent="Screen"]
+visible = false
+self_modulate = Color( 1, 1, 1, 0 )
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_right = -2.0
+theme = ExtResource( 17 )
+custom_styles/panel = SubResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Screen/Gallery"]
+margin_right = 405.0
+margin_bottom = 592.0
+custom_constants/separation = 50
+
+[node name="AppName" type="Label" parent="Screen/Gallery/VBoxContainer"]
+margin_right = 405.0
+margin_bottom = 54.0
+custom_fonts/font = SubResource( 5 )
+custom_colors/font_color = Color( 0.180392, 0.403922, 1, 1 )
+text = "Gallery"
+align = 1
+
+[node name="CenterContainer" type="CenterContainer" parent="Screen/Gallery/VBoxContainer"]
+margin_top = 104.0
+margin_right = 405.0
+margin_bottom = 304.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Screen/Gallery/VBoxContainer/CenterContainer"]
+margin_left = 52.0
+margin_right = 352.0
+margin_bottom = 200.0
+rect_min_size = Vector2( 300, 200 )
+custom_constants/separation = 10
+
+[node name="Label" type="Label" parent="Screen/Gallery/VBoxContainer/CenterContainer/VBoxContainer"]
+margin_right = 300.0
+margin_bottom = 81.0
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+text = "You do not have 
+any files yet."
+align = 1
+
+[node name="Messages" type="PanelContainer" parent="Screen"]
+visible = false
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_right = -2.0
+theme = ExtResource( 17 )
+custom_styles/panel = SubResource( 1 )
+script = SubResource( 7 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+message_container = ExtResource( 24 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Screen/Messages"]
+margin_right = 405.0
+margin_bottom = 592.0
+custom_constants/separation = 50
+
+[node name="AppName" type="Label" parent="Screen/Messages/VBoxContainer"]
+margin_right = 405.0
+margin_bottom = 74.0
+custom_styles/normal = SubResource( 8 )
+custom_fonts/font = SubResource( 5 )
+custom_colors/font_color = Color( 0.188235, 0.188235, 0.188235, 1 )
+text = "Messages"
+align = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Screen/Messages/VBoxContainer"]
+margin_top = 124.0
+margin_right = 405.0
+margin_bottom = 592.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Container" type="VBoxContainer" parent="Screen/Messages/VBoxContainer/ScrollContainer"]
+margin_right = 405.0
+margin_bottom = 200.0
+rect_min_size = Vector2( 300, 200 )
+size_flags_horizontal = 3
+custom_constants/separation = 10
+
+[node name="Achievements" type="PanelContainer" parent="Screen"]
+visible = false
+self_modulate = Color( 1, 1, 1, 0 )
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_right = -2.0
+theme = ExtResource( 17 )
+custom_styles/panel = SubResource( 1 )
+script = ExtResource( 27 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+achievement_container = ExtResource( 28 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Screen/Achievements"]
+margin_right = 405.0
+margin_bottom = 592.0
+custom_constants/separation = 50
+
+[node name="AppName" type="Label" parent="Screen/Achievements/VBoxContainer"]
+margin_right = 405.0
+margin_bottom = 54.0
+custom_fonts/font = SubResource( 5 )
+custom_colors/font_color = Color( 0.180392, 0.403922, 1, 1 )
+text = "Achievements"
+align = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Screen/Achievements/VBoxContainer"]
+margin_top = 104.0
+margin_right = 405.0
+margin_bottom = 592.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Container" type="VBoxContainer" parent="Screen/Achievements/VBoxContainer/ScrollContainer"]
+margin_right = 405.0
+size_flags_horizontal = 3
+
+[node name="Tasks" type="PanelContainer" parent="Screen"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_right = -2.0
+theme = ExtResource( 17 )
+custom_styles/panel = SubResource( 9 )
+script = ExtResource( 25 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+task_container = ExtResource( 26 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Screen/Tasks"]
+margin_right = 417.0
+margin_bottom = 592.0
+custom_constants/separation = 0
+
+[node name="AppName" type="Label" parent="Screen/Tasks/VBoxContainer"]
+margin_right = 417.0
+margin_bottom = 74.0
+custom_styles/normal = SubResource( 10 )
+custom_fonts/font = SubResource( 5 )
+custom_colors/font_color = Color( 0.188235, 0.188235, 0.188235, 1 )
+text = "Tasks"
+align = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Screen/Tasks/VBoxContainer"]
+margin_top = 74.0
+margin_right = 417.0
+margin_bottom = 592.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+scroll_horizontal_enabled = false
+
+[node name="ViewsContainer" type="PanelContainer" parent="Screen/Tasks/VBoxContainer/ScrollContainer"]
+margin_right = 405.0
+margin_bottom = 518.0
+rect_min_size = Vector2( 405, 0 )
+size_flags_vertical = 3
+custom_styles/panel = SubResource( 11 )
+script = ExtResource( 50 )
+
+[node name="TasksCategory" type="GridContainer" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer"]
+visible = false
+margin_left = 5.0
+margin_top = 10.0
+margin_right = 401.0
+margin_bottom = 508.0
+custom_constants/vseparation = 15
+custom_constants/hseparation = 54
+columns = 3
+
+[node name="StoryTasks" type="VBoxContainer" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksCategory"]
+margin_right = 96.0
+margin_bottom = 119.0
+script = ExtResource( 48 )
+id = "story_tasks"
+
+[node name="TextureRect" type="TextureButton" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksCategory/StoryTasks"]
+margin_right = 96.0
+margin_bottom = 96.0
+texture_normal = ExtResource( 51 )
+
+[node name="progress" type="Label" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksCategory/StoryTasks"]
+margin_top = 100.0
+margin_right = 96.0
+margin_bottom = 119.0
+custom_fonts/font = SubResource( 12 )
+custom_colors/font_color = Color( 0.192157, 0.192157, 0.192157, 1 )
+text = "80 %"
+align = 1
+valign = 1
+
+[node name="AmberTasks" type="VBoxContainer" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksCategory"]
+margin_left = 150.0
+margin_right = 246.0
+margin_bottom = 119.0
+script = ExtResource( 48 )
+id = "amber"
+
+[node name="TextureRect" type="TextureButton" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksCategory/AmberTasks"]
+margin_right = 96.0
+margin_bottom = 96.0
+texture_normal = ExtResource( 34 )
+
+[node name="progress" type="Label" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksCategory/AmberTasks"]
+margin_top = 100.0
+margin_right = 96.0
+margin_bottom = 119.0
+custom_fonts/font = SubResource( 12 )
+custom_colors/font_color = Color( 0.192157, 0.192157, 0.192157, 1 )
+text = "80 %"
+align = 1
+valign = 1
+
+[node name="LillyTasks" type="VBoxContainer" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksCategory"]
+margin_left = 300.0
+margin_right = 396.0
+margin_bottom = 119.0
+script = ExtResource( 48 )
+id = "lilly"
+
+[node name="TextureRect" type="TextureButton" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksCategory/LillyTasks"]
+margin_right = 96.0
+margin_bottom = 96.0
+texture_normal = ExtResource( 39 )
+
+[node name="progress" type="Label" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksCategory/LillyTasks"]
+margin_top = 100.0
+margin_right = 96.0
+margin_bottom = 119.0
+custom_fonts/font = SubResource( 12 )
+custom_colors/font_color = Color( 0.192157, 0.192157, 0.192157, 1 )
+text = "80 %"
+align = 1
+valign = 1
+
+[node name="JudithTasks" type="VBoxContainer" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksCategory"]
+margin_top = 134.0
+margin_right = 96.0
+margin_bottom = 253.0
+script = ExtResource( 48 )
+id = "judith"
+
+[node name="TextureRect" type="TextureButton" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksCategory/JudithTasks"]
+margin_right = 96.0
+margin_bottom = 96.0
+texture_normal = ExtResource( 44 )
+
+[node name="progress" type="Label" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksCategory/JudithTasks"]
+margin_top = 100.0
+margin_right = 96.0
+margin_bottom = 119.0
+custom_fonts/font = SubResource( 12 )
+custom_colors/font_color = Color( 0.192157, 0.192157, 0.192157, 1 )
+text = "80 %"
+align = 1
+valign = 1
+
+[node name="story_tasks" type="VBoxContainer" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer"]
+visible = false
+margin_left = 5.0
+margin_top = 10.0
+margin_right = 401.0
+margin_bottom = 496.0
+rect_min_size = Vector2( 300, 200 )
+size_flags_horizontal = 3
+custom_constants/separation = 10
+
+[node name="TodoLabel" type="Label" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/story_tasks"]
+margin_right = 396.0
+margin_bottom = 39.0
+custom_colors/font_color = Color( 0.00784314, 0.301961, 0.756863, 1 )
+text = "To do :"
+
+[node name="todo" type="VBoxContainer" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/story_tasks"]
+margin_top = 49.0
+margin_right = 396.0
+margin_bottom = 49.0
+
+[node name="CompletedLabel" type="Label" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/story_tasks"]
+margin_top = 59.0
+margin_right = 396.0
+margin_bottom = 98.0
+custom_colors/font_color = Color( 0.2, 0.596078, 0.0509804, 1 )
+text = "Completed :"
+
+[node name="completed" type="VBoxContainer" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/story_tasks"]
+margin_top = 108.0
+margin_right = 396.0
+margin_bottom = 108.0
+
+[node name="TasksData" type="PanelContainer" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer"]
+margin_left = 5.0
+margin_top = 10.0
+margin_right = 400.0
+margin_bottom = 508.0
+size_flags_vertical = 3
+custom_styles/panel = SubResource( 13 )
+script = ExtResource( 49 )
+task_info_instance = ExtResource( 52 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksData"]
+margin_left = 5.0
+margin_top = 5.0
+margin_right = 390.0
+margin_bottom = 493.0
+custom_constants/separation = 10
+
+[node name="CharacterInfo" type="HBoxContainer" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksData/VBoxContainer"]
+margin_right = 385.0
+margin_bottom = 96.0
+
+[node name="CharIcon" type="TextureRect" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksData/VBoxContainer/CharacterInfo"]
+margin_right = 96.0
+margin_bottom = 96.0
+texture = ExtResource( 39 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksData/VBoxContainer/CharacterInfo"]
+margin_left = 100.0
+margin_right = 248.0
+margin_bottom = 96.0
+alignment = 1
+
+[node name="CharName" type="Label" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksData/VBoxContainer/CharacterInfo/VBoxContainer"]
+margin_top = 7.0
+margin_right = 148.0
+margin_bottom = 46.0
+custom_colors/font_color = Color( 0.172549, 0.352941, 0.0352941, 1 )
+text = "Unknown"
+
+[node name="CharProgress" type="Label" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksData/VBoxContainer/CharacterInfo/VBoxContainer"]
+margin_top = 50.0
+margin_right = 148.0
+margin_bottom = 89.0
+custom_colors/font_color = Color( 0.172549, 0.352941, 0.0352941, 1 )
+text = "00%"
+
+[node name="Label" type="Label" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksData/VBoxContainer"]
+margin_top = 106.0
+margin_right = 385.0
+margin_bottom = 145.0
+text = "Tasks :"
+
+[node name="Tasks" type="VBoxContainer" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksData/VBoxContainer"]
+margin_top = 155.0
+margin_right = 385.0
+margin_bottom = 229.0
+
+[node name="TaskInfoContainer" parent="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksData/VBoxContainer/Tasks" instance=ExtResource( 52 )]
+
+[node name="GNHApp" type="PanelContainer" parent="Screen"]
+visible = false
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_right = -2.0
+theme = ExtResource( 17 )
+custom_styles/panel = SubResource( 14 )
+script = ExtResource( 29 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+client_displayer = ExtResource( 30 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Screen/GNHApp"]
+margin_right = 405.0
+margin_bottom = 592.0
+custom_constants/separation = 0
+
+[node name="AppName" type="Label" parent="Screen/GNHApp/VBoxContainer"]
+margin_right = 405.0
+margin_bottom = 74.0
+custom_styles/normal = SubResource( 15 )
+custom_fonts/font = SubResource( 5 )
+custom_colors/font_color = Color( 1, 1, 1, 1 )
+text = "GNH Escort"
+align = 1
+
+[node name="GNHStats" parent="Screen/GNHApp/VBoxContainer" instance=ExtResource( 53 )]
+margin_bottom = 260.0
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Screen/GNHApp/VBoxContainer"]
+margin_top = 260.0
+margin_right = 405.0
+margin_bottom = 592.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+custom_styles/bg = SubResource( 16 )
+
+[node name="Container" type="VBoxContainer" parent="Screen/GNHApp/VBoxContainer/ScrollContainer"]
+margin_left = 5.0
+margin_top = 5.0
+margin_right = 400.0
+margin_bottom = 205.0
+rect_min_size = Vector2( 300, 200 )
+size_flags_horizontal = 3
+custom_constants/separation = 10
+
+[node name="GnhCustomerContainer" parent="Screen/GNHApp/VBoxContainer/ScrollContainer/Container" instance=ExtResource( 30 )]
+
+[node name="NameTags" type="PanelContainer" parent="Screen"]
+visible = false
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_right = -2.0
+theme = ExtResource( 17 )
+custom_styles/panel = SubResource( 17 )
+script = ExtResource( 46 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Screen/NameTags"]
+margin_right = 405.0
+margin_bottom = 592.0
+custom_constants/separation = 0
+
+[node name="AppName" type="Label" parent="Screen/NameTags/VBoxContainer"]
+margin_right = 405.0
+margin_bottom = 74.0
+custom_styles/normal = SubResource( 18 )
+custom_fonts/font = SubResource( 5 )
+custom_colors/font_color = Color( 1, 1, 1, 1 )
+text = "Nametags"
+align = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Screen/NameTags/VBoxContainer"]
+margin_top = 74.0
+margin_right = 405.0
+margin_bottom = 592.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+custom_styles/bg = SubResource( 16 )
+
+[node name="Container" type="VBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer"]
+margin_left = 5.0
+margin_top = 5.0
+margin_right = 400.0
+margin_bottom = 295.0
+rect_min_size = Vector2( 300, 200 )
+size_flags_horizontal = 3
+size_flags_vertical = 0
+custom_constants/separation = 10
+
+[node name="AmberRenamer" type="PanelContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container"]
+margin_right = 383.0
+margin_bottom = 120.0
+custom_styles/panel = SubResource( 19 )
+script = ExtResource( 38 )
+char_id = "amber"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/AmberRenamer"]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 373.0
+margin_bottom = 110.0
+
+[node name="TextureRect" type="TextureRect" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/AmberRenamer/HBoxContainer"]
+margin_right = 96.0
+margin_bottom = 100.0
+texture = ExtResource( 34 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/AmberRenamer/HBoxContainer"]
+margin_left = 100.0
+margin_right = 363.0
+margin_bottom = 100.0
+size_flags_horizontal = 3
+
+[node name="LineEdit" type="LineEdit" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/AmberRenamer/HBoxContainer/VBoxContainer"]
+margin_right = 263.0
+margin_bottom = 49.0
+size_flags_horizontal = 3
+size_flags_vertical = 0
+custom_styles/normal = SubResource( 20 )
+text = "Amber"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/AmberRenamer/HBoxContainer/VBoxContainer"]
+margin_top = 53.0
+margin_right = 263.0
+margin_bottom = 100.0
+
+[node name="SaveButton" type="Button" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/AmberRenamer/HBoxContainer/VBoxContainer/HBoxContainer"]
+margin_right = 139.0
+margin_bottom = 47.0
+rect_min_size = Vector2( 120, 0 )
+size_flags_horizontal = 3
+custom_styles/hover = ExtResource( 36 )
+custom_styles/pressed = ExtResource( 37 )
+custom_styles/normal = ExtResource( 35 )
+custom_colors/font_color = Color( 0, 1, 0.0392157, 1 )
+custom_colors/font_color_hover = Color( 0, 1, 0.0392157, 1 )
+custom_colors/font_color_pressed = Color( 0, 1, 0.0392157, 1 )
+text = "Save"
+
+[node name="Reset" type="Button" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/AmberRenamer/HBoxContainer/VBoxContainer/HBoxContainer"]
+margin_left = 143.0
+margin_right = 263.0
+margin_bottom = 47.0
+rect_min_size = Vector2( 120, 0 )
+size_flags_horizontal = 0
+custom_styles/hover = ExtResource( 36 )
+custom_styles/pressed = ExtResource( 37 )
+custom_styles/normal = ExtResource( 35 )
+custom_colors/font_color = Color( 1, 1, 1, 1 )
+custom_colors/font_color_hover = Color( 1, 1, 1, 1 )
+custom_colors/font_color_pressed = Color( 1, 1, 1, 1 )
+text = "Reset"
+
+[node name="AuroraRenamer" type="PanelContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container"]
+margin_top = 130.0
+margin_right = 383.0
+margin_bottom = 250.0
+custom_styles/panel = SubResource( 19 )
+script = ExtResource( 38 )
+char_id = "aurora"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/AuroraRenamer"]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 373.0
+margin_bottom = 110.0
+
+[node name="TextureRect" type="TextureRect" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/AuroraRenamer/HBoxContainer"]
+margin_right = 96.0
+margin_bottom = 100.0
+texture = ExtResource( 55 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/AuroraRenamer/HBoxContainer"]
+margin_left = 100.0
+margin_right = 363.0
+margin_bottom = 100.0
+size_flags_horizontal = 3
+
+[node name="LineEdit" type="LineEdit" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/AuroraRenamer/HBoxContainer/VBoxContainer"]
+margin_right = 263.0
+margin_bottom = 49.0
+size_flags_horizontal = 3
+size_flags_vertical = 0
+custom_styles/normal = SubResource( 20 )
+text = "Amber"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/AuroraRenamer/HBoxContainer/VBoxContainer"]
+margin_top = 53.0
+margin_right = 263.0
+margin_bottom = 100.0
+
+[node name="SaveButton" type="Button" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/AuroraRenamer/HBoxContainer/VBoxContainer/HBoxContainer"]
+margin_right = 139.0
+margin_bottom = 47.0
+rect_min_size = Vector2( 120, 0 )
+size_flags_horizontal = 3
+custom_styles/hover = ExtResource( 36 )
+custom_styles/pressed = ExtResource( 37 )
+custom_styles/normal = ExtResource( 35 )
+custom_colors/font_color = Color( 0, 1, 0.0392157, 1 )
+custom_colors/font_color_hover = Color( 0, 1, 0.0392157, 1 )
+custom_colors/font_color_pressed = Color( 0, 1, 0.0392157, 1 )
+text = "Save"
+
+[node name="Reset" type="Button" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/AuroraRenamer/HBoxContainer/VBoxContainer/HBoxContainer"]
+margin_left = 143.0
+margin_right = 263.0
+margin_bottom = 47.0
+rect_min_size = Vector2( 120, 0 )
+size_flags_horizontal = 0
+custom_styles/hover = ExtResource( 36 )
+custom_styles/pressed = ExtResource( 37 )
+custom_styles/normal = ExtResource( 35 )
+custom_colors/font_color = Color( 1, 1, 1, 1 )
+custom_colors/font_color_hover = Color( 1, 1, 1, 1 )
+custom_colors/font_color_pressed = Color( 1, 1, 1, 1 )
+text = "Reset"
+
+[node name="LillyRenamer" type="PanelContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container"]
+margin_top = 260.0
+margin_right = 383.0
+margin_bottom = 380.0
+custom_styles/panel = SubResource( 19 )
+script = ExtResource( 38 )
+char_id = "lilly"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/LillyRenamer"]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 373.0
+margin_bottom = 110.0
+
+[node name="TextureRect" type="TextureRect" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/LillyRenamer/HBoxContainer"]
+margin_right = 96.0
+margin_bottom = 100.0
+texture = ExtResource( 39 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/LillyRenamer/HBoxContainer"]
+margin_left = 100.0
+margin_right = 363.0
+margin_bottom = 100.0
+size_flags_horizontal = 3
+
+[node name="LineEdit" type="LineEdit" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/LillyRenamer/HBoxContainer/VBoxContainer"]
+margin_right = 263.0
+margin_bottom = 49.0
+size_flags_horizontal = 3
+size_flags_vertical = 0
+custom_styles/normal = SubResource( 20 )
+text = "Amber"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/LillyRenamer/HBoxContainer/VBoxContainer"]
+margin_top = 53.0
+margin_right = 263.0
+margin_bottom = 100.0
+
+[node name="SaveButton" type="Button" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/LillyRenamer/HBoxContainer/VBoxContainer/HBoxContainer"]
+margin_right = 139.0
+margin_bottom = 47.0
+rect_min_size = Vector2( 120, 0 )
+size_flags_horizontal = 3
+custom_styles/hover = ExtResource( 36 )
+custom_styles/pressed = ExtResource( 37 )
+custom_styles/normal = ExtResource( 35 )
+custom_colors/font_color = Color( 0, 1, 0.0392157, 1 )
+custom_colors/font_color_hover = Color( 0, 1, 0.0392157, 1 )
+custom_colors/font_color_pressed = Color( 0, 1, 0.0392157, 1 )
+text = "Save"
+
+[node name="Reset" type="Button" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/LillyRenamer/HBoxContainer/VBoxContainer/HBoxContainer"]
+margin_left = 143.0
+margin_right = 263.0
+margin_bottom = 47.0
+rect_min_size = Vector2( 120, 0 )
+size_flags_horizontal = 0
+custom_styles/hover = ExtResource( 36 )
+custom_styles/pressed = ExtResource( 37 )
+custom_styles/normal = ExtResource( 35 )
+custom_colors/font_color = Color( 1, 1, 1, 1 )
+custom_colors/font_color_hover = Color( 1, 1, 1, 1 )
+custom_colors/font_color_pressed = Color( 1, 1, 1, 1 )
+text = "Reset"
+
+[node name="LanaRenamer" type="PanelContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container"]
+margin_top = 390.0
+margin_right = 383.0
+margin_bottom = 510.0
+custom_styles/panel = SubResource( 19 )
+script = ExtResource( 38 )
+char_id = "lana"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/LanaRenamer"]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 373.0
+margin_bottom = 110.0
+
+[node name="TextureRect" type="TextureRect" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/LanaRenamer/HBoxContainer"]
+margin_right = 96.0
+margin_bottom = 100.0
+texture = ExtResource( 40 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/LanaRenamer/HBoxContainer"]
+margin_left = 100.0
+margin_right = 363.0
+margin_bottom = 100.0
+size_flags_horizontal = 3
+
+[node name="LineEdit" type="LineEdit" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/LanaRenamer/HBoxContainer/VBoxContainer"]
+margin_right = 263.0
+margin_bottom = 49.0
+size_flags_horizontal = 3
+size_flags_vertical = 0
+custom_styles/normal = SubResource( 20 )
+text = "Amber"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/LanaRenamer/HBoxContainer/VBoxContainer"]
+margin_top = 53.0
+margin_right = 263.0
+margin_bottom = 100.0
+
+[node name="SaveButton" type="Button" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/LanaRenamer/HBoxContainer/VBoxContainer/HBoxContainer"]
+margin_right = 139.0
+margin_bottom = 47.0
+rect_min_size = Vector2( 120, 0 )
+size_flags_horizontal = 3
+custom_styles/hover = ExtResource( 36 )
+custom_styles/pressed = ExtResource( 37 )
+custom_styles/normal = ExtResource( 35 )
+custom_colors/font_color = Color( 0, 1, 0.0392157, 1 )
+custom_colors/font_color_hover = Color( 0, 1, 0.0392157, 1 )
+custom_colors/font_color_pressed = Color( 0, 1, 0.0392157, 1 )
+text = "Save"
+
+[node name="Reset" type="Button" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/LanaRenamer/HBoxContainer/VBoxContainer/HBoxContainer"]
+margin_left = 143.0
+margin_right = 263.0
+margin_bottom = 47.0
+rect_min_size = Vector2( 120, 0 )
+size_flags_horizontal = 0
+custom_styles/hover = ExtResource( 36 )
+custom_styles/pressed = ExtResource( 37 )
+custom_styles/normal = ExtResource( 35 )
+custom_colors/font_color = Color( 1, 1, 1, 1 )
+custom_colors/font_color_hover = Color( 1, 1, 1, 1 )
+custom_colors/font_color_pressed = Color( 1, 1, 1, 1 )
+text = "Reset"
+
+[node name="MattRenamer" type="PanelContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container"]
+margin_top = 520.0
+margin_right = 383.0
+margin_bottom = 640.0
+custom_styles/panel = SubResource( 19 )
+script = ExtResource( 38 )
+char_id = "matt"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/MattRenamer"]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 373.0
+margin_bottom = 110.0
+
+[node name="TextureRect" type="TextureRect" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/MattRenamer/HBoxContainer"]
+margin_right = 96.0
+margin_bottom = 100.0
+texture = ExtResource( 42 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/MattRenamer/HBoxContainer"]
+margin_left = 100.0
+margin_right = 363.0
+margin_bottom = 100.0
+size_flags_horizontal = 3
+
+[node name="LineEdit" type="LineEdit" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/MattRenamer/HBoxContainer/VBoxContainer"]
+margin_right = 263.0
+margin_bottom = 49.0
+size_flags_horizontal = 3
+size_flags_vertical = 0
+custom_styles/normal = SubResource( 20 )
+text = "Amber"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/MattRenamer/HBoxContainer/VBoxContainer"]
+margin_top = 53.0
+margin_right = 263.0
+margin_bottom = 100.0
+
+[node name="SaveButton" type="Button" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/MattRenamer/HBoxContainer/VBoxContainer/HBoxContainer"]
+margin_right = 139.0
+margin_bottom = 47.0
+rect_min_size = Vector2( 120, 0 )
+size_flags_horizontal = 3
+custom_styles/hover = ExtResource( 36 )
+custom_styles/pressed = ExtResource( 37 )
+custom_styles/normal = ExtResource( 35 )
+custom_colors/font_color = Color( 0, 1, 0.0392157, 1 )
+custom_colors/font_color_hover = Color( 0, 1, 0.0392157, 1 )
+custom_colors/font_color_pressed = Color( 0, 1, 0.0392157, 1 )
+text = "Save"
+
+[node name="Reset" type="Button" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/MattRenamer/HBoxContainer/VBoxContainer/HBoxContainer"]
+margin_left = 143.0
+margin_right = 263.0
+margin_bottom = 47.0
+rect_min_size = Vector2( 120, 0 )
+size_flags_horizontal = 0
+custom_styles/hover = ExtResource( 36 )
+custom_styles/pressed = ExtResource( 37 )
+custom_styles/normal = ExtResource( 35 )
+custom_colors/font_color = Color( 1, 1, 1, 1 )
+custom_colors/font_color_hover = Color( 1, 1, 1, 1 )
+custom_colors/font_color_pressed = Color( 1, 1, 1, 1 )
+text = "Reset"
+
+[node name="ClarkRenamer" type="PanelContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container"]
+margin_top = 650.0
+margin_right = 383.0
+margin_bottom = 770.0
+custom_styles/panel = SubResource( 19 )
+script = ExtResource( 38 )
+char_id = "clark"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/ClarkRenamer"]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 373.0
+margin_bottom = 110.0
+
+[node name="TextureRect" type="TextureRect" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/ClarkRenamer/HBoxContainer"]
+margin_right = 96.0
+margin_bottom = 100.0
+texture = ExtResource( 41 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/ClarkRenamer/HBoxContainer"]
+margin_left = 100.0
+margin_right = 363.0
+margin_bottom = 100.0
+size_flags_horizontal = 3
+
+[node name="LineEdit" type="LineEdit" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/ClarkRenamer/HBoxContainer/VBoxContainer"]
+margin_right = 263.0
+margin_bottom = 49.0
+size_flags_horizontal = 3
+size_flags_vertical = 0
+custom_styles/normal = SubResource( 20 )
+text = "Amber"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/ClarkRenamer/HBoxContainer/VBoxContainer"]
+margin_top = 53.0
+margin_right = 263.0
+margin_bottom = 100.0
+
+[node name="SaveButton" type="Button" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/ClarkRenamer/HBoxContainer/VBoxContainer/HBoxContainer"]
+margin_right = 139.0
+margin_bottom = 47.0
+rect_min_size = Vector2( 120, 0 )
+size_flags_horizontal = 3
+custom_styles/hover = ExtResource( 36 )
+custom_styles/pressed = ExtResource( 37 )
+custom_styles/normal = ExtResource( 35 )
+custom_colors/font_color = Color( 0, 1, 0.0392157, 1 )
+custom_colors/font_color_hover = Color( 0, 1, 0.0392157, 1 )
+custom_colors/font_color_pressed = Color( 0, 1, 0.0392157, 1 )
+text = "Save"
+
+[node name="Reset" type="Button" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/ClarkRenamer/HBoxContainer/VBoxContainer/HBoxContainer"]
+margin_left = 143.0
+margin_right = 263.0
+margin_bottom = 47.0
+rect_min_size = Vector2( 120, 0 )
+size_flags_horizontal = 0
+custom_styles/hover = ExtResource( 36 )
+custom_styles/pressed = ExtResource( 37 )
+custom_styles/normal = ExtResource( 35 )
+custom_colors/font_color = Color( 1, 1, 1, 1 )
+custom_colors/font_color_hover = Color( 1, 1, 1, 1 )
+custom_colors/font_color_pressed = Color( 1, 1, 1, 1 )
+text = "Reset"
+
+[node name="ChristyRenamer2" type="PanelContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container"]
+margin_top = 780.0
+margin_right = 383.0
+margin_bottom = 900.0
+custom_styles/panel = SubResource( 19 )
+script = ExtResource( 38 )
+char_id = "christy"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/ChristyRenamer2"]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 373.0
+margin_bottom = 110.0
+
+[node name="TextureRect" type="TextureRect" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/ChristyRenamer2/HBoxContainer"]
+margin_right = 96.0
+margin_bottom = 100.0
+texture = ExtResource( 54 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/ChristyRenamer2/HBoxContainer"]
+margin_left = 100.0
+margin_right = 363.0
+margin_bottom = 100.0
+size_flags_horizontal = 3
+
+[node name="LineEdit" type="LineEdit" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/ChristyRenamer2/HBoxContainer/VBoxContainer"]
+margin_right = 263.0
+margin_bottom = 49.0
+size_flags_horizontal = 3
+size_flags_vertical = 0
+custom_styles/normal = SubResource( 20 )
+text = "Amber"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/ChristyRenamer2/HBoxContainer/VBoxContainer"]
+margin_top = 53.0
+margin_right = 263.0
+margin_bottom = 100.0
+
+[node name="SaveButton" type="Button" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/ChristyRenamer2/HBoxContainer/VBoxContainer/HBoxContainer"]
+margin_right = 139.0
+margin_bottom = 47.0
+rect_min_size = Vector2( 120, 0 )
+size_flags_horizontal = 3
+custom_styles/hover = ExtResource( 36 )
+custom_styles/pressed = ExtResource( 37 )
+custom_styles/normal = ExtResource( 35 )
+custom_colors/font_color = Color( 0, 1, 0.0392157, 1 )
+custom_colors/font_color_hover = Color( 0, 1, 0.0392157, 1 )
+custom_colors/font_color_pressed = Color( 0, 1, 0.0392157, 1 )
+text = "Save"
+
+[node name="Reset" type="Button" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/ChristyRenamer2/HBoxContainer/VBoxContainer/HBoxContainer"]
+margin_left = 143.0
+margin_right = 263.0
+margin_bottom = 47.0
+rect_min_size = Vector2( 120, 0 )
+size_flags_horizontal = 0
+custom_styles/hover = ExtResource( 36 )
+custom_styles/pressed = ExtResource( 37 )
+custom_styles/normal = ExtResource( 35 )
+custom_colors/font_color = Color( 1, 1, 1, 1 )
+custom_colors/font_color_hover = Color( 1, 1, 1, 1 )
+custom_colors/font_color_pressed = Color( 1, 1, 1, 1 )
+text = "Reset"
+
+[node name="JudithRenamer" type="PanelContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container"]
+margin_top = 910.0
+margin_right = 383.0
+margin_bottom = 1030.0
+custom_styles/panel = SubResource( 19 )
+script = ExtResource( 38 )
+char_id = "judith"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/JudithRenamer"]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 373.0
+margin_bottom = 110.0
+
+[node name="TextureRect" type="TextureRect" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/JudithRenamer/HBoxContainer"]
+margin_right = 96.0
+margin_bottom = 100.0
+texture = ExtResource( 44 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/JudithRenamer/HBoxContainer"]
+margin_left = 100.0
+margin_right = 363.0
+margin_bottom = 100.0
+size_flags_horizontal = 3
+
+[node name="LineEdit" type="LineEdit" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/JudithRenamer/HBoxContainer/VBoxContainer"]
+margin_right = 263.0
+margin_bottom = 49.0
+size_flags_horizontal = 3
+size_flags_vertical = 0
+custom_styles/normal = SubResource( 20 )
+text = "Amber"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/JudithRenamer/HBoxContainer/VBoxContainer"]
+margin_top = 53.0
+margin_right = 263.0
+margin_bottom = 100.0
+
+[node name="SaveButton" type="Button" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/JudithRenamer/HBoxContainer/VBoxContainer/HBoxContainer"]
+margin_right = 139.0
+margin_bottom = 47.0
+rect_min_size = Vector2( 120, 0 )
+size_flags_horizontal = 3
+custom_styles/hover = ExtResource( 36 )
+custom_styles/pressed = ExtResource( 37 )
+custom_styles/normal = ExtResource( 35 )
+custom_colors/font_color = Color( 0, 1, 0.0392157, 1 )
+custom_colors/font_color_hover = Color( 0, 1, 0.0392157, 1 )
+custom_colors/font_color_pressed = Color( 0, 1, 0.0392157, 1 )
+text = "Save"
+
+[node name="Reset" type="Button" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/JudithRenamer/HBoxContainer/VBoxContainer/HBoxContainer"]
+margin_left = 143.0
+margin_right = 263.0
+margin_bottom = 47.0
+rect_min_size = Vector2( 120, 0 )
+size_flags_horizontal = 0
+custom_styles/hover = ExtResource( 36 )
+custom_styles/pressed = ExtResource( 37 )
+custom_styles/normal = ExtResource( 35 )
+custom_colors/font_color = Color( 1, 1, 1, 1 )
+custom_colors/font_color_hover = Color( 1, 1, 1, 1 )
+custom_colors/font_color_pressed = Color( 1, 1, 1, 1 )
+text = "Reset"
+
+[node name="MandyRenamer" type="PanelContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container"]
+margin_top = 1040.0
+margin_right = 383.0
+margin_bottom = 1160.0
+custom_styles/panel = SubResource( 19 )
+script = ExtResource( 38 )
+char_id = "mandy"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/MandyRenamer"]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 373.0
+margin_bottom = 110.0
+
+[node name="TextureRect" type="TextureRect" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/MandyRenamer/HBoxContainer"]
+margin_right = 96.0
+margin_bottom = 100.0
+texture = ExtResource( 45 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/MandyRenamer/HBoxContainer"]
+margin_left = 100.0
+margin_right = 363.0
+margin_bottom = 100.0
+size_flags_horizontal = 3
+
+[node name="LineEdit" type="LineEdit" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/MandyRenamer/HBoxContainer/VBoxContainer"]
+margin_right = 263.0
+margin_bottom = 49.0
+size_flags_horizontal = 3
+size_flags_vertical = 0
+custom_styles/normal = SubResource( 20 )
+text = "Amber"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/MandyRenamer/HBoxContainer/VBoxContainer"]
+margin_top = 53.0
+margin_right = 263.0
+margin_bottom = 100.0
+
+[node name="SaveButton" type="Button" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/MandyRenamer/HBoxContainer/VBoxContainer/HBoxContainer"]
+margin_right = 139.0
+margin_bottom = 47.0
+rect_min_size = Vector2( 120, 0 )
+size_flags_horizontal = 3
+custom_styles/hover = ExtResource( 36 )
+custom_styles/pressed = ExtResource( 37 )
+custom_styles/normal = ExtResource( 35 )
+custom_colors/font_color = Color( 0, 1, 0.0392157, 1 )
+custom_colors/font_color_hover = Color( 0, 1, 0.0392157, 1 )
+custom_colors/font_color_pressed = Color( 0, 1, 0.0392157, 1 )
+text = "Save"
+
+[node name="Reset" type="Button" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/MandyRenamer/HBoxContainer/VBoxContainer/HBoxContainer"]
+margin_left = 143.0
+margin_right = 263.0
+margin_bottom = 47.0
+rect_min_size = Vector2( 120, 0 )
+size_flags_horizontal = 0
+custom_styles/hover = ExtResource( 36 )
+custom_styles/pressed = ExtResource( 37 )
+custom_styles/normal = ExtResource( 35 )
+custom_colors/font_color = Color( 1, 1, 1, 1 )
+custom_colors/font_color_hover = Color( 1, 1, 1, 1 )
+custom_colors/font_color_pressed = Color( 1, 1, 1, 1 )
+text = "Reset"
+
+[node name="JimRenamer" type="PanelContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container"]
+margin_top = 1170.0
+margin_right = 383.0
+margin_bottom = 1290.0
+custom_styles/panel = SubResource( 19 )
+script = ExtResource( 38 )
+char_id = "jim"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/JimRenamer"]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 373.0
+margin_bottom = 110.0
+
+[node name="TextureRect" type="TextureRect" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/JimRenamer/HBoxContainer"]
+margin_right = 96.0
+margin_bottom = 100.0
+texture = ExtResource( 43 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/JimRenamer/HBoxContainer"]
+margin_left = 100.0
+margin_right = 363.0
+margin_bottom = 100.0
+size_flags_horizontal = 3
+
+[node name="LineEdit" type="LineEdit" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/JimRenamer/HBoxContainer/VBoxContainer"]
+margin_right = 263.0
+margin_bottom = 49.0
+size_flags_horizontal = 3
+size_flags_vertical = 0
+custom_styles/normal = SubResource( 20 )
+text = "Amber"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/JimRenamer/HBoxContainer/VBoxContainer"]
+margin_top = 53.0
+margin_right = 263.0
+margin_bottom = 100.0
+
+[node name="SaveButton" type="Button" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/JimRenamer/HBoxContainer/VBoxContainer/HBoxContainer"]
+margin_right = 139.0
+margin_bottom = 47.0
+rect_min_size = Vector2( 120, 0 )
+size_flags_horizontal = 3
+custom_styles/hover = ExtResource( 36 )
+custom_styles/pressed = ExtResource( 37 )
+custom_styles/normal = ExtResource( 35 )
+custom_colors/font_color = Color( 0, 1, 0.0392157, 1 )
+custom_colors/font_color_hover = Color( 0, 1, 0.0392157, 1 )
+custom_colors/font_color_pressed = Color( 0, 1, 0.0392157, 1 )
+text = "Save"
+
+[node name="Reset" type="Button" parent="Screen/NameTags/VBoxContainer/ScrollContainer/Container/JimRenamer/HBoxContainer/VBoxContainer/HBoxContainer"]
+margin_left = 143.0
+margin_right = 263.0
+margin_bottom = 47.0
+rect_min_size = Vector2( 120, 0 )
+size_flags_horizontal = 0
+custom_styles/hover = ExtResource( 36 )
+custom_styles/pressed = ExtResource( 37 )
+custom_styles/normal = ExtResource( 35 )
+custom_colors/font_color = Color( 1, 1, 1, 1 )
+custom_colors/font_color_hover = Color( 1, 1, 1, 1 )
+custom_colors/font_color_pressed = Color( 1, 1, 1, 1 )
+text = "Reset"
+
+[node name="PatreonOnly" type="Label" parent="Screen/NameTags/VBoxContainer"]
+visible = false
+margin_top = 333.0
+margin_right = 415.0
+margin_bottom = 592.0
+size_flags_vertical = 7
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+text = "This App is for 
+patrons only!"
+align = 1
+valign = 1
+
+[node name="HomeButton" type="TextureButton" parent="."]
+margin_left = 235.05
+margin_top = 691.426
+margin_right = 287.05
+margin_bottom = 749.426
+texture_normal = ExtResource( 19 )
+texture_pressed = ExtResource( 19 )
+texture_hover = ExtResource( 22 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="BackButton" type="TextureButton" parent="."]
+margin_left = 380.07
+margin_top = 694.549
+margin_right = 421.07
+margin_bottom = 747.549
+texture_normal = ExtResource( 21 )
+texture_pressed = ExtResource( 21 )
+texture_hover = ExtResource( 20 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+[connection signal="pressed" from="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer/TasksApp/Tasks" to="Screen" method="_on_Tasks_pressed"]
+[connection signal="pressed" from="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer/GalleryApp/Gallery" to="Screen" method="_on_Gallery_pressed"]
+[connection signal="pressed" from="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer/MessagesApp/Messasges" to="Screen" method="_on_Messasges_pressed"]
+[connection signal="pressed" from="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer/AchievementsApp/Achievemets" to="Screen" method="_on_Achievemets_pressed"]
+[connection signal="pressed" from="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer/GNHApp/GNH" to="Screen" method="_on_GNH_pressed"]
+[connection signal="pressed" from="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer/CheatCodesApp/Cheats" to="Screen" method="_on_Cheats_pressed"]
+[connection signal="pressed" from="Screen/MainScreen/VBoxContainer/CenterContainer/AppsContainer/NameTagApp/Renamer" to="Screen" method="_on_Renamer_pressed"]
+[connection signal="pressed" from="Screen/CheatScreen/VBoxContainer/CenterContainer/VBoxContainer/ApplyButton" to="Screen/CheatScreen" method="_on_ApplyButton_pressed"]
+[connection signal="pressed" from="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksCategory/StoryTasks/TextureRect" to="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksCategory/StoryTasks" method="_on_TextureRect_pressed"]
+[connection signal="pressed" from="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksCategory/AmberTasks/TextureRect" to="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksCategory/AmberTasks" method="_on_TextureRect_pressed"]
+[connection signal="pressed" from="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksCategory/LillyTasks/TextureRect" to="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksCategory/LillyTasks" method="_on_TextureRect_pressed"]
+[connection signal="pressed" from="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksCategory/JudithTasks/TextureRect" to="Screen/Tasks/VBoxContainer/ScrollContainer/ViewsContainer/TasksCategory/JudithTasks" method="_on_TextureRect_pressed"]
+[connection signal="pressed" from="HomeButton" to="Screen" method="_on_HomeButton_pressed"]
+[connection signal="pressed" from="BackButton" to="Screen" method="_on_BackButton_pressed"]

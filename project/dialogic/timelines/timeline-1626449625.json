@@ -1,0 +1,600 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/BlackBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"call_node": {
+				"arguments": [
+					"sad_theme"
+				],
+				"method_name": "change_music",
+				"target_node_path": "/root/DialogueUtil"
+			},
+			"event_id": "dialogic_042"
+		},
+		{
+			"character": "",
+			"event_id": "dialogic_010",
+			"options": [
+
+			],
+			"portrait": "",
+			"question": ""
+		},
+		{
+			"choice": "Play Intro",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"choice": "Skip",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"call_node": {
+				"arguments": [
+
+				],
+				"method_name": "init_story",
+				"target_node_path": "/root/Game/Entities/Characters/Player"
+			},
+			"event_id": "dialogic_042"
+		},
+		{
+			"definition": "1626698544-991",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "1"
+		},
+		{
+			"event_id": "dialogic_022",
+			"transition_duration": 0.3
+		},
+		{
+			"event_id": "dialogic_013"
+		},
+		{
+			"character": "",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "...[speed=20]"
+		},
+		{
+			"character": "",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I was heading home after a late shift at work, I was worn out and I wanted nothing but a long night's sleep.\nApparently that was too much to ask for.\nI knew moving to this city was a bad idea.\n Well,... It's not like I can afford to live anywhere else anyway. \nThe rent here is so cheap, probably for a reason...."
+		},
+		{
+			"background": "res://Dialogues/Backgrounds/MafiaStreetBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"event_id": "dialogic_023",
+			"wait_seconds": 1.5
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=surprised"
+		},
+		{
+			"event_id": "dialogic_023",
+			"wait_seconds": 0.5
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Uhhh, I can't believe my boss made me work extra hours today! I should ask for a raise, I definetly deserve it."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=neutral"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I can't wait to get home and rest."
+		},
+		{
+			"event_id": "dialogic_023",
+			"wait_seconds": 1
+		},
+		{
+			"action": "join",
+			"character": "character-1626908591.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": true,
+				"4": false
+			}
+		},
+		{
+			"event_id": "dialogic_023",
+			"wait_seconds": 1.5
+		},
+		{
+			"character": "character-1626908591.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Hrrrrrrwrrrwrrr ..."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=hush face=surprised eyes=down"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Go away doggy..."
+		},
+		{
+			"character": "character-1626560658.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "hehe... Look what do we have here."
+		},
+		{
+			"event_id": "dialogic_023",
+			"wait_seconds": 0.5
+		},
+		{
+			"call_node": {
+				"arguments": [
+					"battle_theme"
+				],
+				"method_name": "change_music",
+				"target_node_path": "/root/DialogueUtil"
+			},
+			"event_id": "dialogic_042"
+		},
+		{
+			"action": "join",
+			"character": "character-1626560658.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=neutral eyes=neutral"
+		},
+		{
+			"event_id": "dialogic_023",
+			"wait_seconds": 1
+		},
+		{
+			"character": "character-1626560658.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Where do you think you're going?"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=concerned"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Leave me alone you creep."
+		},
+		{
+			"character": "character-1626560658.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Who are you calling a creep, sweetie?"
+		},
+		{
+			"character": "character-1626908591.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Woof Woof"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=angry"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Stay away from me, I dont have any money."
+		},
+		{
+			"character": "character-1626560658.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Really?, Let me see your purse then."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=angry face=angry"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Fuck off, I'm not giving you anything."
+		},
+		{
+			"character": "character-1626560658.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Alright listen you whore, We can either do this the easy way or the hard way?\nSo if you wanna get safely to your home you better shape up and give me everything you have right now!"
+		},
+		{
+			"character": "character-1626908591.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Hrrrrrrwrrrrr...."
+		},
+		{
+			"character": "",
+			"event_id": "dialogic_010",
+			"options": [
+
+			],
+			"portrait": "",
+			"question": "..."
+		},
+		{
+			"choice": "Act tough",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=angry face=concerned"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "What's the hard way?"
+		},
+		{
+			"character": "character-1626560658.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I'll take what you have regardless of what way you choose, let's just say  in one of them you'll end up as dog food for my rottweiler right here."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=angry face=angry"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "You can go straight to hell.\nI'm not scared of you or your dog."
+		},
+		{
+			"character": "character-1626560658.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Oh really, I guess you wouldn't mind if I accidentaly dropped the leash then.\nOops..."
+		},
+		{
+			"event_id": "dialogic_023",
+			"wait_seconds": 1
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=sad"
+		},
+		{
+			"action": "join",
+			"character": "character-1626908591.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": true,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"character": "",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "That big dog lunged at me before the leach even hit the ground.\nI was quick enough to back off but I dropped my purse and the bastard took it"
+		},
+		{
+			"action": "join",
+			"character": "character-1626908591.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": true,
+				"4": false
+			}
+		},
+		{
+			"character": "character-1626560658.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Good Boy!... Now let's see what you got in that purse of yours.\nLook at that!\nOoooh Mama, It's payday baby! And you said you didn't have any money! you lying cunt!"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=angry face=sad"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Give it back you bastard."
+		},
+		{
+			"character": "character-1626560658.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Oh Don't worry I'll return it... I only needed what was  inside it.\n....\nHere, You can have it... I mean it's empty now but that's better than nothing, right ?"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=angry face=angry barm=pointing"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "You wont get away with this."
+		},
+		{
+			"character": "character-1626560658.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I suggest you start running, My dog is really hungry!"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=angry face=angry"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "FUCK YOU!"
+		},
+		{
+			"choice": "Give him all your money",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=sad"
+		},
+		{
+			"call_node": {
+				"arguments": [
+					"sad_theme"
+				],
+				"method_name": "change_music",
+				"target_node_path": "/root/DialogueUtil"
+			},
+			"event_id": "dialogic_042"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "here  take the money that's all I have, Just please dont hurt me."
+		},
+		{
+			"character": "character-1626560658.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Good girl... That wasn't so hard now was it? Let me just count it real quick!\nAre you sure that's all you have?"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=sad"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Yes, I swear now please leave me alone."
+		},
+		{
+			"character": "character-1626560658.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Well it looks you're getting home safely today.\nI suggest you start running before my dog gets hungry."
+		},
+		{
+			"event_id": "dialogic_013"
+		},
+		{
+			"action": "leaveall",
+			"character": "character-1626908591.json",
+			"event_id": "dialogic_003"
+		},
+		{
+			"action": "leaveall",
+			"character": "character-1626560658.json",
+			"event_id": "dialogic_003"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=sad foverlay=depressed"
+		},
+		{
+			"call_node": {
+				"arguments": [
+					"sad_theme"
+				],
+				"method_name": "change_music",
+				"target_node_path": "/root/DialogueUtil"
+			},
+			"event_id": "dialogic_042"
+		},
+		{
+			"character": "",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "...\nJust like that I was left with no money. \nAnd to make things even worse, my landlord is coming tomorrow to collect the Rent!\nWhat am I going to do now?"
+		},
+		{
+			"action": "leaveall",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_003"
+		},
+		{
+			"event_id": "dialogic_023",
+			"wait_seconds": 2
+		},
+		{
+			"background": "res://Dialogues/Backgrounds/BlackBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"character": "",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "The next day..."
+		},
+		{
+			"call_node": {
+				"arguments": [
+
+				],
+				"method_name": "init_story",
+				"target_node_path": "/root/Game/Entities/Characters/Player"
+			},
+			"event_id": "dialogic_042"
+		},
+		{
+			"definition": "1626698544-991",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "1"
+		},
+		{
+			"event_id": "dialogic_022",
+			"transition_duration": 0.3
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1626449625.json",
+		"name": "intro_timeline"
+	}
+}

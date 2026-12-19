@@ -1,0 +1,415 @@
+[gd_scene load_steps=7 format=2]
+
+[ext_resource path="res://Interface/Views/OutfitsScreen/OutFiltColorPicker.tscn" type="PackedScene" id=1]
+[ext_resource path="res://Interface/Views/OutfitsScreen/OutfitButtonGrid.tscn" type="PackedScene" id=2]
+[ext_resource path="res://Scenes/CustomizationScreen/ParentNodes/_OptionChanger.tscn" type="PackedScene" id=4]
+
+[sub_resource type="GDScript" id=1]
+script/source = "extends Tabs
+
+signal update_outfit()
+
+var outfit_button : PackedScene = preload(\"res://Interface/Views/OutfitsScreen/OutfitButtonGrid.tscn\")
+var outfit_cp : PackedScene = preload(\"res://Interface/Views/OutfitsScreen/OutFiltColorPicker.tscn\")
+var selected_outfit :Outfit = null
+var custom_character : CustomCharacter
+
+var filters = {
+	\"99\" : {
+		\"name\":\"All\",
+		\"tags\":[],
+	},
+	\"0\" : {
+		\"name\":\"Full outfits\",
+		\"tags\":[Outfit.CLOTHES_TYPE.FULL_BODY],
+	},
+	\"1\" : {
+		\"name\":\"Top\",
+		\"tags\":[Outfit.CLOTHES_TYPE.TOP],
+	},
+	\"2\" : {
+		\"name\":\"Bottom\",
+		\"tags\":[Outfit.CLOTHES_TYPE.LEGS],
+	},
+	\"3\" : {
+		\"name\":\"Underwears\",
+		\"tags\":[Outfit.CLOTHES_TYPE.UNDERWEAR, Outfit.CLOTHES_TYPE.BRA],
+	},
+	\"4\" : {
+		\"name\":\"Hats\",
+		\"tags\":[Outfit.CLOTHES_TYPE.HAT],
+	},
+	\"5\" : {
+		\"name\":\"Glasses\",
+		\"tags\":[Outfit.CLOTHES_TYPE.GLASSES],
+	},
+}
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	custom_character = Player.character
+	fill()
+	
+	# set he outfit filter 
+	set_filters()
+
+func set_filters():
+	var menu_button = find_node(\"OutfitsFilter\")
+	
+	for i in filters.keys():
+		# get the name of the filter 
+		var filter_name = filters[i][\"name\"]
+		menu_button.add_item(filter_name, int(i))
+		
+	
+func fill(filter=null):
+	# delete all the children 
+	var container = find_node(\"OutfitsContainer\")
+	
+	for child in container.get_children():
+		child.queue_free()
+		
+	
+	#repopulate 
+	var unowned_outfits = []
+	for outfit in range(GameData.OUTFIT_CODES.size()):
+		if not Player.my_outfit_bag.own_outfit(outfit):
+			unowned_outfits.append(outfit)
+
+			
+	var filtered_list  = unowned_outfits
+	
+	if (filter!= null):
+		filtered_list = filter
+
+	for outfit in  filtered_list: 
+		var b = outfit_button.instance()
+		var bb = container.add_child(b)
+		b.set_outfit(outfit)
+		
+		#connect the signal
+		b.connect(\"outfit_selected\", self, \"_on_outfit_selected\")
+
+
+func create_custom_colors():
+	# delete all the children 
+	var container = find_node(\"CustomColorsContainer\")
+	for child in container.get_children():
+		child.queue_free()
+	
+	# craete the buttons
+	if selected_outfit:
+		for i in range(selected_outfit.max_colors):
+			var b = outfit_cp.instance()
+			container.add_child(b)
+			var label = selected_outfit.color_names[i]
+			b.set_label(label)
+			b.index = i
+			var c = Color(custom_character.presets_indexes[str(selected_outfit.id)][\"custom_colors\"][i])
+			b.set_color(c)
+			#connect the signal
+			b.connect(\"color_changed\", self, \"_on_outfit_color_changed\")
+		
+		#update the use custom buttons
+		var v =  custom_character.presets_indexes[str(selected_outfit.id)][\"use_custom\"]
+		find_node(\"UseCustomColorsButton\").pressed = v 
+		
+		
+
+
+func update_outfit_buttons():
+	for child in find_node(\"OutfitsContainer\").get_children():
+		child.render()
+
+
+func _on_PresetChanger_index_changed(index) -> void:
+	find_node(\"PresetChanger\").set_label(\"Preset \"+str(index+1))
+	
+	#set the character customization
+	if selected_outfit:
+		# change the character preset index 
+		custom_character.presets_indexes[str(selected_outfit.id)][\"preset_index\"] = index
+		emit_signal(\"update_outfit\")
+		
+
+func _on_outfit_selected(data:Outfit):
+	selected_outfit = data
+	
+	#find the buy buttons 
+	find_node(\"BuyButton\").text = \"Buy \"+str(selected_outfit.outfit_price)
+	# render the outfit data 
+	find_node(\"SlectedOutfitIcon\").texture = data.icon
+	find_node(\"Type\").text = str(data.type)
+	find_node(\"SelectedOutfitName\").text = data.outfit_name
+
+	# update the preset changer
+	find_node(\"PresetChanger\").set_max_range(data.presets.size())
+	#rebuild the indexxes just in case its a new outfit 
+	custom_character.build_outfits_data()
+	var cur_index = custom_character.presets_indexes[str(selected_outfit.id)][\"preset_index\"]
+	find_node(\"PresetChanger\").index = cur_index
+	find_node(\"PresetChanger\").set_label(\"Preset \"+str(cur_index+1))
+
+#	#update the equip button
+#	var already_equipped = Player.my_outfit_bag.is_outfit_equipped(selected_outfit.id)
+#	if not already_equipped:
+#		find_node(\"EquipButton\").text = \"Equip\"
+#	else:
+#		find_node(\"EquipButton\").text = \"Unequip\"
+
+
+	#create custom colors 
+	create_custom_colors()
+
+func _on_outfit_color_changed(color:Color, index):
+	#update the character bullhsit 
+	custom_character.presets_indexes[str(selected_outfit.id)][\"custom_colors\"][index] = color.to_html()
+	emit_signal(\"update_outfit\")
+
+func _on_EquipButton_pressed() -> void:
+	
+	Player.character = custom_character
+	if selected_outfit:
+		#is it the pateon build 
+		if selected_outfit.patreon_only :
+			# if it is not the patreon build , return 
+			if !GameData.patreon_build:
+				# show the message 
+				OkayDialgue.render(\"Message\", \"This outfit is only availaible\\nfor supporters on patreon\")
+				yield(OkayDialgue, \"result_done\")
+				return 
+		#check money and buy 
+		if Player.money >= selected_outfit.outfit_price:
+			Player.money -= selected_outfit.outfit_price
+			GameData.emit_signal(\"update_counters\")			
+			#add the outfits 
+			Player.my_outfit_bag.add_outfit(selected_outfit.id)
+			#refill again so we dont see the same outfit
+			fill()
+			#Fill the player closet 
+			for part in get_tree().get_nodes_in_group(\"player_closet\"):
+				part.fill()
+
+	update_outfit_buttons()
+	emit_signal(\"update_outfit\")
+
+
+func _on_CheckButton_toggled(button_pressed: bool) -> void:
+	if selected_outfit:
+		custom_character.presets_indexes[str(selected_outfit.id)][\"use_custom\"]= button_pressed
+		emit_signal(\"update_outfit\")
+
+
+func _on_OutfitsFilter_item_selected(index: int) -> void:
+	var new_filter = []
+	var menu_button = find_node(\"OutfitsFilter\")
+	var item_id = menu_button.get_item_id(index)
+
+	var unowned_outfits = []
+	for outfit in range(GameData.OUTFIT_CODES.size()):
+		if not Player.my_outfit_bag.own_outfit(outfit):
+			unowned_outfits.append(outfit)
+	
+	var all_outfits = GameData.OutfitBag.new()
+	for code in range(GameData.OUTFIT_CODES.size()):
+		all_outfits.add_outfit(int(code))
+	
+	for tag in filters[str(item_id)][\"tags\"]:
+		new_filter += all_outfits.get_outfits_with_tag(tag)
+	
+	#remove the unowned outfits 
+	var owned = []
+	for oo in all_outfits.owned_outfits:
+		if Player.my_outfit_bag.own_outfit(oo):
+			owned.append(oo)
+	
+	for o in owned:
+		new_filter.erase(o)
+	
+	if item_id == 99:
+		fill()
+	else:
+		fill(new_filter)
+
+	
+"
+
+[sub_resource type="StyleBoxFlat" id=2]
+content_margin_left = 5.0
+content_margin_right = 5.0
+content_margin_top = 5.0
+content_margin_bottom = 5.0
+bg_color = Color( 0, 0, 0, 0.207843 )
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+
+[sub_resource type="StyleBoxFlat" id=3]
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color( 1, 1, 1, 1 )
+
+[node name="OutfitShop" type="Tabs"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_left = 4.0
+margin_top = 32.0
+margin_right = -933.0
+margin_bottom = -194.0
+script = SubResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_top = 23.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="OutfirSelector" type="HBoxContainer" parent="VBoxContainer"]
+margin_right = 983.0
+margin_bottom = 831.0
+size_flags_vertical = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/OutfirSelector"]
+margin_right = 515.0
+margin_bottom = 831.0
+size_flags_vertical = 3
+
+[node name="OwnedOutfitsFilter" type="HBoxContainer" parent="VBoxContainer/OutfirSelector/VBoxContainer"]
+margin_right = 515.0
+margin_bottom = 20.0
+
+[node name="Label" type="Label" parent="VBoxContainer/OutfirSelector/VBoxContainer/OwnedOutfitsFilter"]
+margin_top = 3.0
+margin_right = 261.0
+margin_bottom = 17.0
+size_flags_horizontal = 3
+text = "Filter  :"
+
+[node name="OutfitsFilter" type="OptionButton" parent="VBoxContainer/OutfirSelector/VBoxContainer/OwnedOutfitsFilter"]
+margin_left = 265.0
+margin_right = 515.0
+margin_bottom = 20.0
+rect_min_size = Vector2( 250, 0 )
+
+[node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer/OutfirSelector/VBoxContainer"]
+margin_top = 24.0
+margin_right = 515.0
+margin_bottom = 831.0
+rect_min_size = Vector2( 515, 350 )
+size_flags_vertical = 3
+custom_styles/bg = SubResource( 2 )
+
+[node name="OutfitsContainer" type="GridContainer" parent="VBoxContainer/OutfirSelector/VBoxContainer/ScrollContainer"]
+margin_left = 5.0
+margin_top = 5.0
+margin_right = 510.0
+margin_bottom = 165.0
+size_flags_horizontal = 3
+custom_constants/vseparation = 2
+custom_constants/hseparation = 2
+columns = 3
+
+[node name="OutfitButtonBase" parent="VBoxContainer/OutfirSelector/VBoxContainer/ScrollContainer/OutfitsContainer" instance=ExtResource( 2 )]
+margin_right = 168.0
+
+[node name="SelectedOutfitInfo" type="VBoxContainer" parent="VBoxContainer/OutfirSelector"]
+margin_left = 519.0
+margin_right = 983.0
+margin_bottom = 831.0
+size_flags_horizontal = 3
+
+[node name="SelectedOutfitName" type="Label" parent="VBoxContainer/OutfirSelector/SelectedOutfitInfo"]
+margin_right = 464.0
+margin_bottom = 14.0
+text = "Name"
+align = 1
+
+[node name="IconPanelContainer" type="PanelContainer" parent="VBoxContainer/OutfirSelector/SelectedOutfitInfo"]
+margin_left = 103.0
+margin_top = 18.0
+margin_right = 361.0
+margin_bottom = 276.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+custom_styles/panel = SubResource( 3 )
+
+[node name="BgColor" type="ColorRect" parent="VBoxContainer/OutfirSelector/SelectedOutfitInfo/IconPanelContainer"]
+margin_left = 4.0
+margin_top = 4.0
+margin_right = 254.0
+margin_bottom = 254.0
+color = Color( 0.615686, 0.701961, 0.709804, 1 )
+
+[node name="SlectedOutfitIcon" type="TextureRect" parent="VBoxContainer/OutfirSelector/SelectedOutfitInfo/IconPanelContainer"]
+margin_left = 4.0
+margin_top = 4.0
+margin_right = 254.0
+margin_bottom = 254.0
+rect_min_size = Vector2( 250, 250 )
+size_flags_horizontal = 4
+expand = true
+
+[node name="Type" type="Label" parent="VBoxContainer/OutfirSelector/SelectedOutfitInfo"]
+margin_top = 280.0
+margin_right = 464.0
+margin_bottom = 294.0
+
+[node name="BuyButton" type="Button" parent="VBoxContainer/OutfirSelector/SelectedOutfitInfo"]
+margin_top = 298.0
+margin_right = 464.0
+margin_bottom = 318.0
+text = "Buy"
+
+[node name="PresetChanger" parent="VBoxContainer/OutfirSelector/SelectedOutfitInfo" instance=ExtResource( 4 )]
+margin_left = 32.0
+margin_top = 322.0
+margin_right = 432.0
+margin_bottom = 392.0
+size_flags_horizontal = 4
+
+[node name="HSeparator" type="HSeparator" parent="VBoxContainer/OutfirSelector/SelectedOutfitInfo"]
+margin_top = 396.0
+margin_right = 464.0
+margin_bottom = 400.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/OutfirSelector/SelectedOutfitInfo"]
+margin_top = 404.0
+margin_right = 464.0
+margin_bottom = 444.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="CustomColors" type="Label" parent="VBoxContainer/OutfirSelector/SelectedOutfitInfo/HBoxContainer"]
+margin_top = 13.0
+margin_right = 384.0
+margin_bottom = 27.0
+size_flags_horizontal = 3
+text = "Use custom colors :"
+
+[node name="UseCustomColorsButton" type="CheckButton" parent="VBoxContainer/OutfirSelector/SelectedOutfitInfo/HBoxContainer"]
+margin_left = 388.0
+margin_right = 464.0
+margin_bottom = 40.0
+
+[node name="CustomColorsContainer" type="ScrollContainer" parent="VBoxContainer/OutfirSelector/SelectedOutfitInfo"]
+margin_top = 448.0
+margin_right = 464.0
+margin_bottom = 831.0
+size_flags_vertical = 3
+
+[node name="OutFiltColorPicker" parent="VBoxContainer/OutfirSelector/SelectedOutfitInfo/CustomColorsContainer" instance=ExtResource( 1 )]
+margin_right = 110.0
+margin_bottom = 50.0
+
+[connection signal="item_selected" from="VBoxContainer/OutfirSelector/VBoxContainer/OwnedOutfitsFilter/OutfitsFilter" to="." method="_on_OutfitsFilter_item_selected"]
+[connection signal="pressed" from="VBoxContainer/OutfirSelector/SelectedOutfitInfo/BuyButton" to="." method="_on_EquipButton_pressed"]
+[connection signal="index_changed" from="VBoxContainer/OutfirSelector/SelectedOutfitInfo/PresetChanger" to="." method="_on_PresetChanger_index_changed"]
+[connection signal="toggled" from="VBoxContainer/OutfirSelector/SelectedOutfitInfo/HBoxContainer/UseCustomColorsButton" to="." method="_on_CheckButton_toggled"]

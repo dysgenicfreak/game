@@ -1,0 +1,148 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/HomeRoomtBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_010",
+			"options": [
+
+			],
+			"portrait": "",
+			"question": "..."
+		},
+		{
+			"choice": "Sleep (for 8 hours)",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"action": "leaveall",
+			"character": "[All]",
+			"event_id": "dialogic_003"
+		},
+		{
+			"event_id": "dialogic_023",
+			"wait_seconds": 1
+		},
+		{
+			"character": "",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "You have slept for 8 Hours and [b]restored 10 Energy[/b]."
+		},
+		{
+			"call_node": {
+				"arguments": [
+
+				],
+				"method_name": "sleep",
+				"target_node_path": "/root/Game/Entities/Characters/Player"
+			},
+			"event_id": "dialogic_042"
+		},
+		{
+			"choice": "Take a nap (4 Hours)",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"action": "leaveall",
+			"character": "[All]",
+			"event_id": "dialogic_003"
+		},
+		{
+			"event_id": "dialogic_023",
+			"wait_seconds": 1
+		},
+		{
+			"character": "",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "You took a nap and [b]restored 5 Energy[/b]."
+		},
+		{
+			"call_node": {
+				"arguments": [
+
+				],
+				"method_name": "take_nap",
+				"target_node_path": "/root/Game/Entities/Characters/Player"
+			},
+			"event_id": "dialogic_042"
+		},
+		{
+			"choice": "Next  Day",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"action": "leaveall",
+			"character": "[All]",
+			"event_id": "dialogic_003"
+		},
+		{
+			"event_id": "dialogic_023",
+			"wait_seconds": 1
+		},
+		{
+			"character": "",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "[b]Day skipped.[/b]\n*This wont restore Energy."
+		},
+		{
+			"call_node": {
+				"arguments": [
+					"8"
+				],
+				"method_name": "next_day_util",
+				"target_node_path": "/root/Player"
+			},
+			"event_id": "dialogic_042"
+		},
+		{
+			"choice": "Not now",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Maybe later..."
+		},
+		{
+			"event_id": "dialogic_013"
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1627140766.json",
+		"name": "BedInteraction"
+	}
+}

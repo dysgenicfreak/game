@@ -1,0 +1,146 @@
+{
+   "scene": {
+	"background" : "home_garden",
+	"music" : "fight_theme"
+  },
+  "001":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "Hello, Jim"
+  },
+  "002":{
+    "character": "landlord",
+    "expression": "neutral",
+    "sentence": "Hey, I think you know why I am here"
+  },
+  "003":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "It's the rent, isn't it"
+  },
+  "004":{
+    "character": "landlord",
+    "expression": "neutral",
+    "sentence": "Well Duh, Didn't you receive my message "
+  },
+  "005":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "I did, so... Isn't there a grace period?"
+  },
+  "006":{
+    "character": "landlord",
+    "expression": "neutral",
+    "sentence": "No, there is no grace period in the contract and you know that"
+  },
+  "007":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "Well, the thing is ... I dont have the money yet "
+  },
+  "008":{
+    "character": "landlord",
+    "expression": "neutral",
+    "sentence": "What do you mean you dont have the money? I made it very clear that i do not accept late payment, it's either you pay now or get the fuck out of my house!"
+  },
+  "009":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "Wait ... please I'll have it ready by next week"
+  },
+  "010":{
+    "character": "landlord",
+    "expression": "neutral",
+    "sentence": "I said no, the contract was very clear about this"
+  },
+  "011":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "Please, I promise it wont happen again"
+  },
+  "012":{
+    "character": "landlord",
+    "expression": "neutral",
+    "sentence": "I don't care, You should start packing your things, I need you gone by the end of the day"
+  },
+  "013":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "Uh...wait"
+  },
+  "014":{
+    "character": "landlord",
+    "expression": "neutral",
+    "sentence": "WHAT ?"
+  },
+  "015":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "What kind of payment do you accept?"
+  },
+  "016":{
+    "character": "landlord",
+    "expression": "neutral",
+    "sentence": "Oh I dont know? Maybe by cash, Did you even read the contract?"
+  },
+  "017":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "I think we can make this beneficial for both of us"
+  },
+  "018":{
+    "character": "landlord",
+    "expression": "neutral",
+    "sentence": "What the fuck are you talking about?"
+  },
+  "019":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "Your wife left you recently, right? You must be feeling lonely"
+  },
+  "020":{
+    "character": "landlord",
+    "expression": "neutral",
+    "sentence": "She did not leave me, We both a greed to a divorce... and what has that to do with anything?"
+  },
+  "021":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "I think you know what I mean!, why don't you come inside, it's your house after all"
+  },
+  "022":{
+    "character": "landlord",
+    "expression": "neutral",
+    "sentence": "Jeez, I did not know you were like that..."
+  },
+  "023":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "Neither did I!"
+  },
+  "024":{
+    "character": "landlord",
+    "expression": "neutral",
+    "sentence": "Okay, let us see what do you have to offer"
+  },
+  "025":{
+    "character": "landlord",
+    "expression": "neutral",
+    "sentence": "Okay, let us see what do you have to offer",
+    "event":{
+      "id":1,
+      "scene":"res://Acts/03-BJ_Tip/BlowJob_Tip.tscn"
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+

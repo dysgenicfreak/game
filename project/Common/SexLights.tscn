@@ -1,0 +1,43 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://Acts/01-Doggystyle/SexLights.gd" type="Script" id=1]
+[ext_resource path="res://Acts/LightShape1.png" type="Texture" id=2]
+
+[node name="SexLights" type="Node2D"]
+modulate = Color( 1, 1, 1, 0.768627 )
+position = Vector2( 985.471, 501.044 )
+z_index = -4
+z_as_relative = false
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_group_": true
+}
+disco_mode = true
+
+[node name="Light2D1" type="Sprite" parent="."]
+modulate = Color( 0.909804, 1, 0.0156863, 1 )
+position = Vector2( 43.7266, 6.72717 )
+texture = ExtResource( 2 )
+
+[node name="Light2D2" type="Sprite" parent="."]
+modulate = Color( 0.196078, 0.470588, 1, 1 )
+position = Vector2( -72.7487, 122.727 )
+scale = Vector2( -1, -1 )
+texture = ExtResource( 2 )
+
+[node name="Light2D3" type="Sprite" parent="."]
+modulate = Color( 0.290196, 1, 0.301961, 1 )
+position = Vector2( -74.204, 6.72717 )
+scale = Vector2( -1, 1 )
+texture = ExtResource( 2 )
+
+[node name="Light2D4" type="Sprite" parent="."]
+modulate = Color( 1, 0.176471, 0.639216, 1 )
+position = Vector2( 67.8091, 122.727 )
+scale = Vector2( 1, -1 )
+texture = ExtResource( 2 )
+
+[node name="DiscoTimer" type="Timer" parent="."]
+wait_time = 0.4
+autostart = true
+[connection signal="timeout" from="DiscoTimer" to="." method="_on_DiscoTimer_timeout"]

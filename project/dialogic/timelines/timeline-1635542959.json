@@ -1,0 +1,53 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/BarEntranceBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "lilly_idle_surprised2",
+			"text": "The antenna is missing and I can't find it anywhere!\nWe lost a lot of clients because of it, People used to come here to watch combat sports alot, my boyfriend included, now he never comes......\nLet me know if you see it around"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I will."
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1635542959.json",
+		"name": "bar_tv_not_fixed"
+	}
+}

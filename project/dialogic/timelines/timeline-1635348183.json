@@ -1,0 +1,33 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/UniversalBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "She is amazing as always.\nI can't believe that the most famous pornstars works here!\n....\nI should go before someone sees me."
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1635348183.json",
+		"name": "after_seeing_aurora_sex_1"
+	}
+}

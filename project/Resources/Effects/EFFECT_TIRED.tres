@@ -1,0 +1,14 @@
+[gd_resource type="Resource" load_steps=2 format=2]
+
+[ext_resource path="res://Scripts/Classes/Effects.gd" type="Script" id=1]
+
+[resource]
+script = ExtResource( 1 )
+effect_id = 9
+good_effect = false
+effect_name = "Tired"
+effect_description = "-Decreased performance at work.
+-You lose 10 Happiness points if you work while Tired.
+-Resting with this effect wont restore energy."
+effect_condition = "You worked too many hours without taking a rest."
+notification_message = "You are Tired!"

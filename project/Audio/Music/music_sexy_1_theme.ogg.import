@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/music_sexy_1_theme.ogg-84c4d8474cf8780973c5bdf32aaf95c3.oggstr"
+
+[deps]
+
+source_file="res://Audio/Music/music_sexy_1_theme.ogg"
+dest_files=[ "res://.import/music_sexy_1_theme.ogg-84c4d8474cf8780973c5bdf32aaf95c3.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0

@@ -1,0 +1,17 @@
+[gd_scene load_steps=2 format=2]
+
+[ext_resource path="res://Interface/BarAreaManagerr.gd" type="Script" id=1]
+
+[node name="BarAreaManagerr" type="Node2D" groups=[
+"bar_area_manager",
+]]
+script = ExtResource( 1 )
+area_code = "6"
+area_name = "Bar"
+default_area = "BarOutside"
+GUID = "bar_area_manager"
+locations = {
+"BarEntrance": "res://Scenes/Areas/Bar/BarEntrance/BarEntranceScene.tscn",
+"BarMiniGame": "res://Scenes/Areas/Bar/BarMiniGame/BarMiniGameScene.tscn",
+"BarOutside": "res://Scenes/Areas/Bar/BarOutside/BarOutsideScene.tscn"
+}

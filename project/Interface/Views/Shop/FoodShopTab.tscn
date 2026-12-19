@@ -1,0 +1,27 @@
+[gd_scene load_steps=2 format=2]
+
+[ext_resource path="res://Interface/Views/Shop/FoodShop.tscn" type="PackedScene" id=2]
+
+[node name="Food" type="PanelContainer"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_left = 4.0
+margin_top = 57.0
+margin_right = -4.0
+margin_bottom = -4.0
+
+[node name="FoodShop" type="ScrollContainer" parent="."]
+margin_left = 7.0
+margin_top = 7.0
+margin_right = 1905.0
+margin_bottom = 1012.0
+scroll_horizontal_enabled = false
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="FoodShop" parent="FoodShop" instance=ExtResource( 2 )]
+margin_right = 1898.0
+margin_bottom = 976.0
+size_flags_horizontal = 7
+size_flags_vertical = 0

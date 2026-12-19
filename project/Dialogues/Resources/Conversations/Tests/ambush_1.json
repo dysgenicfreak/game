@@ -1,0 +1,33 @@
+{
+
+  "scene": {
+	"background" : "street",
+	"music" : "fight_theme"
+  }
+  ,
+  "001":{
+    "character": "gangster",
+    "expression": "neutral",
+    "sentence": "Where do you think you're going, you slut?"
+  },
+  "002":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "Leave me alone"
+  },
+  "003":{
+    "character": "gangster",
+    "expression": "neutral",
+    "sentence": "Give me some money and you wont get hurt"
+  },
+  "004":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "What will you do ?",
+    "event":{
+      "id":0,
+      "params" : ["action_giveup", "action_fight", "action_pepper"]
+    }
+  }
+}
+ 

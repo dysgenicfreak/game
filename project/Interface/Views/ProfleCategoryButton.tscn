@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=2]
+
+[ext_resource path="res://Theme/Fonts/counters_font.tres" type="DynamicFont" id=1]
+
+[node name="ProfleCategoryButton" type="Button"]
+margin_right = 221.0
+margin_bottom = 60.0
+rect_min_size = Vector2( 0, 60 )
+custom_fonts/font = ExtResource( 1 )
+toggle_mode = true
+keep_pressed_outside = true
+text = "Inventory"
+__meta__ = {
+"_edit_use_anchors_": false
+}

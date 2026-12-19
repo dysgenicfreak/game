@@ -1,0 +1,309 @@
+[gd_scene load_steps=36 format=2]
+
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Character/Normal/Face.png" type="Texture" id=1]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/Character/Face.gd" type="Script" id=2]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Character/Normal/Hairs/Hair1.png" type="Texture" id=3]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Character/Normal/Hairs/Hair2.png" type="Texture" id=4]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Character/Normal/Hairs/Hair3_1.png" type="Texture" id=5]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Character/Normal/Hairs/Hair3_2.png" type="Texture" id=6]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Character/Normal/Hairs/Hair4.png" type="Texture" id=7]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Character/Normal/Hairs/Hair7.png" type="Texture" id=8]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Character/Normal/Hairs/Hair6-1.png" type="Texture" id=9]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Character/Normal/Hairs/Hair6-2.png" type="Texture" id=10]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Character/Normal/Hairs/Hair6-3.png" type="Texture" id=11]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Character/Normal/Hairs/Hair5-1.png" type="Texture" id=12]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Character/Normal/Hairs/Hair5-2.png" type="Texture" id=13]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Character/Normal/Mouths/Mouth1.png" type="Texture" id=14]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Character/Normal/Mouths/Mouth2.png" type="Texture" id=15]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Character/Normal/Mouths/Mouth3.png" type="Texture" id=16]
+[ext_resource path="res://CustomCharacter/FrontView1/Brows/Brow2-Normal.png" type="Texture" id=17]
+[ext_resource path="res://CustomCharacter/FrontView1/Brows/Brow4-Normal.png" type="Texture" id=18]
+[ext_resource path="res://CustomCharacter/FrontView1/Brows/Brow3-Normal.png" type="Texture" id=19]
+[ext_resource path="res://CustomCharacter/FrontView1/Brows/Brow1-Normal.png" type="Texture" id=20]
+[ext_resource path="res://CustomCharacter/EyesContaienr.gd" type="Script" id=21]
+[ext_resource path="res://CustomCharacter/Eyes1.gd" type="Script" id=22]
+[ext_resource path="res://CustomCharacter/FrontView1/Eyes/2/White.png" type="Texture" id=23]
+[ext_resource path="res://CustomCharacter/FrontView1/Eyes/2/Closed.png" type="Texture" id=24]
+[ext_resource path="res://CustomizableCharacter/GFX/Eyes/Eye-1/Pupil1.png" type="Texture" id=25]
+[ext_resource path="res://CustomCharacter/FrontView1/Eyes/2/Opened.png" type="Texture" id=26]
+[ext_resource path="res://CustomCharacter/FrontView1/Eyes/3/SkinOverlay.png" type="Texture" id=27]
+[ext_resource path="res://CustomCharacter/FrontView1/Eyes/3/Opened.png" type="Texture" id=28]
+[ext_resource path="res://CustomCharacter/FrontView1/Eyes/1/eye1WhiteOverlay.png" type="Texture" id=29]
+[ext_resource path="res://CustomCharacter/FrontView1/Eyes/1/Opened.png" type="Texture" id=30]
+[ext_resource path="res://CustomCharacter/FrontView1/Eyes/2/skinOverlay.png" type="Texture" id=31]
+[ext_resource path="res://CustomCharacter/FrontView1/Eyes/1/SkinOverlay.png" type="Texture" id=32]
+[ext_resource path="res://CustomCharacter/FrontView1/Eyes/3/Closed.png" type="Texture" id=33]
+[ext_resource path="res://CustomCharacter/FrontView1/Eyes/1/Closed.png" type="Texture" id=34]
+[ext_resource path="res://CustomCharacter/FrontView1/Eyes/3/White.png" type="Texture" id=35]
+
+[node name="Face" type="Sprite" groups=[
+"female_skin",
+]]
+position = Vector2( -21.2251, -480.854 )
+texture = ExtResource( 1 )
+offset = Vector2( 30.8572, -61.4301 )
+script = ExtResource( 2 )
+
+[node name="MouthContainer" type="Node2D" parent="."]
+
+[node name="Mouth1" type="Sprite" parent="MouthContainer"]
+visible = false
+position = Vector2( 42.4478, 2.90802 )
+scale = Vector2( 0.862174, 1 )
+texture = ExtResource( 14 )
+
+[node name="Mouth2" type="Sprite" parent="MouthContainer"]
+visible = false
+position = Vector2( 42.9478, 0.817032 )
+scale = Vector2( 0.886144, 0.897356 )
+texture = ExtResource( 15 )
+
+[node name="Mouth3" type="Sprite" parent="MouthContainer"]
+position = Vector2( 41.9478, 4.05441 )
+scale = Vector2( 0.93636, 1.10101 )
+texture = ExtResource( 16 )
+
+[node name="BrowsContainer" type="Node2D" parent="."]
+position = Vector2( 99.3198, -55.1552 )
+rotation = 0.12459
+scale = Vector2( -1, 1 )
+
+[node name="Brow1-Normal" type="Sprite" parent="BrowsContainer"]
+position = Vector2( 55.1052, -1.90208 )
+rotation = 0.14028
+scale = Vector2( 0.876516, 1 )
+texture = ExtResource( 20 )
+
+[node name="Brow2-Normal" type="Sprite" parent="BrowsContainer"]
+position = Vector2( 60.0342, -3.03104 )
+rotation = 0.171229
+scale = Vector2( 0.919541, 1 )
+texture = ExtResource( 17 )
+
+[node name="Brow3-Normal" type="Sprite" parent="BrowsContainer"]
+position = Vector2( 55.719, -1.28209 )
+rotation = 0.153379
+scale = Vector2( 0.951863, 1 )
+texture = ExtResource( 19 )
+
+[node name="Brow4-Normal" type="Sprite" parent="BrowsContainer"]
+position = Vector2( 51.0198, -1.54107 )
+rotation = 0.136109
+scale = Vector2( 0.917588, 1 )
+texture = ExtResource( 18 )
+
+[node name="EyesContaienr" type="Node2D" parent="." groups=[
+"female_eyes_container",
+]]
+position = Vector2( 53.3866, -57.6293 )
+rotation = 0.0913117
+scale = Vector2( 0.95, 1 )
+script = ExtResource( 21 )
+
+[node name="Eyes1" type="Node2D" parent="EyesContaienr" groups=[
+"female_eye",
+]]
+script = ExtResource( 22 )
+
+[node name="Opened" type="Node2D" parent="EyesContaienr/Eyes1"]
+
+[node name="eye1WhiteOverlay" type="Sprite" parent="EyesContaienr/Eyes1/Opened"]
+position = Vector2( -4.39587, 7.98356 )
+texture = ExtResource( 29 )
+
+[node name="Pupil1" type="Sprite" parent="EyesContaienr/Eyes1/Opened" groups=[
+"female_eyes",
+]]
+position = Vector2( 20.8394, 8.57077 )
+scale = Vector2( 0.4, 0.4 )
+texture = ExtResource( 25 )
+
+[node name="Pupil2" type="Sprite" parent="EyesContaienr/Eyes1/Opened" groups=[
+"female_eyes",
+]]
+position = Vector2( -29.8956, 12.1063 )
+scale = Vector2( 0.4, 0.4 )
+texture = ExtResource( 25 )
+
+[node name="SkinOverlay" type="Sprite" parent="EyesContaienr/Eyes1/Opened" groups=[
+"female_skin",
+]]
+position = Vector2( -3.92532, 6.72774 )
+texture = ExtResource( 32 )
+
+[node name="Opened" type="Sprite" parent="EyesContaienr/Eyes1/Opened"]
+position = Vector2( -6.2243, 9.27645 )
+texture = ExtResource( 30 )
+
+[node name="Closed" type="Node2D" parent="EyesContaienr/Eyes1"]
+visible = false
+
+[node name="Closed" type="Sprite" parent="EyesContaienr/Eyes1/Closed"]
+position = Vector2( -3.74957, 8.92291 )
+texture = ExtResource( 34 )
+
+[node name="Eyes2" type="Node2D" parent="EyesContaienr" groups=[
+"female_eye",
+]]
+visible = false
+script = ExtResource( 22 )
+
+[node name="Opened" type="Node2D" parent="EyesContaienr/Eyes2"]
+
+[node name="eye1WhiteOverlay" type="Sprite" parent="EyesContaienr/Eyes2/Opened"]
+position = Vector2( -5.14587, 10.4836 )
+texture = ExtResource( 23 )
+
+[node name="Pupil1" type="Sprite" parent="EyesContaienr/Eyes2/Opened" groups=[
+"female_eyes",
+]]
+position = Vector2( 20.8394, 8.57077 )
+scale = Vector2( 0.4, 0.4 )
+texture = ExtResource( 25 )
+
+[node name="Pupil2" type="Sprite" parent="EyesContaienr/Eyes2/Opened" groups=[
+"female_eyes",
+]]
+position = Vector2( -29.8956, 12.1063 )
+scale = Vector2( 0.4, 0.4 )
+texture = ExtResource( 25 )
+
+[node name="SkinOverlay" type="Sprite" parent="EyesContaienr/Eyes2/Opened" groups=[
+"female_skin",
+]]
+position = Vector2( -4.375, 11.553 )
+texture = ExtResource( 31 )
+
+[node name="Opened" type="Sprite" parent="EyesContaienr/Eyes2/Opened"]
+position = Vector2( -6.2243, 9.27645 )
+texture = ExtResource( 26 )
+
+[node name="Closed" type="Node2D" parent="EyesContaienr/Eyes2"]
+visible = false
+
+[node name="Closed" type="Sprite" parent="EyesContaienr/Eyes2/Closed"]
+position = Vector2( -3.74957, 8.92291 )
+texture = ExtResource( 24 )
+
+[node name="Eyes3" type="Node2D" parent="EyesContaienr" groups=[
+"female_eye",
+]]
+visible = false
+script = ExtResource( 22 )
+
+[node name="Opened" type="Node2D" parent="EyesContaienr/Eyes3"]
+
+[node name="eye1WhiteOverlay" type="Sprite" parent="EyesContaienr/Eyes3/Opened"]
+position = Vector2( -6.39587, 8.23356 )
+scale = Vector2( 1, 0.825 )
+texture = ExtResource( 35 )
+
+[node name="Pupil1" type="Sprite" parent="EyesContaienr/Eyes3/Opened" groups=[
+"female_eyes",
+]]
+position = Vector2( 20.8394, 6.80301 )
+scale = Vector2( 0.4, 0.4 )
+texture = ExtResource( 25 )
+
+[node name="Pupil2" type="Sprite" parent="EyesContaienr/Eyes3/Opened" groups=[
+"female_eyes",
+]]
+position = Vector2( -29.8956, 10.3385 )
+scale = Vector2( 0.4, 0.4 )
+texture = ExtResource( 25 )
+
+[node name="SkinOverlay" type="Sprite" parent="EyesContaienr/Eyes3/Opened" groups=[
+"female_skin",
+]]
+position = Vector2( -5.875, 8.303 )
+texture = ExtResource( 27 )
+
+[node name="Opened" type="Sprite" parent="EyesContaienr/Eyes3/Opened"]
+position = Vector2( -6.2243, 9.27645 )
+texture = ExtResource( 28 )
+
+[node name="Closed" type="Node2D" parent="EyesContaienr/Eyes3"]
+visible = false
+
+[node name="Closed" type="Sprite" parent="EyesContaienr/Eyes3/Closed"]
+position = Vector2( -3.74957, 8.92291 )
+texture = ExtResource( 33 )
+
+[node name="BlinkTimer" type="Timer" parent="EyesContaienr"]
+
+[node name="HairContianer" type="Node2D" parent="."]
+
+[node name="Hair1" type="Node2D" parent="HairContianer"]
+visible = false
+
+[node name="Hair1" type="Sprite" parent="HairContianer/Hair1"]
+position = Vector2( -25.4063, -67.6205 )
+rotation = -0.0318822
+texture = ExtResource( 3 )
+offset = Vector2( 59.1481, -3.34833 )
+
+[node name="Hair2" type="Node2D" parent="HairContianer"]
+visible = false
+
+[node name="Hair1" type="Sprite" parent="HairContianer/Hair2"]
+position = Vector2( 33.2133, -73.6282 )
+texture = ExtResource( 4 )
+
+[node name="Hair3" type="Node2D" parent="HairContianer"]
+visible = false
+
+[node name="Hair3_2" type="Sprite" parent="HairContianer/Hair3"]
+show_behind_parent = true
+position = Vector2( 34.3853, -32.8715 )
+z_index = -5
+texture = ExtResource( 6 )
+
+[node name="Hair3_1" type="Sprite" parent="HairContianer/Hair3"]
+position = Vector2( 32.211, -63.9031 )
+texture = ExtResource( 5 )
+
+[node name="Hair4" type="Node2D" parent="HairContianer"]
+visible = false
+
+[node name="Hair4" type="Sprite" parent="HairContianer/Hair4"]
+position = Vector2( 33.1142, -114.664 )
+texture = ExtResource( 7 )
+
+[node name="Hair5" type="Node2D" parent="HairContianer"]
+visible = false
+
+[node name="Hair5-1" type="Sprite" parent="HairContianer/Hair5"]
+position = Vector2( 33.5033, -33.892 )
+texture = ExtResource( 12 )
+
+[node name="Hair5-2" type="Sprite" parent="HairContianer/Hair5"]
+position = Vector2( 25.5033, 31.108 )
+z_index = -5
+texture = ExtResource( 13 )
+
+[node name="Hair6" type="Node2D" parent="HairContianer"]
+
+[node name="Hair6-2" type="Sprite" parent="HairContianer/Hair6"]
+position = Vector2( 16.9452, -10.2604 )
+z_index = -5
+texture = ExtResource( 10 )
+
+[node name="Hair6-1" type="Sprite" parent="HairContianer/Hair6"]
+position = Vector2( 30.4452, -115.76 )
+texture = ExtResource( 9 )
+
+[node name="Hair6-3" type="Sprite" parent="HairContianer/Hair6"]
+visible = false
+position = Vector2( 43.0033, 24.7079 )
+texture = ExtResource( 11 )
+
+[node name="Hair7" type="Node2D" parent="HairContianer"]
+visible = false
+
+[node name="Hair7" type="Sprite" parent="HairContianer/Hair7"]
+position = Vector2( 30.784, -101.743 )
+texture = ExtResource( 8 )
+
+[node name="EyesContainer" type="Node2D" parent="."]
+
+[connection signal="timeout" from="EyesContaienr/BlinkTimer" to="EyesContaienr" method="_on_BlinkTimer_timeout"]

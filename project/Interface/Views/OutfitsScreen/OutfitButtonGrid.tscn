@@ -1,0 +1,153 @@
+[gd_scene load_steps=10 format=2]
+
+[ext_resource path="res://Theme/Groups/OutfitsRadio.tres" type="ButtonGroup" id=1]
+[ext_resource path="res://Theme/RXG-Theme/RXG-Theme.tres" type="Theme" id=2]
+[ext_resource path="res://CustomCharacter/OutfitIcons/ChestCover.png" type="Texture" id=3]
+[ext_resource path="res://Interface/PatreonLogo.png" type="Texture" id=4]
+[ext_resource path="res://Interface/EquippedIcon.png" type="Texture" id=5]
+
+[sub_resource type="StyleBoxFlat" id=1]
+bg_color = Color( 0, 0, 0, 0.243137 )
+border_width_bottom = 4
+
+[sub_resource type="StyleBoxFlat" id=2]
+bg_color = Color( 0.854902, 1, 0.403922, 0.521569 )
+border_width_bottom = 4
+
+[sub_resource type="GDScript" id=3]
+script/source = "extends Button
+
+signal outfit_selected(outfit_data)
+
+var outfit_id = GameData.OUTFIT_CODES.NAKED
+var equipped := false
+var patreon_only := false
+var outfit_data:Outfit
+var data :Outfit
+
+
+func set_outfit(code):
+	outfit_id = code as int
+	
+	render()
+
+
+func render() : 
+	data = Player.my_outfit_bag.get_outfit_data(outfit_id)
+	# update the vairables. is it qeuipped or not ? 
+	equipped = outfit_id in Player.character.outfit 
+	print(\"the outfit is \"+str(equipped))
+	# is it patreon only ? 
+	patreon_only = data.patreon_only
+	
+	#set the name 
+	#find_node(\"OutfitName\").text = data.outfit_name
+	find_node(\"PatreonIcon\").visible = patreon_only
+	find_node(\"EquippedIcon\").visible = equipped
+	find_node(\"OutfitIcon\").texture = data.icon
+	
+
+
+func _on_OutfitButtonBase_pressed() -> void:
+	emit_signal(\"outfit_selected\", data)
+
+
+func _on_OutfitButtonBase_toggled(button_pressed: bool) -> void:
+	if pressed:
+		find_node(\"PanelContainer\").self_modulate = Color(\"fff615\")
+	else:
+		find_node(\"PanelContainer\").self_modulate = Color(\"#FFFFFF\")
+
+"
+
+[sub_resource type="StyleBoxFlat" id=4]
+content_margin_left = 1.0
+content_margin_right = 1.0
+content_margin_top = 1.0
+content_margin_bottom = 1.0
+bg_color = Color( 0.6, 0.6, 0.6, 0 )
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color( 1, 1, 1, 1 )
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+
+[node name="OutfitButtonBase" type="Button"]
+margin_right = 160.0
+margin_bottom = 160.0
+rect_min_size = Vector2( 160, 160 )
+size_flags_horizontal = 3
+theme = ExtResource( 2 )
+custom_styles/hover = SubResource( 1 )
+custom_styles/pressed = SubResource( 2 )
+toggle_mode = true
+group = ExtResource( 1 )
+text = "button"
+script = SubResource( 3 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="PanelContainer" type="PanelContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+custom_styles/panel = SubResource( 4 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="OutfitIcon" type="TextureRect" parent="PanelContainer"]
+show_behind_parent = true
+margin_left = 1.0
+margin_top = 1.0
+margin_right = 159.0
+margin_bottom = 159.0
+mouse_filter = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource( 3 )
+expand = true
+stretch_mode = 6
+
+[node name="BGColor" type="ColorRect" parent="PanelContainer/OutfitIcon"]
+modulate = Color( 0.843137, 0.662745, 0.662745, 1 )
+show_behind_parent = true
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="EquippedIcon" type="TextureRect" parent="PanelContainer/OutfitIcon"]
+visible = false
+margin_left = 118.716
+margin_top = 7.37841
+margin_right = 158.716
+margin_bottom = 48.3784
+size_flags_horizontal = 8
+size_flags_vertical = 0
+texture = ExtResource( 5 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="PatreonIcon" type="TextureRect" parent="PanelContainer/OutfitIcon"]
+margin_left = 4.71619
+margin_top = 5.87841
+margin_right = 50.7162
+margin_bottom = 49.8784
+size_flags_horizontal = 8
+size_flags_vertical = 0
+texture = ExtResource( 4 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[connection signal="pressed" from="." to="." method="_on_OutfitButtonBase_pressed"]
+[connection signal="toggled" from="." to="." method="_on_OutfitButtonBase_toggled"]

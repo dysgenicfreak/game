@@ -1,0 +1,1045 @@
+[gd_scene load_steps=35 format=2]
+
+[ext_resource path="res://Theme/Fonts/CARLITO-BOLD.TTF" type="DynamicFontData" id=2]
+[ext_resource path="res://Theme/RXG-Theme/RXG-Theme.tres" type="Theme" id=3]
+[ext_resource path="res://Interface/Map/GFX/Indicator.png" type="Texture" id=4]
+[ext_resource path="res://CustomCharacter/CharacterFrontView1.tscn" type="PackedScene" id=6]
+[ext_resource path="res://Common/CharactersPortraits/Lilli.png" type="Texture" id=7]
+[ext_resource path="res://Interface/DialogueManager/Sentence.gd" type="Script" id=8]
+[ext_resource path="res://Interface/BGs/BarBG.png" type="Texture" id=9]
+[ext_resource path="res://Interface/ResultContainerCenter.tscn" type="PackedScene" id=10]
+[ext_resource path="res://Interface/BGs/Street.png" type="Texture" id=11]
+[ext_resource path="res://Dialogues/Resources/Characters/Gangester/Gangester.png" type="Texture" id=12]
+[ext_resource path="res://Common/CharactersPortraits/Landlord.png" type="Texture" id=13]
+[ext_resource path="res://Common/CharactersPortraits/Reception.png" type="Texture" id=14]
+[ext_resource path="res://Interface/BGs/home_garden.png" type="Texture" id=15]
+[ext_resource path="res://Interface/BGs/hotel_lobby.png" type="Texture" id=16]
+
+[sub_resource type="GDScript" id=1]
+script/source = "extends Control
+
+class DialogueSentences: 
+	extends Node 
+	var option_button
+	
+	var current_speaker:String
+	var current_sentence:String
+	var current_index := 0 
+	var max_index := 0
+	var dialogue:Dictionary
+	var has_event:=false 
+	var buttons_container
+	var parent
+	var current_background:String
+	var current_character_tag:String
+	var dialogue_music = null
+	var event_id := 0
+	
+	
+	enum EventsID {
+		OPTIONS = 0,
+		GOTO_SCENE = 1,
+		GET_ITEMS = 2,
+	}
+	
+	func build(data:Dictionary, button):
+		dialogue = data
+		current_index = 0 
+		current_background = dialogue[\"scene\"][\"background\"]
+		# check for the music 
+		if \"music\" in dialogue[\"scene\"].keys():
+			dialogue_music = dialogue[\"scene\"][\"music\"]
+			MusicManager.change_music(dialogue_music)
+		max_index = data.size()-1
+		option_button = button 
+		has_event = false
+		update_info()
+	
+	func update_info():
+		var skey := str(current_index+1).pad_zeros(3)
+		assert(dialogue.has(skey))
+		var cur_dict = dialogue[skey]
+		assert(cur_dict.has(\"sentence\"))
+		assert(cur_dict.has(\"character\"))
+		assert(cur_dict.has(\"expression\"))
+		
+		current_character_tag = cur_dict[\"character\"]
+		current_speaker = get_character_name(cur_dict[\"character\"])
+		current_sentence = format_sentence(cur_dict[\"sentence\"])
+		
+		
+		#check if its an event 
+		if cur_dict.has(\"event\"):
+			has_event = true 
+			var event_data:Dictionary = cur_dict[\"event\"]
+			event_id = int(event_data[\"id\"])
+			buttons_container.get_parent().visible = (event_id == EventsID.OPTIONS)
+			buttons_container.visible = (event_id == EventsID.OPTIONS)
+			
+			# Fill the optons 
+			if event_id == EventsID.OPTIONS:
+				var params = event_data[\"params\"]
+				#remove all the buttons 
+				for b in buttons_container.get_children():
+					b.queue_free()
+				#refill the buttons 
+				for opt in params : 
+					var b = option_button.instance()
+					var p = get_option_params(opt)
+					b.action_id = p[\"id\"]
+					b.text = p[\"text\"]
+					b.connect(\"option_pressed\", parent, \"_on_DialogueOptionButton_option_pressed\")
+					buttons_container.add_child(b)
+			elif event_id == EventsID.GOTO_SCENE:
+				var scene_path = event_data[\"scene\"]
+				GameData.emit_signal(\"transition_scene\", scene_path, 1)
+			elif event_id == EventsID.GET_ITEMS:
+				has_event = false
+				var items_to_get = event_data[\"items\"]
+				var rewards_string = \"\"
+				var items_list = []
+				
+				for i in items_to_get:
+					var item_data_list = []
+					var item_id = i[\"id\"]
+					var count = i[\"count\"]
+					Player.add_inventory_item(item_id, count)
+					#find the item name 
+					var item_data = load(GameData.shop_items[str(item_id)]) as ShopItem
+					rewards_string += str(count)+\" \"+item_data.item_name +\"\\n\"
+					item_data_list.append(count)
+					item_data_list.append(item_data.icon)
+					item_data_list.append(VFXCounter.COUNTER_TYPE.STRING)
+					
+					items_list.append(item_data_list)
+				parent.show_result(\"You got\",rewards_string , true, items_list)
+				
+		else:
+			buttons_container.get_parent().visible = false
+			has_event = false   
+	
+	func format_sentence(sentence:String) -> String:
+		var result = sentence 
+		#replace the keyworkdds 
+		result = result.replace(\"[PLAYER_NAME]\", Player.character.name)
+		
+		return result
+	
+	
+	func next() -> bool:
+		if current_index < max_index-1:
+			current_index+= 1
+			update_info()
+			return true 
+		else:
+			return false 
+	
+	
+	func has_event():
+		return has_event
+
+	
+	static func get_character_name(id:String):
+		match id :
+			\"player\":
+				return Player.character.name
+			\"landlord\":
+				return \"Landlord\"
+			\"reception\":
+				return \"Grace\"
+			\"lilli\":
+				return \"Lilli\"
+			\"gangster\":
+				return \"Gangster\"
+			\"lana\":
+				return \"Lana\"
+			_:
+				return \"Unkown\"
+	
+	static func get_option_params(id:String):
+		match id: 
+			\"action_ignore\":
+				return {\"id\":-1, \"text\":\"ignore\"}
+				
+			\"action_giveup\":
+				return {\"id\":0, \"text\":\"Give him 25 cash\"}
+				
+			\"action_fight\":
+				return {\"id\":1, \"text\":\"Fight\"}
+				
+			\"action_pepper\":
+				return {\"id\":2, \"text\":\"Use Pepper Spray\"}
+				
+			_:
+				return {\"id\":-1, \"text\":\"ignore\"}
+
+
+signal finished
+
+onready var dialogue:DialogueSentences = DialogueSentences.new()
+onready var animated_string :String
+onready var sentence_text := find_node(\"Sentence\")
+onready var speaker := find_node(\"SpeakerName\") as Label
+onready var indicator := find_node(\"NextIndicator\")
+onready var options_container := find_node(\"ButtonsContainer\")
+onready var result_container := find_node(\"ResultContainerCenter\")
+onready var one_second_timer := find_node(\"OneSecondTimer\")
+
+var option_button = preload(\"res://Interface/DialogueManager/DialogueOptionButton.tscn\")
+
+var started := false 
+
+func _ready() -> void:
+	#set the dialoge state 
+	result_container.visible = false
+	
+	#disable all backgrounds 
+	for part in get_tree().get_nodes_in_group(\"background\"):
+		if is_a_parent_of(part):
+			part.visible = false 
+		
+	
+	GameData.set_game_state(GameData.GAME_STATES.DIALOGUE)
+	play_dialogue(GameData.current_dialoge)
+	sentence_text.connect(\"sentence_finished\", self, \"_on_sentence_finished\")
+	
+
+func render():
+	#speaker 
+	
+	if dialogue.current_character_tag != \"player\":
+		for part in get_tree().get_nodes_in_group(\"character\"):
+			part.visible = dialogue.current_character_tag in part. get_groups()
+			part.find_node(\"AnimationPlayer\").play(\"in\")
+			part.find_node(\"AnimationPlayer\").playback_speed = 2
+		
+		for part in get_tree().get_nodes_in_group(\"player\"):
+			part.find_node(\"AnimationPlayer\").play(\"out\")
+			part.find_node(\"AnimationPlayer\").playback_speed = 2
+	else:
+		for part in get_tree().get_nodes_in_group(\"character\"):
+			part.find_node(\"AnimationPlayer\").play(\"out\")
+			part.find_node(\"AnimationPlayer\").playback_speed = 2
+			
+		for part in get_tree().get_nodes_in_group(\"player\"):
+			part.find_node(\"AnimationPlayer\").play(\"in\")
+			part.find_node(\"AnimationPlayer\").playback_speed = 2
+			
+	speaker.text = dialogue.current_speaker+ \" :\"
+	sentence_text.text = dialogue.current_sentence
+
+
+func play_dialogue(d:Dictionary):
+	if (d.size() <= 0):
+		emit_signal(\"finished\")
+		return
+		
+	dialogue.parent = self
+	dialogue.buttons_container = options_container
+	dialogue.build(d, option_button)
+	
+	#show the backgound  
+	for part in get_tree().get_nodes_in_group(dialogue.current_background):
+		if is_a_parent_of(part):
+			part.visible = true
+	
+	#wait 1 second 
+	one_second_timer.start(1)
+	yield(one_second_timer, \"timeout\")
+	started  = true 
+	render()	
+	sentence_text.start_playing()
+
+
+func next_sentence():
+	if dialogue.has_event():
+		return 
+	if not sentence_text.is_playing():
+		if dialogue.next():
+			render()
+			sentence_text.start_playing()
+			indicator.visible = false
+		else:
+			#remove the options buttons
+			options_container.visible = false
+			emit_signal(\"finished\")
+	else : 
+		options_container.visible = false
+		sentence_text.finish()
+
+
+func DialoguePanelClicked(event:InputEvent):
+	if event is InputEventMouseButton:
+		if event.is_pressed():
+			if event.button_index == BUTTON_LEFT:
+				if started :
+					next_sentence()
+
+func show_result(title:String, outcome:String, final:bool=false, vfx=[]):
+	result_container.visible = true 
+	result_container.render(title, outcome, final)
+	
+	result_container.clear_vfx()
+	for v in vfx:
+		result_container.add_vfx(v[0], v[1], v[2])
+
+
+func _on_Sentence_gui_input(event: InputEvent) -> void:
+	DialoguePanelClicked(event)
+
+
+func _on_DialogueManager_finished() -> void:
+	GameData.set_game_state(GameData.GAME_STATES.PLAYING)
+	GameData.save_game()
+	#return to the previous room 
+	GameData.emit_signal(\"transition_scene\", GameData.return_scene, 1)
+
+func _on_sentence_finished():
+	indicator.visible = true 
+
+
+func _on_DialogueOptionButton_option_pressed(index) -> void:
+	#do someing depending on the action
+	var wait_for_res = false
+	if dialogue.has_event() == false :
+		return 
+	# do the 
+	if index == 0 : # giving money
+		if Player.money >= 25:
+			Player.money -= 25
+			show_result(\"Result\", \"-25 Cash\", true)
+			dialogue.has_event = false 
+		else:
+			show_result(\"Warning\", \"You do not have enough money\")
+		
+		
+		
+	if index == 1: # this is a fight
+
+		var win = randi()%2 == 0
+		if win:
+			show_result(\"Result\", \"You kicked his ass and escaped\", true)
+		else:
+			#lose some hp and money and energy
+			var data = [[-3, load(GameData.energy_icon), VFXCounter.COUNTER_TYPE.ENERGY], 
+						[-10, load(GameData.hp_icon), VFXCounter.COUNTER_TYPE.HP],
+					]
+			show_result(\"You lost\", \"-3 Energy / -10 Health\", true, data)
+			Player.energy -= 3 
+			Player.health -= 10 
+		
+		dialogue.has_event = false 
+
+		
+	if index == 2: # use pepper spary 
+			show_result(\"Oops\", \"You do not have pepper spray!\")
+
+	
+
+
+func _on_NextIndicator_gui_input(event: InputEvent) -> void:
+	DialoguePanelClicked(event)
+
+
+func _on_OkayButton_pressed() -> void:
+	# this is from the result screen
+	#hide the result container 
+	result_container.visible = false
+	if result_container.final:
+		next_sentence()
+
+
+func _on_ResultContainerCenter_okay() -> void:
+	_on_OkayButton_pressed() 
+"
+
+[sub_resource type="StyleBoxFlat" id=2]
+
+[sub_resource type="Animation" id=3]
+length = 0.5
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( -2, -2 ),
+"update": 0,
+"values": [ Vector2( 0.97, 0.97 ), Vector2( 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=4]
+length = 0.5
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( -2, -2 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 0.97, 0.97 ) ]
+}
+
+[sub_resource type="Animation" id=5]
+length = 0.5
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1470.91, 1028.62 ), Vector2( 1470.91, 1028.62 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath(".:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( -2, -2 ),
+"update": 0,
+"values": [ Vector2( 0.97, 0.97 ), Vector2( 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=6]
+length = 0.5
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1470.91, 1028.62 ), Vector2( 1470.91, 1028.62 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath(".:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( -2, -2 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 0.97, 0.97 ) ]
+}
+
+[sub_resource type="Animation" id=7]
+length = 0.5
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1422.83, 692.039 ), Vector2( 1422.83, 692.039 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath(".:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( -2, -2 ),
+"update": 0,
+"values": [ Vector2( 0.97, 0.97 ), Vector2( 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=8]
+length = 0.5
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1422.83, 692.039 ), Vector2( 1422.83, 692.039 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath(".:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( -2, -2 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 0.97, 0.97 ) ]
+}
+
+[sub_resource type="Animation" id=9]
+length = 0.5
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1444.19, 1137.88 ), Vector2( 1444.19, 1137.88 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath(".:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( -2, -2 ),
+"update": 0,
+"values": [ Vector2( 0.97, 0.97 ), Vector2( 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=10]
+length = 0.5
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1444.19, 1137.88 ), Vector2( 1444.19, 1137.88 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath(".:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( -2, -2 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 0.97, 0.97 ) ]
+}
+
+[sub_resource type="Animation" id=11]
+length = 0.5
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1544.45, 1141.25 ), Vector2( 1544.45, 1141.25 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath(".:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( -2, -2 ),
+"update": 0,
+"values": [ Vector2( 0.97, 0.97 ), Vector2( 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=12]
+length = 0.5
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1544.45, 1141.25 ), Vector2( 1544.45, 1141.25 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath(".:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( -2, -2 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 0.97, 0.97 ) ]
+}
+
+[sub_resource type="StyleBoxFlat" id=13]
+content_margin_left = 20.0
+content_margin_right = 5.0
+content_margin_top = 5.0
+content_margin_bottom = 5.0
+bg_color = Color( 0.6, 0.6, 0.6, 0 )
+
+[sub_resource type="DynamicFont" id=14]
+size = 58
+outline_size = 2
+outline_color = Color( 0, 0, 0, 1 )
+use_filter = true
+font_data = ExtResource( 2 )
+
+[sub_resource type="StyleBoxFlat" id=15]
+bg_color = Color( 0.333333, 0.482353, 0.870588, 0.901961 )
+
+[sub_resource type="StyleBoxFlat" id=16]
+content_margin_left = 50.0
+content_margin_right = 20.0
+content_margin_top = 20.0
+content_margin_bottom = 10.0
+bg_color = Color( 0.196078, 0.470588, 0.741176, 0.807843 )
+
+[sub_resource type="DynamicFont" id=17]
+size = 50
+use_filter = true
+font_data = ExtResource( 2 )
+
+[sub_resource type="StyleBoxFlat" id=18]
+content_margin_left = 40.0
+content_margin_right = 200.0
+content_margin_top = 10.0
+content_margin_bottom = 10.0
+bg_color = Color( 0.6, 0.6, 0.6, 0 )
+
+[sub_resource type="GDScript" id=19]
+script/source = "extends TextureRect
+
+func _ready() -> void:
+	$AnimationPlayer.play(\"idle\")
+"
+
+[sub_resource type="Animation" id=20]
+length = 2.0
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:rect_position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( -2, -2 ),
+"update": 0,
+"values": [ Vector2( 1759.07, 906.162 ), Vector2( 1759.07, 929.946 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:rect_rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+
+[node name="DialogueManager" type="Control"]
+margin_right = 14.0
+margin_bottom = 14.0
+rect_min_size = Vector2( 1920, 1080 )
+theme = ExtResource( 3 )
+script = SubResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="BackgroundsContainer" type="Node2D" parent="."]
+z_index = -50
+
+[node name="Backgrounds" type="PanelContainer" parent="BackgroundsContainer"]
+self_modulate = Color( 1, 1, 1, 0 )
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_right = 51.0
+margin_bottom = 53.0
+rect_min_size = Vector2( 1920, 1080 )
+mouse_filter = 2
+custom_styles/panel = SubResource( 2 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Street" type="TextureRect" parent="BackgroundsContainer/Backgrounds" groups=[
+"background",
+"street",
+]]
+margin_right = 1920.0
+margin_bottom = 1080.0
+texture = ExtResource( 11 )
+
+[node name="Bar" type="TextureRect" parent="BackgroundsContainer/Backgrounds" groups=[
+"background",
+"bar",
+]]
+margin_right = 1920.0
+margin_bottom = 1080.0
+texture = ExtResource( 9 )
+
+[node name="homegarden" type="TextureRect" parent="BackgroundsContainer/Backgrounds" groups=[
+"background",
+"home_garden",
+]]
+margin_right = 1920.0
+margin_bottom = 1080.0
+texture = ExtResource( 15 )
+
+[node name="hotel_lobby" type="TextureRect" parent="BackgroundsContainer/Backgrounds" groups=[
+"background",
+"hotel_lobby",
+]]
+margin_right = 1920.0
+margin_bottom = 1080.0
+texture = ExtResource( 16 )
+
+[node name="Characters" type="Node2D" parent="."]
+
+[node name="Player" type="Node2D" parent="Characters" groups=[
+"player",
+]]
+position = Vector2( 401.399, 1110.74 )
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Characters/Player"]
+anims/in = SubResource( 3 )
+anims/out = SubResource( 4 )
+
+[node name="CharacterFrontView1" parent="Characters/Player" instance=ExtResource( 6 )]
+position = Vector2( -942.465, -1057.61 )
+z_as_relative = false
+
+[node name="Lilli" type="Node2D" parent="Characters" groups=[
+"character",
+"lilli",
+]]
+visible = false
+position = Vector2( 1470.91, 1028.62 )
+scale = Vector2( 0.97, 0.97 )
+
+[node name="Sprite" type="Sprite" parent="Characters/Lilli"]
+position = Vector2( 3.65405, -6.49475 )
+rotation = 3.14159
+scale = Vector2( 1.156, -1.156 )
+texture = ExtResource( 7 )
+offset = Vector2( 0, -409.111 )
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Characters/Lilli"]
+anims/in = SubResource( 5 )
+anims/out = SubResource( 6 )
+
+[node name="Landlord" type="Node2D" parent="Characters" groups=[
+"character",
+"landlord",
+]]
+visible = false
+position = Vector2( 1422.83, 692.039 )
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Characters/Landlord"]
+anims/in = SubResource( 7 )
+anims/out = SubResource( 8 )
+
+[node name="Sprite" type="Sprite" parent="Characters/Landlord"]
+position = Vector2( 53.6766, 437.511 )
+scale = Vector2( 1.088, 1.088 )
+texture = ExtResource( 13 )
+offset = Vector2( -18.3403, -500.651 )
+
+[node name="Reception" type="Node2D" parent="Characters" groups=[
+"character",
+"lana",
+"reception",
+]]
+visible = false
+position = Vector2( 1444.19, 1137.88 )
+scale = Vector2( 0.97, 0.97 )
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Characters/Reception"]
+anims/in = SubResource( 9 )
+anims/out = SubResource( 10 )
+
+[node name="Sprite" type="Sprite" parent="Characters/Reception"]
+position = Vector2( 1.49316, 7.34277 )
+scale = Vector2( 1.2512, 1.2512 )
+texture = ExtResource( 14 )
+offset = Vector2( -11.7876, -425.012 )
+
+[node name="Gangester" type="Node2D" parent="Characters" groups=[
+"character",
+"gangster",
+]]
+visible = false
+position = Vector2( 1544.45, 1141.25 )
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Characters/Gangester"]
+anims/in = SubResource( 11 )
+anims/out = SubResource( 12 )
+
+[node name="Sprite" type="Sprite" parent="Characters/Gangester"]
+position = Vector2( -18.5418, 12.1118 )
+scale = Vector2( 1.36, 1.36 )
+texture = ExtResource( 12 )
+offset = Vector2( -11.2948, -329.861 )
+
+[node name="DialogueContainer" type="PanelContainer" parent="."]
+self_modulate = Color( 1, 1, 1, 0 )
+margin_left = 7.0
+margin_top = 750.0
+margin_right = 1920.0
+margin_bottom = 1073.0
+mouse_filter = 2
+size_flags_horizontal = 3
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="DialogueContainer"]
+margin_left = 25.0
+margin_top = 27.0
+margin_right = 1887.0
+margin_bottom = 297.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="SpeakerName" type="Label" parent="DialogueContainer/VBoxContainer"]
+margin_right = 500.0
+margin_bottom = 69.0
+rect_min_size = Vector2( 500, 0 )
+size_flags_horizontal = 0
+custom_styles/normal = SubResource( 13 )
+custom_fonts/font = SubResource( 14 )
+custom_colors/font_color = Color( 0.956863, 1, 0.215686, 1 )
+custom_colors/font_color_shadow = Color( 0, 0, 0, 1 )
+custom_constants/shadow_offset_x = 5
+custom_constants/shadow_offset_y = 5
+
+[node name="Container" type="PanelContainer" parent="DialogueContainer/VBoxContainer"]
+margin_top = 73.0
+margin_right = 1862.0
+margin_bottom = 270.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+custom_styles/panel = SubResource( 15 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="DialogueContainer/VBoxContainer/Container"]
+margin_right = 1862.0
+margin_bottom = 197.0
+
+[node name="Sentence" type="RichTextLabel" parent="DialogueContainer/VBoxContainer/Container/VBoxContainer"]
+margin_right = 1862.0
+margin_bottom = 96.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+custom_styles/normal = SubResource( 16 )
+custom_fonts/normal_font = SubResource( 17 )
+scroll_active = false
+script = ExtResource( 8 )
+
+[node name="Tween" type="Tween" parent="DialogueContainer/VBoxContainer/Container/VBoxContainer/Sentence"]
+
+[node name="OptionsContainer" type="PanelContainer" parent="DialogueContainer/VBoxContainer/Container/VBoxContainer"]
+margin_top = 100.0
+margin_right = 1862.0
+margin_bottom = 197.0
+mouse_filter = 2
+size_flags_vertical = 3
+custom_styles/panel = SubResource( 18 )
+
+[node name="ButtonsContainer" type="HBoxContainer" parent="DialogueContainer/VBoxContainer/Container/VBoxContainer/OptionsContainer"]
+margin_left = 40.0
+margin_top = 10.0
+margin_right = 1662.0
+margin_bottom = 87.0
+mouse_filter = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 2.0
+custom_constants/separation = 20
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="NextIndicator" type="TextureRect" parent="."]
+visible = false
+margin_left = 1759.07
+margin_top = 906.162
+margin_right = 1800.07
+margin_bottom = 941.162
+rect_scale = Vector2( 2, 2 )
+mouse_filter = 0
+size_flags_horizontal = 0
+size_flags_vertical = 0
+texture = ExtResource( 4 )
+script = SubResource( 19 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="NextIndicator"]
+anims/idle = SubResource( 20 )
+
+[node name="ResultContainerCenter" parent="." instance=ExtResource( 10 )]
+
+[node name="OneSecondTimer" type="Timer" parent="."]
+one_shot = true
+[connection signal="finished" from="." to="." method="_on_DialogueManager_finished"]
+[connection signal="gui_input" from="DialogueContainer/VBoxContainer/Container/VBoxContainer/Sentence" to="." method="_on_Sentence_gui_input"]
+[connection signal="gui_input" from="NextIndicator" to="." method="_on_NextIndicator_gui_input"]
+[connection signal="okay" from="ResultContainerCenter" to="." method="_on_ResultContainerCenter_okay"]

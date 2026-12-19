@@ -1,0 +1,97 @@
+[gd_scene load_steps=17 format=2]
+
+[ext_resource path="res://Scripts/InteractiveTextureButton.gd" type="Script" id=1]
+[ext_resource path="res://Scenes/Areas/Home/HomeUpstairs/Gfx/HomeUpstairsBG.png" type="Texture" id=2]
+[ext_resource path="res://Scenes/Areas/Home/HomeUpstairs/Gfx/Door1.png" type="Texture" id=3]
+[ext_resource path="res://Scenes/Areas/Home/HomeUpstairs/Gfx/StarisButton.png" type="Texture" id=4]
+[ext_resource path="res://Scenes/Areas/Home/HomeUpstairs/Gfx/Door2.png" type="Texture" id=5]
+[ext_resource path="res://Scenes/Areas/Home/HomeUpstairs/Gfx/BathroomDoor.png" type="Texture" id=6]
+[ext_resource path="res://Scenes/Areas/Home/HomeUpstairs/Gfx/StairsButtonHover.png" type="Texture" id=7]
+[ext_resource path="res://Scenes/Areas/Home/HomeUpstairs/Gfx/Door1Hover.png" type="Texture" id=8]
+[ext_resource path="res://Scenes/Areas/Home/HomeUpstairs/Gfx/Door2Hover.png" type="Texture" id=9]
+[ext_resource path="res://Scenes/Areas/Home/HomeUpstairs/Gfx/BathroomDoorHover.png" type="Texture" id=10]
+[ext_resource path="res://Scenes/Areas/Home/HomeUpstairs/Gfx/Door2Mask.png" type="BitMap" id=11]
+[ext_resource path="res://Scenes/Areas/Home/HomeUpstairs/Gfx/StairsuttonMask.png" type="BitMap" id=12]
+[ext_resource path="res://Scenes/Areas/Home/HomeUpstairs/Gfx/Door1Mask.png" type="BitMap" id=13]
+[ext_resource path="res://Scenes/Areas/Home/HomeUpstairs/HomeUpstairsScene.gd" type="Script" id=14]
+[ext_resource path="res://Scenes/Areas/Common/OutsideDayGradient.tres" type="Gradient" id=15]
+[ext_resource path="res://Dialogues/Backgrounds/SceneIlluminator.gd" type="Script" id=16]
+
+[node name="HomeUpstairsScene" type="Node2D"]
+script = ExtResource( 14 )
+location_name = "Upstairs"
+
+[node name="illuminator" type="Node2D" parent="."]
+script = ExtResource( 16 )
+light_gradient = ExtResource( 15 )
+
+[node name="Background" type="TextureRect" parent="illuminator"]
+margin_top = -1.0
+margin_right = 1920.0
+margin_bottom = 1079.0
+texture = ExtResource( 2 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Door1Button" type="TextureButton" parent="illuminator"]
+margin_left = 906.9
+margin_top = 74.9136
+margin_right = 1142.9
+margin_bottom = 974.914
+texture_normal = ExtResource( 3 )
+texture_pressed = ExtResource( 3 )
+texture_hover = ExtResource( 8 )
+texture_click_mask = ExtResource( 13 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "My room"
+
+[node name="Door2Button" type="TextureButton" parent="illuminator"]
+margin_left = 1349.16
+margin_top = 338.599
+margin_right = 1433.16
+margin_bottom = 742.599
+texture_normal = ExtResource( 5 )
+texture_pressed = ExtResource( 5 )
+texture_hover = ExtResource( 9 )
+texture_click_mask = ExtResource( 11 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Roommate's room"
+
+[node name="BathroomDoorButton" type="TextureButton" parent="illuminator"]
+margin_left = 1546.35
+margin_top = 410.78
+margin_right = 1680.35
+margin_bottom = 665.78
+texture_normal = ExtResource( 6 )
+texture_pressed = ExtResource( 6 )
+texture_hover = ExtResource( 10 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Bathrrom"
+
+[node name="StairsButton" type="TextureButton" parent="illuminator"]
+margin_top = 776.31
+margin_right = 807.0
+margin_bottom = 1084.31
+texture_normal = ExtResource( 4 )
+texture_pressed = ExtResource( 4 )
+texture_hover = ExtResource( 7 )
+texture_click_mask = ExtResource( 12 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Go downstairs"
+[connection signal="pressed" from="illuminator/Door1Button" to="." method="_on_Door1Button_pressed"]
+[connection signal="pressed" from="illuminator/Door2Button" to="." method="_on_Door2Button_pressed"]
+[connection signal="pressed" from="illuminator/BathroomDoorButton" to="." method="_on_BathroomDoorButton_pressed"]
+[connection signal="pressed" from="illuminator/StairsButton" to="." method="_on_StairsButton_pressed"]

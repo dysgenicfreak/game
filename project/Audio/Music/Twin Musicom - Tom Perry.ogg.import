@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/Twin Musicom - Tom Perry.ogg-2e5201ed73ad343ab4df2998d8419078.oggstr"
+
+[deps]
+
+source_file="res://Audio/Music/Twin Musicom - Tom Perry.ogg"
+dest_files=[ "res://.import/Twin Musicom - Tom Perry.ogg-2e5201ed73ad343ab4df2998d8419078.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" load_steps=2 format=2]
+
+[ext_resource path="res://Scripts/Classes/Effects.gd" type="Script" id=1]
+
+[resource]
+script = ExtResource( 1 )
+effect_id = 0
+good_effect = true
+effect_name = "Sexy"
+effect_description = "Increased chance of receiving tips."
+effect_condition = "Reach maximum fitness points."
+notification_message = "You are Sexy!"

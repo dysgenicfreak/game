@@ -1,0 +1,19 @@
+[gd_scene load_steps=2 format=2]
+
+[ext_resource path="res://Interface/GNHAreaManager.gd" type="Script" id=1]
+
+[node name="GNHAreaManager" type="Node2D" groups=[
+"gnh_area_manager",
+]]
+visible = false
+script = ExtResource( 1 )
+area_code = "1"
+area_name = "Good Night Hotel"
+default_area = "GNHEntrance"
+GUID = "gnh_area_manager"
+locations = {
+"GNHElevator": "res://Scenes/Areas/GNH/GNHElevator/GNHElevatoScene.tscn",
+"GNHEntrance": "res://Scenes/Areas/GNH/GNHEntrance/GNHEnranceScene.tscn",
+"GNHFloor1": "res://Scenes/Areas/GNH/GNHFloor1/GNHFloor1Scene.tscn",
+"GNHVIPFloor": "res://Scenes/Areas/GNH/GNHVIPFloor/GNHFloorVIPScene.tscn"
+}

@@ -1,0 +1,56 @@
+[gd_scene load_steps=9 format=2]
+
+[ext_resource path="res://Scenes/Areas/PhotoStudio/PhotoStudioStudio/PhotoStudioStudio.gd" type="Script" id=1]
+[ext_resource path="res://Scenes/Areas/PhotoStudio/PhotoStudioStudio/Background.tscn" type="PackedScene" id=2]
+[ext_resource path="res://Scenes/Areas/PhotoStudio/PhotoStudioStudio/GFX/Buttons/BackDropButton.png" type="Texture" id=3]
+[ext_resource path="res://Scenes/Areas/PhotoStudio/PhotoStudioStudio/GFX/Buttons/ChangeRoomButtonHover.png" type="Texture" id=4]
+[ext_resource path="res://Scenes/Areas/PhotoStudio/PhotoStudioStudio/GFX/Buttons/BackDropButtonHover.png" type="Texture" id=5]
+[ext_resource path="res://Scenes/Areas/Common/DetailedActionButton.tscn" type="PackedScene" id=6]
+[ext_resource path="res://Scenes/Areas/PhotoStudio/PhotoStudioStudio/GFX/Buttons/ChangeRoomButton.png" type="Texture" id=7]
+[ext_resource path="res://Scripts/InteractiveTextureButton.gd" type="Script" id=8]
+
+[node name="PhotoStudioStudioScene" type="Node2D"]
+script = ExtResource( 1 )
+location_name = "PhotoStudioStudio"
+
+[node name="Background" parent="." instance=ExtResource( 2 )]
+
+[node name="BackdropButton" type="TextureButton" parent="Background"]
+margin_left = 740.565
+margin_top = 339.028
+margin_right = 1493.56
+margin_bottom = 924.028
+texture_normal = ExtResource( 3 )
+texture_pressed = ExtResource( 3 )
+texture_hover = ExtResource( 5 )
+script = ExtResource( 8 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Take a picture"
+
+[node name="ChangingRoomButton" type="TextureButton" parent="Background"]
+margin_left = 161.015
+margin_top = 423.361
+margin_right = 325.015
+margin_bottom = 976.361
+texture_normal = ExtResource( 7 )
+texture_pressed = ExtResource( 7 )
+texture_hover = ExtResource( 4 )
+script = ExtResource( 8 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="ExitButton" parent="." instance=ExtResource( 6 )]
+margin_left = 882.42
+margin_top = 980.091
+margin_right = 1282.42
+margin_bottom = 1040.09
+text = "Go Back"
+
+[connection signal="pressed" from="Background/BackdropButton" to="." method="_on_BackdropButton_pressed"]
+[connection signal="pressed" from="Background/ChangingRoomButton" to="." method="_on_ChangingRoomButton_pressed"]
+[connection signal="pressed" from="ExitButton" to="." method="_on_ExitButton_pressed"]
+
+[editable path="Background"]

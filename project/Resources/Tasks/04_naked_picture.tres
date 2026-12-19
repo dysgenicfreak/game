@@ -1,0 +1,12 @@
+[gd_resource type="Resource" load_steps=2 format=2]
+
+[ext_resource path="res://Scripts/Classes/Tasks.gd" type="Script" id=1]
+
+[resource]
+script = ExtResource( 1 )
+task_id = 4
+task_title = "Nude Photo"
+task_instructinos = "Take a naked picture"
+task_dialogue = "Take a naked picture at the photo studio"
+task_location = 10
+task_urgent = false

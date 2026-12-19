@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://Scripts/Classes/StoryItem.gd" type="Script" id=1]
+[ext_resource path="res://Resources/Items/Icons/bar_tv_antenna.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+item_id = 7
+item_name = "TV Antenna"
+item_texture = ExtResource( 2 )
+item_description = "This must be the bar's TV antenna.
+I should return it there."
+item_price = 0

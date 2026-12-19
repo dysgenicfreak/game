@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://Player/GFX/Clothes/bra_lingerie/Icon.png" type="Texture" id=1]
+[ext_resource path="res://Scripts/Classes/Outfit.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+id = 6
+outfit_group = "outfit6"
+icon = ExtResource( 1 )
+max_colors = 3
+outfit_name = "Lingerie Bra"
+outfit_price = 0
+type = 1
+patreon_only = false
+color_names = [ "Strap", "Upper Cups", "Details" ]
+presets = [ [ Color( 0.2, 0.211765, 0.211765, 1 ), Color( 0.203922, 0.2, 0.254902, 1 ), Color( 0.172549, 0.145098, 0.145098, 1 ) ] ]

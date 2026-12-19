@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=2]
+
+[ext_resource path="res://Scripts/Classes/Tasks.gd" type="Script" id=1]
+
+[resource]
+script = ExtResource( 1 )
+task_id = 3
+task_title = "Meet Lilly"
+task_instructinos = "Meet Lilly at the bar"
+task_dialogue = "Lillty is waiting for me at the bar!
+I should go and see her."
+task_location = 6
+task_urgent = true

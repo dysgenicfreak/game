@@ -1,0 +1,183 @@
+[gd_scene load_steps=17 format=2]
+
+[ext_resource path="res://Theme/Fonts/Archivo-SemiBold.ttf" type="DynamicFontData" id=1]
+[ext_resource path="res://Scenes/MainMenu/Button.gd" type="Script" id=2]
+[ext_resource path="res://Scenes/MainMenu/SocialButton.gd" type="Script" id=3]
+[ext_resource path="res://Common/SocialIcons/Patreon/patreon_pressed.png" type="Texture" id=4]
+[ext_resource path="res://Common/SocialIcons/Dicosrd/discord_hover.png" type="Texture" id=5]
+[ext_resource path="res://Common/SocialIcons/Patreon/patreon_hover.png" type="Texture" id=6]
+[ext_resource path="res://Common/SocialIcons/Dicosrd/discord_pressed.png" type="Texture" id=7]
+[ext_resource path="res://Common/SocialIcons/Dicosrd/discord_normal.png" type="Texture" id=8]
+[ext_resource path="res://Common/SocialIcons/Patreon/patreon_normal.png" type="Texture" id=9]
+[ext_resource path="res://Interface/ThankYouScreen.gd" type="Script" id=10]
+
+[sub_resource type="Gradient" id=1]
+offsets = PoolRealArray( 0, 0.505952, 1 )
+colors = PoolColorArray( 0.278431, 0.4, 0.54902, 1, 0.466667, 0.588235, 0.733333, 1, 0.278431, 0.4, 0.54902, 1 )
+
+[sub_resource type="GradientTexture" id=2]
+gradient = SubResource( 1 )
+
+[sub_resource type="DynamicFont" id=3]
+size = 72
+use_filter = true
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=4]
+size = 40
+use_filter = true
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=5]
+size = 30
+use_filter = true
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=6]
+size = 48
+outline_size = 1
+use_filter = true
+font_data = ExtResource( 1 )
+
+[node name="ThankYouScreen" type="CenterContainer"]
+margin_right = 40.0
+margin_bottom = 40.0
+rect_min_size = Vector2( 1920, 1080 )
+script = ExtResource( 10 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="ColorRect" type="TextureRect" parent="."]
+margin_right = 1920.0
+margin_bottom = 1080.0
+rect_min_size = Vector2( 1920, 1080 )
+texture = SubResource( 2 )
+expand = true
+
+[node name="ColorRect2" type="ColorRect" parent="."]
+margin_right = 1920.0
+margin_bottom = 1080.0
+rect_min_size = Vector2( 1920, 1080 )
+color = Color( 0.137255, 0.137255, 0.137255, 0.345098 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+margin_left = 497.0
+margin_top = 27.0
+margin_right = 1423.0
+margin_bottom = 1052.0
+custom_constants/separation = 50
+
+[node name="Label" type="Label" parent="VBoxContainer"]
+margin_right = 926.0
+margin_bottom = 80.0
+custom_fonts/font = SubResource( 3 )
+text = "THANKS FOR PLAYING !"
+align = 1
+
+[node name="Label2" type="Label" parent="VBoxContainer"]
+margin_top = 130.0
+margin_right = 926.0
+margin_bottom = 511.0
+custom_fonts/font = SubResource( 4 )
+text = "The game is still in devlopment.
+If you have any suggestions to improve the game,
+please consider joining the discord server.
+
+Any support is highly appreciated.
+This game will be 100% Free for everyone
+Patreons will get rewarded with 
+exclusive in-game features!"
+align = 1
+
+[node name="SocialButtons" type="VBoxContainer" parent="VBoxContainer"]
+margin_top = 561.0
+margin_right = 926.0
+margin_bottom = 1025.0
+custom_constants/separation = 50
+
+[node name="SocialButtons" type="HBoxContainer" parent="VBoxContainer/SocialButtons"]
+margin_right = 926.0
+margin_bottom = 244.0
+custom_constants/separation = 50
+alignment = 1
+
+[node name="Patreon" type="VBoxContainer" parent="VBoxContainer/SocialButtons/SocialButtons"]
+margin_left = 238.0
+margin_right = 438.0
+margin_bottom = 244.0
+custom_constants/separation = 10
+alignment = 1
+
+[node name="PatreonButton" type="TextureButton" parent="VBoxContainer/SocialButtons/SocialButtons/Patreon"]
+margin_right = 200.0
+margin_bottom = 200.0
+rect_min_size = Vector2( 200, 200 )
+size_flags_horizontal = 4
+size_flags_vertical = 0
+texture_normal = ExtResource( 9 )
+texture_pressed = ExtResource( 4 )
+texture_hover = ExtResource( 6 )
+script = ExtResource( 3 )
+url = "https://patreon.com/rxg"
+
+[node name="Label" type="Label" parent="VBoxContainer/SocialButtons/SocialButtons/Patreon"]
+margin_top = 210.0
+margin_right = 200.0
+margin_bottom = 244.0
+custom_fonts/font = SubResource( 5 )
+custom_colors/font_color = Color( 1, 0.619608, 0.0823529, 1 )
+text = "Support"
+align = 1
+
+[node name="Discrod" type="VBoxContainer" parent="VBoxContainer/SocialButtons/SocialButtons"]
+margin_left = 488.0
+margin_right = 688.0
+margin_bottom = 244.0
+custom_constants/separation = 10
+alignment = 1
+
+[node name="DiscordButton" type="TextureButton" parent="VBoxContainer/SocialButtons/SocialButtons/Discrod"]
+margin_right = 200.0
+margin_bottom = 200.0
+rect_min_size = Vector2( 200, 200 )
+size_flags_horizontal = 4
+size_flags_vertical = 0
+texture_normal = ExtResource( 8 )
+texture_pressed = ExtResource( 7 )
+texture_hover = ExtResource( 5 )
+script = ExtResource( 3 )
+url = "https://discord.gg/2fRH7PGGK6"
+
+[node name="Label" type="Label" parent="VBoxContainer/SocialButtons/SocialButtons/Discrod"]
+margin_top = 210.0
+margin_right = 200.0
+margin_bottom = 244.0
+custom_fonts/font = SubResource( 5 )
+custom_colors/font_color = Color( 0.890196, 0.952941, 1, 1 )
+text = "Discord"
+align = 1
+
+[node name="DownloadButton" type="Button" parent="VBoxContainer/SocialButtons"]
+margin_top = 294.0
+margin_right = 926.0
+margin_bottom = 354.0
+size_flags_horizontal = 3
+custom_fonts/font = SubResource( 6 )
+custom_colors/font_color = Color( 1, 0.972549, 0.478431, 1 )
+text = "Download the Desktop Version"
+script = ExtResource( 2 )
+
+[node name="BackToMainMenu" type="Button" parent="VBoxContainer/SocialButtons"]
+margin_top = 404.0
+margin_right = 926.0
+margin_bottom = 464.0
+size_flags_horizontal = 3
+custom_fonts/font = SubResource( 6 )
+custom_colors/font_color = Color( 1, 0.972549, 0.478431, 1 )
+text = "Back to main menu"
+
+[connection signal="pressed" from="VBoxContainer/SocialButtons/SocialButtons/Patreon/PatreonButton" to="VBoxContainer/SocialButtons/SocialButtons/Patreon/PatreonButton" method="_on_donatebtn_pressed"]
+[connection signal="pressed" from="VBoxContainer/SocialButtons/SocialButtons/Discrod/DiscordButton" to="VBoxContainer/SocialButtons/SocialButtons/Discrod/DiscordButton" method="_on_donatebtn_pressed"]
+[connection signal="pressed" from="VBoxContainer/SocialButtons/DownloadButton" to="VBoxContainer/SocialButtons/DownloadButton" method="_on_donatebtn_pressed"]
+[connection signal="pressed" from="VBoxContainer/SocialButtons/BackToMainMenu" to="." method="_on_BackToMainMenu_pressed"]

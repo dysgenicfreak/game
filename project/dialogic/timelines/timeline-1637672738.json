@@ -1,0 +1,65 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/UniversalBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1637672604.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"character": "character-1637672604.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Yo, you got the stuff?"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I do...You got the money?"
+		},
+		{
+			"character": "character-1637672604.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Yea...Here's [b]200$[/b]"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Alright. it's a deal"
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1637672738.json",
+		"name": "drug_deal_done"
+	}
+}

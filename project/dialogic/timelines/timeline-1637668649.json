@@ -1,0 +1,123 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/UniversalBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "[CHAR_AMBER]! I have some good news!"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "What is it?"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Remember how you asked me to sell that weed for you?"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Ofcourse, That was not too long ago"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Well, I ... did it!"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Really? That is great"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I found a pretty secure way to sell it too so..."
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I knew I could count on you"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Anyway here's your share of the money."
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Thank you!\n....\nDo you think ... you could maybe sell more?"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I mean.... sure\nAs long as we're making more money I see no harm in doing so"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Thanks [CHAR_PLAYER]! you're the best!\nYou can always pick the weed from the plant outside!"
+		},
+		{
+			"call_node": {
+				"arguments": [
+
+				],
+				"method_name": "end_first_weed_deal",
+				"target_node_path": "/root/Game/Entities/Characters/Amber"
+			},
+			"event_id": "dialogic_042"
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1637668649.json",
+		"name": "amber_first_weed_deal"
+	}
+}

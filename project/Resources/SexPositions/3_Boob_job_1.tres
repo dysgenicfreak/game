@@ -1,0 +1,19 @@
+[gd_resource type="Resource" load_steps=5 format=2]
+
+[ext_resource path="res://Scripts/Classes/SexPosition.gd" type="Script" id=1]
+[ext_resource path="res://Interface/TimeLineMaker/GFX/SexIcons/Boobjob1_icon.png" type="Texture" id=2]
+[ext_resource path="res://Resources/SexPositions/Thumbnails/Catalogue_Boobjob1.png" type="Texture" id=3]
+[ext_resource path="res://Resources/Items/Icons/magazine_boob_job_1.png" type="Texture" id=4]
+
+[resource]
+script = ExtResource( 1 )
+position_id = 3
+position_min_tier = 1
+min_fitness = 0
+scene_id = 204
+display_name = "Boob job"
+position_tags = [ 3, 4 ]
+position_type = 3
+position_icon = ExtResource( 2 )
+position_thumbnail = ExtResource( 3 )
+magazine_icon = ExtResource( 4 )

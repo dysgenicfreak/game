@@ -1,0 +1,108 @@
+[gd_scene load_steps=14 format=2]
+
+[ext_resource path="res://Dialogues/Characters/_COMMON/DialogueCharacter.gd" type="Script" id=1]
+[ext_resource path="res://Dialogues/Characters/Amber/Gfx/BodyAndHair.png" type="Texture" id=2]
+[ext_resource path="res://Dialogues/Characters/Amber/Gfx/Boobs.png" type="Texture" id=3]
+[ext_resource path="res://Dialogues/Characters/Amber/Gfx/Face.png" type="Texture" id=4]
+[ext_resource path="res://Dialogues/Characters/Amber/Gfx/FrontArm.png" type="Texture" id=5]
+[ext_resource path="res://Dialogues/Characters/Amber/Gfx/BackArm.png" type="Texture" id=6]
+[ext_resource path="res://Dialogues/Characters/_COMMON/SkinSetter.gd" type="Script" id=7]
+[ext_resource path="res://Dialogues/Characters/Amber/Gfx/Amber_bend_over.png" type="Texture" id=8]
+[ext_resource path="res://Dialogues/Characters/Amber/Controller.gd" type="Script" id=9]
+[ext_resource path="res://Dialogues/Characters/Amber/Gfx/hold/BackArmHolding.png" type="Texture" id=10]
+[ext_resource path="res://Dialogues/Characters/Amber/Gfx/hold/FrontArmHolding.png" type="Texture" id=11]
+[ext_resource path="res://Dialogues/Characters/Amber/Gfx/hold/PlantBox.png" type="Texture" id=12]
+[ext_resource path="res://Dialogues/Characters/Amber/Gfx/hold/BoobsLifted.png" type="Texture" id=13]
+
+[node name="AmberDialogueCharacter" type="Node2D"]
+position = Vector2( 0, 46.8892 )
+scale = Vector2( 0.92, 0.92 )
+script = ExtResource( 1 )
+character_definition = "amber_expression"
+
+[node name="Controller" type="Node2D" parent="." groups=[
+"body",
+]]
+script = ExtResource( 9 )
+
+[node name="idle" type="Node2D" parent="Controller"]
+
+[node name="Body" type="Sprite" parent="Controller/idle"]
+position = Vector2( 7.75568, -510.68 )
+texture = ExtResource( 2 )
+
+[node name="Boobs" type="Node2D" parent="Controller/idle/Body" groups=[
+"boobs",
+]]
+script = ExtResource( 7 )
+
+[node name="idle" type="Sprite" parent="Controller/idle/Body/Boobs"]
+position = Vector2( -49.4427, -141.661 )
+z_index = 1
+texture = ExtResource( 3 )
+
+[node name="hold_plant" type="Sprite" parent="Controller/idle/Body/Boobs"]
+position = Vector2( -47.1366, -148.529 )
+scale = Vector2( 1.04402, 0.962025 )
+z_index = 1
+texture = ExtResource( 13 )
+
+[node name="Face" type="Node2D" parent="Controller/idle" groups=[
+"face",
+]]
+position = Vector2( 7.75568, -510.68 )
+script = ExtResource( 7 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="idle" type="Sprite" parent="Controller/idle/Face"]
+position = Vector2( -62.7782, -395.856 )
+texture = ExtResource( 4 )
+
+[node name="FrontArm" type="Node2D" parent="Controller/idle" groups=[
+"farm",
+]]
+script = ExtResource( 7 )
+
+[node name="idle" type="Sprite" parent="Controller/idle/FrontArm"]
+position = Vector2( 92.4087, -779.807 )
+texture = ExtResource( 5 )
+offset = Vector2( 19.5659, 231.572 )
+
+[node name="hold_plant" type="Node2D" parent="Controller/idle/FrontArm"]
+visible = false
+position = Vector2( 101.332, -783.212 )
+
+[node name="PlantBox" type="Sprite" parent="Controller/idle/FrontArm/hold_plant"]
+position = Vector2( -184.548, 265.757 )
+texture = ExtResource( 12 )
+
+[node name="FrontArmHolding" type="Sprite" parent="Controller/idle/FrontArm/hold_plant"]
+position = Vector2( -8.17709, -3.47028 )
+scale = Vector2( 1.08392, 0.999411 )
+texture = ExtResource( 11 )
+offset = Vector2( 11.7694, 167.996 )
+
+[node name="BackArm" type="Node2D" parent="Controller/idle" groups=[
+"barm",
+]]
+script = ExtResource( 7 )
+
+[node name="idle" type="Sprite" parent="Controller/idle/BackArm"]
+position = Vector2( -84.8013, -789.973 )
+texture = ExtResource( 6 )
+offset = Vector2( -49.9369, 83.7618 )
+
+[node name="hold_plant" type="Sprite" parent="Controller/idle/BackArm"]
+visible = false
+position = Vector2( -112.245, -709.318 )
+texture = ExtResource( 10 )
+
+[node name="bendover" type="Node2D" parent="Controller"]
+visible = false
+
+[node name="bend_over_plant" type="Sprite" parent="Controller/bendover"]
+position = Vector2( 11.8557, -248.976 )
+scale = Vector2( 1.02637, 1.02637 )
+texture = ExtResource( 8 )

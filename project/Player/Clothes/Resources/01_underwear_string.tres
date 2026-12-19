@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://Player/GFX/Clothes/underwear_String/StringIcon.png" type="Texture" id=1]
+[ext_resource path="res://Scripts/Classes/Outfit.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+id = 1
+outfit_group = "outfit1"
+icon = ExtResource( 1 )
+max_colors = 1
+outfit_name = "String"
+outfit_price = 0
+type = 5
+patreon_only = false
+color_names = [ "Primary" ]
+presets = [ [ Color( 1, 0.317647, 0.317647, 1 ) ] ]

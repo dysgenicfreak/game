@@ -1,0 +1,19 @@
+[gd_resource type="Resource" load_steps=2 format=2]
+
+[ext_resource path="res://Scripts/Classes/CustomCharacter.gd" type="Script" id=1]
+
+[resource]
+script = ExtResource( 1 )
+name = "Opera"
+boob_size_index = 2
+ass_size_index = 2
+skin_index = 4
+hair_index = 5
+hair_color_index = 0
+mouth_index = 1
+mouth_color_index = 2
+brow_index = 3
+eye_color_index = 1
+eye_style_index = 0
+face_acc_index = 0
+pubic_hair_index = 0

@@ -1,0 +1,73 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/HomeRoomtBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_002",
+			"mirror": true,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": true,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1636386416.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"character": "character-1636386416.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I'm going to kick your ass dipshit"
+		},
+		{
+			"character": "character-1636386416.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I wanna fuck this bimbo so fucking bad right now"
+		},
+		{
+			"character": "",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Press Enter to get the fuck out"
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1632608523.json",
+		"name": "test timeline"
+	}
+}

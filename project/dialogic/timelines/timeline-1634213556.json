@@ -1,0 +1,322 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/HomeOutsideBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"definition": "1633379481-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Hello there!"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Hey, is this [CHAR_PLAYER]?"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Yup. That’s me "
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "My name is [CHAR_AMBER], I believe the landlord told you about me, right?"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Oh yeah, he wasn’t descriptive really but I’m glad to finally meet you."
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I’m happy to meet you too."
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Were you outside for too long?"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Actually I just got here!"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Great!, Let’s go inside so I can show you the place. "
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Awesome!"
+		},
+		{
+			"background": "res://Dialogues/Backgrounds/HomeEntranceBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "It’s a pretty big house. 2 bedrooms, a kitchen and a living room but we have to share the bathroom."
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Shouldn’t be a problem. This place seems nice! And I love that the break room has a TV."
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Yes. it’s great. We can watch movies sometimes!\nSo are you a morning person or a ngiht person?"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Actually neither. I’m very flexible with sleeping times. But I’m a deep sleeper especially after a long day of work."
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "My sleeping schedule is kinda messed up. So what is it that you do?"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "A little of this a little of that. I’ve been trying streaming lately but I’m yet to make a good income from it"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "You mean like streaming video games and stuff."
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Uhmm Not exactly.\n"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I hope you find success in your carreer. I mean I’m trying new things myself."
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Well I have a feeling we're going to have a great time together"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "No doubt."
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Uhmm. I brought some packages with me. Would you like to help me move them to my room to settle in?"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Ofcourse. Let’s do this"
+		},
+		{
+			"background": "res://Dialogues/Backgrounds/AmberRoomEmtyBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"character": "",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "[b]After some heavy lifting...[b]"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Uhh that was the last box. Thank you for helping me."
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Do you need help unpacking?\n"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Nah. I’ll take care of that."
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Alright. Let me know if you need anything."
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Sure… \nUhm... wait. Before you go."
+		},
+		{
+			"event_id": "dialogic_024",
+			"set_theme": "theme-1628982822.cfg"
+		},
+		{
+			"definition": "1633379481-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=bendover"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "...."
+		},
+		{
+			"event_id": "dialogic_024",
+			"set_theme": "theme-1626129237.cfg"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "...."
+		},
+		{
+			"definition": "1633379481-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=hold_plant"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "My mother gave me those really beautiful plants. Or I should say soon to be beautiful plants.\nShe said they need a lot of sun rays and watering to grow.\nCan you please take care of it and water it for a couple of days while I settle in?"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Of course. I can do that!"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Thank you so much [CHAR_PLAYER]"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Dont mention it!"
+		},
+		{
+			"action": "leaveall",
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_003"
+		},
+		{
+			"background": "res://Dialogues/Backgrounds/HomeOutsideBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"character": "",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "[b]You put the plants in the front yard[b]"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I wonder what kind of plant they will grow into!"
+		},
+		{
+			"call_node": {
+				"arguments": [
+
+				],
+				"method_name": "end_first_meeting",
+				"target_node_path": "/root/Game/Entities/Characters/Amber"
+			},
+			"event_id": "dialogic_042"
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1634213556.json",
+		"name": "amber_first_meeting"
+	}
+}

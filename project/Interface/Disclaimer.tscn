@@ -1,0 +1,209 @@
+[gd_scene load_steps=16 format=2]
+
+[ext_resource path="res://Theme/Fonts/Archivo-SemiBold.ttf" type="DynamicFontData" id=1]
+[ext_resource path="res://Interface/Disclaimer.gd" type="Script" id=2]
+[ext_resource path="res://Interface/DisclaimerLieutenantRotty.png" type="Texture" id=3]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_pressed.tres" type="StyleBox" id=4]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_hover.tres" type="StyleBox" id=5]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_normal.tres" type="StyleBox" id=6]
+[ext_resource path="res://Theme/Fonts/Archivo-Bold.ttf" type="DynamicFontData" id=7]
+
+[sub_resource type="StyleBoxEmpty" id=1]
+
+[sub_resource type="StyleBoxEmpty" id=2]
+content_margin_top = 700.0
+content_margin_bottom = 100.0
+
+[sub_resource type="DynamicFont" id=3]
+size = 48
+outline_color = Color( 0.109804, 0.0823529, 0.415686, 1 )
+use_filter = true
+extra_spacing_char = 1
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=4]
+size = 32
+outline_color = Color( 0.109804, 0.0823529, 0.415686, 1 )
+use_filter = true
+extra_spacing_char = 1
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=5]
+size = 32
+use_filter = true
+font_data = ExtResource( 1 )
+
+[sub_resource type="StyleBoxFlat" id=7]
+content_margin_left = 10.0
+content_margin_right = 10.0
+content_margin_top = 50.0
+content_margin_bottom = 100.0
+bg_color = Color( 0.25098, 0.247059, 0.298039, 1 )
+
+[sub_resource type="DynamicFont" id=6]
+size = 72
+outline_color = Color( 0.109804, 0.0823529, 0.415686, 1 )
+use_filter = true
+extra_spacing_char = 1
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=8]
+size = 48
+use_filter = true
+font_data = ExtResource( 7 )
+
+[node name="Container" type="PanelContainer"]
+margin_right = 1920.0
+margin_bottom = 1085.0
+rect_min_size = Vector2( 1920, 1080 )
+custom_styles/panel = SubResource( 1 )
+script = ExtResource( 2 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Background" type="TextureRect" parent="."]
+margin_right = 1920.0
+margin_bottom = 1085.0
+texture = ExtResource( 3 )
+
+[node name="Content Warning" type="PanelContainer" parent="."]
+margin_right = 1920.0
+margin_bottom = 1085.0
+custom_styles/panel = SubResource( 2 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Content Warning"]
+margin_left = 385.0
+margin_top = 700.0
+margin_right = 1535.0
+margin_bottom = 985.0
+size_flags_horizontal = 4
+custom_constants/separation = 15
+
+[node name="Label" type="Label" parent="Content Warning/VBoxContainer"]
+margin_right = 1150.0
+margin_bottom = 54.0
+custom_fonts/font = SubResource( 3 )
+custom_colors/font_color = Color( 0.894118, 0.25098, 0.25098, 1 )
+text = "MATURE CONTENT [+18]"
+align = 1
+
+[node name="Label2" type="Label" parent="Content Warning/VBoxContainer"]
+margin_top = 69.0
+margin_right = 1150.0
+margin_bottom = 105.0
+custom_fonts/font = SubResource( 4 )
+text = "Are you over 18 years old?"
+align = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Content Warning/VBoxContainer"]
+margin_top = 120.0
+margin_right = 1150.0
+margin_bottom = 195.0
+custom_constants/separation = 25
+alignment = 1
+
+[node name="AcceptButton" type="Button" parent="Content Warning/VBoxContainer/HBoxContainer"]
+margin_left = 387.0
+margin_right = 562.0
+margin_bottom = 75.0
+rect_min_size = Vector2( 175, 75 )
+size_flags_horizontal = 4
+size_flags_vertical = 0
+custom_styles/hover = ExtResource( 5 )
+custom_styles/pressed = ExtResource( 4 )
+custom_styles/normal = ExtResource( 6 )
+custom_fonts/font = SubResource( 5 )
+custom_colors/font_color = Color( 0.25098, 0.909804, 0.356863, 1 )
+text = "Yes"
+
+[node name="NoButton" type="Button" parent="Content Warning/VBoxContainer/HBoxContainer"]
+margin_left = 587.0
+margin_right = 762.0
+margin_bottom = 75.0
+rect_min_size = Vector2( 175, 75 )
+size_flags_horizontal = 4
+size_flags_vertical = 0
+custom_styles/hover = ExtResource( 5 )
+custom_styles/pressed = ExtResource( 4 )
+custom_styles/normal = ExtResource( 6 )
+custom_fonts/font = SubResource( 5 )
+custom_colors/font_color = Color( 1, 0.431373, 0.431373, 1 )
+text = "No"
+
+[node name="Label3" type="Label" parent="Content Warning/VBoxContainer"]
+modulate = Color( 1, 1, 1, 0.345098 )
+margin_top = 210.0
+margin_right = 1150.0
+margin_bottom = 285.0
+custom_fonts/font = SubResource( 4 )
+text = "
+All characters shown and mentioned in this game are over the age of 18."
+align = 1
+
+[node name="BeforePlay" type="CenterContainer" parent="."]
+visible = false
+margin_right = 1920.0
+margin_bottom = 3164.0
+
+[node name="PanelContainer" type="PanelContainer" parent="BeforePlay"]
+margin_top = 1042.0
+margin_right = 1920.0
+margin_bottom = 2122.0
+rect_min_size = Vector2( 1920, 1080 )
+size_flags_horizontal = 3
+size_flags_vertical = 3
+custom_styles/panel = SubResource( 7 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="BeforePlay/PanelContainer"]
+margin_left = 10.0
+margin_top = 50.0
+margin_right = 1910.0
+margin_bottom = 980.0
+custom_constants/separation = 20
+
+[node name="Title" type="Label" parent="BeforePlay/PanelContainer/VBoxContainer"]
+margin_right = 1900.0
+margin_bottom = 80.0
+custom_fonts/font = SubResource( 6 )
+custom_colors/font_color = Color( 0.321569, 1, 0.0117647, 1 )
+text = "Before you start!"
+align = 1
+
+[node name="Text" type="Label" parent="BeforePlay/PanelContainer/VBoxContainer"]
+margin_left = 433.0
+margin_top = 100.0
+margin_right = 1466.0
+margin_bottom = 667.0
+size_flags_horizontal = 4
+size_flags_vertical = 6
+custom_fonts/font = SubResource( 8 )
+text = "This game is still under development!
+
+Some parts of the gameplay are soft locked
+ on purpose until the assets are ready.
+
+The early animation may sound low quality 
+but they will get better over time.
+And eventually I will remake the old ones too 
+
+Enjoy!"
+align = 1
+
+[node name="OkayButton" type="Button" parent="BeforePlay/PanelContainer/VBoxContainer"]
+margin_left = 862.0
+margin_top = 855.0
+margin_right = 1037.0
+margin_bottom = 930.0
+rect_min_size = Vector2( 175, 75 )
+size_flags_horizontal = 4
+size_flags_vertical = 10
+custom_styles/hover = ExtResource( 5 )
+custom_styles/pressed = ExtResource( 4 )
+custom_styles/normal = ExtResource( 6 )
+custom_fonts/font = SubResource( 5 )
+custom_colors/font_color = Color( 1, 1, 1, 1 )
+text = "OKAY"
+[connection signal="pressed" from="Content Warning/VBoxContainer/HBoxContainer/AcceptButton" to="." method="_on_AcceptButton_pressed"]
+[connection signal="pressed" from="Content Warning/VBoxContainer/HBoxContainer/NoButton" to="." method="_on_NoButton_pressed"]
+[connection signal="pressed" from="BeforePlay/PanelContainer/VBoxContainer/OkayButton" to="." method="_on_OkayButton_pressed"]

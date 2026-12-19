@@ -1,0 +1,97 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/GNHEntranceBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_010",
+			"options": [
+
+			],
+			"portrait": "",
+			"question": ""
+		},
+		{
+			"choice": "When can I start working here?",
+			"condition": "",
+			"definition": "1630788797-787",
+			"event_id": "dialogic_011",
+			"value": "0"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "When can I start working here?"
+		},
+		{
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "You will get notified when you're eligible to work and you will get access to the [b]GNH App[/b] on your phone.\nIt shouldn't take longer than a day.\nIn the mean time, feel free to roam around."
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Alright, good to know!"
+		},
+		{
+			"choice": "just looking around",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I'm just looking around "
+		},
+		{
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Ofcourse!"
+		},
+		{
+			"event_id": "dialogic_013"
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1630788581.json",
+		"name": "lana_interaction_1"
+	}
+}

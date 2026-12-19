@@ -1,0 +1,131 @@
+[gd_scene load_steps=20 format=2]
+
+[ext_resource path="res://Scripts/InteractiveTextureButton.gd" type="Script" id=1]
+[ext_resource path="res://Interface/Views/Home/GFX/HomeEntran.png" type="Texture" id=2]
+[ext_resource path="res://Interface/Views/Home/GFX/StairsButtonNormal.png" type="Texture" id=3]
+[ext_resource path="res://Interface/Views/Home/GFX/TVButtonHoverl.png" type="Texture" id=4]
+[ext_resource path="res://Interface/Views/Home/GFX/StairsButtonHover.png" type="Texture" id=5]
+[ext_resource path="res://Interface/Views/Home/GFX/TVButtonNormal.png" type="Texture" id=6]
+[ext_resource path="res://Interface/Views/Home/GFX/KitchenDoorNormal.png" type="Texture" id=7]
+[ext_resource path="res://Interface/Views/Home/GFX/KitchenDoorHover.png" type="Texture" id=8]
+[ext_resource path="res://Interface/Views/Home/GFX/TableButtonNormal.png" type="Texture" id=9]
+[ext_resource path="res://Interface/Views/Home/GFX/TableButtonMask.png" type="BitMap" id=10]
+[ext_resource path="res://Interface/Views/Home/GFX/TableButtonHover.png" type="Texture" id=11]
+[ext_resource path="res://Scenes/Areas/Home/HomeEntrance/HomeEntranceScene.gd" type="Script" id=12]
+[ext_resource path="res://Scenes/Areas/Common/DetailedActionButton.tscn" type="PackedScene" id=13]
+[ext_resource path="res://Scenes/Areas/Common/OutsideDayGradient.tres" type="Gradient" id=14]
+[ext_resource path="res://Dialogues/Backgrounds/SceneIlluminator.gd" type="Script" id=15]
+[ext_resource path="res://Interface/Pawns/PawnShadow.png" type="Texture" id=16]
+[ext_resource path="res://Interface/Pawns/Amber/Idle/AmberPawnNormal.png" type="Texture" id=17]
+[ext_resource path="res://Interface/Pawns/Amber/Idle/AmberPawnHover.png" type="Texture" id=18]
+[ext_resource path="res://Scenes/Areas/Common/PawnController.gd" type="Script" id=19]
+
+[node name="HomeEntranceScene" type="Node2D"]
+script = ExtResource( 12 )
+location_name = "HomeEntrance"
+
+[node name="illuminator" type="Node2D" parent="."]
+script = ExtResource( 15 )
+light_gradient = ExtResource( 14 )
+
+[node name="Background" type="TextureRect" parent="illuminator"]
+margin_right = 1920.0
+margin_bottom = 1080.0
+texture = ExtResource( 2 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="ButtonsContainer" type="Node2D" parent="illuminator"]
+
+[node name="StairsButton" type="TextureButton" parent="illuminator/ButtonsContainer"]
+margin_left = 1414.47
+margin_top = 263.064
+margin_right = 2045.47
+margin_bottom = 1130.06
+texture_normal = ExtResource( 3 )
+texture_pressed = ExtResource( 3 )
+texture_hover = ExtResource( 5 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Go upstairs"
+
+[node name="TvButton" type="TextureButton" parent="illuminator/ButtonsContainer"]
+margin_left = 598.352
+margin_top = 368.235
+margin_right = 779.352
+margin_bottom = 482.235
+texture_normal = ExtResource( 6 )
+texture_pressed = ExtResource( 6 )
+texture_hover = ExtResource( 4 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Watch TV"
+
+[node name="KitchenButton" type="TextureButton" parent="illuminator/ButtonsContainer"]
+margin_left = 946.252
+margin_top = 277.823
+margin_right = 1146.25
+margin_bottom = 687.823
+texture_normal = ExtResource( 7 )
+texture_pressed = ExtResource( 7 )
+texture_hover = ExtResource( 8 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Cook dinner"
+
+[node name="TableButton" type="TextureButton" parent="illuminator/ButtonsContainer"]
+margin_left = -23.6002
+margin_top = 497.632
+margin_right = 465.4
+margin_bottom = 764.632
+texture_normal = ExtResource( 9 )
+texture_pressed = ExtResource( 9 )
+texture_hover = ExtResource( 11 )
+texture_click_mask = ExtResource( 10 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Check household budget"
+
+[node name="AmberButton" type="Node2D" parent="illuminator/ButtonsContainer"]
+script = ExtResource( 19 )
+
+[node name="idle" type="Node2D" parent="illuminator/ButtonsContainer/AmberButton"]
+position = Vector2( 1131.46, 778.207 )
+scale = Vector2( 0.491438, 0.491438 )
+
+[node name="PawnShadow" type="Sprite" parent="illuminator/ButtonsContainer/AmberButton/idle"]
+position = Vector2( -14.5314, 31.9973 )
+scale = Vector2( 1.4693, 1.4693 )
+texture = ExtResource( 16 )
+
+[node name="Amber" type="TextureButton" parent="illuminator/ButtonsContainer/AmberButton/idle"]
+margin_left = -142.866
+margin_top = -990.538
+margin_right = 133.134
+margin_bottom = 38.4618
+texture_normal = ExtResource( 17 )
+texture_hover = ExtResource( 18 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="OutsideButton" parent="." instance=ExtResource( 13 )]
+margin_left = 755.141
+margin_top = 920.694
+margin_right = 1155.14
+margin_bottom = 980.694
+[connection signal="pressed" from="illuminator/ButtonsContainer/StairsButton" to="." method="_on_StairsButton_pressed"]
+[connection signal="pressed" from="illuminator/ButtonsContainer/TvButton" to="." method="_on_TvButton_pressed"]
+[connection signal="pressed" from="illuminator/ButtonsContainer/KitchenButton" to="." method="_on_KitchenButton_pressed"]
+[connection signal="pressed" from="illuminator/ButtonsContainer/TableButton" to="." method="_on_TableButton_pressed"]
+[connection signal="pressed" from="OutsideButton" to="." method="_on_OutsideButton_pressed"]

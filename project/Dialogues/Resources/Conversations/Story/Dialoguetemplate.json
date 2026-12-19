@@ -1,0 +1,156 @@
+{
+   "scene": {
+	"background" : "bar",
+	"music" : "main_theme"
+  },
+  "001":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "002":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "003":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "004":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "005":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "006":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "007":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "008":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "009":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "010":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "011":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "012":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "013":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "014":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "015":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "016":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "017":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "018":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "019":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "020":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "021":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "022":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "023":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "024":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "025":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "026":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "027":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "028":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  },
+  "029":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": "",
+  },
+  "030":{
+    "character": " ",
+    "expression": "neutral",
+    "sentence": ""
+  }
+}

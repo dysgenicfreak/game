@@ -1,0 +1,12 @@
+[gd_resource type="Resource" load_steps=2 format=2]
+
+[ext_resource path="res://Scripts/Classes/Effects.gd" type="Script" id=1]
+
+[resource]
+script = ExtResource( 1 )
+effect_id = 7
+good_effect = true
+effect_name = "Healthy"
+effect_description = "-You recover extra energy."
+effect_condition = "Your Health points are maxed."
+notification_message = "You are Healthy!"

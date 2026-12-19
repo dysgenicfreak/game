@@ -1,0 +1,20 @@
+{
+	"color": "#ffe46f46",
+	"description": "",
+	"display_name": "",
+	"display_name_bool": false,
+	"id": "character-1633818933.json",
+	"mirror_portraits": false,
+	"name": "Judith",
+	"nickname": "",
+	"nickname_bool": false,
+	"offset_x": 0,
+	"offset_y": 0,
+	"portraits": [
+		{
+			"name": "Default",
+			"path": "res://Dialogues/Characters/Judith/JudithDialogueCharacter.tscn"
+		}
+	],
+	"scale": 100
+}

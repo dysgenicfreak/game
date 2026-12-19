@@ -1,0 +1,291 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://Interface/Views/DaysContainer.gd" type="Script" id=2]
+[ext_resource path="res://Interface/Views/DaySlot.tscn" type="PackedScene" id=3]
+
+[sub_resource type="StyleBoxFlat" id=1]
+bg_color = Color( 0.901961, 0.901961, 0.901961, 1 )
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color( 0.121569, 0.121569, 0.121569, 1 )
+
+[node name="DaysContainer" type="GridContainer"]
+margin_right = 462.0
+margin_bottom = 400.0
+custom_constants/vseparation = 0
+custom_constants/hseparation = 0
+columns = 7
+script = ExtResource( 2 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="DaySlot1" parent="." instance=ExtResource( 3 )]
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot2" parent="." instance=ExtResource( 3 )]
+margin_left = 66.0
+margin_right = 132.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot3" parent="." instance=ExtResource( 3 )]
+margin_left = 132.0
+margin_right = 198.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot4" parent="." instance=ExtResource( 3 )]
+margin_left = 198.0
+margin_right = 264.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot5" parent="." instance=ExtResource( 3 )]
+margin_left = 264.0
+margin_right = 330.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot6" parent="." instance=ExtResource( 3 )]
+margin_left = 330.0
+margin_right = 396.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot7" parent="." instance=ExtResource( 3 )]
+margin_left = 396.0
+margin_right = 462.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot8" parent="." instance=ExtResource( 3 )]
+margin_top = 66.0
+margin_bottom = 132.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot9" parent="." instance=ExtResource( 3 )]
+margin_left = 66.0
+margin_top = 66.0
+margin_right = 132.0
+margin_bottom = 132.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot10" parent="." instance=ExtResource( 3 )]
+margin_left = 132.0
+margin_top = 66.0
+margin_right = 198.0
+margin_bottom = 132.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot11" parent="." instance=ExtResource( 3 )]
+margin_left = 198.0
+margin_top = 66.0
+margin_right = 264.0
+margin_bottom = 132.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot12" parent="." instance=ExtResource( 3 )]
+margin_left = 264.0
+margin_top = 66.0
+margin_right = 330.0
+margin_bottom = 132.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot13" parent="." instance=ExtResource( 3 )]
+margin_left = 330.0
+margin_top = 66.0
+margin_right = 396.0
+margin_bottom = 132.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot14" parent="." instance=ExtResource( 3 )]
+margin_left = 396.0
+margin_top = 66.0
+margin_right = 462.0
+margin_bottom = 132.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot15" parent="." instance=ExtResource( 3 )]
+margin_top = 132.0
+margin_bottom = 198.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot16" parent="." instance=ExtResource( 3 )]
+margin_left = 66.0
+margin_top = 132.0
+margin_right = 132.0
+margin_bottom = 198.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot17" parent="." instance=ExtResource( 3 )]
+margin_left = 132.0
+margin_top = 132.0
+margin_right = 198.0
+margin_bottom = 198.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot18" parent="." instance=ExtResource( 3 )]
+margin_left = 198.0
+margin_top = 132.0
+margin_right = 264.0
+margin_bottom = 198.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot19" parent="." instance=ExtResource( 3 )]
+margin_left = 264.0
+margin_top = 132.0
+margin_right = 330.0
+margin_bottom = 198.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot20" parent="." instance=ExtResource( 3 )]
+margin_left = 330.0
+margin_top = 132.0
+margin_right = 396.0
+margin_bottom = 198.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot21" parent="." instance=ExtResource( 3 )]
+margin_left = 396.0
+margin_top = 132.0
+margin_right = 462.0
+margin_bottom = 198.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot22" parent="." instance=ExtResource( 3 )]
+margin_top = 198.0
+margin_bottom = 264.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot23" parent="." instance=ExtResource( 3 )]
+margin_left = 66.0
+margin_top = 198.0
+margin_right = 132.0
+margin_bottom = 264.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot24" parent="." instance=ExtResource( 3 )]
+margin_left = 132.0
+margin_top = 198.0
+margin_right = 198.0
+margin_bottom = 264.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot25" parent="." instance=ExtResource( 3 )]
+margin_left = 198.0
+margin_top = 198.0
+margin_right = 264.0
+margin_bottom = 264.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot26" parent="." instance=ExtResource( 3 )]
+margin_left = 264.0
+margin_top = 198.0
+margin_right = 330.0
+margin_bottom = 264.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot27" parent="." instance=ExtResource( 3 )]
+margin_left = 330.0
+margin_top = 198.0
+margin_right = 396.0
+margin_bottom = 264.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot28" parent="." instance=ExtResource( 3 )]
+margin_left = 396.0
+margin_top = 198.0
+margin_right = 462.0
+margin_bottom = 264.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot29" parent="." instance=ExtResource( 3 )]
+margin_top = 264.0
+margin_bottom = 330.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot30" parent="." instance=ExtResource( 3 )]
+margin_left = 66.0
+margin_top = 264.0
+margin_right = 132.0
+margin_bottom = 330.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot31" parent="." instance=ExtResource( 3 )]
+margin_left = 132.0
+margin_top = 264.0
+margin_right = 198.0
+margin_bottom = 330.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot32" parent="." instance=ExtResource( 3 )]
+margin_left = 198.0
+margin_top = 264.0
+margin_right = 264.0
+margin_bottom = 330.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot33" parent="." instance=ExtResource( 3 )]
+margin_left = 264.0
+margin_top = 264.0
+margin_right = 330.0
+margin_bottom = 330.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot34" parent="." instance=ExtResource( 3 )]
+margin_left = 330.0
+margin_top = 264.0
+margin_right = 396.0
+margin_bottom = 330.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot35" parent="." instance=ExtResource( 3 )]
+margin_left = 396.0
+margin_top = 264.0
+margin_right = 462.0
+margin_bottom = 330.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot36" parent="." instance=ExtResource( 3 )]
+margin_top = 330.0
+margin_bottom = 396.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot37" parent="." instance=ExtResource( 3 )]
+margin_left = 66.0
+margin_top = 330.0
+margin_right = 132.0
+margin_bottom = 396.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot38" parent="." instance=ExtResource( 3 )]
+margin_left = 132.0
+margin_top = 330.0
+margin_right = 198.0
+margin_bottom = 396.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot39" parent="." instance=ExtResource( 3 )]
+margin_left = 198.0
+margin_top = 330.0
+margin_right = 264.0
+margin_bottom = 396.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot40" parent="." instance=ExtResource( 3 )]
+margin_left = 264.0
+margin_top = 330.0
+margin_right = 330.0
+margin_bottom = 396.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot41" parent="." instance=ExtResource( 3 )]
+margin_left = 330.0
+margin_top = 330.0
+margin_right = 396.0
+margin_bottom = 396.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="DaySlot42" parent="." instance=ExtResource( 3 )]
+margin_left = 396.0
+margin_top = 330.0
+margin_right = 462.0
+margin_bottom = 396.0
+custom_styles/panel = SubResource( 1 )

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://Scripts/Classes/InventoryItem.gd" type="Script" id=1]
+[ext_resource path="res://Resources/Items/Icons/raw_chicken.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+item_id = 102
+item_name = "Raw Chicken"
+item_texture = ExtResource( 2 )
+item_price = 110
+item_description = "+50 Health 
+[b]Needs to be cooked[/b]"
+hp_restored = 50
+happiness_restored = 0
+energy_restored = 0
+fitness_restored = 0

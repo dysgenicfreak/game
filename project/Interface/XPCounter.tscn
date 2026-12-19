@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://Interface/Counter.tscn" type="PackedScene" id=1]
+[ext_resource path="res://Interface/gfx/XP.png" type="Texture" id=2]
+
+[node name="XPCounter" instance=ExtResource( 1 )]
+margin_bottom = 60.0
+rect_min_size = Vector2( 207, 60 )
+hint_tooltip = "Experience Points : Collect experience by completing jobs, Experience Points can unlock new Skills"
+mouse_filter = 1
+
+[node name="HBoxContainer" parent="." index="0"]
+margin_bottom = 55.0
+
+[node name="Label" parent="HBoxContainer" index="0"]
+margin_top = 3.0
+margin_bottom = 46.0
+
+[node name="Icon" parent="HBoxContainer" index="1"]
+margin_bottom = 50.0
+texture = ExtResource( 2 )

@@ -1,0 +1,194 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/BarEntranceBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=wave face=surprised "
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "Hey [b][CHAR_LILLY][/b]!"
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "Lilly_idle_smile",
+			"text": "[b][CHAR_PLAYER][/b]! How is it going?"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=neutral"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_010",
+			"options": [
+
+			],
+			"portrait": "",
+			"question": ""
+		},
+		{
+			"choice": "\"About that 100 bucks\"",
+			"condition": "",
+			"definition": "1628088843-366",
+			"event_id": "dialogic_011",
+			"value": "1"
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "Lilly_idle_smile",
+			"text": "I knew you'll need it!\nHere, It's yours."
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Thank you so much!"
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "Lilly_idle_smile",
+			"text": "Anytime!"
+		},
+		{
+			"call_node": {
+				"arguments": [
+
+				],
+				"method_name": "give_100_bucks",
+				"target_node_path": "/root/Game/Entities/Characters/Lilly"
+			},
+			"event_id": "dialogic_042"
+		},
+		{
+			"choice": "\"Do you need help?\"",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"condition": "",
+			"definition": "1628088694-787",
+			"event_id": "dialogic_012",
+			"value": "0"
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "lilly_idle_normal",
+			"text": "The bar is not crowded at the moment. \nI can manage on my own. Thanks for asking though."
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Alright, Let me know if you need anything"
+		},
+		{
+			"event_id": "dialogic_022",
+			"transition_duration": 0.3
+		},
+		{
+			"event_id": "dialogic_013"
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I'm glad you asked!\nCome on in, let's make  some money baby."
+		},
+		{
+			"character": "character-1630008648.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "[b]Working at the bar is still in progress.[/b]"
+		},
+		{
+			"choice": "\"About the TV.\"",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"call_node": {
+				"arguments": [
+
+				],
+				"method_name": "tv_quest",
+				"target_node_path": "/root/Game/Entities/Characters/Lilly"
+			},
+			"event_id": "dialogic_042"
+		},
+		{
+			"event_id": "dialogic_022",
+			"transition_duration": 0
+		},
+		{
+			"choice": "\"Just saying Hi\"",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "Lilly_idle_smile",
+			"text": "Alright!, see you around."
+		},
+		{
+			"event_id": "dialogic_013"
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1628086808.json",
+		"name": "lilly_interaction_0"
+	}
+}

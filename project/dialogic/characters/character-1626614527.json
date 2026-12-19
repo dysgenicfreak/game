@@ -1,0 +1,20 @@
+{
+	"color": "#ffff0000",
+	"description": "A character based on Chigurh.\n",
+	"display_name": "",
+	"display_name_bool": false,
+	"id": "character-1626614527.json",
+	"mirror_portraits": false,
+	"name": "Psychopath",
+	"nickname": "",
+	"nickname_bool": false,
+	"offset_x": 0,
+	"offset_y": 0,
+	"portraits": [
+		{
+			"name": "Default",
+			"path": ""
+		}
+	],
+	"scale": 100
+}

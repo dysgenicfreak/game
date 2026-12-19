@@ -1,0 +1,262 @@
+[gd_scene load_steps=26 format=2]
+
+[ext_resource path="res://Theme/Fonts/Archivo-SemiBold.ttf" type="DynamicFontData" id=1]
+[ext_resource path="res://Theme/buttonsstyles/DarkGreyWithWhiteBorder_NORMAL.tres" type="StyleBox" id=2]
+[ext_resource path="res://Theme/buttonsstyles/DarkGreyWithWhiteBorder_HOVER.tres" type="StyleBox" id=3]
+[ext_resource path="res://Theme/buttonsstyles/DarkGreyWithWhiteBorder_Pressed.tres" type="StyleBox" id=4]
+[ext_resource path="res://Interface/TimeLineMaker/PositionPicker.tscn" type="PackedScene" id=5]
+[ext_resource path="res://Theme/Fonts/Archivo-Regular.ttf" type="DynamicFontData" id=6]
+[ext_resource path="res://Theme/RXG-Theme/Styles/TitleFont.tres" type="DynamicFont" id=7]
+[ext_resource path="res://Scenes/Areas/GNH/GNHTimelineMaker/Selector.gd" type="Script" id=8]
+[ext_resource path="res://Interface/TimeLineMaker/PositionSelector.tscn" type="PackedScene" id=9]
+[ext_resource path="res://Scenes/Areas/GNH/GNHTimelineMaker/GnhTimelineMaker.gd" type="Script" id=10]
+[ext_resource path="res://Scenes/Areas/GNH/GNHTimelineMaker/SexPositionsPicker.gd" type="Script" id=11]
+[ext_resource path="res://Scenes/Areas/GNH/GNHTimelineMaker/DemandShower.tscn" type="PackedScene" id=12]
+[ext_resource path="res://Scenes/Areas/GNH/GNHTimelineMaker/ClientDemands.gd" type="Script" id=13]
+[ext_resource path="res://Scenes/Areas/GNH/GNHTimelineMaker/SelectedTags.gd" type="Script" id=14]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_pressed.tres" type="StyleBox" id=15]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_hover.tres" type="StyleBox" id=16]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_normal.tres" type="StyleBox" id=17]
+[ext_resource path="res://Theme/Fonts/Archivo-Bold.ttf" type="DynamicFontData" id=18]
+
+[sub_resource type="StyleBoxFlat" id=1]
+content_margin_left = 50.0
+content_margin_right = 50.0
+content_margin_top = 10.0
+content_margin_bottom = 10.0
+bg_color = Color( 0.235294, 0.309804, 0.533333, 0.709804 )
+
+[sub_resource type="DynamicFont" id=2]
+size = 51
+use_mipmaps = true
+use_filter = true
+font_data = ExtResource( 6 )
+
+[sub_resource type="DynamicFont" id=3]
+size = 48
+outline_size = 2
+outline_color = Color( 0.109804, 0.0823529, 0.415686, 1 )
+use_filter = true
+extra_spacing_char = 1
+font_data = ExtResource( 1 )
+
+[sub_resource type="StyleBoxFlat" id=4]
+content_margin_left = 50.0
+content_margin_right = 50.0
+content_margin_top = 50.0
+content_margin_bottom = 50.0
+bg_color = Color( 0.215686, 0.215686, 0.215686, 1 )
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+
+[sub_resource type="DynamicFont" id=5]
+size = 60
+outline_size = 2
+outline_color = Color( 0.109804, 0.0823529, 0.415686, 1 )
+use_filter = true
+extra_spacing_char = 1
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=6]
+size = 40
+outline_color = Color( 0.109804, 0.0823529, 0.415686, 1 )
+use_filter = true
+extra_spacing_char = 1
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=7]
+size = 48
+use_filter = true
+font_data = ExtResource( 18 )
+
+[node name="TimelineMaker" type="PanelContainer"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+rect_min_size = Vector2( 1920, 1080 )
+custom_styles/panel = SubResource( 1 )
+script = ExtResource( 10 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+margin_left = 50.0
+margin_top = 10.0
+margin_right = 1870.0
+margin_bottom = 1070.0
+
+[node name="Hbox" type="HBoxContainer" parent="CenterContainer"]
+margin_left = 27.0
+margin_top = 19.0
+margin_right = 1792.0
+margin_bottom = 1040.0
+custom_constants/separation = 25
+
+[node name="ClientDemands" type="VBoxContainer" parent="CenterContainer/Hbox"]
+margin_top = 110.0
+margin_right = 500.0
+margin_bottom = 910.0
+rect_min_size = Vector2( 500, 800 )
+size_flags_vertical = 4
+custom_constants/separation = 25
+script = ExtResource( 13 )
+demand_shower = ExtResource( 12 )
+selector_paths = NodePath("../VBoxContainer/SexPositionsPicker")
+pos_selector_path = NodePath("../../PositionsSelector")
+chosen_demands_path = NodePath("../SelectedTags")
+
+[node name="Label" type="Label" parent="CenterContainer/Hbox/ClientDemands"]
+margin_right = 500.0
+margin_bottom = 56.0
+custom_fonts/font = SubResource( 2 )
+text = "Client Demands :"
+
+[node name="demadnsList" type="VBoxContainer" parent="CenterContainer/Hbox/ClientDemands"]
+margin_top = 81.0
+margin_right = 500.0
+margin_bottom = 126.0
+
+[node name="DemandShower" parent="CenterContainer/Hbox/ClientDemands/demadnsList" instance=ExtResource( 12 )]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/Hbox"]
+margin_left = 525.0
+margin_right = 1240.0
+margin_bottom = 1021.0
+custom_constants/separation = 25
+
+[node name="Label" type="Label" parent="CenterContainer/Hbox/VBoxContainer"]
+margin_right = 715.0
+margin_bottom = 71.0
+custom_fonts/font = ExtResource( 7 )
+text = "Choose your positions:"
+align = 1
+
+[node name="SexPositionsPicker" type="HBoxContainer" parent="CenterContainer/Hbox/VBoxContainer"]
+margin_top = 96.0
+margin_right = 715.0
+margin_bottom = 796.0
+rect_min_size = Vector2( 700, 700 )
+custom_constants/separation = 10
+alignment = 1
+script = ExtResource( 11 )
+node_o = NodePath("../../../..")
+button = ExtResource( 5 )
+
+[node name="StartButton" type="Button" parent="CenterContainer/Hbox/VBoxContainer"]
+margin_top = 821.0
+margin_right = 715.0
+margin_bottom = 921.0
+rect_min_size = Vector2( 400, 100 )
+custom_styles/hover = ExtResource( 3 )
+custom_styles/pressed = ExtResource( 4 )
+custom_styles/normal = ExtResource( 2 )
+custom_fonts/font = SubResource( 3 )
+text = "Start [5 Energy]"
+
+[node name="BackButton" type="Button" parent="CenterContainer/Hbox/VBoxContainer"]
+margin_top = 946.0
+margin_right = 715.0
+margin_bottom = 1021.0
+rect_min_size = Vector2( 400, 75 )
+custom_styles/hover = ExtResource( 3 )
+custom_styles/pressed = ExtResource( 4 )
+custom_styles/normal = ExtResource( 2 )
+custom_fonts/font = SubResource( 3 )
+text = "Back"
+
+[node name="SelectedTags" type="VBoxContainer" parent="CenterContainer/Hbox"]
+margin_left = 1265.0
+margin_top = 110.0
+margin_right = 1765.0
+margin_bottom = 910.0
+rect_min_size = Vector2( 500, 800 )
+size_flags_vertical = 4
+custom_constants/separation = 25
+script = ExtResource( 14 )
+demand_shower = ExtResource( 12 )
+selector_paths = NodePath("../VBoxContainer/SexPositionsPicker")
+
+[node name="Label" type="Label" parent="CenterContainer/Hbox/SelectedTags"]
+margin_right = 500.0
+margin_bottom = 56.0
+custom_fonts/font = SubResource( 2 )
+text = "Selected positions:"
+
+[node name="list" type="VBoxContainer" parent="CenterContainer/Hbox/SelectedTags"]
+margin_top = 81.0
+margin_right = 500.0
+margin_bottom = 81.0
+
+[node name="PositionsSelector" type="PanelContainer" parent="CenterContainer"]
+visible = false
+margin_left = 410.0
+margin_top = 30.0
+margin_right = 1410.0
+margin_bottom = 1030.0
+rect_min_size = Vector2( 1000, 1000 )
+custom_styles/panel = SubResource( 4 )
+
+[node name="BG" type="Node2D" parent="CenterContainer/PositionsSelector"]
+show_behind_parent = true
+position = Vector2( -486.148, -61.0714 )
+
+[node name="ColorRect" type="ColorRect" parent="CenterContainer/PositionsSelector/BG"]
+margin_right = 40.0
+margin_bottom = 40.0
+rect_min_size = Vector2( 2000, 1100 )
+color = Color( 0.180392, 0.152941, 0.388235, 0.403922 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/PositionsSelector"]
+margin_left = 50.0
+margin_top = 50.0
+margin_right = 950.0
+margin_bottom = 950.0
+
+[node name="Selector" type="GridContainer" parent="CenterContainer/PositionsSelector/VBoxContainer"]
+margin_right = 900.0
+margin_bottom = 781.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+columns = 4
+script = ExtResource( 8 )
+pos_selector = ExtResource( 9 )
+
+[node name="PosName" type="Label" parent="CenterContainer/PositionsSelector/VBoxContainer"]
+margin_top = 785.0
+margin_right = 900.0
+margin_bottom = 851.0
+custom_fonts/font = SubResource( 5 )
+custom_constants/line_spacing = -70
+
+[node name="Tags" type="Label" parent="CenterContainer/PositionsSelector/VBoxContainer"]
+margin_top = 855.0
+margin_right = 900.0
+margin_bottom = 900.0
+custom_fonts/font = SubResource( 6 )
+custom_constants/line_spacing = -70
+
+[node name="ExitButton" type="Node2D" parent="CenterContainer/PositionsSelector"]
+
+[node name="ExitBUtton" type="Button" parent="CenterContainer/PositionsSelector/ExitButton"]
+margin_left = 1014.12
+margin_top = 6.72717
+margin_right = 1110.12
+margin_bottom = 102.727
+rect_min_size = Vector2( 96, 96 )
+custom_styles/hover = ExtResource( 16 )
+custom_styles/pressed = ExtResource( 15 )
+custom_styles/normal = ExtResource( 17 )
+custom_fonts/font = SubResource( 7 )
+custom_colors/font_color = Color( 0.952941, 0.054902, 0.054902, 1 )
+text = "X"
+__meta__ = {
+"_edit_use_anchors_": false
+}
+[connection signal="pressed" from="CenterContainer/Hbox/VBoxContainer/StartButton" to="." method="_on_StartButton_pressed"]
+[connection signal="pressed" from="CenterContainer/Hbox/VBoxContainer/BackButton" to="." method="_on_BackButton_pressed"]
+[connection signal="pressed" from="CenterContainer/PositionsSelector/ExitButton/ExitBUtton" to="." method="_on_ExitBUtton_pressed"]

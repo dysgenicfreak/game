@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://Scripts/Classes/PhoneMessage.gd" type="Script" id=1]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/CharacterIcons/LanaIcon.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+message_id = 2
+sender_name = "Lana"
+sender_icon = ExtResource( 2 )
+message_title = "Congratulatoins"
+message_text = "Congratulations!
+You can now work at the hotel.
+You can check the job offers at the GNH App on your phone.
+
+"

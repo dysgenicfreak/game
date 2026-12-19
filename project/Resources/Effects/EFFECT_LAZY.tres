@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=2]
+
+[ext_resource path="res://Scripts/Classes/Effects.gd" type="Script" id=1]
+
+[resource]
+script = ExtResource( 1 )
+effect_id = 6
+good_effect = false
+effect_name = "Lazy"
+effect_description = "-You lose 10 Fitness points every day.
+-You sleep extra hours."
+effect_condition = "You have'nt worked out in a while."
+notification_message = "You are Lazy!"

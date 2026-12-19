@@ -1,0 +1,126 @@
+[gd_scene load_steps=8 format=2]
+
+[ext_resource path="res://Interface/DialogueManager/ResultContainerCenter.gd" type="Script" id=1]
+[ext_resource path="res://Theme/Fonts/CARLITO-BOLD.TTF" type="DynamicFontData" id=2]
+[ext_resource path="res://Interface/VFX/VFX_Counter.tscn" type="PackedScene" id=3]
+
+[sub_resource type="StyleBoxFlat" id=1]
+content_margin_bottom = 15.0
+bg_color = Color( 0.223529, 0.239216, 0.32549, 1 )
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color( 0, 0, 0, 0.721569 )
+shadow_size = 10
+
+[sub_resource type="StyleBoxFlat" id=2]
+content_margin_left = 5.0
+content_margin_right = 5.0
+content_margin_top = 5.0
+content_margin_bottom = 5.0
+bg_color = Color( 0.309804, 0.623529, 0.92549, 1 )
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+
+[sub_resource type="DynamicFont" id=3]
+size = 58
+outline_size = 3
+outline_color = Color( 0.0784314, 0.0705882, 0.431373, 1 )
+use_filter = true
+font_data = ExtResource( 2 )
+
+[sub_resource type="StyleBoxFlat" id=4]
+content_margin_left = 0.0
+content_margin_top = 10.0
+content_margin_bottom = 10.0
+bg_color = Color( 0.329412, 0.678431, 0.847059, 1 )
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="ResultContainerCenter" type="CenterContainer"]
+pause_mode = 2
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_left = -3.0
+margin_top = -5.0
+margin_right = -3.0
+margin_bottom = -5.0
+rect_min_size = Vector2( 1920, 1080 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+vfx_instance = ExtResource( 3 )
+
+[node name="ResultContainer" type="PanelContainer" parent="." groups=[
+"res_con_hider",
+]]
+margin_left = 660.0
+margin_top = 390.0
+margin_right = 1260.0
+margin_bottom = 690.0
+rect_min_size = Vector2( 600, 300 )
+custom_styles/panel = SubResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ResultContainer"]
+margin_left = 3.0
+margin_top = 3.0
+margin_right = 597.0
+margin_bottom = 285.0
+custom_constants/separation = 10
+
+[node name="Title" type="Label" parent="ResultContainer/VBoxContainer" groups=[
+"res_con_hider",
+]]
+margin_right = 594.0
+margin_bottom = 69.0
+custom_styles/normal = SubResource( 2 )
+custom_fonts/font = SubResource( 3 )
+text = "Title"
+align = 1
+valign = 1
+
+[node name="outcome" type="Label" parent="ResultContainer/VBoxContainer" groups=[
+"res_con_hider",
+]]
+margin_top = 79.0
+margin_right = 594.0
+margin_bottom = 228.0
+size_flags_vertical = 7
+align = 1
+valign = 1
+
+[node name="VFXVContainer" type="HBoxContainer" parent="ResultContainer/VBoxContainer"]
+margin_top = 238.0
+margin_right = 594.0
+margin_bottom = 238.0
+custom_constants/separation = 20
+alignment = 1
+
+[node name="OkayButton" type="Button" parent="ResultContainer/VBoxContainer" groups=[
+"res_con_hider",
+]]
+margin_left = 147.0
+margin_top = 248.0
+margin_right = 447.0
+margin_bottom = 282.0
+rect_min_size = Vector2( 300, 0 )
+size_flags_horizontal = 4
+custom_styles/normal = SubResource( 4 )
+text = "Okay"
+
+[connection signal="pressed" from="ResultContainer/VBoxContainer/OkayButton" to="." method="_on_OkayButton_pressed"]

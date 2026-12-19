@@ -1,0 +1,227 @@
+[gd_scene load_steps=17 format=2]
+
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Hotel_Boobjob_1/Hotel_BoobJob_1_Scene.gd" type="Script" id=1]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Hotel_Boobjob_1/DBData/HotelBoobJob_ske.json" type="GDDragonBonesResource" id=2]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Hotel_Boobjob_1/DBData/HotelBoobJob_tex.png" type="Texture" id=3]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Hotel_Boobjob_1/GDDragonBones.gd" type="Script" id=4]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_normal.tres" type="StyleBox" id=5]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_pressed.tres" type="StyleBox" id=6]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_hover.tres" type="StyleBox" id=7]
+[ext_resource path="res://Theme/Fonts/Archivo-Bold.ttf" type="DynamicFontData" id=8]
+[ext_resource path="res://Scenes/SexScenes/Common/Parallax.gd" type="Script" id=9]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Hotel_Boobjob_1/GFSX/BluredBg copy.png" type="Texture" id=10]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Hotel_Boobjob_1/GFSX/Bede.png" type="Texture" id=11]
+
+[sub_resource type="Animation" id=1]
+resource_name = "flash"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.2, 0.3, 0.5, 0.8 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0.501961 ), Color( 1, 1, 1, 0.607843 ), Color( 1, 1, 1, 0 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ true ]
+}
+
+[sub_resource type="StyleBoxEmpty" id=2]
+content_margin_left = 10.0
+content_margin_right = 10.0
+content_margin_top = 20.0
+content_margin_bottom = 20.0
+
+[sub_resource type="DynamicFont" id=3]
+resource_local_to_scene = true
+size = 48
+outline_size = 2
+outline_color = Color( 0.294118, 0.294118, 0.294118, 1 )
+use_filter = true
+font_data = ExtResource( 8 )
+
+[sub_resource type="ButtonGroup" id=4]
+
+[sub_resource type="StyleBoxFlat" id=5]
+
+[node name="Hotel_BoobJob_1_Scene" type="Node2D"]
+script = ExtResource( 1 )
+id = 204
+type = 1
+
+[node name="Background" type="Node2D" parent="."]
+script = ExtResource( 9 )
+influence = -0.1
+
+[node name="Hotel_Bg" type="Sprite" parent="Background"]
+position = Vector2( 956.938, 602.089 )
+scale = Vector2( 1.12263, 1 )
+texture = ExtResource( 10 )
+
+[node name="Characters" type="Node2D" parent="."]
+
+[node name="Bede" type="Sprite" parent="Characters"]
+position = Vector2( 949.728, 1037.26 )
+texture = ExtResource( 11 )
+
+[node name="GDDragonBones" type="GDDragonBones" parent="Characters"]
+position = Vector2( 955.258, 595.355 )
+texture = ExtResource( 3 )
+resource = ExtResource( 2 )
+playback/play = true
+playback/curr_animation = "idle"
+script = ExtResource( 4 )
+
+[node name="CumFlash" type="ColorRect" parent="."]
+visible = false
+modulate = Color( 1, 1, 1, 0 )
+anchor_right = 1.0
+anchor_bottom = 1.0
+rect_min_size = Vector2( 1920, 1080 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="CumFlash"]
+anims/flash = SubResource( 1 )
+
+[node name="UIControl" type="PanelContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+rect_min_size = Vector2( 1920, 1080 )
+custom_styles/panel = SubResource( 2 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="HBox" type="HBoxContainer" parent="UIControl"]
+margin_left = 10.0
+margin_top = 20.0
+margin_right = 1910.0
+margin_bottom = 100.0
+size_flags_vertical = 0
+
+[node name="Anim1" type="Button" parent="UIControl/HBox"]
+margin_right = 80.0
+margin_bottom = 80.0
+rect_min_size = Vector2( 80, 80 )
+custom_styles/hover = ExtResource( 7 )
+custom_styles/pressed = ExtResource( 6 )
+custom_styles/normal = ExtResource( 5 )
+custom_fonts/font = SubResource( 3 )
+custom_colors/font_color_disabled = Color( 0.211765, 0.211765, 0.211765, 1 )
+custom_colors/font_color = Color( 0.976471, 0.976471, 0.976471, 1 )
+custom_colors/font_color_hover = Color( 0.207843, 0.447059, 0.72549, 1 )
+custom_colors/font_color_pressed = Color( 1, 1, 1, 1 )
+toggle_mode = true
+group = SubResource( 4 )
+text = "1"
+
+[node name="Anim2" type="Button" parent="UIControl/HBox"]
+margin_left = 84.0
+margin_right = 164.0
+margin_bottom = 80.0
+rect_min_size = Vector2( 80, 80 )
+custom_styles/hover = ExtResource( 7 )
+custom_styles/pressed = ExtResource( 6 )
+custom_styles/normal = ExtResource( 5 )
+custom_fonts/font = SubResource( 3 )
+custom_colors/font_color_disabled = Color( 0.211765, 0.211765, 0.211765, 1 )
+custom_colors/font_color = Color( 0.976471, 0.976471, 0.976471, 1 )
+custom_colors/font_color_hover = Color( 0.207843, 0.447059, 0.72549, 1 )
+custom_colors/font_color_pressed = Color( 1, 1, 1, 1 )
+toggle_mode = true
+group = SubResource( 4 )
+text = "2"
+
+[node name="Anim3" type="Button" parent="UIControl/HBox"]
+margin_left = 168.0
+margin_right = 248.0
+margin_bottom = 80.0
+rect_min_size = Vector2( 80, 80 )
+custom_styles/hover = ExtResource( 7 )
+custom_styles/pressed = ExtResource( 6 )
+custom_styles/normal = ExtResource( 5 )
+custom_fonts/font = SubResource( 3 )
+custom_colors/font_color_disabled = Color( 0.211765, 0.211765, 0.211765, 1 )
+custom_colors/font_color = Color( 0.976471, 0.976471, 0.976471, 1 )
+custom_colors/font_color_hover = Color( 0.207843, 0.447059, 0.72549, 1 )
+custom_colors/font_color_pressed = Color( 1, 1, 1, 1 )
+toggle_mode = true
+group = SubResource( 4 )
+text = "3"
+
+[node name="Anim4" type="Button" parent="UIControl/HBox"]
+margin_left = 252.0
+margin_right = 332.0
+margin_bottom = 80.0
+rect_min_size = Vector2( 80, 80 )
+custom_styles/hover = ExtResource( 7 )
+custom_styles/pressed = ExtResource( 6 )
+custom_styles/normal = ExtResource( 5 )
+custom_fonts/font = SubResource( 3 )
+custom_colors/font_color_disabled = Color( 0.211765, 0.211765, 0.211765, 1 )
+custom_colors/font_color = Color( 0.976471, 0.976471, 0.976471, 1 )
+custom_colors/font_color_hover = Color( 0.207843, 0.447059, 0.72549, 1 )
+custom_colors/font_color_pressed = Color( 1, 1, 1, 1 )
+toggle_mode = true
+group = SubResource( 4 )
+text = "4"
+
+[node name="Anim5" type="Button" parent="UIControl/HBox"]
+margin_left = 336.0
+margin_right = 416.0
+margin_bottom = 80.0
+rect_min_size = Vector2( 80, 80 )
+custom_styles/hover = ExtResource( 7 )
+custom_styles/pressed = ExtResource( 6 )
+custom_styles/normal = ExtResource( 5 )
+custom_fonts/font = SubResource( 3 )
+custom_colors/font_color_disabled = Color( 0.211765, 0.211765, 0.211765, 1 )
+custom_colors/font_color = Color( 0.976471, 0.976471, 0.976471, 1 )
+custom_colors/font_color_hover = Color( 0.207843, 0.447059, 0.72549, 1 )
+custom_colors/font_color_pressed = Color( 1, 1, 1, 1 )
+toggle_mode = true
+group = SubResource( 4 )
+text = "5"
+
+[node name="VSeparator" type="VSeparator" parent="UIControl/HBox"]
+margin_left = 420.0
+margin_right = 1785.0
+margin_bottom = 80.0
+size_flags_horizontal = 3
+custom_styles/separator = SubResource( 5 )
+
+[node name="Skip" type="Button" parent="UIControl/HBox"]
+margin_left = 1789.0
+margin_right = 1900.0
+margin_bottom = 80.0
+rect_min_size = Vector2( 80, 80 )
+custom_styles/hover = ExtResource( 7 )
+custom_styles/pressed = ExtResource( 6 )
+custom_styles/normal = ExtResource( 5 )
+custom_fonts/font = SubResource( 3 )
+custom_colors/font_color_disabled = Color( 0.211765, 0.211765, 0.211765, 1 )
+custom_colors/font_color = Color( 0.976471, 0.976471, 0.976471, 1 )
+custom_colors/font_color_hover = Color( 0.207843, 0.447059, 0.72549, 1 )
+custom_colors/font_color_pressed = Color( 1, 1, 1, 1 )
+text = "Skip"
+[connection signal="pressed" from="UIControl/HBox/Anim1" to="." method="_on_Anim1_pressed"]
+[connection signal="pressed" from="UIControl/HBox/Anim2" to="." method="_on_Anim2_pressed"]
+[connection signal="pressed" from="UIControl/HBox/Anim3" to="." method="_on_Anim3_pressed"]
+[connection signal="pressed" from="UIControl/HBox/Anim4" to="." method="_on_Anim4_pressed"]
+[connection signal="pressed" from="UIControl/HBox/Anim5" to="." method="_on_Anim5_pressed"]
+[connection signal="pressed" from="UIControl/HBox/Skip" to="." method="_on_Skip_pressed"]

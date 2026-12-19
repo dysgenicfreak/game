@@ -1,0 +1,33 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/SexShopEntranceBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Hmmm. It's closed at the moment.\nIt opens at 9 AM"
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1632919355.json",
+		"name": "sex_shop_closed"
+	}
+}

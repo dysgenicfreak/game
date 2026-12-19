@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://Theme/Fonts/counters_font.tres" type="DynamicFont" id=1]
+[ext_resource path="res://Theme/Groups/CusomizationCategroyGroup.tres" type="ButtonGroup" id=2]
+
+[node name="CategoryButton" type="Button"]
+margin_right = 235.0
+margin_bottom = 100.0
+rect_min_size = Vector2( 100, 100 )
+size_flags_horizontal = 3
+size_flags_vertical = 3
+custom_fonts/font = ExtResource( 1 )
+keep_pressed_outside = true
+group = ExtResource( 2 )
+text = "Category"
+__meta__ = {
+"_edit_use_anchors_": false
+}

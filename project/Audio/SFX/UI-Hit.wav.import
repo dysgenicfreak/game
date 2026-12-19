@@ -1,0 +1,21 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/UI-Hit.wav-ff3c76b44319d99e56fd6f6dc71e7092.sample"
+
+[deps]
+
+source_file="res://Audio/SFX/UI-Hit.wav"
+dest_files=[ "res://.import/UI-Hit.wav-ff3c76b44319d99e56fd6f6dc71e7092.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop=false
+compress/mode=0

@@ -1,0 +1,227 @@
+[gd_scene load_steps=25 format=2]
+
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/GNHHover.png" type="Texture" id=1]
+[ext_resource path="res://Dialogues/Backgrounds/BackgroundBlurEffect.tscn" type="PackedScene" id=2]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/GNHDisabled.png" type="Texture" id=3]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/BarDisabled.png" type="Texture" id=4]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/GymNormal.png" type="Texture" id=5]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/SupermarketNormal.png" type="Texture" id=6]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/SupermarketDisabled.png" type="Texture" id=7]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/GymDisabled.png" type="Texture" id=8]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/ClothesSHopDisabled.png" type="Texture" id=9]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/GNHNormal.png" type="Texture" id=10]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/SupermarketHover.png" type="Texture" id=11]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/ClothesSHopHover.png" type="Texture" id=12]
+[ext_resource path="res://Interface/Map/GFX/Map_ps.png" type="Texture" id=13]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/ClothesSHopNormal.png" type="Texture" id=14]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/GymHover.png" type="Texture" id=15]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/BarHover.png" type="Texture" id=16]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/BarNormal.png" type="Texture" id=17]
+[ext_resource path="res://Interface/Map/ColorRect.gd" type="Script" id=19]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/SimpleHouse1Disabled.png" type="Texture" id=20]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/SimpleHouse1Normal.png" type="Texture" id=21]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/SimpleHouse1Hover.png" type="Texture" id=22]
+
+[sub_resource type="Animation" id=10]
+length = 24.0
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 12, 17.2, 20.2 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Color( 0.643137, 0.623529, 0.913725, 1 ), Color( 0.968627, 0.972549, 0.878431, 1 ), Color( 1, 0.984314, 0.733333, 1 ), Color( 1, 0.788235, 0.682353, 1 ) ]
+}
+
+[sub_resource type="Shader" id=11]
+code = "shader_type canvas_item;
+
+uniform float blur_amount : hint_range(0, 5);
+
+void fragment() {
+	COLOR = textureLod(SCREEN_TEXTURE, SCREEN_UV, blur_amount);
+}"
+
+[sub_resource type="ShaderMaterial" id=12]
+resource_local_to_scene = true
+shader = SubResource( 11 )
+shader_param/blur_amount = 1.0
+
+[node name="City1bG" type="Node2D"]
+z_index = -50
+
+[node name="CityMap" type="Node2D" parent="."]
+__meta__ = {
+"_edit_horizontal_guides_": [ 376.364, 819.729 ],
+"_edit_vertical_guides_": [ 329.674, 1615.67, 868.936 ]
+}
+
+[node name="Map" type="Sprite" parent="CityMap"]
+texture = ExtResource( 13 )
+centered = false
+
+[node name="ButtonsContainer" type="Node2D" parent="CityMap"]
+__meta__ = {
+"_edit_lock_": true
+}
+
+[node name="HomeAreaButton" type="TextureButton" parent="CityMap/ButtonsContainer" groups=[
+"city_area_button",
+]]
+margin_left = 843.141
+margin_top = 834.529
+margin_right = 1120.14
+margin_bottom = 1022.53
+texture_normal = ExtResource( 21 )
+texture_pressed = ExtResource( 21 )
+texture_hover = ExtResource( 22 )
+texture_disabled = ExtResource( 20 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="BarAreaButton" type="TextureButton" parent="CityMap/ButtonsContainer" groups=[
+"city_area_button",
+]]
+margin_left = 303.241
+margin_top = 286.073
+margin_right = 482.241
+margin_bottom = 443.073
+texture_normal = ExtResource( 17 )
+texture_pressed = ExtResource( 17 )
+texture_hover = ExtResource( 16 )
+texture_disabled = ExtResource( 4 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="GNHAreaButton" type="TextureButton" parent="CityMap/ButtonsContainer" groups=[
+"city_area_button",
+]]
+margin_left = 996.992
+margin_top = 126.292
+margin_right = 1377.99
+margin_bottom = 561.292
+texture_normal = ExtResource( 10 )
+texture_pressed = ExtResource( 10 )
+texture_hover = ExtResource( 1 )
+texture_disabled = ExtResource( 3 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="PhotoStudioAreaButton" type="TextureButton" parent="CityMap/ButtonsContainer" groups=[
+"city_area_button",
+]]
+margin_left = -42.6045
+margin_top = 817.483
+margin_right = 234.395
+margin_bottom = 1005.48
+texture_normal = ExtResource( 21 )
+texture_pressed = ExtResource( 21 )
+texture_hover = ExtResource( 22 )
+texture_disabled = ExtResource( 20 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="GymAreaButton" type="TextureButton" parent="CityMap/ButtonsContainer" groups=[
+"city_area_button",
+]]
+margin_left = 195.197
+margin_top = 537.499
+margin_right = 485.197
+margin_bottom = 741.499
+texture_normal = ExtResource( 5 )
+texture_pressed = ExtResource( 5 )
+texture_hover = ExtResource( 15 )
+texture_disabled = ExtResource( 8 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="SexShopAreaButton" type="TextureButton" parent="CityMap/ButtonsContainer" groups=[
+"city_area_button",
+]]
+margin_left = 517.151
+margin_top = 263.201
+margin_right = 794.151
+margin_bottom = 451.201
+texture_normal = ExtResource( 21 )
+texture_pressed = ExtResource( 21 )
+texture_hover = ExtResource( 22 )
+texture_disabled = ExtResource( 20 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="ClothesShopAreaButton" type="TextureButton" parent="CityMap/ButtonsContainer" groups=[
+"city_area_button",
+]]
+margin_left = 230.367
+margin_top = 825.023
+margin_right = 507.367
+margin_bottom = 1013.02
+texture_normal = ExtResource( 14 )
+texture_pressed = ExtResource( 14 )
+texture_hover = ExtResource( 12 )
+texture_disabled = ExtResource( 9 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="SuperMarketAreaButton2" type="TextureButton" parent="CityMap/ButtonsContainer" groups=[
+"city_area_button",
+]]
+margin_left = 1597.75
+margin_top = 505.591
+margin_right = 1921.75
+margin_bottom = 695.591
+texture_normal = ExtResource( 6 )
+texture_pressed = ExtResource( 6 )
+texture_hover = ExtResource( 11 )
+texture_disabled = ExtResource( 7 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="PharmacyAreaButton3" type="TextureButton" parent="CityMap/ButtonsContainer" groups=[
+"city_area_button",
+]]
+margin_left = -376.684
+margin_top = -134.991
+margin_right = -99.6838
+margin_bottom = 53.0088
+texture_normal = ExtResource( 21 )
+texture_pressed = ExtResource( 21 )
+texture_hover = ExtResource( 22 )
+texture_disabled = ExtResource( 20 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="CanvasModualte" type="CanvasModulate" parent="CityMap"]
+color = Color( 0.891887, 0.890262, 0.886752, 1 )
+script = ExtResource( 19 )
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="CityMap/CanvasModualte"]
+autoplay = "daycycle"
+anims/daycycle = SubResource( 10 )
+
+[node name="BackgroundBlurEffect" parent="." instance=ExtResource( 2 )]
+material = SubResource( 12 )
+
+[connection signal="pressed" from="CityMap/ButtonsContainer/HomeAreaButton" to="CityMap/ButtonsContainer/HomeAreaButton" method="_on_pressed"]
+[connection signal="pressed" from="CityMap/ButtonsContainer/BarAreaButton" to="CityMap/ButtonsContainer/BarAreaButton" method="_on_pressed"]
+[connection signal="pressed" from="CityMap/ButtonsContainer/GNHAreaButton" to="CityMap/ButtonsContainer/GNHAreaButton" method="_on_pressed"]
+[connection signal="pressed" from="CityMap/ButtonsContainer/PhotoStudioAreaButton" to="CityMap/ButtonsContainer/PhotoStudioAreaButton" method="_on_pressed"]
+[connection signal="pressed" from="CityMap/ButtonsContainer/GymAreaButton" to="CityMap/ButtonsContainer/GymAreaButton" method="_on_pressed"]
+[connection signal="pressed" from="CityMap/ButtonsContainer/SexShopAreaButton" to="CityMap/ButtonsContainer/SexShopAreaButton" method="_on_pressed"]
+[connection signal="pressed" from="CityMap/ButtonsContainer/ClothesShopAreaButton" to="CityMap/ButtonsContainer/ClothesShopAreaButton" method="_on_pressed"]
+[connection signal="pressed" from="CityMap/ButtonsContainer/SuperMarketAreaButton2" to="CityMap/ButtonsContainer/SuperMarketAreaButton2" method="_on_pressed"]
+[connection signal="pressed" from="CityMap/ButtonsContainer/PharmacyAreaButton3" to="CityMap/ButtonsContainer/PharmacyAreaButton3" method="_on_pressed"]

@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=2]
+
+[ext_resource path="res://Interface/GymAreaManager.gd" type="Script" id=1]
+
+[node name="GymAreaManager" type="Node2D" groups=[
+"gym_area_manager",
+]]
+script = ExtResource( 1 )
+area_code = "2"
+area_name = "Gym"
+default_area = "GymEntrance"
+GUID = "gym_area_manager"
+locations = {
+"GymEntrance": "res://Scenes/Areas/Gym/GymEntrance/GymEnranceScene.tscn",
+"GymPrivateLessons": "res://Scenes/Areas/Gym/GymPrivateLessons/GymPrivateLessonsScene.tscn"
+}

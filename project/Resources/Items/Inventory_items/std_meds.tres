@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://Scripts/Classes/InventoryItem.gd" type="Script" id=1]
+[ext_resource path="res://Resources/Items/Icons/std_meds_icon.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+item_id = 106
+item_name = "STD Medication"
+item_texture = ExtResource( 2 )
+item_price = 24
+item_description = "Cures STDs.
+[You can not buy this item at the Shop]"
+hp_restored = 0
+happiness_restored = 0
+energy_restored = 0
+fitness_restored = 0

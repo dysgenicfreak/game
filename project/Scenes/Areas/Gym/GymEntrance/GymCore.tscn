@@ -1,0 +1,178 @@
+[gd_scene load_steps=25 format=2]
+
+[ext_resource path="res://Scripts/InteractiveTextureButton.gd" type="Script" id=1]
+[ext_resource path="res://Scenes/Areas/Common/PawnController.gd" type="Script" id=2]
+[ext_resource path="res://Scenes/Areas/Gym/GymEntrance/DayLight.gd" type="Script" id=3]
+[ext_resource path="res://Scenes/Areas/Gym/GymEntrance/GFX/Buttons/LiftButton.png" type="Texture" id=4]
+[ext_resource path="res://Scenes/Areas/Gym/GymEntrance/GFX/Buttons/ShowerDOor.png" type="Texture" id=5]
+[ext_resource path="res://Scenes/Areas/Gym/GymEntrance/GFX/Buttons/YogaDoor.png" type="Texture" id=6]
+[ext_resource path="res://Scenes/Areas/Gym/GymEntrance/GFX/LightMask.png" type="Texture" id=7]
+[ext_resource path="res://Scenes/Areas/Gym/GymEntrance/GFX/Ball.png" type="Texture" id=8]
+[ext_resource path="res://Scenes/Areas/Gym/GymEntrance/GFX/BG.png" type="Texture" id=9]
+[ext_resource path="res://Interface/Pawns/Clark/ClarkPawnNormal.png" type="Texture" id=10]
+[ext_resource path="res://Scenes/Areas/Gym/GymEntrance/GFX/lampOff.png" type="Texture" id=11]
+[ext_resource path="res://Interface/Pawns/Clark/ClarkPawnHover.png" type="Texture" id=12]
+[ext_resource path="res://Scenes/Areas/Gym/GymEntrance/GFX/Buttons/LiftButtonHover.png" type="Texture" id=13]
+[ext_resource path="res://Scenes/Areas/Gym/GymEntrance/GFX/Buttons/ShowerDoorHover.png" type="Texture" id=14]
+[ext_resource path="res://Scenes/Areas/Gym/GymEntrance/GFX/Buttons/YogaDoorHover.png" type="Texture" id=15]
+[ext_resource path="res://Scenes/Areas/Gym/GymEntrance/GFX/lampOn.png" type="Texture" id=16]
+[ext_resource path="res://Interface/Pawns/PawnShadow.png" type="Texture" id=17]
+[ext_resource path="res://Scenes/Areas/Gym/GymEntrance/GFX/Buttons/PullUpButtonHover.png" type="Texture" id=18]
+[ext_resource path="res://Scenes/Areas/Gym/GymEntrance/GFX/Buttons/PullupButton.png" type="Texture" id=19]
+[ext_resource path="res://Scenes/Areas/Gym/GymEntrance/GFX/Buttons/MartriceHover.png" type="Texture" id=20]
+[ext_resource path="res://Scenes/Areas/Gym/GymEntrance/GFX/Buttons/MartriceNormal.png" type="Texture" id=21]
+[ext_resource path="res://Interface/Pawns/Clark/shirtless_buttonhover.png" type="Texture" id=22]
+[ext_resource path="res://Interface/Pawns/Clark/shirtless_button.png" type="Texture" id=23]
+[ext_resource path="res://Scenes/Areas/Common/WeedAddict.tscn" type="PackedScene" id=24]
+
+[node name="GymCore" type="Node2D"]
+
+[node name="BG" type="Sprite" parent="."]
+texture = ExtResource( 9 )
+centered = false
+
+[node name="Ball" type="Sprite" parent="."]
+position = Vector2( 1763.89, 846.457 )
+texture = ExtResource( 8 )
+
+[node name="Buttons" type="Node2D" parent="."]
+
+[node name="BathroomDoorButton" type="TextureButton" parent="Buttons"]
+margin_left = 1656.64
+margin_top = 289.025
+margin_right = 1819.64
+margin_bottom = 625.025
+texture_normal = ExtResource( 5 )
+texture_hover = ExtResource( 14 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="YogaDoorButton" type="TextureButton" parent="Buttons"]
+margin_left = 1185.13
+margin_top = 329.784
+margin_right = 1375.13
+margin_bottom = 609.784
+texture_normal = ExtResource( 6 )
+texture_hover = ExtResource( 15 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="PullupButton" type="TextureButton" parent="Buttons"]
+margin_left = 841.644
+margin_top = 248.413
+margin_right = 1244.64
+margin_bottom = 717.413
+texture_normal = ExtResource( 19 )
+texture_hover = ExtResource( 18 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="LiftingButton" type="TextureButton" parent="Buttons"]
+margin_left = -46.8549
+margin_top = 655.217
+margin_right = 403.145
+margin_bottom = 846.217
+texture_normal = ExtResource( 4 )
+texture_hover = ExtResource( 13 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="ClarkButton" type="Node2D" parent="Buttons"]
+position = Vector2( 1469.05, 847.28 )
+script = ExtResource( 2 )
+
+[node name="idle" type="Node2D" parent="Buttons/ClarkButton"]
+position = Vector2( 17.6389, 50.3969 )
+scale = Vector2( 0.575102, 0.575102 )
+
+[node name="InteractiveButton" type="TextureButton" parent="Buttons/ClarkButton/idle"]
+margin_left = -170.614
+margin_top = -1064.09
+margin_right = 228.386
+margin_bottom = 71.9058
+texture_normal = ExtResource( 10 )
+texture_hover = ExtResource( 12 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="PawnShadow" type="Sprite" parent="Buttons/ClarkButton/idle"]
+position = Vector2( -19.1917, 32.4425 )
+scale = Vector2( 1.73882, 1.73882 )
+texture = ExtResource( 17 )
+
+[node name="idle_shirtless" type="Node2D" parent="Buttons/ClarkButton"]
+position = Vector2( 17.6389, 50.3969 )
+scale = Vector2( 0.575102, 0.575102 )
+
+[node name="PrivateTutoring" type="TextureButton" parent="Buttons/ClarkButton/idle_shirtless"]
+margin_left = -170.614
+margin_top = -1064.09
+margin_right = 228.386
+margin_bottom = 71.9058
+texture_normal = ExtResource( 23 )
+texture_hover = ExtResource( 22 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="PawnShadow" type="Sprite" parent="Buttons/ClarkButton/idle_shirtless"]
+position = Vector2( -19.1917, 32.4425 )
+scale = Vector2( 1.73882, 1.73882 )
+texture = ExtResource( 17 )
+
+[node name="MatriceButton" type="TextureButton" parent="Buttons"]
+margin_left = 603.408
+margin_top = 842.998
+margin_right = 1326.41
+margin_bottom = 1065.0
+texture_normal = ExtResource( 21 )
+texture_pressed = ExtResource( 21 )
+texture_hover = ExtResource( 20 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="WeedAddict" parent="Buttons" instance=ExtResource( 24 )]
+position = Vector2( 495.339, 930.097 )
+scale = Vector2( -0.701, 0.701 )
+my_area = 2
+
+[node name="DayLight" type="Node2D" parent="."]
+script = ExtResource( 3 )
+
+[node name="On" type="Node2D" parent="DayLight"]
+
+[node name="lampOn" type="Sprite" parent="DayLight/On"]
+position = Vector2( 1212.57, 109.745 )
+texture = ExtResource( 16 )
+
+[node name="LightMask" type="Sprite" parent="DayLight/On"]
+modulate = Color( 1, 0.976471, 0.87451, 0.133333 )
+scale = Vector2( 4, 4 )
+texture = ExtResource( 7 )
+centered = false
+
+[node name="Off" type="Node2D" parent="DayLight"]
+visible = false
+
+[node name="lampOff" type="Sprite" parent="DayLight/Off"]
+position = Vector2( 1213.01, 94.4164 )
+texture = ExtResource( 11 )
+
+[node name="LightMask2" type="Sprite" parent="DayLight/Off"]
+modulate = Color( 0.0117647, 0.0392157, 0.121569, 0.929412 )
+scale = Vector2( 4, 4 )
+texture = ExtResource( 7 )
+centered = false

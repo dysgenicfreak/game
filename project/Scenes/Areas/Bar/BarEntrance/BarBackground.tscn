@@ -1,0 +1,120 @@
+[gd_scene load_steps=17 format=2]
+
+[ext_resource path="res://Dialogues/Backgrounds/SceneIlluminator.gd" type="Script" id=2]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/onoff.gd" type="Script" id=3]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/TableButtonNormal.png" type="Texture" id=4]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/Poster.png" type="Texture" id=5]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/FrontTable.png" type="Texture" id=6]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/Backlight-Off.png" type="Texture" id=7]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/TableButtonHover.png" type="Texture" id=8]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/TvButtonHover.png" type="Texture" id=9]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/FloorAndCounter.png" type="Texture" id=10]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/FrontLight-On.png" type="Texture" id=11]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/FrontLight-Off.png" type="Texture" id=12]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/BG.png" type="Texture" id=13]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/BasckLight-On.png" type="Texture" id=14]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/BarFog.png" type="Texture" id=15]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/TVButtonNormal.png" type="Texture" id=16]
+
+[sub_resource type="Gradient" id=1]
+offsets = PoolRealArray( 0.5 )
+colors = PoolColorArray( 1, 1, 1, 1 )
+
+[node name="BarBackground" type="Node2D"]
+script = ExtResource( 2 )
+light_gradient = SubResource( 1 )
+
+[node name="Background" type="TextureRect" parent="."]
+margin_right = 1920.0
+margin_bottom = 1080.0
+mouse_filter = 2
+texture = ExtResource( 13 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="FloorAndCounter" type="Sprite" parent="."]
+position = Vector2( 923.081, 852.195 )
+texture = ExtResource( 10 )
+
+[node name="TableButton" type="TextureButton" parent="."]
+margin_left = 1456.7
+margin_top = 631.579
+margin_right = 1936.7
+margin_bottom = 962.579
+disabled = true
+texture_normal = ExtResource( 4 )
+texture_pressed = ExtResource( 4 )
+texture_hover = ExtResource( 8 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="FrontTable" type="Sprite" parent="."]
+position = Vector2( 1488.59, 941.08 )
+texture = ExtResource( 6 )
+
+[node name="TvButton" type="TextureButton" parent="."]
+margin_left = 1228.14
+margin_top = 247.994
+margin_right = 1423.14
+margin_bottom = 432.994
+disabled = true
+texture_normal = ExtResource( 16 )
+texture_pressed = ExtResource( 16 )
+texture_hover = ExtResource( 9 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Poster" type="Sprite" parent="."]
+position = Vector2( 1767.19, 440.862 )
+texture = ExtResource( 5 )
+
+[node name="FogLamp" type="Node2D" parent="."]
+script = ExtResource( 3 )
+
+[node name="On" type="Sprite" parent="FogLamp"]
+modulate = Color( 0, 0, 0, 0.698039 )
+position = Vector2( 962.888, 543.079 )
+scale = Vector2( 1, 1.00468 )
+texture = ExtResource( 15 )
+
+[node name="Off" type="Node2D" parent="FogLamp"]
+visible = false
+
+[node name="Off" type="Sprite" parent="FogLamp/Off"]
+modulate = Color( 0.00784314, 0.0196078, 0.152941, 1 )
+position = Vector2( 962.888, 544.028 )
+scale = Vector2( 1, 1.00468 )
+texture = ExtResource( 15 )
+
+[node name="Off2" type="Sprite" parent="FogLamp/Off"]
+modulate = Color( 0.00784314, 0.0196078, 0.152941, 1 )
+position = Vector2( 962.888, 543.467 )
+scale = Vector2( -1, 1.00676 )
+texture = ExtResource( 15 )
+
+[node name="Lamp1" type="Node2D" parent="."]
+script = ExtResource( 3 )
+
+[node name="On" type="Sprite" parent="Lamp1"]
+position = Vector2( 958.041, 522.495 )
+texture = ExtResource( 11 )
+
+[node name="Off" type="Sprite" parent="Lamp1"]
+visible = false
+position = Vector2( 969.834, 15.1242 )
+texture = ExtResource( 12 )
+
+[node name="Lamp2" type="Node2D" parent="."]
+script = ExtResource( 3 )
+
+[node name="Off" type="Sprite" parent="Lamp2"]
+visible = false
+position = Vector2( 1554.51, 177.891 )
+texture = ExtResource( 7 )
+
+[node name="On" type="Sprite" parent="Lamp2"]
+position = Vector2( 1546.36, 611.435 )
+texture = ExtResource( 14 )

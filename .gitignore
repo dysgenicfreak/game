@@ -1,0 +1,7 @@
+/build/
+/.test-state/
+/project/.godot/
+/project/.import/.gdignore
+*.exe
+*.pck
+*.bundle

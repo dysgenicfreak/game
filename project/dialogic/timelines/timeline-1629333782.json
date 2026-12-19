@@ -1,0 +1,150 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/PhotoStudioEntranceBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=smile1"
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "Default",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=wave face=smile"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Hello."
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=wave face=smile1"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=smile"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_010",
+			"options": [
+
+			],
+			"portrait": "Default",
+			"question": "Hi, Welcome to the studio!\nHow can I help you?"
+		},
+		{
+			"choice": "\"I want to take a picture\"",
+			"condition": "",
+			"definition": "1630773899-648",
+			"event_id": "dialogic_011",
+			"value": "0"
+		},
+		{
+			"change_timeline": "timeline-1629331864.json",
+			"event_id": "dialogic_020"
+		},
+		{
+			"choice": "\"Do you work here alone?\"",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"character": "character-1630008648.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "[b]Work in progress.[/b]"
+		},
+		{
+			"choice": "\"I'm just looking around.\"",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=neutral eyes=away"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I'm just looking around."
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scrach_head face=smile2"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "Suit yourself."
+		},
+		{
+			"event_id": "dialogic_013"
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1629333782.json",
+		"name": "matt_interaction_0"
+	}
+}

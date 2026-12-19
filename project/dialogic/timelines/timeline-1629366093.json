@@ -1,0 +1,879 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/PhotoStudioStudioBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=shylookaway"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "Alright..."
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=taking_picture"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "..."
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=surprised"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "(HOLY SHIT!!!!)"
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scratch_head face=shylookaway"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "Uhhh..."
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scratch_head face=concerned"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "Are you sure you want to take a nude picture?"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=thinking face=surprised"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Ummm yeahhh, I guess I forgot to mention that part!"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=sad eyes=away foverlay=blush"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I actually need it for my uhh...new job…\nI really hope you dont mind."
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scratch_head face=shylookaway"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "(how can I mind seeing these huge sets of titties?)"
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scratch_head face=smile2"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "Nah don’t worry about it… I mean you look amazing."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=smile foverlay=blush"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Aw, Thank you. "
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=neutral"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "Well. Uhh.. I guess I will just have to take the picture now! "
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=taking_picture"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=smile foverlay=none"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "(Dont get a boncer, Don’t get a boncer)"
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=taking_picture overlay=bulge"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "Get ready"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "(Don’t get a ….)"
+		},
+		{
+			"event_id": "dialogic_024",
+			"set_theme": "theme-1628982822.cfg"
+		},
+		{
+			"event_id": "dialogic_023",
+			"wait_seconds": 0.2
+		},
+		{
+			"audio": "stop",
+			"audio_bus": "Master",
+			"event_id": "dialogic_030",
+			"event_name": "AudioEvent",
+			"file": "",
+			"volume": 0
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=taking_picture overlay=exposed"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "..."
+		},
+		{
+			"event_id": "dialogic_023",
+			"wait_seconds": 1
+		},
+		{
+			"event_id": "dialogic_024",
+			"set_theme": "theme-1626129237.cfg"
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=wave overlay=exposed head=down face=surprised"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "Oh Fuck!"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=sad"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "What’s wrong? Is it bad ?"
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scratch_head overlay=exposed head=down face=sad"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "No… The picture is great…. It’s just…"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=surprised eyes=down"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "[wave amp=50 freq=2]OH MY GOD![/wave]"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=angry face=angry barm=pointingdown eyes=down"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "[wave amp=50 freq=2]WHAT THE FUCK IS THAT?[/wave]"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "Well uhhhh…. I'm so sorry I couldn’t help it."
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=wave overlay=exposed head=down face=sad"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "I knew I shouldn’t wear these tight pants…"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=angry  eyes=neutral"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "You’re a pervert!"
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=complain overlay=exposed face=sad"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "You’re litterally naked infront of me!"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=angry face=angry barm=thinking"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I asked you If it was OKAY ?"
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=complain overlay=exposed face=sad"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "Yeah, When you were already naked ... and I’m too nice to refuse…"
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=wave overlay=exposed face=concerned head=down"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=angry face=concerned eyes=down"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "I can’t even zip my pants with my dick hard."
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scratch_head overlay=exposed face=sad"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "Please you gotta help me. I can’t be seen around like that??"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=concerned eyes=neutral"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "What do you mean I gotta help you? "
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Just wait and it will go away."
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scratch_head overlay=exposed face=shylookaway"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "No it wont. Trust me.. I have this condition…"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "What condition..."
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scratch_head overlay=exposed face=shylookaway head=down"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "My penis can’t go soft unless I … You know...unload."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=angry face=surprised eyes=away"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "You have got to be fucking kidding me."
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scratch_head overlay=exposed face=shylookaway"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "I wish I was.. but I'm serious."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=angry face=surprised eyes=neutral"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Unbelievable….."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=neutral eyes=down"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Fine…. Jerk off to me you pervert.\nAnd make it quick."
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scratch_head overlay=exposed face=shylookaway"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "Uhhh… Okay Okay…."
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle dick=hard pants=down face=sad"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "I’m really sorry. "
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=angry eyes=away"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Yeah yeah, whatever just get it done."
+		},
+		{
+			"event_id": "dialogic_024",
+			"set_theme": "theme-1628982822.cfg"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=angry eyes=down"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "MattBase_JerkOffAnimatino",
+			"text": "set_jerk_off_animation"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "MattBase_JerkOffAnimatino_slow",
+			"text": "set_jerk_off_animation"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "MattBase_JerkOffAnimatino_fast",
+			"text": "set_jerk_off_animation"
+		},
+		{
+			"event_id": "dialogic_023",
+			"wait_seconds": 1
+		},
+		{
+			"event_id": "dialogic_024",
+			"set_theme": "theme-1626129237.cfg"
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scratch_head dick=hard pants=down face=sad"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "Uhhh I can’t….It’s not working."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=angry eyes=neutral"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "WHAT DO YOU MEAN ITS NOT WORKING"
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=complain dick=hard pants=down face=sad"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "I can’t cum….. "
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "WHY THE FUCK NOT?"
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=complain dick=hard pants=down face=shylookaway"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "It’s your tits"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=angry face=angry eyes=neutral foverlay=angry"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "my WHAT?"
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=wave dick=hard pants=down face=sad head=down"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "I ...\nI wanna fuck your tits…. Please it’s the only way."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=angry face=angry eyes=neutral foverlay=angry"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Alright, FUCK THIS…. I’m out of here."
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=wave dick=hard pants=down face=sad"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "No please...I’m not being direspectful….I just can’t get over how huge they are"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=angry face=angry eyes=neutral barm=pointing foverlay=angry"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "You’re rediculous. You should be ashamed of yourself."
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=complain dick=hard pants=down face=sad"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "Please wait….Uhhhh how about 50$ Off"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=surprised eyes=away foverlay=none"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "….."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=neutral eyes=away"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "(This guy...)"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "(I can't go without the picture... I might as well)"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=angry eyes=neutral barm=pointing"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Make it a 100$"
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scratch_head dick=hard pants=down face=shylookaway"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "Okay Fine….whatever…"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=surprisedl eyes=away foverlay=blush"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I can’t believe I’m doing this…"
+		},
+		{
+			"call_node": {
+				"arguments": [
+
+				],
+				"method_name": "start_boob_fuck",
+				"target_node_path": "/root/Game/Entities/Characters/Matt"
+			},
+			"event_id": "dialogic_042"
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1629366093.json",
+		"name": "taking_naked_picture"
+	}
+}

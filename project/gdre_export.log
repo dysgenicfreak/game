@@ -1,0 +1,57 @@
+GDRE Tools v2.7.4
+Debian GNU/Linux 13 (trixie) 13, headless
+Opening file: /workspace/scratch/9a77a2bf543b/original/GoodNightHotel.pck
+Multiple passing candidates for bytecode version 13:
+3.5.0-stable (a7aad78), 3.2.0-stable (5565f55)
+Choosing only one that matches engine version: 3.2.0-stable (5565f55).
+Loaded 1675 imported files
+Detected Engine Version: 3.2.52
+Detected Bytecode Revision: 3.2.0-stable (5565f55)
+Successfully loaded PCK!
+Version: 3.2.52
+Verified 4025 files, no errors detected!
+Extracted 4025 files, no errors detected!
+Recreating plugin configs...
+Loading resource strings, this may take a while!!
+ERROR: Parse JSON failed. Error at line 0: Expected 'true', 'false', or 'null', got 'Paisley'
+   at: parse_string (core/io/json.cpp:629)
+Resource strings loaded!
+WARNING: No userdata to run Numeric suffixes (keys only) with!
+   at: run_stage (modules/gdsdecomp/exporters/translation_exporter.cpp:1154)
+Saved project config.
+
+
+********************************EXPORT REPORT********************************
+
+Totals:                                 
+Decompiled scripts:                     434
+Scripts not decompiled:                 0
+Imported resources for export session:  1675
+Successfully converted:                 1675
+Lossy:                                  57
+Rewrote metadata:                       0
+Non-importable conversions:             0
+Not converted:                          0
+Failed conversions:                     0
+-------------
+
+
+
+
+---------------------------------IMPORTANT NOTES----------------------------------
+
+
+Translation Export Incomplete:
+Could not recover 15/15 keys for res://localization/localizations.csv
+Too inaccurate, saved localizations.csv to res://.assets/localization/localizations.csv
+
+
+
+
+------------------------------------------------------------------------------------
+
+Use Godot editor version 3.2.52 to edit the project.
+
+*******************************************************************************
+
+Recovery finished in 00m11s

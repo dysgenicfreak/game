@@ -1,0 +1,34 @@
+[remap]
+
+importer="texture"
+type="StreamTexture"
+path="res://.import/bvack_arm_)outfit.png-1ac1e3ae2b92c1adbbb6d4377821332d.stex"
+metadata={
+"vram_texture": false
+}
+
+[deps]
+
+source_file="res://Dialogues/Characters/Christy/gfx/bvack_arm_)outfit.png"
+dest_files=[ "res://.import/bvack_arm_)outfit.png-1ac1e3ae2b92c1adbbb6d4377821332d.stex" ]
+
+[params]
+
+compress/mode=0
+compress/lossy_quality=0.7
+compress/hdr_mode=0
+compress/bptc_ldr=0
+compress/normal_map=0
+flags/repeat=0
+flags/filter=true
+flags/mipmaps=false
+flags/anisotropic=false
+flags/srgb=2
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/HDR_as_SRGB=false
+process/invert_color=false
+stream=false
+size_limit=0
+detect_3d=true
+svg/scale=1.0

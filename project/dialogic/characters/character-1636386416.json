@@ -1,0 +1,20 @@
+{
+	"color": "#ff2a9729",
+	"description": "",
+	"display_name": "",
+	"display_name_bool": false,
+	"id": "character-1636386416.json",
+	"mirror_portraits": false,
+	"name": "Christy",
+	"nickname": "",
+	"nickname_bool": false,
+	"offset_x": 0,
+	"offset_y": 0,
+	"portraits": [
+		{
+			"name": "Default",
+			"path": "res://Dialogues/Characters/Christy/ChristyDialogueCharacter.tscn"
+		}
+	],
+	"scale": 100
+}

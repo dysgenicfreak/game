@@ -1,0 +1,20 @@
+{
+	"color": "#ff4372ff",
+	"description": "The owener of GNH",
+	"display_name": "",
+	"display_name_bool": false,
+	"id": "character-1628294925.json",
+	"mirror_portraits": false,
+	"name": "Frank",
+	"nickname": "",
+	"nickname_bool": false,
+	"offset_x": 0,
+	"offset_y": 0,
+	"portraits": [
+		{
+			"name": "Default",
+			"path": "res://Dialogues/Characters/Frank/idle_normal.png"
+		}
+	],
+	"scale": 100
+}

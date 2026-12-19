@@ -1,0 +1,36 @@
+{
+	"color": "#fff06b2a",
+	"description": "",
+	"display_name": "Jim",
+	"display_name_bool": true,
+	"id": "character-1626128623.json",
+	"mirror_portraits": false,
+	"name": "Landlord",
+	"nickname": "",
+	"nickname_bool": false,
+	"offset_x": 0,
+	"offset_y": 0,
+	"portraits": [
+		{
+			"name": "Default",
+			"path": "res://Dialogues/Characters/Landlord/Landlord_IDLE_Normal.png"
+		},
+		{
+			"name": "IDLE_ANGRY",
+			"path": "res://Dialogues/Characters/Landlord/Landlord_IDLE_Angry.png"
+		},
+		{
+			"name": "BLAME_NORMAL",
+			"path": "res://Dialogues/Characters/Landlord/Landlord_BLAME_Normal.png"
+		},
+		{
+			"name": "BLAME_ANGRY",
+			"path": "res://Dialogues/Characters/Landlord/Landlord_Blame copy.png"
+		},
+		{
+			"name": "IDLE_NORMAL",
+			"path": "res://Dialogues/Characters/Landlord/Landlord_IDLE_Normal.png"
+		}
+	],
+	"scale": 100
+}

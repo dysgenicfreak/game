@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://Scripts/Classes/Outfit.gd" type="Script" id=1]
+[ext_resource path="res://CustomCharacter/OutfitIcons/VisionGlasses.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+id = 4
+outfit_group = "outfit4"
+icon = ExtResource( 2 )
+max_colors = 2
+outfit_name = "Vision Glasses"
+outfit_price = 50
+type = 8
+patreon_only = false
+color_names = [ "Frame", "Lens", "Chain" ]
+presets = [ [ Color( 1, 0.254902, 0.254902, 1 ), Color( 0.690196, 0.882353, 0.854902, 0.156863 ) ], [ Color( 0.219608, 0.305882, 1, 1 ), Color( 0.780392, 0.898039, 0.890196, 0.427451 ) ] ]

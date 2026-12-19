@@ -1,0 +1,235 @@
+[gd_scene load_steps=24 format=2]
+
+[ext_resource path="res://Scripts/InteractiveTextureButton.gd" type="Script" id=1]
+[ext_resource path="res://Scenes/Areas/Home/HomeOutside/HomeOutsideScene.gd" type="Script" id=2]
+[ext_resource path="res://Scenes/Areas/Home/HomeOutside/GFX/HouseOutsideBG.png" type="Texture" id=3]
+[ext_resource path="res://Scenes/Areas/Common/DetailedActionButton.tscn" type="PackedScene" id=4]
+[ext_resource path="res://Scenes/Areas/Home/HomeOutside/GFX/OutsideDoorButtonHover.png" type="Texture" id=5]
+[ext_resource path="res://Scenes/Areas/Home/HomeOutside/GFX/OutsideDoorButton.png" type="Texture" id=6]
+[ext_resource path="res://Scenes/Areas/Common/OutsideDayGradient.tres" type="Gradient" id=7]
+[ext_resource path="res://Interface/Pawns/PawnShadow.png" type="Texture" id=8]
+[ext_resource path="res://Interface/Pawns/Landlord/LandlordPawnButton.png" type="Texture" id=9]
+[ext_resource path="res://Interface/Pawns/Landlord/LandlordPawnButtonHover.png" type="Texture" id=10]
+[ext_resource path="res://Dialogues/Backgrounds/SceneIlluminator.gd" type="Script" id=11]
+[ext_resource path="res://Scenes/Areas/Common/PawnController.gd" type="Script" id=12]
+[ext_resource path="res://Interface/Pawns/Amber/Idle/AmberPawnNormal.png" type="Texture" id=13]
+[ext_resource path="res://Interface/Pawns/Amber/Idle/AmberPawnHover.png" type="Texture" id=14]
+[ext_resource path="res://Scenes/Areas/Home/HomeOutside/GFX/items/weedPlant_normal.png" type="Texture" id=15]
+[ext_resource path="res://Scenes/Areas/Home/HomeOutside/WeedPlant.gd" type="Script" id=16]
+[ext_resource path="res://Scenes/Areas/Home/HomeOutside/GFX/items/WateringCan.png" type="Texture" id=17]
+[ext_resource path="res://Scenes/Areas/Common/ClickableStoryItem.gd" type="Script" id=18]
+[ext_resource path="res://Scenes/Areas/Home/HomeOutside/GFX/water.png" type="Texture" id=19]
+[ext_resource path="res://Scenes/Areas/Home/HomeOutside/Progress.gd" type="Script" id=20]
+[ext_resource path="res://Scenes/Areas/Home/HomeOutside/GFX/items/weedPlant_grown.png" type="Texture" id=21]
+[ext_resource path="res://Scenes/Areas/Common/WeedAddict.tscn" type="PackedScene" id=22]
+
+[sub_resource type="StyleBoxFlat" id=1]
+content_margin_left = 5.0
+content_margin_right = 5.0
+content_margin_top = 5.0
+content_margin_bottom = 5.0
+bg_color = Color( 0.25098, 0.247059, 0.247059, 0.592157 )
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="HomeOutsideScene" type="Node2D"]
+script = ExtResource( 2 )
+location_name = "HomeOutside"
+
+[node name="Illuminator" type="Node2D" parent="."]
+script = ExtResource( 11 )
+light_gradient = ExtResource( 7 )
+
+[node name="BG" type="TextureRect" parent="Illuminator"]
+margin_right = 1920.0
+margin_bottom = 1080.0
+texture = ExtResource( 3 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="ButtonsCOntianer" type="Node2D" parent="Illuminator"]
+
+[node name="DoorButton" type="TextureButton" parent="Illuminator/ButtonsCOntianer"]
+margin_left = 1220.04
+margin_top = 469.127
+margin_right = 1493.04
+margin_bottom = 851.127
+texture_normal = ExtResource( 6 )
+texture_pressed = ExtResource( 6 )
+texture_hover = ExtResource( 5 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Go inside"
+
+[node name="CharactersButtons" type="Node2D" parent="Illuminator/ButtonsCOntianer"]
+
+[node name="AmberButton" type="Node2D" parent="Illuminator/ButtonsCOntianer/CharactersButtons"]
+script = ExtResource( 12 )
+
+[node name="idle" type="Node2D" parent="Illuminator/ButtonsCOntianer/CharactersButtons/AmberButton"]
+position = Vector2( 1537.51, 921.862 )
+scale = Vector2( 0.440914, 0.440914 )
+
+[node name="PawnShadow" type="Sprite" parent="Illuminator/ButtonsCOntianer/CharactersButtons/AmberButton/idle"]
+position = Vector2( -14.4241, 11.3647 )
+scale = Vector2( 1.24293, 1.24293 )
+texture = ExtResource( 8 )
+
+[node name="AmberButton" type="TextureButton" parent="Illuminator/ButtonsCOntianer/CharactersButtons/AmberButton/idle"]
+margin_left = -140.841
+margin_top = -991.879
+margin_right = 135.159
+margin_bottom = 37.1207
+texture_normal = ExtResource( 13 )
+texture_hover = ExtResource( 14 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="LandlordButton" type="Node2D" parent="Illuminator/ButtonsCOntianer/CharactersButtons"]
+position = Vector2( 1662.96, 964.621 )
+rotation = -0.0250161
+scale = Vector2( 0.698798, 0.698798 )
+script = ExtResource( 12 )
+
+[node name="idle" type="Node2D" parent="Illuminator/ButtonsCOntianer/CharactersButtons/LandlordButton"]
+
+[node name="PawnShadow" type="Sprite" parent="Illuminator/ButtonsCOntianer/CharactersButtons/LandlordButton/idle"]
+position = Vector2( -14.7917, -8.90747 )
+rotation = -1.75344e-09
+scale = Vector2( 1.06228, 1.27208 )
+texture = ExtResource( 8 )
+
+[node name="Landlord" type="TextureButton" parent="Illuminator/ButtonsCOntianer/CharactersButtons/LandlordButton/idle"]
+margin_left = -85.3396
+margin_top = -693.783
+margin_right = 190.661
+margin_bottom = 6.2171
+rect_rotation = 3.44409
+texture_normal = ExtResource( 9 )
+texture_pressed = ExtResource( 9 )
+texture_hover = ExtResource( 10 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Landlord"
+
+[node name="WeedPlant" type="Node2D" parent="Illuminator/ButtonsCOntianer"]
+script = ExtResource( 16 )
+
+[node name="WeedPlantButton" type="TextureButton" parent="Illuminator/ButtonsCOntianer/WeedPlant"]
+margin_left = 510.333
+margin_top = 835.016
+margin_right = 716.333
+margin_bottom = 892.016
+texture_normal = ExtResource( 15 )
+stretch_mode = 3
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Plant"
+
+[node name="WeedPlantGrownButton" type="TextureButton" parent="Illuminator/ButtonsCOntianer/WeedPlant"]
+margin_left = 510.73
+margin_top = 798.109
+margin_right = 716.73
+margin_bottom = 892.109
+texture_normal = ExtResource( 21 )
+texture_pressed = ExtResource( 21 )
+texture_hover = ExtResource( 21 )
+stretch_mode = 3
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Weed"
+
+[node name="Progress" type="PanelContainer" parent="Illuminator/ButtonsCOntianer/WeedPlant"]
+visible = false
+margin_left = 550.0
+margin_top = 772.729
+margin_right = 676.0
+margin_bottom = 814.729
+custom_styles/panel = SubResource( 1 )
+script = ExtResource( 20 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="HBox" type="HBoxContainer" parent="Illuminator/ButtonsCOntianer/WeedPlant/Progress"]
+margin_left = 5.0
+margin_top = 5.0
+margin_right = 121.0
+margin_bottom = 37.0
+size_flags_horizontal = 0
+size_flags_vertical = 0
+custom_constants/separation = 10
+
+[node name="WaterDrop" type="TextureRect" parent="Illuminator/ButtonsCOntianer/WeedPlant/Progress/HBox"]
+margin_right = 32.0
+margin_bottom = 32.0
+rect_min_size = Vector2( 32, 32 )
+texture = ExtResource( 19 )
+expand = true
+stretch_mode = 6
+
+[node name="WaterDrop2" type="TextureRect" parent="Illuminator/ButtonsCOntianer/WeedPlant/Progress/HBox"]
+margin_left = 42.0
+margin_right = 74.0
+margin_bottom = 32.0
+rect_min_size = Vector2( 32, 32 )
+texture = ExtResource( 19 )
+expand = true
+stretch_mode = 6
+
+[node name="WaterDrop3" type="TextureRect" parent="Illuminator/ButtonsCOntianer/WeedPlant/Progress/HBox"]
+margin_left = 84.0
+margin_right = 116.0
+margin_bottom = 32.0
+rect_min_size = Vector2( 32, 32 )
+texture = ExtResource( 19 )
+expand = true
+stretch_mode = 6
+
+[node name="WateringCan" type="TextureButton" parent="Illuminator/ButtonsCOntianer"]
+margin_left = 399.746
+margin_top = 779.966
+margin_right = 511.746
+margin_bottom = 901.966
+texture_normal = ExtResource( 17 )
+script = ExtResource( 18 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+item_id = 1
+
+[node name="WeedAddict" parent="Illuminator/ButtonsCOntianer" instance=ExtResource( 22 )]
+position = Vector2( 1203.15, 960.879 )
+scale = Vector2( 0.50722, 0.50722 )
+
+[node name="DetailedActionButton" parent="." instance=ExtResource( 4 )]
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+margin_left = 714.343
+margin_top = 943.237
+margin_right = 1114.34
+margin_bottom = 1003.24
+text = "City"
+[connection signal="pressed" from="Illuminator/ButtonsCOntianer/DoorButton" to="." method="_on_DoorButton_pressed"]
+[connection signal="pressed" from="Illuminator/ButtonsCOntianer/CharactersButtons/AmberButton/idle/AmberButton" to="." method="_on_AmberButton_pressed"]
+[connection signal="pressed" from="Illuminator/ButtonsCOntianer/CharactersButtons/LandlordButton/idle/Landlord" to="." method="_on_Landlord_pressed"]
+[connection signal="mouse_entered" from="Illuminator/ButtonsCOntianer/WeedPlant/WeedPlantButton" to="Illuminator/ButtonsCOntianer/WeedPlant" method="_on_WeedPlantButton_mouse_entered"]
+[connection signal="mouse_exited" from="Illuminator/ButtonsCOntianer/WeedPlant/WeedPlantButton" to="Illuminator/ButtonsCOntianer/WeedPlant" method="_on_WeedPlantButton_mouse_exited"]
+[connection signal="pressed" from="Illuminator/ButtonsCOntianer/WeedPlant/WeedPlantButton" to="." method="_on_WeedPlantButton_pressed"]
+[connection signal="pressed" from="Illuminator/ButtonsCOntianer/WeedPlant/WeedPlantGrownButton" to="Illuminator/ButtonsCOntianer/WeedPlant" method="_on_WeedPlantGrownButton_pressed"]
+[connection signal="pressed" from="DetailedActionButton" to="." method="_on_DetailedActionButton_pressed"]

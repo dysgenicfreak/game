@@ -1,0 +1,192 @@
+[gd_scene load_steps=21 format=2]
+
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Amber/Amber_Shower_BoobPlay/Amber_Scene_01.gd" type="Script" id=1]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Amber/Amber_Shower_BoobPlay/DB_DATA/Amber_Scene_01_ske.json" type="GDDragonBonesResource" id=2]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Amber/Amber_Shower_BoobPlay/DB_DATA/Amber_Scene_01_tex.png" type="Texture" id=3]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Amber/Amber_Shower_BoobPlay/Gfx/SmokeLayerBack.png" type="Texture" id=4]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Amber/Amber_Shower_BoobPlay/Gfx/Background.png" type="Texture" id=5]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Amber/Amber_Shower_BoobPlay/Gfx/SmokeLayerFront.png" type="Texture" id=6]
+[ext_resource path="res://Scenes/SexScenes/Common/Parallax.gd" type="Script" id=8]
+[ext_resource path="res://Scripts/Shaders/wave_shader.shader" type="Shader" id=9]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Amber/Amber_Shower_BoobPlay/GDDragonBones.gd" type="Script" id=10]
+[ext_resource path="res://Theme/Fonts/Archivo-Bold.ttf" type="DynamicFontData" id=11]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_hover.tres" type="StyleBox" id=12]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_pressed.tres" type="StyleBox" id=13]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_normal.tres" type="StyleBox" id=14]
+
+[sub_resource type="Shader" id=1]
+resource_local_to_scene = true
+code = "shader_type canvas_item;
+
+uniform float tile_factor = 1;
+uniform float aspect_ratio = 1;
+
+uniform vec2 time_factor = vec2(2.0, 3.0);
+uniform vec2 offset_factor = vec2(5.0, 2.0);
+uniform vec2 amplitude = vec2(0.05, 0.05);
+
+void fragment() {
+	vec2 tiled_uvs = UV * tile_factor;
+	tiled_uvs.y *= aspect_ratio;
+	
+	vec2 wave_uv_offset;
+	wave_uv_offset.x += sin(TIME * time_factor.x + (tiled_uvs.x + tiled_uvs.y) * offset_factor.x);
+	wave_uv_offset.y += cos(TIME * time_factor.y + (tiled_uvs.x + tiled_uvs.y) * offset_factor.y);
+	
+
+	COLOR = texture(TEXTURE, tiled_uvs + wave_uv_offset * amplitude);
+
+}"
+
+[sub_resource type="ShaderMaterial" id=2]
+shader = SubResource( 1 )
+shader_param/tile_factor = 1.0
+shader_param/aspect_ratio = 1.0
+shader_param/time_factor = Vector2( 1, 1 )
+shader_param/offset_factor = Vector2( 5, 2 )
+shader_param/amplitude = Vector2( 0.005, 0.005 )
+
+[sub_resource type="ShaderMaterial" id=3]
+shader = ExtResource( 9 )
+shader_param/tile_factor = 1.0
+shader_param/aspect_ratio = 1.0
+shader_param/time_factor = Vector2( 2, 3 )
+shader_param/offset_factor = Vector2( 5, 2 )
+shader_param/amplitude = Vector2( 0.01, 0.02 )
+
+[sub_resource type="StyleBoxEmpty" id=4]
+content_margin_left = 10.0
+content_margin_right = 10.0
+content_margin_top = 20.0
+content_margin_bottom = 20.0
+
+[sub_resource type="DynamicFont" id=5]
+resource_local_to_scene = true
+size = 48
+outline_size = 2
+outline_color = Color( 0.294118, 0.294118, 0.294118, 1 )
+use_filter = true
+font_data = ExtResource( 11 )
+
+[sub_resource type="ButtonGroup" id=6]
+
+[sub_resource type="StyleBoxFlat" id=7]
+
+[node name="AmberScene01" type="Node2D"]
+script = ExtResource( 1 )
+id = 103
+
+[node name="Background" type="Node2D" parent="."]
+position = Vector2( -95, 0 )
+script = ExtResource( 8 )
+influence = -1.0
+
+[node name="Background" type="Sprite" parent="Background"]
+texture = ExtResource( 5 )
+centered = false
+
+[node name="SmokeLayerBack" type="Sprite" parent="Background"]
+material = SubResource( 2 )
+position = Vector2( -8.00903, 421.809 )
+texture = ExtResource( 4 )
+centered = false
+
+[node name="ActionLayer" type="Node2D" parent="."]
+script = ExtResource( 8 )
+
+[node name="GDDragonBones" type="GDDragonBones" parent="ActionLayer"]
+position = Vector2( 1088.14, 557.963 )
+texture = ExtResource( 3 )
+resource = ExtResource( 2 )
+playback/play = true
+playback/curr_animation = "squeeze"
+script = ExtResource( 10 )
+
+[node name="Forground" type="Node2D" parent="."]
+position = Vector2( -95, 0 )
+script = ExtResource( 8 )
+influence = 1.0
+
+[node name="SmokeLayerFront" type="Sprite" parent="Forground"]
+material = SubResource( 3 )
+position = Vector2( 8.00903, 0 )
+texture = ExtResource( 6 )
+centered = false
+
+[node name="UIControl" type="PanelContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+rect_min_size = Vector2( 1920, 1080 )
+custom_styles/panel = SubResource( 4 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="HBox" type="HBoxContainer" parent="UIControl"]
+margin_left = 10.0
+margin_top = 20.0
+margin_right = 1910.0
+margin_bottom = 100.0
+size_flags_vertical = 0
+
+[node name="Anim1" type="Button" parent="UIControl/HBox"]
+margin_right = 80.0
+margin_bottom = 80.0
+rect_min_size = Vector2( 80, 80 )
+custom_styles/hover = ExtResource( 12 )
+custom_styles/pressed = ExtResource( 13 )
+custom_styles/normal = ExtResource( 14 )
+custom_fonts/font = SubResource( 5 )
+custom_colors/font_color_disabled = Color( 0.211765, 0.211765, 0.211765, 1 )
+custom_colors/font_color = Color( 0.976471, 0.976471, 0.976471, 1 )
+custom_colors/font_color_hover = Color( 0.207843, 0.447059, 0.72549, 1 )
+custom_colors/font_color_pressed = Color( 1, 1, 1, 1 )
+toggle_mode = true
+group = SubResource( 6 )
+text = "1"
+
+[node name="Anim2" type="Button" parent="UIControl/HBox"]
+margin_left = 84.0
+margin_right = 164.0
+margin_bottom = 80.0
+rect_min_size = Vector2( 80, 80 )
+custom_styles/hover = ExtResource( 12 )
+custom_styles/pressed = ExtResource( 13 )
+custom_styles/normal = ExtResource( 14 )
+custom_fonts/font = SubResource( 5 )
+custom_colors/font_color_disabled = Color( 0.211765, 0.211765, 0.211765, 1 )
+custom_colors/font_color = Color( 0.976471, 0.976471, 0.976471, 1 )
+custom_colors/font_color_hover = Color( 0.207843, 0.447059, 0.72549, 1 )
+custom_colors/font_color_pressed = Color( 1, 1, 1, 1 )
+toggle_mode = true
+group = SubResource( 6 )
+text = "2"
+
+[node name="VSeparator" type="VSeparator" parent="UIControl/HBox"]
+margin_left = 168.0
+margin_right = 1785.0
+margin_bottom = 80.0
+size_flags_horizontal = 3
+custom_styles/separator = SubResource( 7 )
+
+[node name="Skip" type="Button" parent="UIControl/HBox"]
+margin_left = 1789.0
+margin_right = 1900.0
+margin_bottom = 80.0
+rect_min_size = Vector2( 80, 80 )
+custom_styles/hover = ExtResource( 12 )
+custom_styles/pressed = ExtResource( 13 )
+custom_styles/normal = ExtResource( 14 )
+custom_fonts/font = SubResource( 5 )
+custom_colors/font_color_disabled = Color( 0.211765, 0.211765, 0.211765, 1 )
+custom_colors/font_color = Color( 0.976471, 0.976471, 0.976471, 1 )
+custom_colors/font_color_hover = Color( 0.207843, 0.447059, 0.72549, 1 )
+custom_colors/font_color_pressed = Color( 1, 1, 1, 1 )
+text = "Skip"
+
+[node name="ShowerLoop" type="AudioStreamPlayer2D" parent="."]
+autoplay = true
+bus = "sfx"
+[connection signal="pressed" from="UIControl/HBox/Anim1" to="." method="_on_Anim1_pressed"]
+[connection signal="pressed" from="UIControl/HBox/Anim2" to="." method="_on_Anim2_pressed"]
+[connection signal="pressed" from="UIControl/HBox/Skip" to="." method="_on_Skip_pressed"]

@@ -1,0 +1,187 @@
+[gd_scene load_steps=20 format=2]
+
+[ext_resource path="res://Scenes/Areas/PhotoStudio/PhotoStudioEntrance/PhotoStudioEntranceScene.gd" type="Script" id=1]
+[ext_resource path="res://Scenes/Areas/PhotoStudio/PhotoStudioEntrance/Lights.gd" type="Script" id=2]
+[ext_resource path="res://Scenes/Areas/PhotoStudio/PhotoStudioEntrance/Gfx/Buttons/MattButtonNormal.png" type="Texture" id=3]
+[ext_resource path="res://Scenes/Areas/PhotoStudio/PhotoStudioEntrance/Gfx/Buttons/StudioDoorHover.png" type="Texture" id=4]
+[ext_resource path="res://Scenes/Areas/PhotoStudio/PhotoStudioEntrance/Gfx/Buttons/MattButtonHover.png" type="Texture" id=5]
+[ext_resource path="res://Scenes/Areas/PhotoStudio/PhotoStudioEntrance/Gfx/Buttons/StudioDoor.png" type="Texture" id=6]
+[ext_resource path="res://Scenes/Areas/Common/DetailedActionButton.tscn" type="PackedScene" id=7]
+[ext_resource path="res://Scripts/InteractiveTextureButton.gd" type="Script" id=8]
+[ext_resource path="res://Scenes/Areas/PhotoStudio/PhotoStudioEntrance/Gfx/Buttons/PrinterButton.png" type="Texture" id=9]
+[ext_resource path="res://Scenes/Areas/PhotoStudio/PhotoStudioEntrance/Gfx/Buttons/PrinterButtonHover.png" type="Texture" id=10]
+[ext_resource path="res://Scenes/Areas/Common/OutsideDayGradient.tres" type="Gradient" id=11]
+[ext_resource path="res://Scenes/Areas/PhotoStudio/PhotoStudioEntrance/Gfx/Printer.png" type="Texture" id=12]
+[ext_resource path="res://Scenes/Areas/GNH/GNHEntrance/GFX/lightBulb.png" type="Texture" id=13]
+[ext_resource path="res://Scenes/Areas/PhotoStudio/PhotoStudioEntrance/Gfx/PhotoStudioEntranceBg.png" type="Texture" id=14]
+[ext_resource path="res://Scenes/Areas/PhotoStudio/PhotoStudioEntrance/Gfx/FrontDesk.png" type="Texture" id=15]
+[ext_resource path="res://Scenes/Areas/GNH/GNHEntrance/GFX/LightLitEffect.png" type="Texture" id=16]
+[ext_resource path="res://Scenes/Areas/Common/Gfx/spotlightmask.png" type="Texture" id=17]
+
+[sub_resource type="GDScript" id=1]
+script/source = "extends Node2D
+
+export(Gradient) var light_gradient
+
+
+func _ready() -> void:
+	
+	#modulate the node depednong on the time
+	GameData.connect(\"update_time\", self, \"illuminate\")
+	illuminate()
+
+
+
+func illuminate():
+	var manager = GameData.get_area_manager('photo_studio')
+	if manager == null:
+		return
+	
+	if manager.is_open():
+		modulate = Color(1, 1, 1, 1)
+	else:
+		modulate = (light_gradient as Gradient).interpolate(Player.time/24.0)
+"
+
+[sub_resource type="CanvasItemMaterial" id=2]
+blend_mode = 1
+light_mode = 2
+
+[node name="PhotoStudioEntranceScene" type="Node2D"]
+script = ExtResource( 1 )
+location_name = "PhotoStudioEntrance"
+
+[node name="Background" type="Node2D" parent="."]
+script = SubResource( 1 )
+light_gradient = ExtResource( 11 )
+
+[node name="BG" type="TextureRect" parent="Background"]
+margin_right = 40.0
+margin_bottom = 40.0
+texture = ExtResource( 14 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="MattButton" type="TextureButton" parent="Background"]
+margin_left = 153.982
+margin_top = 248.931
+margin_right = 366.982
+margin_bottom = 870.931
+texture_normal = ExtResource( 3 )
+texture_pressed = ExtResource( 3 )
+texture_hover = ExtResource( 5 )
+script = ExtResource( 8 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="FrontDesk" type="Sprite" parent="Background"]
+position = Vector2( 0, 350.902 )
+texture = ExtResource( 15 )
+centered = false
+
+[node name="Printer" type="Sprite" parent="Background"]
+visible = false
+position = Vector2( 662.764, 480.531 )
+texture = ExtResource( 12 )
+
+[node name="PrinterButton" type="TextureButton" parent="Background"]
+margin_left = 569.838
+margin_top = 416.738
+margin_right = 757.838
+margin_bottom = 541.738
+texture_normal = ExtResource( 9 )
+texture_pressed = ExtResource( 9 )
+texture_hover = ExtResource( 10 )
+script = ExtResource( 8 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="StudioDoorButton" type="TextureButton" parent="Background"]
+margin_left = 1639.07
+margin_top = 248.283
+margin_right = 1865.07
+margin_bottom = 697.283
+texture_normal = ExtResource( 6 )
+texture_pressed = ExtResource( 6 )
+texture_hover = ExtResource( 4 )
+script = ExtResource( 8 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Studio"
+
+[node name="Lamps" type="Node2D" parent="Background"]
+
+[node name="lightBulb" type="Sprite" parent="Background/Lamps"]
+position = Vector2( 436.783, -124.628 )
+texture = ExtResource( 13 )
+
+[node name="lightBulb2" type="Sprite" parent="Background/Lamps"]
+position = Vector2( 1181.41, 117.384 )
+scale = Vector2( 0.726977, 0.726977 )
+texture = ExtResource( 13 )
+
+[node name="lightBulb3" type="Sprite" parent="Background/Lamps"]
+position = Vector2( 1795.71, 45.4656 )
+scale = Vector2( 0.726977, 0.726977 )
+texture = ExtResource( 13 )
+
+[node name="Lights" type="Node2D" parent="Background"]
+script = ExtResource( 2 )
+
+[node name="Off" type="Node2D" parent="Background/Lights"]
+
+[node name="spotlightmask" type="Sprite" parent="Background/Lights/Off"]
+modulate = Color( 1, 1, 1, 0.105882 )
+material = SubResource( 2 )
+position = Vector2( 1171.17, 528.968 )
+scale = Vector2( 5.35634, 5.35634 )
+texture = ExtResource( 17 )
+
+[node name="spotlightmask2" type="Sprite" parent="Background/Lights/Off"]
+modulate = Color( 1, 1, 1, 0.129412 )
+material = SubResource( 2 )
+position = Vector2( 1753.16, 464.896 )
+scale = Vector2( 5.35634, 5.35634 )
+texture = ExtResource( 17 )
+
+[node name="spotlightmask3" type="Sprite" parent="Background/Lights/Off"]
+modulate = Color( 1, 1, 1, 0.0980392 )
+material = SubResource( 2 )
+position = Vector2( 436.561, 486.628 )
+scale = Vector2( 8.01483, 8.01483 )
+texture = ExtResource( 17 )
+
+[node name="spotlightmask4" type="Sprite" parent="Background/Lights/Off"]
+modulate = Color( 1, 1, 1, 0.105882 )
+material = SubResource( 2 )
+position = Vector2( 1314.29, 425.812 )
+scale = Vector2( 8.77223, 8.77223 )
+texture = ExtResource( 17 )
+
+[node name="LightLitEffect" type="Sprite" parent="Background/Lights/Off"]
+position = Vector2( 1182.98, 118.123 )
+scale = Vector2( 0.782486, 0.782486 )
+texture = ExtResource( 16 )
+
+[node name="LightLitEffect2" type="Sprite" parent="Background/Lights/Off"]
+position = Vector2( 1796.01, 44.6489 )
+scale = Vector2( 0.782486, 0.782486 )
+texture = ExtResource( 16 )
+
+[node name="On" type="Node2D" parent="Background/Lights"]
+
+[node name="ExitButton" parent="." instance=ExtResource( 7 )]
+margin_left = 1307.62
+margin_top = 972.598
+margin_right = 1707.62
+margin_bottom = 1032.6
+text = "Exit"
+
+[connection signal="pressed" from="Background/MattButton" to="." method="_on_MattButton_pressed"]
+[connection signal="pressed" from="Background/PrinterButton" to="." method="_on_PrinterButton_pressed"]
+[connection signal="pressed" from="Background/StudioDoorButton" to="." method="_on_StudioDoorButton_pressed"]
+[connection signal="pressed" from="ExitButton" to="." method="_on_ExitButton_pressed"]

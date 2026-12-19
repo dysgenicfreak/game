@@ -1,0 +1,109 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/UniversalBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1633529097.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"definition": "1633528764-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=shirtless"
+		},
+		{
+			"character": "character-1633529097.json",
+			"event_id": "dialogic_010",
+			"options": [
+
+			],
+			"portrait": "",
+			"question": "Are  you ready for the private lessons?"
+		},
+		{
+			"choice": "Yes, Let's do it",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Yes, Let's do it"
+		},
+		{
+			"character": "character-1633529097.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Alright, let's get started."
+		},
+		{
+			"call_node": {
+				"arguments": [
+
+				],
+				"method_name": "start_private_lessons",
+				"target_node_path": "/root/Game/Entities/Characters/Clark"
+			},
+			"event_id": "dialogic_042"
+		},
+		{
+			"choice": "Not now",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Not now"
+		},
+		{
+			"character": "character-1633529097.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Sure, Whenever you're ready!"
+		},
+		{
+			"event_id": "dialogic_013"
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1636646880.json",
+		"name": "gym_start_private_lessons"
+	}
+}

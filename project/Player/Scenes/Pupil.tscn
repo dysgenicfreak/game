@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://Player/GFX/Eyes/pupilHighlight.png" type="Texture" id=1]
+[ext_resource path="res://Player/GFX/Eyes/Pupil.png" type="Texture" id=2]
+[ext_resource path="res://Player/Scenes/Pupil.gd" type="Script" id=3]
+
+[node name="Pupil" type="Node2D" groups=[
+"pupil",
+]]
+light_mask = 16
+script = ExtResource( 3 )
+
+[node name="Pupil" type="Sprite" parent="."]
+modulate = Color( 0.368627, 0.52549, 1, 1 )
+light_mask = 16
+position = Vector2( -0.0701599, 0.20969 )
+texture = ExtResource( 2 )
+
+[node name="pupilHighlight" type="Sprite" parent="."]
+light_mask = 16
+position = Vector2( 2.52776, -1.92 )
+texture = ExtResource( 1 )

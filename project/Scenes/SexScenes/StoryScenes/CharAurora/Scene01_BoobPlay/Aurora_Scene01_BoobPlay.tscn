@@ -1,0 +1,125 @@
+[gd_scene load_steps=14 format=2]
+
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/CharAurora/Scene01_BoobPlay/Aurora_Scene01_BoobPlay.gd" type="Script" id=1]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/CharAurora/Scene01_BoobPlay/DBData/aurora_boob_play_ske.json" type="GDDragonBonesResource" id=2]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/CharAurora/Scene01_BoobPlay/DBData/aurora_boob_play_tex.png" type="Texture" id=3]
+[ext_resource path="res://Theme/Fonts/Archivo-Bold.ttf" type="DynamicFontData" id=4]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_hover.tres" type="StyleBox" id=5]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_normal.tres" type="StyleBox" id=6]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_pressed.tres" type="StyleBox" id=7]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/CharAurora/Scene01_BoobPlay/gfx/BG.png" type="Texture" id=8]
+[ext_resource path="res://Scenes/SexScenes/Common/Parallax.gd" type="Script" id=9]
+
+[sub_resource type="StyleBoxEmpty" id=1]
+content_margin_left = 10.0
+content_margin_right = 10.0
+content_margin_top = 20.0
+content_margin_bottom = 20.0
+
+[sub_resource type="DynamicFont" id=2]
+resource_local_to_scene = true
+size = 48
+outline_size = 2
+outline_color = Color( 0.294118, 0.294118, 0.294118, 1 )
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="ButtonGroup" id=3]
+
+[sub_resource type="StyleBoxFlat" id=4]
+
+[node name="Aurora_Scene01_BoobPlay" type="Node2D"]
+scale = Vector2( 1.00405, 1 )
+script = ExtResource( 1 )
+id = 102
+
+[node name="Background" type="Node2D" parent="."]
+script = ExtResource( 9 )
+influence = -0.5
+
+[node name="BG" type="Sprite" parent="Background"]
+modulate = Color( 0.796078, 0.72549, 0.882353, 1 )
+position = Vector2( -50.7969, 0 )
+scale = Vector2( 1.05291, 1 )
+texture = ExtResource( 8 )
+centered = false
+
+[node name="Characters" type="GDDragonBones" parent="."]
+position = Vector2( 943.659, 616.224 )
+scale = Vector2( 1.05291, 1 )
+texture = ExtResource( 3 )
+resource = ExtResource( 2 )
+playback/play = true
+playback/curr_animation = "squeeze"
+
+[node name="UIControl" type="PanelContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+rect_min_size = Vector2( 1920, 1080 )
+custom_styles/panel = SubResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="HBox" type="HBoxContainer" parent="UIControl"]
+margin_left = 10.0
+margin_top = 20.0
+margin_right = 1910.0
+margin_bottom = 100.0
+size_flags_vertical = 0
+
+[node name="Anim1" type="Button" parent="UIControl/HBox"]
+visible = false
+margin_right = 80.0
+margin_bottom = 80.0
+rect_min_size = Vector2( 80, 80 )
+custom_styles/hover = ExtResource( 5 )
+custom_styles/pressed = ExtResource( 7 )
+custom_styles/normal = ExtResource( 6 )
+custom_fonts/font = SubResource( 2 )
+custom_colors/font_color_disabled = Color( 0.211765, 0.211765, 0.211765, 1 )
+custom_colors/font_color = Color( 0.976471, 0.976471, 0.976471, 1 )
+custom_colors/font_color_hover = Color( 0.207843, 0.447059, 0.72549, 1 )
+custom_colors/font_color_pressed = Color( 1, 1, 1, 1 )
+toggle_mode = true
+group = SubResource( 3 )
+text = "1"
+
+[node name="Anim2" type="Button" parent="UIControl/HBox"]
+visible = false
+margin_right = 80.0
+margin_bottom = 80.0
+rect_min_size = Vector2( 80, 80 )
+custom_styles/hover = ExtResource( 5 )
+custom_styles/pressed = ExtResource( 7 )
+custom_styles/normal = ExtResource( 6 )
+custom_fonts/font = SubResource( 2 )
+custom_colors/font_color_disabled = Color( 0.211765, 0.211765, 0.211765, 1 )
+custom_colors/font_color = Color( 0.976471, 0.976471, 0.976471, 1 )
+custom_colors/font_color_hover = Color( 0.207843, 0.447059, 0.72549, 1 )
+custom_colors/font_color_pressed = Color( 1, 1, 1, 1 )
+toggle_mode = true
+group = SubResource( 3 )
+text = "2"
+
+[node name="VSeparator" type="VSeparator" parent="UIControl/HBox"]
+margin_right = 1785.0
+margin_bottom = 80.0
+size_flags_horizontal = 3
+custom_styles/separator = SubResource( 4 )
+
+[node name="Skip" type="Button" parent="UIControl/HBox"]
+margin_left = 1789.0
+margin_right = 1900.0
+margin_bottom = 80.0
+rect_min_size = Vector2( 80, 80 )
+custom_styles/hover = ExtResource( 5 )
+custom_styles/pressed = ExtResource( 7 )
+custom_styles/normal = ExtResource( 6 )
+custom_fonts/font = SubResource( 2 )
+custom_colors/font_color_disabled = Color( 0.211765, 0.211765, 0.211765, 1 )
+custom_colors/font_color = Color( 0.976471, 0.976471, 0.976471, 1 )
+custom_colors/font_color_hover = Color( 0.207843, 0.447059, 0.72549, 1 )
+custom_colors/font_color_pressed = Color( 1, 1, 1, 1 )
+text = "Skip"
+[connection signal="pressed" from="UIControl/HBox/Skip" to="." method="_on_Skip_pressed"]

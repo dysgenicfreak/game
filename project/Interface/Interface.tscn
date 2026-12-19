@@ -1,0 +1,992 @@
+[gd_scene load_steps=70 format=2]
+
+[ext_resource path="res://Theme/RXG-Theme/RXG-Theme.tres" type="Theme" id=1]
+[ext_resource path="res://Interface/XPCounter.tscn" type="PackedScene" id=2]
+[ext_resource path="res://Interface/RatingCounter.tscn" type="PackedScene" id=3]
+[ext_resource path="res://Interface/EnergyCounter.tscn" type="PackedScene" id=4]
+[ext_resource path="res://Interface/MoneyCounter.tscn" type="PackedScene" id=5]
+[ext_resource path="res://Interface/ItemsUI.gd" type="Script" id=6]
+[ext_resource path="res://Theme/PanelsStyle/CounterPaneltres.tres" type="StyleBox" id=7]
+[ext_resource path="res://Theme/Fonts/CARLITO-BOLD.TTF" type="DynamicFontData" id=8]
+[ext_resource path="res://Interface/Interface.gd" type="Script" id=9]
+[ext_resource path="res://Theme/MainTheme.tres" type="Theme" id=10]
+[ext_resource path="res://Interface/TimeLabel.gd" type="Script" id=11]
+[ext_resource path="res://Interface/PlayerUI/CharacterHover.png" type="Texture" id=12]
+[ext_resource path="res://Interface/PlayerUI/Settings.png" type="Texture" id=13]
+[ext_resource path="res://Interface/PlayerUI/Character.png" type="Texture" id=14]
+[ext_resource path="res://Interface/PlayerUI/SettingsHover.png" type="Texture" id=15]
+[ext_resource path="res://Interface/HappinessCounter.tscn" type="PackedScene" id=16]
+[ext_resource path="res://Theme/Groups/ItemsGroup.tres" type="ButtonGroup" id=17]
+[ext_resource path="res://Interface/HungerCounter.tscn" type="PackedScene" id=18]
+[ext_resource path="res://Interface/HpCounter.tscn" type="PackedScene" id=19]
+[ext_resource path="res://Interface/StatsContainer.gd" type="Script" id=20]
+[ext_resource path="res://Interface/FitnessCounter.tscn" type="PackedScene" id=21]
+[ext_resource path="res://Interface/PlayerUI/Phone.png" type="Texture" id=22]
+[ext_resource path="res://Interface/PlayerUI/PhoneHover.png" type="Texture" id=23]
+[ext_resource path="res://Interface/PlayerUI/BagHover.png" type="Texture" id=24]
+[ext_resource path="res://Interface/PlayerUI/Bag.png" type="Texture" id=25]
+[ext_resource path="res://Interface/PlayerUI/Phone/PhoneUI.tscn" type="PackedScene" id=26]
+[ext_resource path="res://Interface/InterfaceWindows.gd" type="Script" id=27]
+[ext_resource path="res://Theme/Fonts/Archivo-SemiBold.ttf" type="DynamicFontData" id=28]
+[ext_resource path="res://Player/Scenes/PlayerGraphics.tscn" type="PackedScene" id=29]
+[ext_resource path="res://Interface/PlayerUI/Phone/Bar.tscn" type="PackedScene" id=30]
+[ext_resource path="res://Interface/gfx/Icons/DumbellIocn.png" type="Texture" id=31]
+[ext_resource path="res://Interface/gfx/Icons/Heart2.png" type="Texture" id=32]
+[ext_resource path="res://Interface/StatCounter.gd" type="Script" id=33]
+[ext_resource path="res://Theme/Fonts/Archivo-Regular.ttf" type="DynamicFontData" id=34]
+[ext_resource path="res://Interface/CharacterUI.gd" type="Script" id=35]
+[ext_resource path="res://Interface/PlayerUI/Phone/ItemIconShower.tscn" type="PackedScene" id=36]
+[ext_resource path="res://Interface/StatisContainer.gd" type="Script" id=37]
+[ext_resource path="res://Interface/PlayerUI/Phone/NotficationBubble.tscn" type="PackedScene" id=38]
+[ext_resource path="res://Interface/StoryItemViewer.gd" type="Script" id=39]
+[ext_resource path="res://Interface/Inventory.gd" type="Script" id=40]
+[ext_resource path="res://Interface/PlayerUI/InventoryItemViewer.tscn" type="PackedScene" id=41]
+[ext_resource path="res://Interface/gfx/Rating.png" type="Texture" id=42]
+[ext_resource path="res://Theme/Fonts/Archivo-Bold.ttf" type="DynamicFontData" id=43]
+[ext_resource path="res://Interface/PlayerUI/Character/EffectContainer.tscn" type="PackedScene" id=44]
+[ext_resource path="res://Interface/Effects.gd" type="Script" id=45]
+[ext_resource path="res://Interface/gfx/Icons/HappyIcon.png" type="Texture" id=46]
+[ext_resource path="res://Interface/PanelContainer.gd" type="Script" id=47]
+[ext_resource path="res://Interface/EffectToolTip;.gd" type="Script" id=48]
+[ext_resource path="res://Interface/PlayerUI/SexCatalogue/SexCatalogue.tscn" type="PackedScene" id=49]
+[ext_resource path="res://Interface/InteractionName.gd" type="Script" id=95]
+
+[sub_resource type="StyleBoxFlat" id=1]
+bg_color = Color( 1, 1, 1, 1 )
+border_width_left = 5
+border_color = Color( 1, 1, 1, 1 )
+corner_detail = 9
+
+[sub_resource type="DynamicFont" id=2]
+size = 48
+outline_size = 2
+outline_color = Color( 0.00392157, 0.211765, 0.0352941, 1 )
+use_filter = true
+font_data = ExtResource( 8 )
+
+[sub_resource type="StyleBoxFlat" id=3]
+content_margin_left = 20.0
+content_margin_right = 20.0
+content_margin_top = 20.0
+content_margin_bottom = 20.0
+bg_color = Color( 0.352941, 0.576471, 0.694118, 1 )
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color( 0.137255, 0.152941, 0.580392, 1 )
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color( 0, 0, 0, 0.34902 )
+shadow_size = 5
+
+[sub_resource type="StyleBoxFlat" id=4]
+
+[sub_resource type="DynamicFont" id=5]
+size = 22
+outline_color = Color( 0.109804, 0.0823529, 0.415686, 1 )
+use_filter = true
+extra_spacing_char = 1
+font_data = ExtResource( 43 )
+
+[sub_resource type="DynamicFont" id=6]
+size = 34
+use_filter = true
+font_data = ExtResource( 43 )
+
+[sub_resource type="StyleBoxFlat" id=7]
+content_margin_left = 3.0
+content_margin_right = 3.0
+content_margin_top = 0.0
+content_margin_bottom = 0.0
+bg_color = Color( 0.0627451, 0.0627451, 0.0627451, 0.333333 )
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="DynamicFont" id=8]
+size = 38
+use_filter = true
+font_data = ExtResource( 43 )
+
+[sub_resource type="DynamicFont" id=9]
+size = 30
+font_data = ExtResource( 34 )
+
+[sub_resource type="StyleBoxFlat" id=10]
+bg_color = Color( 0.223529, 0.243137, 0.254902, 1 )
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id=11]
+content_margin_left = 10.0
+content_margin_right = 10.0
+content_margin_top = 20.0
+content_margin_bottom = 20.0
+bg_color = Color( 0.164706, 0.160784, 0.160784, 1 )
+border_width_bottom = 8
+expand_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxFlat" id=12]
+bg_color = Color( 0.431373, 0.45098, 0.462745, 1 )
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id=13]
+bg_color = Color( 0.145098, 0.160784, 0.168627, 1 )
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id=14]
+bg_color = Color( 0.223529, 0.243137, 0.254902, 1 )
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="DynamicFont" id=15]
+resource_local_to_scene = true
+size = 48
+outline_color = Color( 0.109804, 0.0823529, 0.415686, 1 )
+use_filter = true
+extra_spacing_char = 1
+font_data = ExtResource( 28 )
+
+[sub_resource type="StyleBoxFlat" id=16]
+bg_color = Color( 0.145098, 0.145098, 0.145098, 1 )
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+
+[sub_resource type="DynamicFont" id=17]
+resource_local_to_scene = true
+size = 36
+outline_color = Color( 0.109804, 0.0823529, 0.415686, 1 )
+use_filter = true
+extra_spacing_char = 1
+font_data = ExtResource( 28 )
+
+[sub_resource type="DynamicFont" id=18]
+size = 28
+use_mipmaps = true
+use_filter = true
+font_data = ExtResource( 34 )
+
+[sub_resource type="DynamicFont" id=19]
+size = 32
+outline_size = 3
+outline_color = Color( 0, 0, 0, 0.858824 )
+use_filter = true
+extra_spacing_char = 1
+font_data = ExtResource( 28 )
+
+[node name="Interface" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+rect_min_size = Vector2( 1920, 1080 )
+mouse_filter = 1
+theme = ExtResource( 1 )
+script = ExtResource( 9 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="StatsContainer" type="CanvasLayer" parent="."]
+script = ExtResource( 20 )
+
+[node name="Counters" type="HBoxContainer" parent="StatsContainer"]
+anchor_right = 1.0
+margin_left = -4.24261
+margin_top = 1.41422
+margin_right = -24.2427
+margin_bottom = 111.414
+size_flags_horizontal = 0
+size_flags_vertical = 4
+custom_constants/separation = 20
+alignment = 2
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="RatingCounter" parent="StatsContainer/Counters" instance=ExtResource( 3 )]
+visible = false
+self_modulate = Color( 1, 1, 1, 1 )
+margin_left = 1255.0
+margin_top = 14.0
+margin_right = 1454.0
+margin_bottom = 84.0
+size_flags_vertical = 4
+theme = null
+custom_styles/panel = ExtResource( 7 )
+
+[node name="XPCounter" parent="StatsContainer/Counters" instance=ExtResource( 2 )]
+visible = false
+self_modulate = Color( 1, 1, 1, 1 )
+margin_left = 1247.0
+margin_top = 19.0
+margin_right = 1454.0
+margin_bottom = 79.0
+size_flags_vertical = 4
+theme = null
+custom_styles/panel = ExtResource( 7 )
+
+[node name="HungerCounter" parent="StatsContainer/Counters" instance=ExtResource( 18 )]
+visible = false
+margin_left = 1304.0
+margin_top = 5.0
+margin_right = 1460.0
+margin_bottom = 104.0
+rect_min_size = Vector2( 0, 80 )
+mouse_filter = 0
+
+[node name="HappinessCounter" parent="StatsContainer/Counters" instance=ExtResource( 16 )]
+visible = false
+margin_left = 1304.0
+margin_top = 5.0
+margin_right = 1460.0
+margin_bottom = 104.0
+rect_min_size = Vector2( 0, 80 )
+mouse_filter = 0
+
+[node name="FitnessCounter" parent="StatsContainer/Counters" instance=ExtResource( 21 )]
+visible = false
+margin_left = 1304.0
+margin_top = 5.0
+margin_right = 1460.0
+margin_bottom = 104.0
+rect_min_size = Vector2( 0, 80 )
+mouse_filter = 0
+
+[node name="HpCounter" parent="StatsContainer/Counters" instance=ExtResource( 19 )]
+visible = false
+margin_left = 1304.0
+margin_top = 5.0
+margin_right = 1460.0
+margin_bottom = 104.0
+rect_min_size = Vector2( 0, 80 )
+mouse_filter = 0
+
+[node name="VSeparator" type="VSeparator" parent="StatsContainer/Counters"]
+visible = false
+margin_left = 1480.0
+margin_top = 20.0
+margin_right = 1486.0
+margin_bottom = 90.0
+rect_min_size = Vector2( 6, 70 )
+size_flags_horizontal = 0
+size_flags_vertical = 4
+custom_styles/separator = SubResource( 1 )
+
+[node name="EnergyCounter" parent="StatsContainer/Counters" instance=ExtResource( 4 )]
+margin_left = 1505.0
+margin_top = 19.0
+margin_right = 1672.0
+margin_bottom = 89.0
+rect_min_size = Vector2( 150, 70 )
+size_flags_vertical = 4
+theme = null
+custom_styles/panel = ExtResource( 7 )
+
+[node name="MoneyCounter" parent="StatsContainer/Counters" instance=ExtResource( 5 )]
+margin_left = 1692.0
+margin_top = 19.0
+margin_right = 1899.0
+margin_bottom = 89.0
+size_flags_vertical = 4
+theme = null
+custom_styles/panel = ExtResource( 7 )
+
+[node name="ToolsPanel" type="Panel" parent="StatsContainer"]
+self_modulate = Color( 1, 1, 1, 0.207843 )
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = -172.0
+margin_top = 19.0
+margin_right = 172.0
+margin_bottom = 94.0
+rect_min_size = Vector2( 40, 70 )
+size_flags_horizontal = 4
+size_flags_vertical = 0
+custom_styles/panel = ExtResource( 7 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="ButtonsContainer" type="HBoxContainer" parent="StatsContainer/ToolsPanel"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -162.0
+margin_top = -31.5
+margin_right = 162.0
+margin_bottom = 32.5
+size_flags_horizontal = 4
+alignment = 1
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="SettingsButton" type="TextureButton" parent="StatsContainer/ToolsPanel/ButtonsContainer"]
+margin_left = 28.0
+margin_right = 92.0
+margin_bottom = 64.0
+rect_min_size = Vector2( 64, 64 )
+texture_normal = ExtResource( 13 )
+texture_pressed = ExtResource( 13 )
+texture_hover = ExtResource( 15 )
+expand = true
+stretch_mode = 3
+
+[node name="CharacterButton" type="TextureButton" parent="StatsContainer/ToolsPanel/ButtonsContainer"]
+margin_left = 96.0
+margin_right = 160.0
+margin_bottom = 64.0
+rect_min_size = Vector2( 64, 64 )
+texture_normal = ExtResource( 14 )
+texture_pressed = ExtResource( 14 )
+texture_hover = ExtResource( 12 )
+expand = true
+stretch_mode = 3
+
+[node name="BagButton" type="TextureButton" parent="StatsContainer/ToolsPanel/ButtonsContainer"]
+margin_left = 164.0
+margin_right = 228.0
+margin_bottom = 64.0
+rect_min_size = Vector2( 64, 64 )
+texture_normal = ExtResource( 25 )
+texture_pressed = ExtResource( 25 )
+texture_hover = ExtResource( 24 )
+expand = true
+stretch_mode = 3
+
+[node name="PhoneButton" type="TextureButton" parent="StatsContainer/ToolsPanel/ButtonsContainer"]
+margin_left = 232.0
+margin_right = 296.0
+margin_bottom = 64.0
+rect_min_size = Vector2( 64, 64 )
+texture_normal = ExtResource( 22 )
+texture_pressed = ExtResource( 22 )
+texture_hover = ExtResource( 23 )
+expand = true
+stretch_mode = 3
+
+[node name="PhoneBubble" parent="StatsContainer/ToolsPanel" instance=ExtResource( 38 )]
+position = Vector2( 271.728, 8.78099 )
+scale = Vector2( 0.4872, 0.4872 )
+
+[node name="TimeLabel" type="PanelContainer" parent="StatsContainer"]
+self_modulate = Color( 1, 1, 1, 0.207843 )
+margin_left = 7.85785
+margin_top = 19.1843
+margin_right = 363.858
+margin_bottom = 89.1843
+rect_min_size = Vector2( 260, 70 )
+custom_styles/panel = ExtResource( 7 )
+script = ExtResource( 11 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Label" type="Label" parent="StatsContainer/TimeLabel"]
+margin_left = 20.0
+margin_top = 11.0
+margin_right = 351.0
+margin_bottom = 59.0
+size_flags_horizontal = 3
+theme = ExtResource( 10 )
+custom_fonts/font = SubResource( 2 )
+custom_constants/shadow_offset_x = 2
+custom_constants/shadow_offset_y = 2
+text = "MON - 15:30 PM"
+valign = 1
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="InterfaceWindows" type="CenterContainer" parent="StatsContainer"]
+margin_left = 2.37842
+margin_top = 131.678
+margin_right = 1922.38
+margin_bottom = 1051.68
+script = ExtResource( 27 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="PhoneUI" parent="StatsContainer/InterfaceWindows" instance=ExtResource( 26 )]
+visible = false
+margin_left = 704.0
+margin_top = 65.0
+margin_right = 1215.0
+margin_bottom = 855.0
+
+[node name="CharacterUI" type="PanelContainer" parent="StatsContainer/InterfaceWindows"]
+visible = false
+margin_left = 410.0
+margin_top = 35.0
+margin_right = 1510.0
+margin_bottom = 885.0
+rect_min_size = Vector2( 1100, 850 )
+custom_styles/panel = SubResource( 3 )
+script = ExtResource( 35 )
+
+[node name="HBoxContainer" type="HBoxContainer" parent="StatsContainer/InterfaceWindows/CharacterUI"]
+margin_left = 20.0
+margin_top = 20.0
+margin_right = 1080.0
+margin_bottom = 830.0
+
+[node name="PlayerGraphicsHolder" type="PanelContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer"]
+self_modulate = Color( 1, 1, 1, 0 )
+margin_right = 500.0
+margin_bottom = 810.0
+rect_min_size = Vector2( 500, 0 )
+
+[node name="PlayerGraphics" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/PlayerGraphicsHolder" instance=ExtResource( 29 )]
+position = Vector2( -93.7308, 32.4911 )
+scale = Vector2( 0.728862, 0.728862 )
+z_index = 10
+
+[node name="StatisContainer" type="PanelContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer"]
+margin_left = 504.0
+margin_right = 1060.0
+margin_bottom = 810.0
+size_flags_horizontal = 3
+custom_styles/panel = SubResource( 4 )
+script = ExtResource( 37 )
+
+[node name="Vbox" type="VBoxContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer"]
+margin_right = 556.0
+margin_bottom = 810.0
+
+[node name="Stats" type="VBoxContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox"]
+margin_right = 556.0
+margin_bottom = 420.0
+
+[node name="HpCounter" type="PanelContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats"]
+margin_right = 556.0
+margin_bottom = 102.0
+script = ExtResource( 33 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+bar_node = ExtResource( 30 )
+stat_name = "Health"
+stat_color = Color( 0.913725, 0.25098, 0.172549, 1 )
+inactive_color = Color( 0.752941, 0.752941, 0.752941, 1 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/HpCounter"]
+margin_left = 7.0
+margin_top = 7.0
+margin_right = 549.0
+margin_bottom = 95.0
+
+[node name="StatCounter" type="PanelContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/HpCounter/VBoxContainer"]
+margin_right = 542.0
+margin_bottom = 88.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/HpCounter/VBoxContainer/StatCounter"]
+margin_left = 7.0
+margin_top = 7.0
+margin_right = 535.0
+margin_bottom = 81.0
+
+[node name="StatName" type="Label" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/HpCounter/VBoxContainer/StatCounter/VBoxContainer"]
+margin_right = 528.0
+margin_bottom = 30.0
+custom_fonts/font = SubResource( 5 )
+custom_constants/line_spacing = -20
+text = "Health :
+"
+
+[node name="Counter" type="HBoxContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/HpCounter/VBoxContainer/StatCounter/VBoxContainer"]
+margin_top = 34.0
+margin_right = 528.0
+margin_bottom = 74.0
+
+[node name="CounterIcon" type="TextureRect" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/HpCounter/VBoxContainer/StatCounter/VBoxContainer/Counter"]
+margin_right = 40.0
+margin_bottom = 40.0
+rect_min_size = Vector2( 40, 40 )
+texture = ExtResource( 32 )
+expand = true
+
+[node name="Bars" type="HBoxContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/HpCounter/VBoxContainer/StatCounter/VBoxContainer/Counter"]
+margin_left = 44.0
+margin_right = 44.0
+margin_bottom = 40.0
+
+[node name="FitnessCounter" type="PanelContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats"]
+margin_top = 106.0
+margin_right = 556.0
+margin_bottom = 208.0
+script = ExtResource( 33 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+bar_node = ExtResource( 30 )
+stat_name = "Fitness"
+stat_color = Color( 0.0431373, 0.505882, 0.898039, 1 )
+inactive_color = Color( 0.752941, 0.752941, 0.752941, 1 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/FitnessCounter"]
+margin_left = 7.0
+margin_top = 7.0
+margin_right = 549.0
+margin_bottom = 95.0
+
+[node name="StatCounter" type="PanelContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/FitnessCounter/VBoxContainer"]
+margin_right = 542.0
+margin_bottom = 88.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/FitnessCounter/VBoxContainer/StatCounter"]
+margin_left = 7.0
+margin_top = 7.0
+margin_right = 535.0
+margin_bottom = 81.0
+
+[node name="StatName" type="Label" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/FitnessCounter/VBoxContainer/StatCounter/VBoxContainer"]
+margin_right = 528.0
+margin_bottom = 30.0
+custom_fonts/font = SubResource( 5 )
+custom_constants/line_spacing = -20
+text = "Fitness :
+"
+
+[node name="Counter" type="HBoxContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/FitnessCounter/VBoxContainer/StatCounter/VBoxContainer"]
+margin_top = 34.0
+margin_right = 528.0
+margin_bottom = 74.0
+
+[node name="CounterIcon" type="TextureRect" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/FitnessCounter/VBoxContainer/StatCounter/VBoxContainer/Counter"]
+margin_right = 40.0
+margin_bottom = 40.0
+rect_min_size = Vector2( 40, 40 )
+texture = ExtResource( 31 )
+expand = true
+
+[node name="Bars" type="HBoxContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/FitnessCounter/VBoxContainer/StatCounter/VBoxContainer/Counter"]
+margin_left = 44.0
+margin_right = 44.0
+margin_bottom = 40.0
+
+[node name="HappinessCounter" type="PanelContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats"]
+margin_top = 212.0
+margin_right = 556.0
+margin_bottom = 314.0
+script = ExtResource( 33 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+bar_node = ExtResource( 30 )
+stat_name = "Happiness"
+stat_color = Color( 0.0862745, 0.882353, 0.6, 1 )
+inactive_color = Color( 0.752941, 0.752941, 0.752941, 1 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/HappinessCounter"]
+margin_left = 7.0
+margin_top = 7.0
+margin_right = 549.0
+margin_bottom = 95.0
+
+[node name="StatCounter" type="PanelContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/HappinessCounter/VBoxContainer"]
+margin_right = 542.0
+margin_bottom = 88.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/HappinessCounter/VBoxContainer/StatCounter"]
+margin_left = 7.0
+margin_top = 7.0
+margin_right = 535.0
+margin_bottom = 81.0
+
+[node name="StatName" type="Label" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/HappinessCounter/VBoxContainer/StatCounter/VBoxContainer"]
+margin_right = 528.0
+margin_bottom = 30.0
+custom_fonts/font = SubResource( 5 )
+custom_constants/line_spacing = -20
+text = "Happiness :
+"
+
+[node name="Counter" type="HBoxContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/HappinessCounter/VBoxContainer/StatCounter/VBoxContainer"]
+margin_top = 34.0
+margin_right = 528.0
+margin_bottom = 74.0
+
+[node name="CounterIcon" type="TextureRect" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/HappinessCounter/VBoxContainer/StatCounter/VBoxContainer/Counter"]
+margin_right = 40.0
+margin_bottom = 40.0
+rect_min_size = Vector2( 40, 40 )
+texture = ExtResource( 46 )
+expand = true
+
+[node name="Bars" type="HBoxContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/HappinessCounter/VBoxContainer/StatCounter/VBoxContainer/Counter"]
+margin_left = 44.0
+margin_right = 44.0
+margin_bottom = 40.0
+
+[node name="PopularityCounter" type="PanelContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats"]
+margin_top = 318.0
+margin_right = 556.0
+margin_bottom = 420.0
+script = ExtResource( 33 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+bar_node = ExtResource( 30 )
+stat_name = "Popularity"
+stat_color = Color( 0.984314, 0.854902, 0.0235294, 1 )
+inactive_color = Color( 0.752941, 0.752941, 0.752941, 1 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/PopularityCounter"]
+margin_left = 7.0
+margin_top = 7.0
+margin_right = 549.0
+margin_bottom = 95.0
+
+[node name="StatCounter" type="PanelContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/PopularityCounter/VBoxContainer"]
+margin_right = 542.0
+margin_bottom = 88.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/PopularityCounter/VBoxContainer/StatCounter"]
+margin_left = 7.0
+margin_top = 7.0
+margin_right = 535.0
+margin_bottom = 81.0
+
+[node name="StatName" type="Label" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/PopularityCounter/VBoxContainer/StatCounter/VBoxContainer"]
+margin_right = 528.0
+margin_bottom = 30.0
+custom_fonts/font = SubResource( 5 )
+custom_constants/line_spacing = -20
+text = "Popularity :
+"
+
+[node name="Counter" type="HBoxContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/PopularityCounter/VBoxContainer/StatCounter/VBoxContainer"]
+margin_top = 34.0
+margin_right = 528.0
+margin_bottom = 74.0
+
+[node name="CounterIcon" type="TextureRect" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/PopularityCounter/VBoxContainer/StatCounter/VBoxContainer/Counter"]
+margin_right = 40.0
+margin_bottom = 40.0
+rect_min_size = Vector2( 40, 40 )
+texture = ExtResource( 42 )
+expand = true
+
+[node name="Bars" type="HBoxContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Stats/PopularityCounter/VBoxContainer/StatCounter/VBoxContainer/Counter"]
+margin_left = 44.0
+margin_right = 44.0
+margin_bottom = 40.0
+
+[node name="Effects" type="PanelContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox"]
+margin_top = 424.0
+margin_right = 556.0
+margin_bottom = 810.0
+size_flags_vertical = 3
+script = ExtResource( 45 )
+effect_shower = ExtResource( 44 )
+
+[node name="Vbox" type="VBoxContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Effects"]
+margin_left = 7.0
+margin_top = 7.0
+margin_right = 549.0
+margin_bottom = 379.0
+size_flags_vertical = 3
+
+[node name="Label" type="Label" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Effects/Vbox"]
+margin_right = 542.0
+margin_bottom = 38.0
+custom_fonts/font = SubResource( 6 )
+text = "Effects :"
+align = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Effects/Vbox"]
+margin_top = 42.0
+margin_right = 542.0
+margin_bottom = 372.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+custom_constants/separation = 10
+
+[node name="GoodEffects" type="ScrollContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Effects/Vbox/HBoxContainer"]
+margin_right = 266.0
+margin_bottom = 330.0
+size_flags_horizontal = 3
+custom_styles/bg = SubResource( 7 )
+follow_focus = true
+scroll_horizontal_enabled = false
+
+[node name="Vbox" type="VBoxContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Effects/Vbox/HBoxContainer/GoodEffects"]
+margin_left = 3.0
+margin_right = 263.0
+size_flags_horizontal = 3
+
+[node name="BadEffects" type="ScrollContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Effects/Vbox/HBoxContainer"]
+margin_left = 276.0
+margin_right = 542.0
+margin_bottom = 330.0
+size_flags_horizontal = 3
+custom_styles/bg = SubResource( 7 )
+follow_focus = true
+scroll_horizontal_enabled = false
+
+[node name="Vbox" type="VBoxContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Effects/Vbox/HBoxContainer/BadEffects"]
+margin_left = 3.0
+margin_right = 263.0
+size_flags_horizontal = 3
+
+[node name="EffectToolTip;" type="Node2D" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Effects"]
+visible = false
+position = Vector2( -1.86322, -421.057 )
+script = ExtResource( 48 )
+
+[node name="PanelContainer" type="PanelContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Effects/EffectToolTip;"]
+margin_right = 14.0
+margin_bottom = 113.0
+rect_min_size = Vector2( 560, 410 )
+size_flags_horizontal = 0
+size_flags_vertical = 0
+script = ExtResource( 47 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Effects/EffectToolTip;/PanelContainer"]
+margin_left = 7.0
+margin_top = 7.0
+margin_right = 7.0
+margin_bottom = 157.0
+size_flags_horizontal = 0
+size_flags_vertical = 0
+custom_constants/separation = 20
+
+[node name="Label" type="Label" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Effects/EffectToolTip;/PanelContainer/VBoxContainer"]
+margin_bottom = 42.0
+size_flags_horizontal = 0
+custom_fonts/font = SubResource( 8 )
+
+[node name="Reason" type="Label" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Effects/EffectToolTip;/PanelContainer/VBoxContainer"]
+margin_top = 62.0
+margin_bottom = 96.0
+size_flags_horizontal = 0
+size_flags_vertical = 0
+custom_fonts/font = SubResource( 9 )
+custom_colors/font_color = Color( 0.392157, 0.898039, 0.266667, 1 )
+
+[node name="RichTextLabel" type="Label" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Effects/EffectToolTip;/PanelContainer/VBoxContainer"]
+margin_top = 116.0
+margin_bottom = 150.0
+size_flags_horizontal = 0
+size_flags_vertical = 0
+custom_fonts/font = SubResource( 9 )
+
+[node name="PMM" type="Label" parent="StatsContainer/InterfaceWindows/CharacterUI/HBoxContainer/StatisContainer/Vbox/Effects/EffectToolTip;"]
+margin_left = -522.591
+margin_top = 835.182
+margin_right = -263.591
+margin_bottom = 869.182
+size_flags_horizontal = 0
+size_flags_vertical = 0
+custom_fonts/font = SubResource( 9 )
+custom_colors/font_color = Color( 0.12549, 0.129412, 0.121569, 1 )
+text = "Performance : X1.1"
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="ItemsUI" type="PanelContainer" parent="StatsContainer/InterfaceWindows"]
+visible = false
+margin_left = 510.0
+margin_top = 60.0
+margin_right = 1410.0
+margin_bottom = 860.0
+rect_min_size = Vector2( 900, 800 )
+custom_styles/panel = SubResource( 10 )
+script = ExtResource( 6 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="StatsContainer/InterfaceWindows/ItemsUI"]
+margin_left = 8.0
+margin_top = 8.0
+margin_right = 892.0
+margin_bottom = 792.0
+
+[node name="CategorySelector" type="PanelContainer" parent="StatsContainer/InterfaceWindows/ItemsUI/VBoxContainer"]
+margin_right = 884.0
+margin_bottom = 130.0
+size_flags_horizontal = 3
+custom_styles/panel = SubResource( 11 )
+
+[node name="Selector" type="HBoxContainer" parent="StatsContainer/InterfaceWindows/ItemsUI/VBoxContainer/CategorySelector"]
+margin_left = 10.0
+margin_top = 20.0
+margin_right = 874.0
+margin_bottom = 110.0
+custom_constants/separation = 20
+alignment = 1
+
+[node name="ConsumableButton" type="Button" parent="StatsContainer/InterfaceWindows/ItemsUI/VBoxContainer/CategorySelector/Selector"]
+margin_right = 422.0
+margin_bottom = 90.0
+rect_min_size = Vector2( 350, 90 )
+size_flags_horizontal = 3
+custom_styles/hover = SubResource( 12 )
+custom_styles/pressed = SubResource( 13 )
+custom_styles/normal = SubResource( 14 )
+custom_fonts/font = SubResource( 15 )
+toggle_mode = true
+group = ExtResource( 17 )
+text = "Consumables"
+
+[node name="ItemsButton" type="Button" parent="StatsContainer/InterfaceWindows/ItemsUI/VBoxContainer/CategorySelector/Selector"]
+margin_left = 442.0
+margin_right = 864.0
+margin_bottom = 90.0
+rect_min_size = Vector2( 350, 90 )
+size_flags_horizontal = 3
+custom_styles/hover = SubResource( 12 )
+custom_styles/pressed = SubResource( 13 )
+custom_styles/normal = SubResource( 14 )
+custom_fonts/font = SubResource( 15 )
+toggle_mode = true
+group = ExtResource( 17 )
+text = "Items"
+
+[node name="Views" type="PanelContainer" parent="StatsContainer/InterfaceWindows/ItemsUI/VBoxContainer"]
+self_modulate = Color( 1, 1, 1, 0 )
+margin_top = 134.0
+margin_right = 884.0
+margin_bottom = 784.0
+size_flags_vertical = 3
+
+[node name="Inventory" type="ScrollContainer" parent="StatsContainer/InterfaceWindows/ItemsUI/VBoxContainer/Views"]
+margin_left = 7.0
+margin_top = 7.0
+margin_right = 877.0
+margin_bottom = 643.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource( 40 )
+icon_viewer = ExtResource( 41 )
+
+[node name="InventoryViewer" type="GridContainer" parent="StatsContainer/InterfaceWindows/ItemsUI/VBoxContainer/Views/Inventory"]
+custom_constants/vseparation = 10
+custom_constants/hseparation = 25
+columns = 2
+
+[node name="StoryItemViewer" type="PanelContainer" parent="StatsContainer/InterfaceWindows/ItemsUI/VBoxContainer/Views"]
+visible = false
+self_modulate = Color( 1, 1, 1, 0 )
+margin_left = 7.0
+margin_top = 7.0
+margin_right = 877.0
+margin_bottom = 643.0
+script = ExtResource( 39 )
+icon_viewer = ExtResource( 36 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="StatsContainer/InterfaceWindows/ItemsUI/VBoxContainer/Views/StoryItemViewer"]
+margin_left = 7.0
+margin_top = 7.0
+margin_right = 863.0
+margin_bottom = 629.0
+custom_constants/separation = 10
+
+[node name="ScrollContainer" type="ScrollContainer" parent="StatsContainer/InterfaceWindows/ItemsUI/VBoxContainer/Views/StoryItemViewer/VBoxContainer"]
+margin_right = 856.0
+margin_bottom = 462.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Contaienr" type="GridContainer" parent="StatsContainer/InterfaceWindows/ItemsUI/VBoxContainer/Views/StoryItemViewer/VBoxContainer/ScrollContainer"]
+margin_right = 856.0
+margin_bottom = 462.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+custom_constants/vseparation = 15
+custom_constants/hseparation = 15
+columns = 5
+
+[node name="Info" type="PanelContainer" parent="StatsContainer/InterfaceWindows/ItemsUI/VBoxContainer/Views/StoryItemViewer/VBoxContainer"]
+margin_top = 472.0
+margin_right = 856.0
+margin_bottom = 622.0
+rect_min_size = Vector2( 0, 150 )
+custom_styles/panel = SubResource( 16 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="StatsContainer/InterfaceWindows/ItemsUI/VBoxContainer/Views/StoryItemViewer/VBoxContainer/Info"]
+margin_left = 4.0
+margin_top = 4.0
+margin_right = 852.0
+margin_bottom = 146.0
+
+[node name="ItemName" type="Label" parent="StatsContainer/InterfaceWindows/ItemsUI/VBoxContainer/Views/StoryItemViewer/VBoxContainer/Info/VBoxContainer"]
+margin_right = 848.0
+margin_bottom = 40.0
+custom_fonts/font = SubResource( 17 )
+text = "No Item selected"
+
+[node name="ItemDescription" type="RichTextLabel" parent="StatsContainer/InterfaceWindows/ItemsUI/VBoxContainer/Views/StoryItemViewer/VBoxContainer/Info/VBoxContainer"]
+margin_top = 44.0
+margin_right = 848.0
+margin_bottom = 76.0
+custom_fonts/normal_font = SubResource( 18 )
+bbcode_enabled = true
+fit_content_height = true
+scroll_active = false
+
+[node name="SexCatalogue" parent="StatsContainer/InterfaceWindows" instance=ExtResource( 49 )]
+visible = false
+margin_left = 950.0
+margin_top = 445.0
+margin_right = 970.0
+margin_bottom = 475.0
+
+[node name="InteractionLabelContainer" type="Node2D" parent="StatsContainer"]
+
+[node name="InteractionName" type="Label" parent="StatsContainer/InteractionLabelContainer"]
+visible = false
+margin_left = 1009.14
+margin_top = 430.449
+margin_right = 1050.14
+margin_bottom = 444.449
+custom_fonts/font = SubResource( 19 )
+text = "Action"
+script = ExtResource( 95 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+[connection signal="pressed" from="StatsContainer/ToolsPanel/ButtonsContainer/SettingsButton" to="." method="_on_SettingsButton_pressed"]
+[connection signal="pressed" from="StatsContainer/ToolsPanel/ButtonsContainer/CharacterButton" to="." method="_on_CharacterButton_pressed"]
+[connection signal="pressed" from="StatsContainer/ToolsPanel/ButtonsContainer/BagButton" to="." method="_on_BagButton_pressed"]
+[connection signal="pressed" from="StatsContainer/ToolsPanel/ButtonsContainer/PhoneButton" to="." method="_on_PhoneButton_pressed"]
+[connection signal="close_phone" from="StatsContainer/InterfaceWindows/PhoneUI" to="." method="_on_PhoneUI_close_phone"]
+[connection signal="notifications_updated" from="StatsContainer/InterfaceWindows/PhoneUI" to="." method="check_notifications"]
+[connection signal="pressed" from="StatsContainer/InterfaceWindows/ItemsUI/VBoxContainer/CategorySelector/Selector/ConsumableButton" to="StatsContainer/InterfaceWindows/ItemsUI" method="_on_ConsumableButton_pressed"]
+[connection signal="pressed" from="StatsContainer/InterfaceWindows/ItemsUI/VBoxContainer/CategorySelector/Selector/ItemsButton" to="StatsContainer/InterfaceWindows/ItemsUI" method="_on_ItemsButton_pressed"]
+[connection signal="close_catalogue" from="StatsContainer/InterfaceWindows/SexCatalogue" to="." method="_on_SexCatalogue_close_catalogue"]

@@ -1,0 +1,529 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/BarEntranceBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=wave face=surprised "
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Hello, [b][CHAR_LILLY][/b], "
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "Lilly_idle_smile",
+			"text": "Hey, [b][CHAR_PLAYER][/b], Long time no see."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=smile "
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "It's been a while since we've seen each other."
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "Lilly_idle_smile",
+			"text": "Yeah... It's been Three months!\nWell, the good news is that now I work here!, You can visit me anytime you want!"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "That's awesome , I'm just glad that we met again!\nIt's a shame that you had to move out, I really miss being roommates!!"
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "lilly_idle_normal",
+			"text": "Me too!, But i had to move out with my boyfriend."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=smile "
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "At least you're not paying the rent anymore!"
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "lilly_hand_in_mouth_smile",
+			"text": "Can't complain about that!"
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "lilly_idle_surprised2",
+			"text": "Hearing the word \"Rent\" reminds of [b][CHAR_LANDLORD][/b], That guy is fucking greedy."
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "He is!"
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "lilly_idle_surprised1",
+			"text": "Is he still giving you trouble?"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=sad eyes=away"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Actually I'm the one giving him trouble!\nI'm still behind in rent."
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "lilly_idle_surprised2",
+			"text": "The Supermarket not paying enough?"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=angry face=angry eyes=neutral"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Yeah .... That and the fact that I got robbed recently by a mugger"
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "lilly_hand_in_mouth_shocked",
+			"text": "Oh my God!, Really?[speed=10]"
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "lilly_hand_in_mouth_surprised2",
+			"text": "I'm so sorry to hear that.\nYou really need to find a new place!, That neighborhood is dangerous for you to live alone!"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=sad eyes=down"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I really should. The moment I have enough Money, I'm finding a new place to stay.\nBut that's gonna take me a long time....Unless I fined a better job."
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "lilly_idle_surprised1",
+			"text": "A better Job you say?\nMy friend [b][CHAR_LANA][/b] started working at Good Night Hotel, She's the receptionist there, and I remember her saying that the hotel is looking for girls to hire.\nYou should check it out."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=smile"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "That's good news!\nWhat availaible positions are they offering?"
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "lilly_idle_surprised2",
+			"text": "I'm not really sure? You know the hotel business, They probably need multiple receptionists and service, Maybe even chefs...hehe."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=pointing face=sad"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Hey, You know that I'm bad at cooking!"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=smile"
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "lilly_hand_in_mouth_smile",
+			"text": "Exactly....haha."
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "lilly_idle_normal",
+			"text": "But seriously, This is a golden opportunity. Dont let it slip."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=smile"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Ofcourse, I'll go there tomorrow and see what they need."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=thinking face=concerned"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Uhm, Where is it located again ?"
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "It's on the north side, next to the beach"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=smile"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Alright."
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "Lilly_idle_smile",
+			"text": "Awesome!\nHery listen, If you need to make extra money come here after 8 PM, The other bartender clocks out by then and you can take his place."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=concerned eyes=away"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Wait... Is this allowed ?"
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "lilly_idle_surprised2",
+			"text": "Technically No, But the manager is basically drunk all the time so he wont notice a change in the staff.\nAnd I could use some help, It's hard working alone at the evening."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=smile"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Alright! I'll keep you company then!"
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "lilly_idle_normal",
+			"text": "And one more thing."
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_010",
+			"options": [
+
+			],
+			"portrait": "Lilly_idle_smile",
+			"question": "Here's 100$,It's not much but  It should help you to get back on your feet."
+		},
+		{
+			"choice": "Take the money",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=surprised"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Oh my,.. I'm really glad to have you!"
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "Lilly_idle_smile",
+			"text": "That's what friends are for, Right?"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=smile"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Thank you so much, [b][CHAR_LILLY][/b]!"
+		},
+		{
+			"call_node": {
+				"arguments": [
+
+				],
+				"method_name": "give_100_bucks",
+				"target_node_path": "/root/Game/Entities/Characters/Lilly"
+			},
+			"event_id": "dialogic_042"
+		},
+		{
+			"choice": "Refuse",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=neutral"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I appreciate it, [b][CHAR_LILLY][/b], but I can't take it."
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "lilly_idle_surprised1",
+			"text": "Why not? Think of it as a gift from a friend!"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=away"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Trust me I can manage. Your job proposition is enough help for me!"
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "lilly_idle_surprised2",
+			"text": "Well, In case you change your mind, Dont hesitate  to ask!"
+		},
+		{
+			"event_id": "dialogic_013"
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "Lilly_idle_smile",
+			"text": "Anyway, Want some beer?"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=smile"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Yeah sure."
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "Lilly_idle_smile",
+			"text": "It's on the house!"
+		},
+		{
+			"event_id": "dialogic_023",
+			"wait_seconds": 0.4
+		},
+		{
+			"action": "leaveall",
+			"character": "[All]",
+			"event_id": "dialogic_003"
+		},
+		{
+			"event_id": "dialogic_023",
+			"wait_seconds": 0.4
+		},
+		{
+			"background": "res://Dialogues/Backgrounds/BlackBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"character": "",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "[b]you spent the night at the bar helping Lilly.[/b]"
+		},
+		{
+			"call_node": {
+				"arguments": [
+					"103",
+					"1"
+				],
+				"method_name": "add_item",
+				"target_node_path": "/root/DialogueUtil"
+			},
+			"event_id": "dialogic_042"
+		},
+		{
+			"call_node": {
+				"arguments": [
+
+				],
+				"method_name": "end_first_meeting",
+				"target_node_path": "/root/Game/Entities/Characters/Lilly"
+			},
+			"event_id": "dialogic_042"
+		},
+		{
+			"event_id": "dialogic_022",
+			"transition_duration": 0.3
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1626182900.json",
+		"name": "lillys_job_suggestion"
+	}
+}

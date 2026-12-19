@@ -1,0 +1,131 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/BarEntranceBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=wave face=surprised "
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "Hey [b][CHAR_LILLY][/b]!"
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "Lilly_idle_smile",
+			"text": "[b][CHAR_PLAYER][/b]! How is it going?"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=neutral"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_010",
+			"options": [
+
+			],
+			"portrait": "",
+			"question": ""
+		},
+		{
+			"choice": "About work",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "How is work going?"
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "A lot of customers are coming since you fixed the TV? Business is great!"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "That's awesome!"
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "As I said before If you want to make some money feel free to work a couple of hours with me.\nIt's easy work. Serve the right drinks and get paid."
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Alright. sounds good to me!"
+		},
+		{
+			"choice": "\"Just saying Hi\"",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"character": "character-1626128488.json",
+			"event_id": "dialogic_001",
+			"portrait": "Lilly_idle_smile",
+			"text": "Alright!, see you around."
+		},
+		{
+			"event_id": "dialogic_013"
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1637669271.json",
+		"name": "lilly_interaction_1"
+	}
+}

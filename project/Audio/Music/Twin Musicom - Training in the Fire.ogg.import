@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/Twin Musicom - Training in the Fire.ogg-d604d0feea18ab88b04e0c263cd66a33.oggstr"
+
+[deps]
+
+source_file="res://Audio/Music/Twin Musicom - Training in the Fire.ogg"
+dest_files=[ "res://.import/Twin Musicom - Training in the Fire.ogg-d604d0feea18ab88b04e0c263cd66a33.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0

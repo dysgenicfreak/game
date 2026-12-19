@@ -1,0 +1,428 @@
+[gd_scene load_steps=31 format=2]
+
+[ext_resource path="res://Interface/Views/MiniViewBase.tscn" type="PackedScene" id=1]
+[ext_resource path="res://Theme/RXG-Theme/RXG-Theme.tres" type="Theme" id=2]
+[ext_resource path="res://Interface/gfx/Icons/DumbellIocn.png" type="Texture" id=3]
+[ext_resource path="res://Interface/Views/ProfileView.gd" type="Script" id=4]
+[ext_resource path="res://Interface/Views/HomeWorkoutButton.gd" type="Script" id=5]
+[ext_resource path="res://Interface/Views/ItemsGrid.tscn" type="PackedScene" id=6]
+[ext_resource path="res://Interface/Views/HighlightedItem.tscn" type="PackedScene" id=7]
+[ext_resource path="res://Interface/Views/InventoryController.gd" type="Script" id=8]
+[ext_resource path="res://Interface/gfx/Icons/HappyIcon.png" type="Texture" id=9]
+[ext_resource path="res://Theme/Fonts/counters_font.tres" type="DynamicFont" id=10]
+[ext_resource path="res://Interface/Views/ItemInfo.gd" type="Script" id=11]
+[ext_resource path="res://Interface/Views/HungerStatContainer.tscn" type="PackedScene" id=12]
+[ext_resource path="res://Interface/Views/HappinessStatContainer.tscn" type="PackedScene" id=13]
+[ext_resource path="res://Interface/Views/FtinessStatContainer.tscn" type="PackedScene" id=14]
+[ext_resource path="res://Interface/Views/HealthStatContainer.tscn" type="PackedScene" id=15]
+[ext_resource path="res://Interface/gfx/Icons/SleepIcon.png" type="Texture" id=16]
+[ext_resource path="res://Interface/Views/OutfitsScreen/Outfit.tscn" type="PackedScene" id=17]
+[ext_resource path="res://Interface/Views/PerksContainer.gd" type="Script" id=18]
+[ext_resource path="res://Interface/Views/PerkPanel.tscn" type="PackedScene" id=19]
+[ext_resource path="res://Interface/Views/Explanatoin.gd" type="Script" id=20]
+[ext_resource path="res://Theme/Fonts/Archivo-SemiBold.ttf" type="DynamicFontData" id=21]
+[ext_resource path="res://Interface/Views/RestButton.gd" type="Script" id=22]
+[ext_resource path="res://Interface/Views/WatchTVButton.gd" type="Script" id=23]
+[ext_resource path="res://Interface/VFX/VFX_CounterMini.tscn" type="PackedScene" id=24]
+[ext_resource path="res://Interface/Views/SexPositionsContainer.gd" type="Script" id=25]
+[ext_resource path="res://Interface/Views/SexShop/SexPositionButton.tscn" type="PackedScene" id=26]
+[ext_resource path="res://Interface/Views/BillsContainer.gd" type="Script" id=27]
+[ext_resource path="res://Interface/Views/BillButton.tscn" type="PackedScene" id=28]
+
+[sub_resource type="DynamicFont" id=1]
+size = 20
+use_filter = true
+font_data = ExtResource( 21 )
+
+[sub_resource type="StyleBoxFlat" id=2]
+content_margin_left = 10.0
+content_margin_right = 10.0
+content_margin_top = 10.0
+content_margin_bottom = 10.0
+bg_color = Color( 0.137255, 0.12549, 0.117647, 1 )
+
+[node name="ProfileView" instance=ExtResource( 1 )]
+theme = ExtResource( 2 )
+script = ExtResource( 4 )
+
+[node name="TabContainer" type="TabContainer" parent="." index="0"]
+margin_left = 25.0
+margin_top = 27.0
+margin_right = 1060.0
+margin_bottom = 900.0
+
+[node name="Profile" type="Tabs" parent="TabContainer" index="0"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_left = 4.0
+margin_top = 57.0
+margin_right = -4.0
+margin_bottom = -4.0
+
+[node name="InventoryView" type="VBoxContainer" parent="TabContainer/Profile" index="0"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+custom_constants/separation = 5
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="HomeLabel" type="Label" parent="TabContainer/Profile/InventoryView" index="0"]
+margin_right = 1027.0
+margin_bottom = 39.0
+text = "   Home :"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="TabContainer/Profile/InventoryView" index="1"]
+margin_top = 44.0
+margin_right = 1027.0
+margin_bottom = 384.0
+custom_constants/separation = 5
+alignment = 1
+
+[node name="Actions" type="PanelContainer" parent="TabContainer/Profile/InventoryView/HBoxContainer" index="0"]
+margin_left = 21.0
+margin_right = 361.0
+margin_bottom = 340.0
+rect_min_size = Vector2( 340, 340 )
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="HBoxContainer" type="VBoxContainer" parent="TabContainer/Profile/InventoryView/HBoxContainer/Actions" index="0"]
+margin_left = 25.0
+margin_top = 27.0
+margin_right = 314.0
+margin_bottom = 314.0
+custom_constants/separation = 5
+
+[node name="Label" type="Label" parent="TabContainer/Profile/InventoryView/HBoxContainer/Actions/HBoxContainer" index="0"]
+margin_right = 289.0
+margin_bottom = 39.0
+text = "Actions :"
+
+[node name="HomeWorkoutButton" type="Button" parent="TabContainer/Profile/InventoryView/HBoxContainer/Actions/HBoxContainer" index="1"]
+self_modulate = Color( 0.29, 0.562167, 1, 1 )
+margin_top = 44.0
+margin_right = 289.0
+margin_bottom = 121.0
+size_flags_vertical = 3
+text = "  workout"
+icon = ExtResource( 3 )
+align = 0
+expand_icon = true
+script = ExtResource( 5 )
+
+[node name="WatchTVButton" type="Button" parent="TabContainer/Profile/InventoryView/HBoxContainer/Actions/HBoxContainer" index="2"]
+self_modulate = Color( 0.871667, 1, 0.3, 1 )
+margin_top = 126.0
+margin_right = 289.0
+margin_bottom = 204.0
+size_flags_vertical = 3
+text = "  Watch TV"
+icon = ExtResource( 9 )
+align = 0
+expand_icon = true
+script = ExtResource( 23 )
+
+[node name="RestButton" type="Button" parent="TabContainer/Profile/InventoryView/HBoxContainer/Actions/HBoxContainer" index="3"]
+self_modulate = Color( 1, 0.29, 0.301833, 1 )
+margin_top = 209.0
+margin_right = 289.0
+margin_bottom = 287.0
+size_flags_vertical = 3
+text = "Sleep"
+icon = ExtResource( 16 )
+align = 0
+expand_icon = true
+script = ExtResource( 22 )
+
+[node name="StatsPanel" type="PanelContainer" parent="TabContainer/Profile/InventoryView/HBoxContainer" index="1"]
+margin_left = 366.0
+margin_right = 1006.0
+margin_bottom = 340.0
+rect_min_size = Vector2( 640, 340 )
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="MetersContainer" type="VBoxContainer" parent="TabContainer/Profile/InventoryView/HBoxContainer/StatsPanel" index="0"]
+visible = false
+margin_left = 25.0
+margin_top = 27.0
+margin_right = 625.0
+margin_bottom = 349.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+custom_constants/separation = 10
+
+[node name="HealthMeter" parent="TabContainer/Profile/InventoryView/HBoxContainer/StatsPanel/MetersContainer" index="0" instance=ExtResource( 15 )]
+margin_bottom = 73.0
+rect_min_size = Vector2( 0, 0 )
+
+[node name="FitnessMeter" parent="TabContainer/Profile/InventoryView/HBoxContainer/StatsPanel/MetersContainer" index="1" instance=ExtResource( 14 )]
+margin_top = 83.0
+margin_right = 600.0
+margin_bottom = 156.0
+rect_min_size = Vector2( 0, 0 )
+
+[node name="HappinessMeter" parent="TabContainer/Profile/InventoryView/HBoxContainer/StatsPanel/MetersContainer" index="2" instance=ExtResource( 13 )]
+margin_top = 166.0
+margin_right = 600.0
+margin_bottom = 239.0
+rect_min_size = Vector2( 0, 0 )
+
+[node name="HungerMeter" parent="TabContainer/Profile/InventoryView/HBoxContainer/StatsPanel/MetersContainer" index="3" instance=ExtResource( 12 )]
+margin_top = 249.0
+margin_right = 600.0
+margin_bottom = 322.0
+rect_min_size = Vector2( 0, 0 )
+
+[node name="HBoxContainer" type="HBoxContainer" parent="TabContainer/Profile/InventoryView/HBoxContainer/StatsPanel" index="1"]
+margin_left = 25.0
+margin_top = 27.0
+margin_right = 614.0
+margin_bottom = 314.0
+custom_constants/separation = 20
+
+[node name="ScrollContainer" type="ScrollContainer" parent="TabContainer/Profile/InventoryView/HBoxContainer/StatsPanel/HBoxContainer" index="0"]
+margin_right = 269.0
+margin_bottom = 287.0
+size_flags_horizontal = 3
+scroll_horizontal_enabled = false
+
+[node name="Container" type="VBoxContainer" parent="TabContainer/Profile/InventoryView/HBoxContainer/StatsPanel/HBoxContainer/ScrollContainer" index="0"]
+margin_right = 269.0
+margin_bottom = 43.0
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="TabContainer/Profile/InventoryView/HBoxContainer/StatsPanel/HBoxContainer/ScrollContainer/Container" index="0"]
+margin_right = 269.0
+margin_bottom = 39.0
+text = "Effects :"
+
+[node name="PerksContainer" type="VBoxContainer" parent="TabContainer/Profile/InventoryView/HBoxContainer/StatsPanel/HBoxContainer/ScrollContainer/Container" index="1"]
+margin_top = 43.0
+margin_right = 269.0
+margin_bottom = 43.0
+size_flags_horizontal = 3
+script = ExtResource( 18 )
+perk_label = ExtResource( 19 )
+
+[node name="PerkInfo" type="PanelContainer" parent="TabContainer/Profile/InventoryView/HBoxContainer/StatsPanel/HBoxContainer" index="1"]
+margin_left = 289.0
+margin_right = 589.0
+margin_bottom = 287.0
+rect_min_size = Vector2( 300, 0 )
+script = ExtResource( 20 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/Profile/InventoryView/HBoxContainer/StatsPanel/HBoxContainer/PerkInfo" index="0"]
+margin_left = 25.0
+margin_top = 27.0
+margin_right = 274.0
+margin_bottom = 261.0
+
+[node name="PerkName" type="Label" parent="TabContainer/Profile/InventoryView/HBoxContainer/StatsPanel/HBoxContainer/PerkInfo/VBoxContainer" index="0"]
+margin_right = 249.0
+margin_bottom = 39.0
+size_flags_vertical = 0
+
+[node name="PerkEffect" type="RichTextLabel" parent="TabContainer/Profile/InventoryView/HBoxContainer/StatsPanel/HBoxContainer/PerkInfo/VBoxContainer" index="1"]
+margin_top = 43.0
+margin_right = 249.0
+margin_bottom = 136.0
+size_flags_vertical = 3
+custom_fonts/normal_font = SubResource( 1 )
+
+[node name="PerkReason" type="RichTextLabel" parent="TabContainer/Profile/InventoryView/HBoxContainer/StatsPanel/HBoxContainer/PerkInfo/VBoxContainer" index="2"]
+margin_top = 140.0
+margin_right = 249.0
+margin_bottom = 234.0
+size_flags_vertical = 3
+custom_fonts/normal_font = SubResource( 1 )
+
+[node name="HSeparator" type="HSeparator" parent="TabContainer/Profile/InventoryView" index="2"]
+margin_top = 389.0
+margin_right = 1027.0
+margin_bottom = 414.0
+rect_min_size = Vector2( 0, 25 )
+
+[node name="InventoryLabel" type="Label" parent="TabContainer/Profile/InventoryView" index="3"]
+margin_top = 419.0
+margin_right = 1027.0
+margin_bottom = 458.0
+text = "   Inventory :"
+
+[node name="InventoryPanel" type="PanelContainer" parent="TabContainer/Profile/InventoryView" index="4"]
+margin_left = 38.0
+margin_top = 463.0
+margin_right = 988.0
+margin_bottom = 743.0
+size_flags_horizontal = 4
+custom_styles/panel = SubResource( 2 )
+
+[node name="InventoryController" type="HBoxContainer" parent="TabContainer/Profile/InventoryView/InventoryPanel" index="0"]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 940.0
+margin_bottom = 270.0
+rect_min_size = Vector2( 0, 220 )
+size_flags_horizontal = 4
+size_flags_vertical = 4
+custom_constants/separation = 10
+script = ExtResource( 8 )
+vfx_instance = ExtResource( 24 )
+
+[node name="ItemsGrid" parent="TabContainer/Profile/InventoryView/InventoryPanel/InventoryController" index="0" instance=ExtResource( 6 )]
+margin_bottom = 260.0
+rect_min_size = Vector2( 500, 260 )
+size_flags_horizontal = 0
+size_flags_vertical = 0
+
+[node name="ItemInfo" type="VBoxContainer" parent="TabContainer/Profile/InventoryView/InventoryPanel/InventoryController" index="1"]
+margin_left = 510.0
+margin_right = 930.0
+margin_bottom = 240.0
+rect_min_size = Vector2( 0, 200 )
+size_flags_horizontal = 2
+size_flags_vertical = 0
+script = ExtResource( 11 )
+
+[node name="ItemControl" type="HBoxContainer" parent="TabContainer/Profile/InventoryView/InventoryPanel/InventoryController/ItemInfo" index="0"]
+margin_right = 420.0
+margin_bottom = 240.0
+rect_min_size = Vector2( 400, 0 )
+custom_constants/separation = 20
+
+[node name="HighlightedItem" parent="TabContainer/Profile/InventoryView/InventoryPanel/InventoryController/ItemInfo/ItemControl" index="0" instance=ExtResource( 7 )]
+margin_right = 240.0
+margin_bottom = 240.0
+rect_min_size = Vector2( 240, 240 )
+size_flags_horizontal = 0
+size_flags_vertical = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/Profile/InventoryView/InventoryPanel/InventoryController/ItemInfo/ItemControl" index="1"]
+margin_left = 260.0
+margin_right = 420.0
+margin_bottom = 240.0
+
+[node name="ItemName" type="Label" parent="TabContainer/Profile/InventoryView/InventoryPanel/InventoryController/ItemInfo/ItemControl/VBoxContainer" index="0"]
+margin_right = 160.0
+margin_bottom = 39.0
+text = "Cheese"
+align = 1
+
+[node name="UseButton" type="Button" parent="TabContainer/Profile/InventoryView/InventoryPanel/InventoryController/ItemInfo/ItemControl/VBoxContainer" index="1"]
+margin_top = 43.0
+margin_right = 160.0
+margin_bottom = 113.0
+rect_min_size = Vector2( 160, 70 )
+custom_fonts/font = ExtResource( 10 )
+text = "USE"
+
+[node name="SelectedItemEffects" type="GridContainer" parent="TabContainer/Profile/InventoryView/InventoryPanel/InventoryController/ItemInfo/ItemControl/VBoxContainer" index="2"]
+margin_top = 117.0
+margin_right = 160.0
+margin_bottom = 240.0
+size_flags_vertical = 3
+columns = 2
+
+[node name="Outfits" parent="TabContainer" index="1" instance=ExtResource( 17 )]
+visible = false
+margin_top = 57.0
+margin_right = -4.0
+margin_bottom = -4.0
+
+[node name="Skills" type="Tabs" parent="TabContainer" index="2"]
+visible = false
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_left = 4.0
+margin_top = 57.0
+margin_right = -4.0
+margin_bottom = -4.0
+
+[node name="PanelContainer" type="PanelContainer" parent="TabContainer/Skills" index="0"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/Skills/PanelContainer" index="0"]
+margin_left = 25.0
+margin_top = 27.0
+margin_right = 1001.0
+margin_bottom = 786.0
+
+[node name="Label" type="Label" parent="TabContainer/Skills/PanelContainer/VBoxContainer" index="0"]
+margin_right = 976.0
+margin_bottom = 39.0
+text = "Sex Positions :"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="TabContainer/Skills/PanelContainer/VBoxContainer" index="1"]
+margin_top = 43.0
+margin_right = 976.0
+margin_bottom = 759.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="SexPositionsContainer" type="VBoxContainer" parent="TabContainer/Skills/PanelContainer/VBoxContainer/ScrollContainer" index="0" groups=[
+"player_sex_books",
+]]
+margin_right = 976.0
+size_flags_horizontal = 3
+script = ExtResource( 25 )
+sex_position = ExtResource( 26 )
+
+[node name="Bills" type="Tabs" parent="TabContainer" index="3"]
+visible = false
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_left = 4.0
+margin_top = 57.0
+margin_right = -4.0
+margin_bottom = -4.0
+
+[node name="PanelContainer" type="PanelContainer" parent="TabContainer/Bills" index="0"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/Bills/PanelContainer" index="0"]
+margin_left = 25.0
+margin_top = 27.0
+margin_right = 1001.0
+margin_bottom = 786.0
+
+[node name="Label" type="Label" parent="TabContainer/Bills/PanelContainer/VBoxContainer" index="0"]
+margin_right = 976.0
+margin_bottom = 39.0
+text = "Bills :"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="TabContainer/Bills/PanelContainer/VBoxContainer" index="1"]
+margin_top = 43.0
+margin_right = 976.0
+margin_bottom = 759.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="BillsContainer" type="VBoxContainer" parent="TabContainer/Bills/PanelContainer/VBoxContainer/ScrollContainer" index="0" groups=[
+"player_bills",
+]]
+margin_right = 976.0
+size_flags_horizontal = 3
+script = ExtResource( 27 )
+bill_button = ExtResource( 28 )
+
+[connection signal="pressed" from="TabContainer/Profile/InventoryView/HBoxContainer/Actions/HBoxContainer/HomeWorkoutButton" to="TabContainer/Profile/InventoryView/HBoxContainer/Actions/HBoxContainer/HomeWorkoutButton" method="_on_HomeWorkoutButton_pressed"]
+[connection signal="pressed" from="TabContainer/Profile/InventoryView/HBoxContainer/Actions/HBoxContainer/WatchTVButton" to="TabContainer/Profile/InventoryView/HBoxContainer/Actions/HBoxContainer/WatchTVButton" method="_on_WatchTVButton_pressed"]
+[connection signal="pressed" from="TabContainer/Profile/InventoryView/HBoxContainer/Actions/HBoxContainer/RestButton" to="TabContainer/Profile/InventoryView/HBoxContainer/Actions/HBoxContainer/RestButton" method="_on_RestButton_pressed"]
+[connection signal="item_clicked" from="TabContainer/Profile/InventoryView/InventoryPanel/InventoryController/ItemsGrid" to="TabContainer/Profile/InventoryView/InventoryPanel/InventoryController" method="_on_ItemsGrid_item_clicked"]
+[connection signal="pressed" from="TabContainer/Profile/InventoryView/InventoryPanel/InventoryController/ItemInfo/ItemControl/VBoxContainer/UseButton" to="TabContainer/Profile/InventoryView/InventoryPanel/InventoryController" method="_on_UseButton_pressed"]
+[connection signal="update_outfit" from="TabContainer/Outfits" to="." method="_on_Outfits_update_outfit"]

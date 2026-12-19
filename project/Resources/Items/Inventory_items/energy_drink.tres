@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://Scripts/Classes/InventoryItem.gd" type="Script" id=1]
+[ext_resource path="res://Resources/Items/Icons/energydrink_icon.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+item_id = 100
+item_name = "Energy Drink"
+item_texture = ExtResource( 2 )
+item_price = 200
+item_description = "+10 Energy"
+hp_restored = 0
+happiness_restored = 0
+energy_restored = 10
+fitness_restored = 0

@@ -1,0 +1,38 @@
+[gd_scene load_steps=6 format=2]
+
+[ext_resource path="res://Scenes/Areas/Bar/BarOutside/BarOutsideScene.gd" type="Script" id=1]
+[ext_resource path="res://Scenes/Areas/Bar/BarOutside/BG.tscn" type="PackedScene" id=2]
+[ext_resource path="res://Scenes/Areas/Common/DetailedActionButton.tscn" type="PackedScene" id=3]
+[ext_resource path="res://Resources/Items/Icons/bar_tv_antenna.png" type="Texture" id=4]
+[ext_resource path="res://Scenes/Areas/Bar/BarOutside/TVAntennaItem.gd" type="Script" id=5]
+
+[node name="BarOutsideScene" type="Node2D"]
+script = ExtResource( 1 )
+location_name = "BarOutside"
+
+[node name="BarOutsideBG" parent="." instance=ExtResource( 2 )]
+
+[node name="TVAntenna" type="TextureButton" parent="BarOutsideBG/BG" index="1"]
+margin_left = 1808.52
+margin_top = 634.542
+margin_right = 2108.52
+margin_bottom = 934.542
+rect_scale = Vector2( 0.647788, 0.647788 )
+texture_normal = ExtResource( 4 )
+script = ExtResource( 5 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+item_id = 7
+
+[node name="DetailedActionButton" parent="." instance=ExtResource( 3 )]
+margin_left = 1479.94
+margin_top = 971.845
+margin_right = 1879.94
+margin_bottom = 1031.85
+text = "City"
+[connection signal="pressed" from="BarOutsideBG/BG/ButtonsContainers/BarDoor" to="." method="_on_BarDoor_pressed"]
+[connection signal="pressed" from="BarOutsideBG/BG/ButtonsContainers/ChristyButton/InteractiveButton" to="." method="_on_ChristyButton_pressed"]
+[connection signal="pressed" from="DetailedActionButton" to="." method="_on_DetailedActionButton_pressed"]
+
+[editable path="BarOutsideBG"]

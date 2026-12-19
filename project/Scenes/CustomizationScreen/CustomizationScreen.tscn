@@ -1,0 +1,271 @@
+[gd_scene load_steps=21 format=2]
+
+[ext_resource path="res://Scenes/CustomizationScreen/ParentNodes/_RowDataContainer.tscn" type="PackedScene" id=1]
+[ext_resource path="res://Scenes/CustomizationScreen/ParentNodes/SkinLabel.tscn" type="PackedScene" id=2]
+[ext_resource path="res://Scenes/CustomizationScreen/ParentNodes/HairLabel.tscn" type="PackedScene" id=3]
+[ext_resource path="res://Scenes/CustomizationScreen/ParentNodes/BrowsLabel.tscn" type="PackedScene" id=4]
+[ext_resource path="res://Scenes/CustomizationScreen/ParentNodes/ButtLabel.tscn" type="PackedScene" id=5]
+[ext_resource path="res://Scenes/CustomizationScreen/ParentNodes/PublicHairLabel.tscn" type="PackedScene" id=6]
+[ext_resource path="res://Scenes/CustomizationScreen/ParentNodes/EyesLabel.tscn" type="PackedScene" id=7]
+[ext_resource path="res://Scenes/CustomizationScreen/ParentNodes/FaceLabel.tscn" type="PackedScene" id=8]
+[ext_resource path="res://Scenes/CustomizationScreen/ParentNodes/MouthLabel.tscn" type="PackedScene" id=9]
+[ext_resource path="res://Scenes/CustomizationScreen/ParentNodes/BoobsLabel.tscn" type="PackedScene" id=10]
+[ext_resource path="res://Scenes/CustomizationScreen/ParentNodes/_ColorChangeer.tscn" type="PackedScene" id=11]
+[ext_resource path="res://Scenes/CustomizationScreen/CustomizationScreen.gd" type="Script" id=12]
+[ext_resource path="res://Theme/Fonts/counters_font.tres" type="DynamicFont" id=13]
+[ext_resource path="res://Scenes/CustomizationScreen/ParentNodes/_OptionChanger.tscn" type="PackedScene" id=14]
+[ext_resource path="res://Dialogues/Backgrounds/HomeRoomtBG.tscn" type="PackedScene" id=15]
+[ext_resource path="res://Player/Scenes/PlayerGraphics.tscn" type="PackedScene" id=16]
+[ext_resource path="res://Theme/RXG-Theme/RXG-Theme.tres" type="Theme" id=20]
+[ext_resource path="res://Theme/Fonts/TT0468M_.TTF" type="DynamicFontData" id=22]
+[ext_resource path="res://Interface/Views/OutfitsScreen/Outfit.tscn" type="PackedScene" id=23]
+
+[sub_resource type="DynamicFont" id=1]
+size = 62
+outline_size = 1
+outline_color = Color( 0.0862745, 0.0862745, 0.0862745, 1 )
+use_mipmaps = true
+use_filter = true
+font_data = ExtResource( 22 )
+
+[node name="CustomizationScreen" type="PanelContainer"]
+self_modulate = Color( 1, 1, 1, 0 )
+anchor_right = 1.0
+anchor_bottom = 1.0
+rect_min_size = Vector2( 1920, 1080 )
+theme = ExtResource( 20 )
+script = ExtResource( 12 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="RoomBG" parent="." instance=ExtResource( 15 )]
+
+[node name="GuiNode" type="Node2D" parent="."]
+position = Vector2( 864.473, -4.67529 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="GuiNode"]
+margin_left = 7.0
+margin_top = 7.0
+margin_right = 991.0
+margin_bottom = 1071.0
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme = ExtResource( 20 )
+custom_constants/separation = 10
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Title" type="Label" parent="GuiNode/VBoxContainer"]
+margin_right = 991.0
+margin_bottom = 75.0
+custom_fonts/font = SubResource( 1 )
+text = "Customize your character"
+align = 1
+valign = 1
+
+[node name="TabContainer" type="TabContainer" parent="GuiNode/VBoxContainer"]
+margin_top = 85.0
+margin_right = 991.0
+margin_bottom = 975.0
+rect_min_size = Vector2( 0, 890 )
+custom_constants/side_margin = 0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Body" type="Tabs" parent="GuiNode/VBoxContainer/TabContainer"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_left = 4.0
+margin_top = 57.0
+margin_right = -4.0
+margin_bottom = -4.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="GuiNode/VBoxContainer/TabContainer/Body"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_left = 4.0
+margin_top = 57.0
+margin_right = -4.0
+margin_bottom = 718.0
+custom_constants/separation = 10
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="SkinDataContainer" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer" instance=ExtResource( 1 )]
+margin_right = 975.0
+
+[node name="SkinLabel" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/SkinDataContainer" instance=ExtResource( 2 )]
+
+[node name="SkinOptionChanger" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/SkinDataContainer" instance=ExtResource( 14 )]
+modulate = Color( 1, 1, 1, 0 )
+margin_left = 330.0
+margin_right = 730.0
+
+[node name="SkinColorChanger" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/SkinDataContainer" instance=ExtResource( 11 )]
+margin_left = 760.0
+margin_right = 970.0
+
+[node name="HairDataContainer" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer" instance=ExtResource( 1 )]
+margin_top = 80.0
+margin_right = 975.0
+margin_bottom = 150.0
+
+[node name="HairLabel" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/HairDataContainer" instance=ExtResource( 3 )]
+margin_right = 300.0
+
+[node name="HairOptionChanger" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/HairDataContainer" instance=ExtResource( 14 )]
+margin_left = 330.0
+margin_right = 730.0
+
+[node name="HairColorChanger" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/HairDataContainer" instance=ExtResource( 11 )]
+margin_left = 760.0
+margin_right = 970.0
+
+[node name="BrowsDataContainer" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer" instance=ExtResource( 1 )]
+margin_top = 160.0
+margin_right = 975.0
+margin_bottom = 230.0
+
+[node name="BrowsLabel" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/BrowsDataContainer" instance=ExtResource( 4 )]
+margin_right = 300.0
+
+[node name="BrowsOptionChanger" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/BrowsDataContainer" instance=ExtResource( 14 )]
+margin_left = 330.0
+margin_right = 730.0
+
+[node name="EyesDataContainer" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer" instance=ExtResource( 1 )]
+margin_top = 240.0
+margin_right = 975.0
+margin_bottom = 310.0
+
+[node name="EyesLabel" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/EyesDataContainer" instance=ExtResource( 7 )]
+margin_right = 300.0
+
+[node name="EyesOptionChanger" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/EyesDataContainer" instance=ExtResource( 14 )]
+margin_left = 330.0
+margin_right = 730.0
+
+[node name="EyesColorChanger2" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/EyesDataContainer" instance=ExtResource( 11 )]
+margin_left = 760.0
+margin_right = 970.0
+
+[node name="MouthDataContainer" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer" instance=ExtResource( 1 )]
+margin_top = 320.0
+margin_right = 975.0
+margin_bottom = 390.0
+
+[node name="MouthLabel" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/MouthDataContainer" instance=ExtResource( 9 )]
+margin_right = 300.0
+
+[node name="MouthOptionChanger" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/MouthDataContainer" instance=ExtResource( 14 )]
+margin_left = 330.0
+margin_right = 730.0
+
+[node name="MouthColorChanger" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/MouthDataContainer" instance=ExtResource( 11 )]
+margin_left = 760.0
+margin_right = 970.0
+
+[node name="FaceDataContainer" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer" instance=ExtResource( 1 )]
+margin_top = 400.0
+margin_right = 975.0
+margin_bottom = 470.0
+
+[node name="FaceLabel" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/FaceDataContainer" instance=ExtResource( 8 )]
+margin_right = 300.0
+
+[node name="FaceOptionChanger" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/FaceDataContainer" instance=ExtResource( 14 )]
+margin_left = 330.0
+margin_right = 730.0
+
+[node name="BoobsDataContainer" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer" instance=ExtResource( 1 )]
+visible = false
+margin_top = 480.0
+margin_right = 975.0
+margin_bottom = 550.0
+
+[node name="BoobsLabel" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/BoobsDataContainer" instance=ExtResource( 10 )]
+margin_right = 300.0
+
+[node name="BoobsOptionChanger" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/BoobsDataContainer" instance=ExtResource( 14 )]
+margin_left = 330.0
+margin_right = 730.0
+
+[node name="ButtDataContainer" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer" instance=ExtResource( 1 )]
+visible = false
+margin_top = 480.0
+margin_right = 975.0
+margin_bottom = 550.0
+
+[node name="ButtLabel" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/ButtDataContainer" instance=ExtResource( 5 )]
+margin_right = 300.0
+
+[node name="ButtOptionChanger" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/ButtDataContainer" instance=ExtResource( 14 )]
+margin_left = 330.0
+margin_right = 730.0
+
+[node name="PublicHairDataContainer" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer" instance=ExtResource( 1 )]
+margin_top = 480.0
+margin_right = 975.0
+margin_bottom = 550.0
+
+[node name="PublicHairLabel" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/PublicHairDataContainer" instance=ExtResource( 6 )]
+margin_right = 300.0
+text = "Pubic Hair:"
+
+[node name="PubsOptionChanger" parent="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/PublicHairDataContainer" instance=ExtResource( 14 )]
+margin_left = 330.0
+margin_right = 730.0
+
+[node name="Outfit" parent="GuiNode/VBoxContainer/TabContainer" instance=ExtResource( 23 )]
+visible = false
+margin_top = 57.0
+margin_right = -4.0
+margin_bottom = -4.0
+
+[node name="LowButtons" type="HBoxContainer" parent="GuiNode/VBoxContainer"]
+margin_top = 985.0
+margin_right = 991.0
+margin_bottom = 1065.0
+rect_min_size = Vector2( 0, 80 )
+custom_constants/separation = 10
+
+[node name="RandomizeButton" type="Button" parent="GuiNode/VBoxContainer/LowButtons"]
+self_modulate = Color( 0.239216, 0.47451, 1, 1 )
+margin_right = 781.0
+margin_bottom = 80.0
+size_flags_horizontal = 3
+custom_fonts/font = ExtResource( 13 )
+text = "Randomize"
+
+[node name="NextButton" type="Button" parent="GuiNode/VBoxContainer/LowButtons"]
+self_modulate = Color( 0.290196, 1, 0.207843, 1 )
+margin_left = 791.0
+margin_right = 991.0
+margin_bottom = 80.0
+rect_min_size = Vector2( 200, 70 )
+size_flags_horizontal = 8
+custom_fonts/font = ExtResource( 13 )
+text = "Done"
+
+[node name="Character" parent="." instance=ExtResource( 16 )]
+position = Vector2( -42.8115, 61.8387 )
+scale = Vector2( 0.944809, 0.944809 )
+
+[connection signal="index_changed" from="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/SkinDataContainer/SkinColorChanger" to="." method="_on_SkinColorChanger_index_changed"]
+[connection signal="index_changed" from="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/HairDataContainer/HairOptionChanger" to="." method="_on_HairOptionChanger_index_changed"]
+[connection signal="index_changed" from="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/HairDataContainer/HairColorChanger" to="." method="_on_HairColorChanger_index_changed"]
+[connection signal="index_changed" from="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/BrowsDataContainer/BrowsOptionChanger" to="." method="_on_BrowsOptionChanger_index_changed"]
+[connection signal="index_changed" from="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/EyesDataContainer/EyesOptionChanger" to="." method="_on_EyesOptionChanger_index_changed"]
+[connection signal="index_changed" from="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/EyesDataContainer/EyesColorChanger2" to="." method="_on_EyesColorChanger2_index_changed"]
+[connection signal="index_changed" from="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/MouthDataContainer/MouthOptionChanger" to="." method="_on_MouthOptionChanger_index_changed"]
+[connection signal="index_changed" from="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/MouthDataContainer/MouthColorChanger" to="." method="_on_MouthColorChanger_index_changed"]
+[connection signal="index_changed" from="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/FaceDataContainer/FaceOptionChanger" to="." method="_on_FaceOptionChanger_index_changed"]
+[connection signal="index_changed" from="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/BoobsDataContainer/BoobsOptionChanger" to="." method="_on_BoobsOptionChanger_index_changed"]
+[connection signal="index_changed" from="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/ButtDataContainer/ButtOptionChanger" to="." method="_on_ButtOptionChanger_index_changed"]
+[connection signal="index_changed" from="GuiNode/VBoxContainer/TabContainer/Body/VBoxContainer/PublicHairDataContainer/PubsOptionChanger" to="." method="_on_PubsOptionChanger_index_changed"]
+[connection signal="pressed" from="GuiNode/VBoxContainer/LowButtons/RandomizeButton" to="." method="_on_RandomizeButton_pressed"]
+[connection signal="pressed" from="GuiNode/VBoxContainer/LowButtons/NextButton" to="." method="_on_NextButton_pressed"]

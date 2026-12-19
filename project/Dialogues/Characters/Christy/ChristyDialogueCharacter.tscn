@@ -1,0 +1,76 @@
+[gd_scene load_steps=11 format=2]
+
+[ext_resource path="res://Dialogues/Characters/Christy/gfx/Body.png" type="Texture" id=1]
+[ext_resource path="res://Dialogues/Characters/Christy/gfx/Outfit.png" type="Texture" id=2]
+[ext_resource path="res://Dialogues/Characters/_COMMON/DialogueCharacter.gd" type="Script" id=3]
+[ext_resource path="res://Dialogues/Characters/Christy/gfx/Face.png" type="Texture" id=4]
+[ext_resource path="res://Dialogues/Characters/Christy/gfx/backHand.png" type="Texture" id=5]
+[ext_resource path="res://Dialogues/Characters/Christy/gfx/bvack_arm_)outfit.png" type="Texture" id=6]
+[ext_resource path="res://Dialogues/Characters/Christy/gfx/front_arm_outfit.png" type="Texture" id=7]
+[ext_resource path="res://Dialogues/Characters/Christy/gfx/frontarm.png" type="Texture" id=8]
+[ext_resource path="res://Dialogues/Characters/_COMMON/SkinSetter.gd" type="Script" id=9]
+[ext_resource path="res://Dialogues/Characters/Christy/BodyController.gd" type="Script" id=10]
+
+[node name="ChristyDialogueCharacter" type="Node2D"]
+scale = Vector2( 0.891016, 0.891016 )
+script = ExtResource( 3 )
+character_definition = "christy_expression"
+
+[node name="BodyController" type="Node2D" parent="." groups=[
+"body",
+]]
+script = ExtResource( 10 )
+
+[node name="BackArm" type="Node2D" parent="BodyController"]
+script = ExtResource( 9 )
+
+[node name="idle" type="Node2D" parent="BodyController/BackArm"]
+
+[node name="backHand" type="Sprite" parent="BodyController/BackArm/idle"]
+position = Vector2( -189.5, -702.812 )
+texture = ExtResource( 5 )
+
+[node name="bvack_arm_)outfit" type="Sprite" parent="BodyController/BackArm/idle/backHand" groups=[
+"outfit",
+]]
+position = Vector2( 17.9379, 73.2681 )
+texture = ExtResource( 6 )
+
+[node name="Body" type="Sprite" parent="BodyController"]
+position = Vector2( -3.19177, -522.683 )
+texture = ExtResource( 1 )
+script = ExtResource( 9 )
+
+[node name="idle" type="Node2D" parent="BodyController/Body"]
+
+[node name="Outfit" type="Sprite" parent="BodyController/Body/idle" groups=[
+"outfit",
+]]
+position = Vector2( 1.06066, 15.7322 )
+texture = ExtResource( 2 )
+
+[node name="FrontArm" type="Node2D" parent="BodyController"]
+script = ExtResource( 9 )
+
+[node name="idle" type="Node2D" parent="BodyController/FrontArm"]
+
+[node name="frontarm" type="Sprite" parent="BodyController/FrontArm/idle"]
+position = Vector2( 172.817, -552.831 )
+texture = ExtResource( 8 )
+
+[node name="front_arm_outfit" type="Sprite" parent="BodyController/FrontArm/idle/frontarm" groups=[
+"outfit",
+]]
+position = Vector2( 26.7002, -11.2765 )
+texture = ExtResource( 7 )
+
+[node name="Face" type="Node2D" parent="BodyController" groups=[
+"face",
+]]
+script = ExtResource( 9 )
+
+[node name="idle" type="Node2D" parent="BodyController/Face"]
+
+[node name="Face" type="Sprite" parent="BodyController/Face/idle"]
+position = Vector2( -20.9231, -891.572 )
+texture = ExtResource( 4 )

@@ -1,0 +1,11 @@
+[gd_scene format=2]
+
+[node name="SexTimelineBuilder" type="CanvasLayer"]
+
+[node name="PanelContainer" type="PanelContainer" parent="."]
+margin_right = 14.0
+margin_bottom = 14.0
+rect_min_size = Vector2( 1920, 1080 )
+__meta__ = {
+"_edit_use_anchors_": false
+}

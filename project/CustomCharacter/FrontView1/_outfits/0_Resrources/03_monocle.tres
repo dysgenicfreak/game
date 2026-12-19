@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://Scripts/Classes/Outfit.gd" type="Script" id=1]
+[ext_resource path="res://CustomCharacter/OutfitIcons/Monocle.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+id = 3
+outfit_group = "outfit3"
+icon = ExtResource( 2 )
+max_colors = 3
+outfit_name = "Monocle"
+outfit_price = 70
+type = 8
+patreon_only = true
+color_names = [ "Ring", "Lens", "Chain" ]
+presets = [ [ Color( 0.117647, 0.117647, 0.117647, 1 ), Color( 0.690196, 0.882353, 0.854902, 0.156863 ), Color( 0.117647, 0.117647, 0.117647, 1 ) ], [ Color( 0.796078, 0.878431, 0.313726, 1 ), Color( 0.780392, 0.898039, 0.890196, 0.427451 ), Color( 0.117647, 0.117647, 0.117647, 1 ) ] ]

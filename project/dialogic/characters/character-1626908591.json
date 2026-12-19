@@ -1,0 +1,20 @@
+{
+	"color": "#fff97a36",
+	"description": "",
+	"display_name": "",
+	"display_name_bool": false,
+	"id": "character-1626908591.json",
+	"mirror_portraits": false,
+	"name": "Rottweiler",
+	"nickname": "",
+	"nickname_bool": false,
+	"offset_x": 0,
+	"offset_y": 0,
+	"portraits": [
+		{
+			"name": "Default",
+			"path": "res://Dialogues/Characters/Mugger_Rottweiler/Rottweiler.png"
+		}
+	],
+	"scale": 100
+}

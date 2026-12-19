@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/music_day_loop_0_7.ogg-d13d2a1f4f6712da1f2fbc80c94c03b9.oggstr"
+
+[deps]
+
+source_file="res://Audio/Music/music_day_loop_0_7.ogg"
+dest_files=[ "res://.import/music_day_loop_0_7.ogg-d13d2a1f4f6712da1f2fbc80c94c03b9.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0

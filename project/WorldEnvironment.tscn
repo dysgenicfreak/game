@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=2]
+
+[sub_resource type="Environment" id=1]
+background_mode = 4
+tonemap_mode = 2
+tonemap_exposure = 0.7
+tonemap_white = 1.5
+glow_levels/1 = true
+
+[node name="WorldEnvironment" type="WorldEnvironment"]
+environment = SubResource( 1 )

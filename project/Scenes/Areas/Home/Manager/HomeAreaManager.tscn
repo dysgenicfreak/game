@@ -1,0 +1,21 @@
+[gd_scene load_steps=2 format=2]
+
+[ext_resource path="res://Interface/HomeSceneMachine.gd" type="Script" id=2]
+
+[node name="HomeAreaManager" type="Node2D" groups=[
+"home_area_manager",
+]]
+visible = false
+script = ExtResource( 2 )
+area_code = "0"
+area_name = "Home"
+default_area = "HomeOutside"
+GUID = "home_area_manager"
+locations = {
+"HomeBathroom": "res://Scenes/Areas/Home/HomeBathroom/HomeBathroomScene.tscn",
+"HomeEntrance": "res://Scenes/Areas/Home/HomeEntrance/HomeEntrance.tscn",
+"HomeOutside": "res://Scenes/Areas/Home/HomeOutside/HomeOutsideScene.tscn",
+"PlayersRoom": "res://Scenes/Areas/Home/HomeRoom/HomeRoomScene.tscn",
+"RoomCloset": "res://Scenes/Areas/Home/Closet/ClosetScene.tscn",
+"Upstairs": "res://Scenes/Areas/Home/HomeUpstairs/HomeUpstairsScene.tscn"
+}

@@ -1,0 +1,146 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/UniversalBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1632608048.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_010",
+			"options": [
+
+			],
+			"portrait": "",
+			"question": ""
+		},
+		{
+			"choice": "About the shop",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "What kind of articles can I find here?"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "We have plenty of items here. \nYou can check the sex magazines if you want to improve your sex life.\nWe also have some sex toys that you can use!"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Those sex toys look extreme"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "They are! You may want to use some Lube if you find it hard to fit."
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Hmmm. I'll see."
+		},
+		{
+			"choice": "About the sex magazines",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "What can I Learn from those Sex magazines you're selling?"
+		},
+		{
+			"character": "character-1632608048.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Those sex magazines will teach you how to perform new positions.\nYou can check the Sex Catalogue for more information!"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Where Can I find the catalogue?"
+		},
+		{
+			"character": "character-1632608048.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Well it's supposed to be on the counter but if you have already picked it up you can read  it from your inventory"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Alright, I'll check it out."
+		},
+		{
+			"choice": "Just looking around",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I'm just looking around."
+		},
+		{
+			"character": "character-1632608048.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Sure."
+		},
+		{
+			"event_id": "dialogic_013"
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1637353158.json",
+		"name": "mandy_interaction_0"
+	}
+}

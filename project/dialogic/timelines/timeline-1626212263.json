@@ -1,0 +1,622 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/GNHEntranceBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Welcome to Good Night Hotel, I’m Lana."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=wave face=smile"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Hello [b][CHAR_LANA][/b], it’s nice to meet you. \nMy name is [CHAR_PLAYER], My friend told me that you guys are hiring, is that right?"
+		},
+		{
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "-Ofcourse, The hotel is always looking for new talent."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=thinking face=concerned"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "-Awesome. What jobs are still availaible?"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=surprised"
+		},
+		{
+			"character": "character-1628294925.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Yo Lana...I’m taking Room 301."
+		},
+		{
+			"action": "join",
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": true,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1628294925.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "Default",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"event_id": "dialogic_023",
+			"wait_seconds": 1
+		},
+		{
+			"action": "join",
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_002",
+			"mirror": true,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": true,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=neutral"
+		},
+		{
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Yes, sir, It’s ready now."
+		},
+		{
+			"character": "character-1628294925.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Great...She will be here in a minute.\nAnd who is this young lady?"
+		},
+		{
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Oh… This is [CHAR_PLAYER] and she was just asking about a job."
+		},
+		{
+			"character": "character-1628294925.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Ha… well, It’s your lucky day. You’re hired."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=surprised"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Wh...what?"
+		},
+		{
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Uhm yeah. This is the owner of the hotel...\nAt the end of the day, he is the one who decides who works here. Looks like you made a shortcut."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=concerned"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "But We haven’t even discussed what position I’ll be working as."
+		},
+		{
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Uhmmm. We’re only looking for ….."
+		},
+		{
+			"action": "join",
+			"character": "character-1628294925.json",
+			"event_id": "dialogic_002",
+			"mirror": true,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": true,
+				"4": false
+			}
+		},
+		{
+			"character": "character-1628294925.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "There she is."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=surprised foverlay=blush"
+		},
+		{
+			"action": "join",
+			"character": "character-1628201818.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1628294925.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": true,
+				"4": false
+			}
+		},
+		{
+			"character": "character-1628201818.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Kept you waiting, huh?"
+		},
+		{
+			"character": "character-1628294925.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "You’re just in time. Come on in the room is ready."
+		},
+		{
+			"character": "character-1628201818.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "After you!"
+		},
+		{
+			"character": "character-1628294925.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Actually. Why dont you lead the way, So I can look at that juicy butt."
+		},
+		{
+			"character": "character-1628201818.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "hahaha...As you wish."
+		},
+		{
+			"action": "join",
+			"character": "character-1628201818.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": true,
+				"4": false
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1628294925.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"character": "character-1628294925.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Lana…Finish the paperwork with our new girl and let me know when you’re done."
+		},
+		{
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Yes Sir."
+		},
+		{
+			"action": "leaveall",
+			"character": "character-1628201818.json",
+			"event_id": "dialogic_003"
+		},
+		{
+			"action": "leaveall",
+			"character": "character-1628294925.json",
+			"event_id": "dialogic_003"
+		},
+		{
+			"event_id": "dialogic_023",
+			"wait_seconds": 1
+		},
+		{
+			"action": "join",
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=surprised foverlay=none"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Holy Shit…\nWas that Aurora james, the most famous pornstar?"
+		},
+		{
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Yup...That's  her."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=concerned"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "What is she doing here?"
+		},
+		{
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "She works here!"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Why would she work at a hotel? And with that outfit?"
+		},
+		{
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Uhmmm… You do realize this is an escort hotel, right?"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=surprised"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "WHAT ?"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=surprised foverlay=blush"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Wait...Does that mean I got hired as an escort girl?"
+		},
+		{
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Pretty much...well, atleast until we prepare your portfolio."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=surprised eyes=away foverlay=blush"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "But I didn’t know that…..I can’t do it."
+		},
+		{
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Are you sure you wanna throw away this opportunity? This is life changing, you’re lucky for getting hired by the owner himself."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=surprised eyes=away foverlay=blush"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I….It’s just that….I don’t know… I have never done something like that."
+		},
+		{
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Well, First time for everything, right?\nDon’t worry you will get used to it, If it’s not for the pleasure, Do it for the money."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=concerned eyes=neutral foverlay=none"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Uhh...How much will I get paid?"
+		},
+		{
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "That depends...The start is a little bit rough for everybody.\nThe more popular you get, The more money clients will pay to be with you. Some girls get paid thousands per night."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=surprised eyes=neutral"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Oh my god, Really?"
+		},
+		{
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Yeah...You should ask Aurora herself When you see her again."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=thinking face=neutral"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Ummm...Alright I’ll consider this… new job.\nSo...How do I get started?"
+		},
+		{
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Well, As I said, first we have to make you a portfolio to present you to the clients.\nAnd for that you will need to provide us with a High Quality Nude picture that will be shown in your profile...After we’re done. You will have access to the GNH app, You can access it through your phone to see clients that want to spend a night with you and you get to choose whoever you like."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=thinking face=concerned"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Can I take the picture myself?"
+		},
+		{
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "No, It needs to be a professional picture taken at a studio with the correct setup."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=smile"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Hmmm Okay..\nWell … I ...need to go now."
+		},
+		{
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Alright, Hope to see you again, [CHAR_PLAYER]."
+		},
+		{
+			"action": "leaveall",
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_003"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=surprised foverlay=blush"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "(That was not what I expected at all)\n(It’s crazy...Getting hired bythe owner, Seeing my favorite pornstar in person and an opportunity to change my life….)\n(Maybe be I should give it a try)"
+		},
+		{
+			"call_node": {
+				"arguments": [
+
+				],
+				"method_name": "end_first_meeting",
+				"target_node_path": "/root/Game/Entities/Characters/Lana"
+			},
+			"event_id": "dialogic_042"
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1626212263.json",
+		"name": "gnh_job_application"
+	}
+}

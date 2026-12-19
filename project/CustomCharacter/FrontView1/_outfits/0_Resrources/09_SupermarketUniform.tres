@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://Scripts/Classes/Outfit.gd" type="Script" id=1]
+[ext_resource path="res://CustomCharacter/OutfitIcons/Cap1.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+id = 9
+outfit_group = "outfit9"
+icon = ExtResource( 2 )
+max_colors = 2
+outfit_name = "Supermarket Uniform"
+outfit_price = 0
+type = 0
+patreon_only = false
+color_names = [ "Main", "Secondary" ]
+presets = [ [ Color( 0.905882, 0.192157, 0.192157, 1 ), Color( 0.945098, 0.945098, 0.945098, 1 ) ], [ Color( 0.105882, 0.309804, 0.694118, 1 ), Color( 0.945098, 0.945098, 0.945098, 1 ) ], [ Color( 0.858824, 0.439216, 0.831373, 1 ), Color( 0.945098, 0.945098, 0.945098, 1 ) ], [ Color( 0.862745, 0.827451, 0.266667, 1 ), Color( 0.945098, 0.945098, 0.945098, 1 ) ], [ Color( 0.94902, 0.584314, 0.368627, 1 ), Color( 0.945098, 0.945098, 0.945098, 1 ) ] ]

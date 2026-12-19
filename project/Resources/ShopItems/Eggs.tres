@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://Scripts/Classes/ShopItem.gd" type="Script" id=1]
+[ext_resource path="res://Interface/Views/Shop/icons/Food/Eggs.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+item_id = 108
+item_name = "Eggs"
+price = 48
+selling_price = 24
+icon = ExtResource( 2 )
+happiness_change = 0
+energy_change = 0
+fitness_change = 0
+hunger_change = 6
+health_change = 4

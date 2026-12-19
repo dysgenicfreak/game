@@ -1,0 +1,3534 @@
+[gd_scene load_steps=61 format=2]
+
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Matt/Hand.png" type="Texture" id=1]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Matt/ShirtFolds.png" type="Texture" id=2]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Matt/Arm.png" type="Texture" id=3]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Matt/MattShirty.png" type="Texture" id=4]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Background.png" type="Texture" id=5]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Matt/Neck.png" type="Texture" id=6]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Matt/Head.png" type="Texture" id=7]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Matt/BackHair.png" type="Texture" id=8]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Matt/FrontHair1.png" type="Texture" id=9]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Matt/Beannie.png" type="Texture" id=10]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Matt/FrontHair2.png" type="Texture" id=11]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Matt/BackLeg.png" type="Texture" id=12]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Matt/Butt.png" type="Texture" id=13]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Matt/FrontLeg.png" type="Texture" id=14]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Matt/BodyMask.png" type="Texture" id=15]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Matt/Dick.png" type="Texture" id=16]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Matt/Balls.png" type="Texture" id=17]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/PlayerHead.tscn" type="PackedScene" id=18]
+[ext_resource path="res://Scenes/Areas/PhotoStudio/PhotoStudioStudio/GFX/projectorLight.png" type="Texture" id=19]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Player/Body.png" type="Texture" id=20]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Player/ForArm.png" type="Texture" id=21]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Player/Arm.png" type="Texture" id=22]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Player/Hand.png" type="Texture" id=23]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Player/FrontBoob.png" type="Texture" id=24]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Player/BackBoob.png" type="Texture" id=25]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/Characters.gd" type="Script" id=26]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/Matt_BoobFuck_SexScene.gd" type="Script" id=27]
+[ext_resource path="res://Theme/RXG-Theme/RXG-Theme.tres" type="Theme" id=28]
+[ext_resource path="res://Theme/Groups/sexControlGroup.tres" type="ButtonGroup" id=29]
+[ext_resource path="res://Player/Scenes/Head.tscn" type="PackedScene" id=30]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Matt/Face/White.png" type="Texture" id=31]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Matt/Face/BRows.png" type="Texture" id=32]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Matt/Face/Mouth.png" type="Texture" id=33]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Matt/Face/LineClosed.png" type="Texture" id=34]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Matt/Face/Line.png" type="Texture" id=35]
+[ext_resource path="res://Player/Scenes/Pupil.tscn" type="PackedScene" id=36]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Eye1.gd" type="Script" id=37]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Effects/cumstains-1.png" type="Texture" id=38]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Effects/cumstains-2.png" type="Texture" id=39]
+[ext_resource path="res://Scenes/SexScenes/StoryScenes/Matt_BoobFuck/gfx/Effects/cumstains.png" type="Texture" id=40]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Cowgirl1/Graphics/Guy/CmbBulb.png" type="Texture" id=41]
+
+[sub_resource type="CurveTexture" id=11]
+
+[sub_resource type="Gradient" id=12]
+offsets = PoolRealArray( 0, 0.117333, 0.666667, 1 )
+colors = PoolColorArray( 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0 )
+
+[sub_resource type="GradientTexture" id=13]
+gradient = SubResource( 12 )
+
+[sub_resource type="CurveTexture" id=14]
+
+[sub_resource type="Curve" id=15]
+_data = [ Vector2( 0, 0 ), 0.0, 0.0, 0, 0, Vector2( 0.299442, 1 ), 0.0, 0.0, 0, 0, Vector2( 1, 0.23999 ), 0.0, 0.0, 0, 0 ]
+
+[sub_resource type="CurveTexture" id=16]
+curve = SubResource( 15 )
+
+[sub_resource type="Gradient" id=17]
+offsets = PoolRealArray( 0, 0.346154, 0.987179, 0.99359, 1 )
+colors = PoolColorArray( 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0.131365, 1, 1, 1, 0.159075, 1, 1, 1, 0 )
+
+[sub_resource type="GradientTexture" id=18]
+gradient = SubResource( 17 )
+
+[sub_resource type="ParticlesMaterial" id=19]
+lifetime_randomness = 0.4
+trail_divisor = 4
+trail_color_modifier = SubResource( 18 )
+emission_shape = 1
+emission_sphere_radius = 1.0
+flag_disable_z = true
+direction = Vector3( 1, -1, 0 )
+spread = 5.0
+gravity = Vector3( 0, 350, 0 )
+initial_velocity = 454.01
+angular_velocity_curve = SubResource( 11 )
+orbit_velocity = 0.0
+orbit_velocity_random = 1.0
+linear_accel_curve = SubResource( 14 )
+radial_accel = -100.0
+damping = 180.0
+angle_random = 1.0
+scale = 0.6
+scale_curve = SubResource( 16 )
+color_ramp = SubResource( 13 )
+
+[sub_resource type="Animation" id=1]
+resource_name = "blinker"
+length = 10.0
+loop = true
+tracks/0/type = "method"
+tracks/0/path = NodePath(".")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0.8, 2.3, 3.1, 5.4, 6.5, 8.8, 9.1 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1, 1, 1 ),
+"values": [ {
+"args": [  ],
+"method": "blink"
+}, {
+"args": [  ],
+"method": "blink"
+}, {
+"args": [  ],
+"method": "blink"
+}, {
+"args": [  ],
+"method": "blink"
+}, {
+"args": [  ],
+"method": "blink"
+}, {
+"args": [  ],
+"method": "blink"
+}, {
+"args": [  ],
+"method": "blink"
+} ]
+}
+
+[sub_resource type="Animation" id=2]
+resource_name = "New Anim"
+length = 2.0
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath("BRows:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 94.4508, -15.3264 ), Vector2( 96.3237, -18.2513 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("BRows:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+
+[sub_resource type="Animation" id=9]
+resource_name = "New Anim"
+length = 2.0
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath("cumstains-1:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 42.977, 113.733 ), Vector2( 42.977, 117.165 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("cumstains-1:rotation_degrees")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("cumstains-1:scale")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 0.694138, 0.694138 ), Vector2( 0.641277, 0.779944 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("cumstains-2:position")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 49.3073, 64.4075 ), Vector2( 49.3073, 66.6929 ) ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("cumstains-2:rotation_degrees")
+tracks/4/interp = 2
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("cumstains-2:scale")
+tracks/5/interp = 2
+tracks/5/loop_wrap = true
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 0.735311, 0.735311 ), Vector2( 0.724684, 0.767728 ) ]
+}
+
+[sub_resource type="Animation" id=10]
+resource_name = "fadein"
+length = 6.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("cumstains-1:self_modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 4, 6 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("cumstains-2:self_modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 2, 4 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("cumstains:self_modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 2 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=3]
+length = 1.5
+loop = true
+step = 0.0166667
+tracks/0/type = "value"
+tracks/0/path = NodePath("Characters/MattLegs/BackLeg:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.8 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 107.623, 244.022 ), Vector2( 65.1965, 252.507 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Characters/MattLegs/BackLeg:rotation_degrees")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.8 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -19.8739, -3.09946 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Characters/MattLegs/FrontLeg:position")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 0.8 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( -25.1832, 231.102 ), Vector2( -71.5622, 239.426 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Characters/MattLegs/FrontLeg:rotation_degrees")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0, 0.8 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -13.5463, 4.76008 ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Characters/MattLegs/Butt:position")
+tracks/4/interp = 2
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0, 0.8 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( -157.554, -78.8351 ), Vector2( -139.032, -103.694 ) ]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("Characters/MattLegs/Butt:rotation_degrees")
+tracks/5/interp = 2
+tracks/5/loop_wrap = true
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/keys = {
+"times": PoolRealArray( 0, 0.8 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -5.07602, -1.35108 ]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("Characters/MattLegs:position")
+tracks/6/interp = 2
+tracks/6/loop_wrap = true
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/keys = {
+"times": PoolRealArray( 0, 0.4, 0.8 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 841.028, 901.042 ), Vector2( 867.191, 898.921 ), Vector2( 858.937, 877.635 ) ]
+}
+tracks/7/type = "value"
+tracks/7/path = NodePath("Characters/MattLegs:rotation_degrees")
+tracks/7/interp = 2
+tracks/7/loop_wrap = true
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/keys = {
+"times": PoolRealArray( 0, 0.4, 0.8 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0, 0.0 ]
+}
+tracks/8/type = "value"
+tracks/8/path = NodePath("Characters/MattLegs/Dick/Dick:position")
+tracks/8/interp = 2
+tracks/8/loop_wrap = true
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/keys = {
+"times": PoolRealArray( 0.2, 0.6, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( -5.9137, 12.5317 ), Vector2( -5.9137, 12.5317 ), Vector2( -5.9137, 12.5317 ) ]
+}
+tracks/9/type = "value"
+tracks/9/path = NodePath("Characters/MattLegs/Dick/Dick:rotation_degrees")
+tracks/9/interp = 2
+tracks/9/loop_wrap = true
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/keys = {
+"times": PoolRealArray( 0.2, 0.6, 1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ -1.25135, -8.67332, -9.36485 ]
+}
+tracks/10/type = "value"
+tracks/10/path = NodePath("Characters/MattBody:position")
+tracks/10/interp = 2
+tracks/10/loop_wrap = true
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/keys = {
+"times": PoolRealArray( 0.05, 0.45, 0.85 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 675.723, 801.456 ), Vector2( 695.522, 801.456 ), Vector2( 700.885, 779.819 ) ]
+}
+tracks/11/type = "value"
+tracks/11/path = NodePath("Characters/MattBody:rotation_degrees")
+tracks/11/interp = 2
+tracks/11/loop_wrap = true
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/keys = {
+"times": PoolRealArray( 0.05, 0.45, 0.85 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 3.3975, 0.0, -3.39048 ]
+}
+tracks/12/type = "value"
+tracks/12/path = NodePath("Characters/MattLegs/Dick/Balls:position")
+tracks/12/interp = 2
+tracks/12/loop_wrap = true
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/keys = {
+"times": PoolRealArray( 0, 0.5, 0.9 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( -24.3399, 39.243 ), Vector2( -26.6436, 39.8563 ), Vector2( -23.4709, 37.8791 ) ]
+}
+tracks/13/type = "value"
+tracks/13/path = NodePath("Characters/MattLegs/Dick/Balls:rotation_degrees")
+tracks/13/interp = 2
+tracks/13/loop_wrap = true
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/keys = {
+"times": PoolRealArray( 0, 0.5, 0.9 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 0.0, 9.43768, -1.54114 ]
+}
+tracks/14/type = "value"
+tracks/14/path = NodePath("Characters/MattLegs/Dick/Balls:scale")
+tracks/14/interp = 2
+tracks/14/loop_wrap = true
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/keys = {
+"times": PoolRealArray( 0, 0.5, 0.9 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 0.946032, 1.03996 ), Vector2( 1.01872, 0.944453 ) ]
+}
+tracks/15/type = "value"
+tracks/15/path = NodePath("Characters/MattBody:scale")
+tracks/15/interp = 2
+tracks/15/loop_wrap = true
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/keys = {
+"times": PoolRealArray( 0.05, 0.45, 0.85 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/16/type = "value"
+tracks/16/path = NodePath("Characters/MattBody/Neck/Head:position")
+tracks/16/interp = 2
+tracks/16/loop_wrap = true
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/keys = {
+"times": PoolRealArray( 0, 0.95 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 26.9271, -98.2604 ), Vector2( 26.9271, -98.2604 ) ]
+}
+tracks/17/type = "value"
+tracks/17/path = NodePath("Characters/MattBody/Neck/Head:rotation_degrees")
+tracks/17/interp = 2
+tracks/17/loop_wrap = true
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/keys = {
+"times": PoolRealArray( 0, 0.95 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 6.23289, -2.37199 ]
+}
+tracks/18/type = "value"
+tracks/18/path = NodePath("Characters/MattBody/Neck/Head:scale")
+tracks/18/interp = 2
+tracks/18/loop_wrap = true
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/keys = {
+"times": PoolRealArray( 0, 0.95 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/19/type = "value"
+tracks/19/path = NodePath("Characters/MattBody/Arm:position")
+tracks/19/interp = 2
+tracks/19/loop_wrap = true
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/keys = {
+"times": PoolRealArray( 0, 1.05 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( -153.782, -254.161 ), Vector2( -153.511, -254.127 ) ]
+}
+tracks/20/type = "value"
+tracks/20/path = NodePath("Characters/MattBody/Arm:rotation_degrees")
+tracks/20/interp = 2
+tracks/20/loop_wrap = true
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/keys = {
+"times": PoolRealArray( 0, 1.05 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, -1.16529 ]
+}
+tracks/21/type = "value"
+tracks/21/path = NodePath("Characters/MattBody/Arm:scale")
+tracks/21/interp = 2
+tracks/21/loop_wrap = true
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/keys = {
+"times": PoolRealArray( 0, 1.05 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1.04181, 0.963546 ) ]
+}
+tracks/22/type = "value"
+tracks/22/path = NodePath("Characters/MattBody/Arm/Hand:position")
+tracks/22/interp = 2
+tracks/22/loop_wrap = true
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/keys = {
+"times": PoolRealArray( 0, 0.95 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 103.804, 238.087 ), Vector2( 103.804, 238.087 ) ]
+}
+tracks/23/type = "value"
+tracks/23/path = NodePath("Characters/MattBody/Arm/Hand:rotation_degrees")
+tracks/23/interp = 2
+tracks/23/loop_wrap = true
+tracks/23/imported = false
+tracks/23/enabled = true
+tracks/23/keys = {
+"times": PoolRealArray( 0, 0.95 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 6.11249 ]
+}
+tracks/24/type = "value"
+tracks/24/path = NodePath("Characters/MattBody/Arm/Hand:scale")
+tracks/24/interp = 2
+tracks/24/loop_wrap = true
+tracks/24/imported = false
+tracks/24/enabled = true
+tracks/24/keys = {
+"times": PoolRealArray( 0, 0.95 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/25/type = "value"
+tracks/25/path = NodePath("Characters/MattBody/Arm/Hand/ShirtFolds:position")
+tracks/25/interp = 2
+tracks/25/loop_wrap = true
+tracks/25/imported = false
+tracks/25/enabled = true
+tracks/25/keys = {
+"times": PoolRealArray( 0, 0.75, 1.1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 125.433, 74.0921 ), Vector2( 123.281, 74.7468 ), Vector2( 117.306, 82.1901 ) ]
+}
+tracks/26/type = "value"
+tracks/26/path = NodePath("Characters/MattBody/Arm/Hand/ShirtFolds:rotation_degrees")
+tracks/26/interp = 2
+tracks/26/loop_wrap = true
+tracks/26/imported = false
+tracks/26/enabled = true
+tracks/26/keys = {
+"times": PoolRealArray( 0, 0.75, 1.1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 0.0, -6.29282, 4.29612 ]
+}
+tracks/27/type = "value"
+tracks/27/path = NodePath("Characters/MattBody/Arm/Hand/ShirtFolds:scale")
+tracks/27/interp = 2
+tracks/27/loop_wrap = true
+tracks/27/imported = false
+tracks/27/enabled = true
+tracks/27/keys = {
+"times": PoolRealArray( 0, 0.75, 1.1 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/28/type = "value"
+tracks/28/path = NodePath("Characters/MattBody/Neck/Head/Beannie/FrontHair1:position")
+tracks/28/interp = 2
+tracks/28/loop_wrap = true
+tracks/28/imported = false
+tracks/28/enabled = true
+tracks/28/keys = {
+"times": PoolRealArray( 0, 0.3, 0.75, 1 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( -7.36444, 17.5841 ), Vector2( -7.36444, 17.5841 ), Vector2( -7.36444, 17.5841 ), Vector2( -7.36444, 17.5841 ) ]
+}
+tracks/29/type = "value"
+tracks/29/path = NodePath("Characters/MattBody/Neck/Head/Beannie/FrontHair1:rotation_degrees")
+tracks/29/interp = 2
+tracks/29/loop_wrap = true
+tracks/29/imported = false
+tracks/29/enabled = true
+tracks/29/keys = {
+"times": PoolRealArray( 0, 0.3, 0.75, 1 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ 5.86186, -1.65459, -5.01542, 1.94564 ]
+}
+tracks/30/type = "value"
+tracks/30/path = NodePath("Characters/MattBody/Neck/Head/Beannie/FrontHair1:scale")
+tracks/30/interp = 2
+tracks/30/loop_wrap = true
+tracks/30/imported = false
+tracks/30/enabled = true
+tracks/30/keys = {
+"times": PoolRealArray( 0, 0.3, 0.75, 1 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/31/type = "value"
+tracks/31/path = NodePath("Characters/MattBody/Neck/Head/BackHair:position")
+tracks/31/interp = 2
+tracks/31/loop_wrap = true
+tracks/31/imported = false
+tracks/31/enabled = true
+tracks/31/keys = {
+"times": PoolRealArray( 0, 0.25, 0.85, 1.1 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 167.568, -18.4327 ), Vector2( 167.568, -18.4327 ), Vector2( 167.568, -18.4327 ), Vector2( 167.568, -18.4327 ) ]
+}
+tracks/32/type = "value"
+tracks/32/path = NodePath("Characters/MattBody/Neck/Head/BackHair:rotation_degrees")
+tracks/32/interp = 2
+tracks/32/loop_wrap = true
+tracks/32/imported = false
+tracks/32/enabled = true
+tracks/32/keys = {
+"times": PoolRealArray( 0, 0.25, 0.85, 1.1 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0, -6.15123, 0.652809 ]
+}
+tracks/33/type = "value"
+tracks/33/path = NodePath("Characters/MattBody/Neck/Head/BackHair:scale")
+tracks/33/interp = 2
+tracks/33/loop_wrap = true
+tracks/33/imported = false
+tracks/33/enabled = true
+tracks/33/keys = {
+"times": PoolRealArray( 0, 0.25, 0.85, 1.1 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/34/type = "value"
+tracks/34/path = NodePath("Characters/MattBody/Neck/Head/Beannie/FrontHair2:position")
+tracks/34/interp = 1
+tracks/34/loop_wrap = true
+tracks/34/imported = false
+tracks/34/enabled = true
+tracks/34/keys = {
+"times": PoolRealArray( 0, 0.25, 0.65, 0.95 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( -100.994, 22.8848 ), Vector2( -100.994, 22.8848 ), Vector2( -100.994, 22.8848 ), Vector2( -100.994, 22.8848 ) ]
+}
+tracks/35/type = "value"
+tracks/35/path = NodePath("Characters/MattBody/Neck/Head/Beannie/FrontHair2:rotation_degrees")
+tracks/35/interp = 1
+tracks/35/loop_wrap = true
+tracks/35/imported = false
+tracks/35/enabled = true
+tracks/35/keys = {
+"times": PoolRealArray( 0, 0.25, 0.65, 0.95 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ 6.29667, -2.42237, -4.76775, 3.82994 ]
+}
+tracks/36/type = "value"
+tracks/36/path = NodePath("Characters/MattBody/Neck/Head/Beannie/FrontHair2:scale")
+tracks/36/interp = 1
+tracks/36/loop_wrap = true
+tracks/36/imported = false
+tracks/36/enabled = true
+tracks/36/keys = {
+"times": PoolRealArray( 0, 0.25, 0.65, 0.95 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/37/type = "value"
+tracks/37/path = NodePath("Characters/PlayerBody:position")
+tracks/37/interp = 2
+tracks/37/loop_wrap = true
+tracks/37/imported = false
+tracks/37/enabled = true
+tracks/37/keys = {
+"times": PoolRealArray( 0, 0.3, 0.65, 1.05 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1034.88, 865.029 ), Vector2( 1038.03, 869.569 ), Vector2( 1038.76, 852.924 ), Vector2( 1036.82, 866.077 ) ]
+}
+tracks/38/type = "value"
+tracks/38/path = NodePath("Characters/PlayerBody:rotation_degrees")
+tracks/38/interp = 2
+tracks/38/loop_wrap = true
+tracks/38/imported = false
+tracks/38/enabled = true
+tracks/38/keys = {
+"times": PoolRealArray( 0, 0.65 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 2.27515 ]
+}
+tracks/39/type = "value"
+tracks/39/path = NodePath("Characters/PlayerBody:scale")
+tracks/39/interp = 2
+tracks/39/loop_wrap = true
+tracks/39/imported = false
+tracks/39/enabled = true
+tracks/39/keys = {
+"times": PoolRealArray( 0, 0.3, 0.65, 1.05 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/40/type = "value"
+tracks/40/path = NodePath("Characters/PlayerBody/HeadContorller:position")
+tracks/40/interp = 2
+tracks/40/loop_wrap = true
+tracks/40/imported = false
+tracks/40/enabled = true
+tracks/40/keys = {
+"times": PoolRealArray( 0.2, 0.8 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 42.7789, -271.429 ), Vector2( 42.7789, -271.429 ) ]
+}
+tracks/41/type = "value"
+tracks/41/path = NodePath("Characters/PlayerBody/HeadContorller:rotation_degrees")
+tracks/41/interp = 2
+tracks/41/loop_wrap = true
+tracks/41/imported = false
+tracks/41/enabled = true
+tracks/41/keys = {
+"times": PoolRealArray( 0.2, 0.8 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, -4.88575 ]
+}
+tracks/42/type = "value"
+tracks/42/path = NodePath("Characters/PlayerBody/HeadContorller:scale")
+tracks/42/interp = 2
+tracks/42/loop_wrap = true
+tracks/42/imported = false
+tracks/42/enabled = true
+tracks/42/keys = {
+"times": PoolRealArray( 0.2, 0.8 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/43/type = "value"
+tracks/43/path = NodePath("Characters/PlayerBody/Boobs:position")
+tracks/43/interp = 1
+tracks/43/loop_wrap = true
+tracks/43/imported = false
+tracks/43/enabled = true
+tracks/43/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( -34.6663, -139.083 ) ]
+}
+tracks/44/type = "value"
+tracks/44/path = NodePath("Characters/PlayerBody/Boobs:rotation_degrees")
+tracks/44/interp = 1
+tracks/44/loop_wrap = true
+tracks/44/imported = false
+tracks/44/enabled = true
+tracks/44/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ -4.03867 ]
+}
+tracks/45/type = "value"
+tracks/45/path = NodePath("Characters/PlayerBody/Boobs:scale")
+tracks/45/interp = 1
+tracks/45/loop_wrap = true
+tracks/45/imported = false
+tracks/45/enabled = true
+tracks/45/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ) ]
+}
+tracks/46/type = "value"
+tracks/46/path = NodePath("Characters/PlayerBody/Boobs/FrontBoob:scale")
+tracks/46/interp = 2
+tracks/46/loop_wrap = true
+tracks/46/imported = false
+tracks/46/enabled = true
+tracks/46/keys = {
+"times": PoolRealArray( 0.45, 1.1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 0.9365, 1.05252 ), Vector2( 1.04347, 0.907489 ) ]
+}
+tracks/47/type = "value"
+tracks/47/path = NodePath("Characters/PlayerBody/Boobs/FrontBoob:rotation_degrees")
+tracks/47/interp = 2
+tracks/47/loop_wrap = true
+tracks/47/imported = false
+tracks/47/enabled = true
+tracks/47/keys = {
+"times": PoolRealArray( 0.45, 1.1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+tracks/48/type = "value"
+tracks/48/path = NodePath("Characters/PlayerBody/Boobs/FrontBoob:position")
+tracks/48/interp = 2
+tracks/48/loop_wrap = true
+tracks/48/imported = false
+tracks/48/enabled = true
+tracks/48/keys = {
+"times": PoolRealArray( 0.45, 1.1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 14.1951, -11.1113 ), Vector2( 14.0856, -11.7454 ) ]
+}
+tracks/49/type = "value"
+tracks/49/path = NodePath("Characters/PlayerBody/Boobs/BackBoob:position")
+tracks/49/interp = 1
+tracks/49/loop_wrap = true
+tracks/49/imported = false
+tracks/49/enabled = true
+tracks/49/keys = {
+"times": PoolRealArray( 0.4, 1.1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 16.4626, -14.5807 ), Vector2( 15.85, -14.7335 ) ]
+}
+tracks/50/type = "value"
+tracks/50/path = NodePath("Characters/PlayerBody/Boobs/BackBoob:rotation_degrees")
+tracks/50/interp = 1
+tracks/50/loop_wrap = true
+tracks/50/imported = false
+tracks/50/enabled = true
+tracks/50/keys = {
+"times": PoolRealArray( 0.4, 1.1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+tracks/51/type = "value"
+tracks/51/path = NodePath("Characters/PlayerBody/Boobs/BackBoob:scale")
+tracks/51/interp = 1
+tracks/51/loop_wrap = true
+tracks/51/imported = false
+tracks/51/enabled = true
+tracks/51/keys = {
+"times": PoolRealArray( 0.4, 1.1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 0.930778, 1.10331 ), Vector2( 1.03903, 0.954209 ) ]
+}
+tracks/52/type = "value"
+tracks/52/path = NodePath("Characters/PlayerBody/Arm/ForArm:position")
+tracks/52/interp = 1
+tracks/52/loop_wrap = true
+tracks/52/imported = false
+tracks/52/enabled = true
+tracks/52/keys = {
+"times": PoolRealArray( 0.05, 0.7 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 37.3524, 324.259 ), Vector2( 40.5183, 323.709 ) ]
+}
+tracks/53/type = "value"
+tracks/53/path = NodePath("Characters/PlayerBody/Arm/ForArm:rotation_degrees")
+tracks/53/interp = 1
+tracks/53/loop_wrap = true
+tracks/53/imported = false
+tracks/53/enabled = true
+tracks/53/keys = {
+"times": PoolRealArray( 0.05, 0.7 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -14.6845, -11.5863 ]
+}
+tracks/54/type = "value"
+tracks/54/path = NodePath("Characters/PlayerBody/Arm/ForArm:scale")
+tracks/54/interp = 1
+tracks/54/loop_wrap = true
+tracks/54/imported = false
+tracks/54/enabled = true
+tracks/54/keys = {
+"times": PoolRealArray( 0.05, 0.7 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/55/type = "value"
+tracks/55/path = NodePath("Characters/PlayerBody/Arm:position")
+tracks/55/interp = 2
+tracks/55/loop_wrap = true
+tracks/55/imported = false
+tracks/55/enabled = true
+tracks/55/keys = {
+"times": PoolRealArray( 0, 0.65 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 70.5275, -167.404 ), Vector2( 73.1526, -156.434 ) ]
+}
+tracks/56/type = "value"
+tracks/56/path = NodePath("Characters/PlayerBody/Arm:rotation_degrees")
+tracks/56/interp = 2
+tracks/56/loop_wrap = true
+tracks/56/imported = false
+tracks/56/enabled = true
+tracks/56/keys = {
+"times": PoolRealArray( 0, 0.65 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -36.8881, -35.0447 ]
+}
+tracks/57/type = "value"
+tracks/57/path = NodePath("Characters/PlayerBody/Arm:scale")
+tracks/57/interp = 2
+tracks/57/loop_wrap = true
+tracks/57/imported = false
+tracks/57/enabled = true
+tracks/57/keys = {
+"times": PoolRealArray( 0, 0.65 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=4]
+loop = true
+step = 0.0166667
+tracks/0/type = "value"
+tracks/0/path = NodePath("Characters/MattLegs/BackLeg:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.528 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 107.623, 244.022 ), Vector2( 65.1965, 252.507 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Characters/MattLegs/BackLeg:rotation_degrees")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.528 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -19.8739, -3.09946 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Characters/MattLegs/FrontLeg:position")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 0.528 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( -25.1832, 231.102 ), Vector2( -71.5622, 239.426 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Characters/MattLegs/FrontLeg:rotation_degrees")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0, 0.528 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -13.5463, 4.76008 ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Characters/MattLegs/Butt:position")
+tracks/4/interp = 2
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0, 0.528 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( -157.554, -78.8351 ), Vector2( -139.032, -103.694 ) ]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("Characters/MattLegs/Butt:rotation_degrees")
+tracks/5/interp = 2
+tracks/5/loop_wrap = true
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/keys = {
+"times": PoolRealArray( 0, 0.528 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -5.07602, -1.35108 ]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("Characters/MattLegs:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/keys = {
+"times": PoolRealArray( 0, 0.264, 0.528 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 841.028, 901.042 ), Vector2( 867.191, 898.921 ), Vector2( 858.937, 877.635 ) ]
+}
+tracks/7/type = "value"
+tracks/7/path = NodePath("Characters/MattLegs:rotation_degrees")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/keys = {
+"times": PoolRealArray( 0, 0.264, 0.528 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0, 0.0 ]
+}
+tracks/8/type = "value"
+tracks/8/path = NodePath("Characters/MattLegs/Dick/Dick:position")
+tracks/8/interp = 2
+tracks/8/loop_wrap = true
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/keys = {
+"times": PoolRealArray( 0.132, 0.30624, 0.48048 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( -5.9137, 12.5317 ), Vector2( -5.9137, 12.5317 ), Vector2( -5.9137, 12.5317 ) ]
+}
+tracks/9/type = "value"
+tracks/9/path = NodePath("Characters/MattLegs/Dick/Dick:rotation_degrees")
+tracks/9/interp = 2
+tracks/9/loop_wrap = true
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/keys = {
+"times": PoolRealArray( 0.132, 0.30624, 0.48048 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ -1.25135, -8.67332, -9.36485 ]
+}
+tracks/10/type = "value"
+tracks/10/path = NodePath("Characters/MattBody:position")
+tracks/10/interp = 2
+tracks/10/loop_wrap = true
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/keys = {
+"times": PoolRealArray( 0.033, 0.297, 0.561 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 675.723, 801.456 ), Vector2( 695.522, 801.456 ), Vector2( 700.885, 779.819 ) ]
+}
+tracks/11/type = "value"
+tracks/11/path = NodePath("Characters/MattBody:rotation_degrees")
+tracks/11/interp = 2
+tracks/11/loop_wrap = true
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/keys = {
+"times": PoolRealArray( 0.033, 0.297, 0.561 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 3.3975, 0.0, -3.39048 ]
+}
+tracks/12/type = "value"
+tracks/12/path = NodePath("Characters/MattLegs/Dick/Balls:position")
+tracks/12/interp = 2
+tracks/12/loop_wrap = true
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/keys = {
+"times": PoolRealArray( 0, 0.33, 0.594 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( -24.3399, 39.243 ), Vector2( -26.6436, 39.8563 ), Vector2( -23.4709, 37.8791 ) ]
+}
+tracks/13/type = "value"
+tracks/13/path = NodePath("Characters/MattLegs/Dick/Balls:rotation_degrees")
+tracks/13/interp = 2
+tracks/13/loop_wrap = true
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/keys = {
+"times": PoolRealArray( 0, 0.33, 0.594 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 0.0, 9.43768, -1.54114 ]
+}
+tracks/14/type = "value"
+tracks/14/path = NodePath("Characters/MattLegs/Dick/Balls:scale")
+tracks/14/interp = 2
+tracks/14/loop_wrap = true
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/keys = {
+"times": PoolRealArray( 0, 0.33, 0.594 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 0.946032, 1.03996 ), Vector2( 1.01872, 0.944453 ) ]
+}
+tracks/15/type = "value"
+tracks/15/path = NodePath("Characters/MattBody:scale")
+tracks/15/interp = 2
+tracks/15/loop_wrap = true
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/keys = {
+"times": PoolRealArray( 0.033, 0.297, 0.561 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/16/type = "value"
+tracks/16/path = NodePath("Characters/MattBody/Neck/Head:position")
+tracks/16/interp = 2
+tracks/16/loop_wrap = true
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/keys = {
+"times": PoolRealArray( 0, 0.627 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 26.9271, -98.2604 ), Vector2( 26.9271, -98.2604 ) ]
+}
+tracks/17/type = "value"
+tracks/17/path = NodePath("Characters/MattBody/Neck/Head:rotation_degrees")
+tracks/17/interp = 2
+tracks/17/loop_wrap = true
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/keys = {
+"times": PoolRealArray( 0, 0.627 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 6.23289, -2.37199 ]
+}
+tracks/18/type = "value"
+tracks/18/path = NodePath("Characters/MattBody/Neck/Head:scale")
+tracks/18/interp = 2
+tracks/18/loop_wrap = true
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/keys = {
+"times": PoolRealArray( 0, 0.627 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/19/type = "value"
+tracks/19/path = NodePath("Characters/MattBody/Arm:position")
+tracks/19/interp = 2
+tracks/19/loop_wrap = true
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/keys = {
+"times": PoolRealArray( 0, 0.693 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( -153.782, -254.161 ), Vector2( -153.511, -254.127 ) ]
+}
+tracks/20/type = "value"
+tracks/20/path = NodePath("Characters/MattBody/Arm:rotation_degrees")
+tracks/20/interp = 2
+tracks/20/loop_wrap = true
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/keys = {
+"times": PoolRealArray( 0, 0.693 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, -1.16529 ]
+}
+tracks/21/type = "value"
+tracks/21/path = NodePath("Characters/MattBody/Arm:scale")
+tracks/21/interp = 2
+tracks/21/loop_wrap = true
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/keys = {
+"times": PoolRealArray( 0, 0.693 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1.04181, 0.963546 ) ]
+}
+tracks/22/type = "value"
+tracks/22/path = NodePath("Characters/MattBody/Arm/Hand:position")
+tracks/22/interp = 2
+tracks/22/loop_wrap = true
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/keys = {
+"times": PoolRealArray( 0, 0.627 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 103.804, 238.087 ), Vector2( 103.804, 238.087 ) ]
+}
+tracks/23/type = "value"
+tracks/23/path = NodePath("Characters/MattBody/Arm/Hand:rotation_degrees")
+tracks/23/interp = 2
+tracks/23/loop_wrap = true
+tracks/23/imported = false
+tracks/23/enabled = true
+tracks/23/keys = {
+"times": PoolRealArray( 0, 0.627 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 6.11249 ]
+}
+tracks/24/type = "value"
+tracks/24/path = NodePath("Characters/MattBody/Arm/Hand:scale")
+tracks/24/interp = 2
+tracks/24/loop_wrap = true
+tracks/24/imported = false
+tracks/24/enabled = true
+tracks/24/keys = {
+"times": PoolRealArray( 0, 0.627 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/25/type = "value"
+tracks/25/path = NodePath("Characters/MattBody/Arm/Hand/ShirtFolds:position")
+tracks/25/interp = 2
+tracks/25/loop_wrap = true
+tracks/25/imported = false
+tracks/25/enabled = true
+tracks/25/keys = {
+"times": PoolRealArray( 0, 0.495, 0.726 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 125.433, 74.0921 ), Vector2( 123.281, 74.7468 ), Vector2( 117.306, 82.1901 ) ]
+}
+tracks/26/type = "value"
+tracks/26/path = NodePath("Characters/MattBody/Arm/Hand/ShirtFolds:rotation_degrees")
+tracks/26/interp = 2
+tracks/26/loop_wrap = true
+tracks/26/imported = false
+tracks/26/enabled = true
+tracks/26/keys = {
+"times": PoolRealArray( 0, 0.495, 0.726 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 0.0, -6.29282, 4.29612 ]
+}
+tracks/27/type = "value"
+tracks/27/path = NodePath("Characters/MattBody/Arm/Hand/ShirtFolds:scale")
+tracks/27/interp = 2
+tracks/27/loop_wrap = true
+tracks/27/imported = false
+tracks/27/enabled = true
+tracks/27/keys = {
+"times": PoolRealArray( 0, 0.495, 0.726 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/28/type = "value"
+tracks/28/path = NodePath("Characters/MattBody/Neck/Head/Beannie/FrontHair1:position")
+tracks/28/interp = 2
+tracks/28/loop_wrap = true
+tracks/28/imported = false
+tracks/28/enabled = true
+tracks/28/keys = {
+"times": PoolRealArray( 0, 0.198, 0.495, 0.66 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( -7.36444, 17.5841 ), Vector2( -7.36444, 17.5841 ), Vector2( -7.36444, 17.5841 ), Vector2( -7.36444, 17.5841 ) ]
+}
+tracks/29/type = "value"
+tracks/29/path = NodePath("Characters/MattBody/Neck/Head/Beannie/FrontHair1:rotation_degrees")
+tracks/29/interp = 2
+tracks/29/loop_wrap = true
+tracks/29/imported = false
+tracks/29/enabled = true
+tracks/29/keys = {
+"times": PoolRealArray( 0, 0.198, 0.495, 0.66 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ 5.86186, -1.65459, -5.01542, 1.94564 ]
+}
+tracks/30/type = "value"
+tracks/30/path = NodePath("Characters/MattBody/Neck/Head/Beannie/FrontHair1:scale")
+tracks/30/interp = 1
+tracks/30/loop_wrap = true
+tracks/30/imported = false
+tracks/30/enabled = true
+tracks/30/keys = {
+"times": PoolRealArray( 0, 0.198, 0.495, 0.66 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/31/type = "value"
+tracks/31/path = NodePath("Characters/MattBody/Neck/Head/BackHair:position")
+tracks/31/interp = 2
+tracks/31/loop_wrap = true
+tracks/31/imported = false
+tracks/31/enabled = true
+tracks/31/keys = {
+"times": PoolRealArray( 0, 0.165, 0.561, 0.726 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 167.568, -18.4327 ), Vector2( 167.568, -18.4327 ), Vector2( 167.568, -18.4327 ), Vector2( 167.568, -18.4327 ) ]
+}
+tracks/32/type = "value"
+tracks/32/path = NodePath("Characters/MattBody/Neck/Head/BackHair:rotation_degrees")
+tracks/32/interp = 2
+tracks/32/loop_wrap = true
+tracks/32/imported = false
+tracks/32/enabled = true
+tracks/32/keys = {
+"times": PoolRealArray( 0, 0.165, 0.561, 0.726 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0, -6.15123, 0.652809 ]
+}
+tracks/33/type = "value"
+tracks/33/path = NodePath("Characters/MattBody/Neck/Head/BackHair:scale")
+tracks/33/interp = 2
+tracks/33/loop_wrap = true
+tracks/33/imported = false
+tracks/33/enabled = true
+tracks/33/keys = {
+"times": PoolRealArray( 0, 0.165, 0.561, 0.726 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/34/type = "value"
+tracks/34/path = NodePath("Characters/MattBody/Neck/Head/Beannie/FrontHair2:position")
+tracks/34/interp = 2
+tracks/34/loop_wrap = true
+tracks/34/imported = false
+tracks/34/enabled = true
+tracks/34/keys = {
+"times": PoolRealArray( 0, 0.165, 0.429, 0.627 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( -100.994, 22.8848 ), Vector2( -100.994, 22.8848 ), Vector2( -100.994, 22.8848 ), Vector2( -100.994, 22.8848 ) ]
+}
+tracks/35/type = "value"
+tracks/35/path = NodePath("Characters/MattBody/Neck/Head/Beannie/FrontHair2:rotation_degrees")
+tracks/35/interp = 2
+tracks/35/loop_wrap = true
+tracks/35/imported = false
+tracks/35/enabled = true
+tracks/35/keys = {
+"times": PoolRealArray( 0, 0.165, 0.429, 0.627 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ 6.29667, -2.42237, -4.76775, 3.82994 ]
+}
+tracks/36/type = "value"
+tracks/36/path = NodePath("Characters/MattBody/Neck/Head/Beannie/FrontHair2:scale")
+tracks/36/interp = 2
+tracks/36/loop_wrap = true
+tracks/36/imported = false
+tracks/36/enabled = true
+tracks/36/keys = {
+"times": PoolRealArray( 0, 0.165, 0.429, 0.627 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/37/type = "value"
+tracks/37/path = NodePath("Characters/PlayerBody:position")
+tracks/37/interp = 2
+tracks/37/loop_wrap = true
+tracks/37/imported = false
+tracks/37/enabled = true
+tracks/37/keys = {
+"times": PoolRealArray( 0, 0.198, 0.429, 0.693 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1034.88, 865.029 ), Vector2( 1038.03, 869.569 ), Vector2( 1038.76, 852.924 ), Vector2( 1036.82, 866.077 ) ]
+}
+tracks/38/type = "value"
+tracks/38/path = NodePath("Characters/PlayerBody:rotation_degrees")
+tracks/38/interp = 2
+tracks/38/loop_wrap = true
+tracks/38/imported = false
+tracks/38/enabled = true
+tracks/38/keys = {
+"times": PoolRealArray( 0, 0.429 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 2.27515 ]
+}
+tracks/39/type = "value"
+tracks/39/path = NodePath("Characters/PlayerBody:scale")
+tracks/39/interp = 2
+tracks/39/loop_wrap = true
+tracks/39/imported = false
+tracks/39/enabled = true
+tracks/39/keys = {
+"times": PoolRealArray( 0, 0.198, 0.429, 0.693 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/40/type = "value"
+tracks/40/path = NodePath("Characters/PlayerBody/HeadContorller:position")
+tracks/40/interp = 2
+tracks/40/loop_wrap = true
+tracks/40/imported = false
+tracks/40/enabled = true
+tracks/40/keys = {
+"times": PoolRealArray( 0.132, 0.528 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 42.7789, -271.429 ), Vector2( 42.7789, -271.429 ) ]
+}
+tracks/41/type = "value"
+tracks/41/path = NodePath("Characters/PlayerBody/HeadContorller:rotation_degrees")
+tracks/41/interp = 2
+tracks/41/loop_wrap = true
+tracks/41/imported = false
+tracks/41/enabled = true
+tracks/41/keys = {
+"times": PoolRealArray( 0.132, 0.528 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, -4.88575 ]
+}
+tracks/42/type = "value"
+tracks/42/path = NodePath("Characters/PlayerBody/HeadContorller:scale")
+tracks/42/interp = 2
+tracks/42/loop_wrap = true
+tracks/42/imported = false
+tracks/42/enabled = true
+tracks/42/keys = {
+"times": PoolRealArray( 0.132, 0.528 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/43/type = "value"
+tracks/43/path = NodePath("Characters/PlayerBody/Boobs:position")
+tracks/43/interp = 1
+tracks/43/loop_wrap = true
+tracks/43/imported = false
+tracks/43/enabled = true
+tracks/43/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( -34.6663, -139.083 ) ]
+}
+tracks/44/type = "value"
+tracks/44/path = NodePath("Characters/PlayerBody/Boobs:rotation_degrees")
+tracks/44/interp = 1
+tracks/44/loop_wrap = true
+tracks/44/imported = false
+tracks/44/enabled = true
+tracks/44/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ -4.03867 ]
+}
+tracks/45/type = "value"
+tracks/45/path = NodePath("Characters/PlayerBody/Boobs:scale")
+tracks/45/interp = 1
+tracks/45/loop_wrap = true
+tracks/45/imported = false
+tracks/45/enabled = true
+tracks/45/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ) ]
+}
+tracks/46/type = "value"
+tracks/46/path = NodePath("Characters/PlayerBody/Boobs/FrontBoob:scale")
+tracks/46/interp = 2
+tracks/46/loop_wrap = true
+tracks/46/imported = false
+tracks/46/enabled = true
+tracks/46/keys = {
+"times": PoolRealArray( 0.204, 0.459, 0.748, 0.918 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 0.9, 1.1 ), Vector2( 1.1, 0.9 ), Vector2( 1, 1 ) ]
+}
+tracks/47/type = "value"
+tracks/47/path = NodePath("Characters/PlayerBody/Boobs/FrontBoob:rotation_degrees")
+tracks/47/interp = 2
+tracks/47/loop_wrap = true
+tracks/47/imported = false
+tracks/47/enabled = true
+tracks/47/keys = {
+"times": PoolRealArray( 0.204, 0.459, 0.748, 0.918 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0, 0.0, 0.0 ]
+}
+tracks/48/type = "value"
+tracks/48/path = NodePath("Characters/PlayerBody/Boobs/FrontBoob:position")
+tracks/48/interp = 2
+tracks/48/loop_wrap = true
+tracks/48/imported = false
+tracks/48/enabled = true
+tracks/48/keys = {
+"times": PoolRealArray( 0.204, 0.459, 0.748, 0.918 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 2.2252, -0.201762 ), Vector2( 0.9365, 1.05252 ), Vector2( 14.0856, -11.7454 ), Vector2( 13.3525, -11.0318 ) ]
+}
+tracks/49/type = "value"
+tracks/49/path = NodePath("Characters/PlayerBody/Boobs/BackBoob:position")
+tracks/49/interp = 1
+tracks/49/loop_wrap = true
+tracks/49/imported = false
+tracks/49/enabled = true
+tracks/49/keys = {
+"times": PoolRealArray( 0.264, 0.466667, 0.726, 0.733333, 0.916667 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 16.4626, -14.5807 ), Vector2( 16.1939, -14.6477 ), Vector2( 15.85, -14.7335 ), Vector2( 15.8584, -14.7315 ), Vector2( 16.0671, -14.6794 ) ]
+}
+tracks/50/type = "value"
+tracks/50/path = NodePath("Characters/PlayerBody/Boobs/BackBoob:rotation_degrees")
+tracks/50/interp = 1
+tracks/50/loop_wrap = true
+tracks/50/imported = false
+tracks/50/enabled = true
+tracks/50/keys = {
+"times": PoolRealArray( 0.264, 0.466667, 0.726, 0.733333, 0.916667 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0, 0.0, 0.0, 0.0 ]
+}
+tracks/51/type = "value"
+tracks/51/path = NodePath("Characters/PlayerBody/Boobs/BackBoob:scale")
+tracks/51/interp = 1
+tracks/51/loop_wrap = true
+tracks/51/imported = false
+tracks/51/enabled = true
+tracks/51/keys = {
+"times": PoolRealArray( 0.264, 0.466667, 0.726, 0.733333, 0.916667 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 0.9, 1.1 ), Vector2( 1.1, 0.9 ), Vector2( 1.1, 0.9 ), Vector2( 1, 1 ) ]
+}
+tracks/52/type = "value"
+tracks/52/path = NodePath("Characters/PlayerBody/Arm/ForArm:position")
+tracks/52/interp = 1
+tracks/52/loop_wrap = true
+tracks/52/imported = false
+tracks/52/enabled = true
+tracks/52/keys = {
+"times": PoolRealArray( 0.033, 0.462 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 37.3524, 324.259 ), Vector2( 40.5183, 323.709 ) ]
+}
+tracks/53/type = "value"
+tracks/53/path = NodePath("Characters/PlayerBody/Arm/ForArm:rotation_degrees")
+tracks/53/interp = 1
+tracks/53/loop_wrap = true
+tracks/53/imported = false
+tracks/53/enabled = true
+tracks/53/keys = {
+"times": PoolRealArray( 0.033, 0.462 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -14.6845, -11.5863 ]
+}
+tracks/54/type = "value"
+tracks/54/path = NodePath("Characters/PlayerBody/Arm/ForArm:scale")
+tracks/54/interp = 1
+tracks/54/loop_wrap = true
+tracks/54/imported = false
+tracks/54/enabled = true
+tracks/54/keys = {
+"times": PoolRealArray( 0.033, 0.462 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/55/type = "value"
+tracks/55/path = NodePath("Characters/PlayerBody/Arm:position")
+tracks/55/interp = 2
+tracks/55/loop_wrap = true
+tracks/55/imported = false
+tracks/55/enabled = true
+tracks/55/keys = {
+"times": PoolRealArray( 0, 0.429 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 70.5275, -167.404 ), Vector2( 73.1526, -156.434 ) ]
+}
+tracks/56/type = "value"
+tracks/56/path = NodePath("Characters/PlayerBody/Arm:rotation_degrees")
+tracks/56/interp = 2
+tracks/56/loop_wrap = true
+tracks/56/imported = false
+tracks/56/enabled = true
+tracks/56/keys = {
+"times": PoolRealArray( 0, 0.429 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -36.8881, -35.0447 ]
+}
+tracks/57/type = "value"
+tracks/57/path = NodePath("Characters/PlayerBody/Arm:scale")
+tracks/57/interp = 2
+tracks/57/loop_wrap = true
+tracks/57/imported = false
+tracks/57/enabled = true
+tracks/57/keys = {
+"times": PoolRealArray( 0, 0.429 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=5]
+length = 0.5
+loop = true
+step = 0.0166667
+tracks/0/type = "value"
+tracks/0/path = NodePath("Characters/MattLegs/BackLeg:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.264 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 107.623, 244.022 ), Vector2( 65.1965, 252.507 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Characters/MattLegs/BackLeg:rotation_degrees")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.264 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -19.8739, -3.09946 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Characters/MattLegs/FrontLeg:position")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 0.264 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( -25.1832, 231.102 ), Vector2( -71.5622, 239.426 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Characters/MattLegs/FrontLeg:rotation_degrees")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0, 0.264 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -13.5463, 4.76008 ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Characters/MattLegs/Butt:position")
+tracks/4/interp = 2
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0, 0.264 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( -157.554, -78.8351 ), Vector2( -139.032, -103.694 ) ]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("Characters/MattLegs/Butt:rotation_degrees")
+tracks/5/interp = 2
+tracks/5/loop_wrap = true
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/keys = {
+"times": PoolRealArray( 0, 0.264 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -5.07602, -1.35108 ]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("Characters/MattLegs:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/keys = {
+"times": PoolRealArray( 0, 0.132, 0.264 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 841.028, 901.042 ), Vector2( 867.191, 898.921 ), Vector2( 858.937, 877.635 ) ]
+}
+tracks/7/type = "value"
+tracks/7/path = NodePath("Characters/MattLegs:rotation_degrees")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/keys = {
+"times": PoolRealArray( 0, 0.132, 0.264 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0, 0.0 ]
+}
+tracks/8/type = "value"
+tracks/8/path = NodePath("Characters/MattLegs/Dick/Dick:position")
+tracks/8/interp = 2
+tracks/8/loop_wrap = true
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/keys = {
+"times": PoolRealArray( 0.066, 0.15312, 0.24024 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( -5.9137, 12.5317 ), Vector2( -5.9137, 12.5317 ), Vector2( -5.9137, 12.5317 ) ]
+}
+tracks/9/type = "value"
+tracks/9/path = NodePath("Characters/MattLegs/Dick/Dick:rotation_degrees")
+tracks/9/interp = 2
+tracks/9/loop_wrap = true
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/keys = {
+"times": PoolRealArray( 0.066, 0.15312, 0.24024 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ -1.25135, -8.67332, -9.36485 ]
+}
+tracks/10/type = "value"
+tracks/10/path = NodePath("Characters/MattBody:position")
+tracks/10/interp = 2
+tracks/10/loop_wrap = true
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/keys = {
+"times": PoolRealArray( 0.0165, 0.1485, 0.2805 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 675.723, 801.456 ), Vector2( 695.522, 801.456 ), Vector2( 700.885, 779.819 ) ]
+}
+tracks/11/type = "value"
+tracks/11/path = NodePath("Characters/MattBody:rotation_degrees")
+tracks/11/interp = 2
+tracks/11/loop_wrap = true
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/keys = {
+"times": PoolRealArray( 0.0165, 0.1485, 0.2805 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 3.3975, 0.0, -3.39048 ]
+}
+tracks/12/type = "value"
+tracks/12/path = NodePath("Characters/MattLegs/Dick/Balls:position")
+tracks/12/interp = 2
+tracks/12/loop_wrap = true
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/keys = {
+"times": PoolRealArray( 0, 0.165, 0.297 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( -24.3399, 39.243 ), Vector2( -26.6436, 39.8563 ), Vector2( -23.4709, 37.8791 ) ]
+}
+tracks/13/type = "value"
+tracks/13/path = NodePath("Characters/MattLegs/Dick/Balls:rotation_degrees")
+tracks/13/interp = 2
+tracks/13/loop_wrap = true
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/keys = {
+"times": PoolRealArray( 0, 0.165, 0.297 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 0.0, 9.43768, -1.54114 ]
+}
+tracks/14/type = "value"
+tracks/14/path = NodePath("Characters/MattLegs/Dick/Balls:scale")
+tracks/14/interp = 2
+tracks/14/loop_wrap = true
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/keys = {
+"times": PoolRealArray( 0, 0.165, 0.297 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 0.946032, 1.03996 ), Vector2( 1.01872, 0.944453 ) ]
+}
+tracks/15/type = "value"
+tracks/15/path = NodePath("Characters/MattBody:scale")
+tracks/15/interp = 2
+tracks/15/loop_wrap = true
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/keys = {
+"times": PoolRealArray( 0.0165, 0.1485, 0.2805 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/16/type = "value"
+tracks/16/path = NodePath("Characters/MattBody/Neck/Head:position")
+tracks/16/interp = 2
+tracks/16/loop_wrap = true
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/keys = {
+"times": PoolRealArray( 0, 0.3135 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 26.9271, -98.2604 ), Vector2( 26.9271, -98.2604 ) ]
+}
+tracks/17/type = "value"
+tracks/17/path = NodePath("Characters/MattBody/Neck/Head:rotation_degrees")
+tracks/17/interp = 2
+tracks/17/loop_wrap = true
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/keys = {
+"times": PoolRealArray( 0, 0.3135 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 6.23289, -2.37199 ]
+}
+tracks/18/type = "value"
+tracks/18/path = NodePath("Characters/MattBody/Neck/Head:scale")
+tracks/18/interp = 2
+tracks/18/loop_wrap = true
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/keys = {
+"times": PoolRealArray( 0, 0.3135 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/19/type = "value"
+tracks/19/path = NodePath("Characters/MattBody/Arm:position")
+tracks/19/interp = 2
+tracks/19/loop_wrap = true
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/keys = {
+"times": PoolRealArray( 0, 0.3465 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( -153.782, -254.161 ), Vector2( -153.511, -254.127 ) ]
+}
+tracks/20/type = "value"
+tracks/20/path = NodePath("Characters/MattBody/Arm:rotation_degrees")
+tracks/20/interp = 2
+tracks/20/loop_wrap = true
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/keys = {
+"times": PoolRealArray( 0, 0.3465 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, -1.16529 ]
+}
+tracks/21/type = "value"
+tracks/21/path = NodePath("Characters/MattBody/Arm:scale")
+tracks/21/interp = 2
+tracks/21/loop_wrap = true
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/keys = {
+"times": PoolRealArray( 0, 0.3465 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1.04181, 0.963546 ) ]
+}
+tracks/22/type = "value"
+tracks/22/path = NodePath("Characters/MattBody/Arm/Hand:position")
+tracks/22/interp = 2
+tracks/22/loop_wrap = true
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/keys = {
+"times": PoolRealArray( 0, 0.3135 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 103.804, 238.087 ), Vector2( 103.804, 238.087 ) ]
+}
+tracks/23/type = "value"
+tracks/23/path = NodePath("Characters/MattBody/Arm/Hand:rotation_degrees")
+tracks/23/interp = 2
+tracks/23/loop_wrap = true
+tracks/23/imported = false
+tracks/23/enabled = true
+tracks/23/keys = {
+"times": PoolRealArray( 0, 0.3135 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 6.11249 ]
+}
+tracks/24/type = "value"
+tracks/24/path = NodePath("Characters/MattBody/Arm/Hand:scale")
+tracks/24/interp = 2
+tracks/24/loop_wrap = true
+tracks/24/imported = false
+tracks/24/enabled = true
+tracks/24/keys = {
+"times": PoolRealArray( 0, 0.3135 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/25/type = "value"
+tracks/25/path = NodePath("Characters/MattBody/Arm/Hand/ShirtFolds:position")
+tracks/25/interp = 2
+tracks/25/loop_wrap = true
+tracks/25/imported = false
+tracks/25/enabled = true
+tracks/25/keys = {
+"times": PoolRealArray( 0, 0.2475, 0.363 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 125.433, 74.0921 ), Vector2( 123.281, 74.7468 ), Vector2( 117.306, 82.1901 ) ]
+}
+tracks/26/type = "value"
+tracks/26/path = NodePath("Characters/MattBody/Arm/Hand/ShirtFolds:rotation_degrees")
+tracks/26/interp = 2
+tracks/26/loop_wrap = true
+tracks/26/imported = false
+tracks/26/enabled = true
+tracks/26/keys = {
+"times": PoolRealArray( 0, 0.2475, 0.363 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 0.0, -6.29282, 4.29612 ]
+}
+tracks/27/type = "value"
+tracks/27/path = NodePath("Characters/MattBody/Arm/Hand/ShirtFolds:scale")
+tracks/27/interp = 2
+tracks/27/loop_wrap = true
+tracks/27/imported = false
+tracks/27/enabled = true
+tracks/27/keys = {
+"times": PoolRealArray( 0, 0.2475, 0.363 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/28/type = "value"
+tracks/28/path = NodePath("Characters/MattBody/Neck/Head/Beannie/FrontHair1:position")
+tracks/28/interp = 2
+tracks/28/loop_wrap = true
+tracks/28/imported = false
+tracks/28/enabled = true
+tracks/28/keys = {
+"times": PoolRealArray( 0, 0.099, 0.2475, 0.33 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( -7.36444, 17.5841 ), Vector2( -7.36444, 17.5841 ), Vector2( -7.36444, 17.5841 ), Vector2( -7.36444, 17.5841 ) ]
+}
+tracks/29/type = "value"
+tracks/29/path = NodePath("Characters/MattBody/Neck/Head/Beannie/FrontHair1:rotation_degrees")
+tracks/29/interp = 2
+tracks/29/loop_wrap = true
+tracks/29/imported = false
+tracks/29/enabled = true
+tracks/29/keys = {
+"times": PoolRealArray( 0, 0.099, 0.2475, 0.33 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ 5.86186, -1.65459, -5.01542, 1.94564 ]
+}
+tracks/30/type = "value"
+tracks/30/path = NodePath("Characters/MattBody/Neck/Head/Beannie/FrontHair1:scale")
+tracks/30/interp = 1
+tracks/30/loop_wrap = true
+tracks/30/imported = false
+tracks/30/enabled = true
+tracks/30/keys = {
+"times": PoolRealArray( 0, 0.099, 0.2475, 0.33 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/31/type = "value"
+tracks/31/path = NodePath("Characters/MattBody/Neck/Head/BackHair:position")
+tracks/31/interp = 2
+tracks/31/loop_wrap = true
+tracks/31/imported = false
+tracks/31/enabled = true
+tracks/31/keys = {
+"times": PoolRealArray( 0, 0.0825, 0.2805, 0.363 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 167.568, -18.4327 ), Vector2( 167.568, -18.4327 ), Vector2( 167.568, -18.4327 ), Vector2( 167.568, -18.4327 ) ]
+}
+tracks/32/type = "value"
+tracks/32/path = NodePath("Characters/MattBody/Neck/Head/BackHair:rotation_degrees")
+tracks/32/interp = 2
+tracks/32/loop_wrap = true
+tracks/32/imported = false
+tracks/32/enabled = true
+tracks/32/keys = {
+"times": PoolRealArray( 0, 0.0825, 0.2805, 0.363 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0, -6.15123, 0.652809 ]
+}
+tracks/33/type = "value"
+tracks/33/path = NodePath("Characters/MattBody/Neck/Head/BackHair:scale")
+tracks/33/interp = 2
+tracks/33/loop_wrap = true
+tracks/33/imported = false
+tracks/33/enabled = true
+tracks/33/keys = {
+"times": PoolRealArray( 0, 0.0825, 0.2805, 0.363 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/34/type = "value"
+tracks/34/path = NodePath("Characters/MattBody/Neck/Head/Beannie/FrontHair2:position")
+tracks/34/interp = 2
+tracks/34/loop_wrap = true
+tracks/34/imported = false
+tracks/34/enabled = true
+tracks/34/keys = {
+"times": PoolRealArray( 0, 0.0825, 0.2145, 0.3135 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( -100.994, 22.8848 ), Vector2( -100.994, 22.8848 ), Vector2( -100.994, 22.8848 ), Vector2( -100.994, 22.8848 ) ]
+}
+tracks/35/type = "value"
+tracks/35/path = NodePath("Characters/MattBody/Neck/Head/Beannie/FrontHair2:rotation_degrees")
+tracks/35/interp = 2
+tracks/35/loop_wrap = true
+tracks/35/imported = false
+tracks/35/enabled = true
+tracks/35/keys = {
+"times": PoolRealArray( 0, 0.0825, 0.2145, 0.3135 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ 6.29667, -2.42237, -4.76775, 3.82994 ]
+}
+tracks/36/type = "value"
+tracks/36/path = NodePath("Characters/MattBody/Neck/Head/Beannie/FrontHair2:scale")
+tracks/36/interp = 2
+tracks/36/loop_wrap = true
+tracks/36/imported = false
+tracks/36/enabled = true
+tracks/36/keys = {
+"times": PoolRealArray( 0, 0.0825, 0.2145, 0.3135 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/37/type = "value"
+tracks/37/path = NodePath("Characters/PlayerBody:position")
+tracks/37/interp = 2
+tracks/37/loop_wrap = true
+tracks/37/imported = false
+tracks/37/enabled = true
+tracks/37/keys = {
+"times": PoolRealArray( 0, 0.2145 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1034.88, 865.029 ), Vector2( 1038.76, 852.924 ) ]
+}
+tracks/38/type = "value"
+tracks/38/path = NodePath("Characters/PlayerBody:rotation_degrees")
+tracks/38/interp = 2
+tracks/38/loop_wrap = true
+tracks/38/imported = false
+tracks/38/enabled = true
+tracks/38/keys = {
+"times": PoolRealArray( 0, 0.2145 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 2.27515 ]
+}
+tracks/39/type = "value"
+tracks/39/path = NodePath("Characters/PlayerBody:scale")
+tracks/39/interp = 2
+tracks/39/loop_wrap = true
+tracks/39/imported = false
+tracks/39/enabled = true
+tracks/39/keys = {
+"times": PoolRealArray( 0, 0.2145 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/40/type = "value"
+tracks/40/path = NodePath("Characters/PlayerBody/HeadContorller:position")
+tracks/40/interp = 2
+tracks/40/loop_wrap = true
+tracks/40/imported = false
+tracks/40/enabled = true
+tracks/40/keys = {
+"times": PoolRealArray( 0.066, 0.264 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 42.7789, -271.429 ), Vector2( 42.7789, -271.429 ) ]
+}
+tracks/41/type = "value"
+tracks/41/path = NodePath("Characters/PlayerBody/HeadContorller:rotation_degrees")
+tracks/41/interp = 2
+tracks/41/loop_wrap = true
+tracks/41/imported = false
+tracks/41/enabled = true
+tracks/41/keys = {
+"times": PoolRealArray( 0.066, 0.264 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, -4.88575 ]
+}
+tracks/42/type = "value"
+tracks/42/path = NodePath("Characters/PlayerBody/HeadContorller:scale")
+tracks/42/interp = 2
+tracks/42/loop_wrap = true
+tracks/42/imported = false
+tracks/42/enabled = true
+tracks/42/keys = {
+"times": PoolRealArray( 0.066, 0.264 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/43/type = "value"
+tracks/43/path = NodePath("Characters/PlayerBody/Boobs:position")
+tracks/43/interp = 1
+tracks/43/loop_wrap = true
+tracks/43/imported = false
+tracks/43/enabled = true
+tracks/43/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( -34.6663, -139.083 ) ]
+}
+tracks/44/type = "value"
+tracks/44/path = NodePath("Characters/PlayerBody/Boobs:rotation_degrees")
+tracks/44/interp = 1
+tracks/44/loop_wrap = true
+tracks/44/imported = false
+tracks/44/enabled = true
+tracks/44/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ -4.03867 ]
+}
+tracks/45/type = "value"
+tracks/45/path = NodePath("Characters/PlayerBody/Boobs:scale")
+tracks/45/interp = 1
+tracks/45/loop_wrap = true
+tracks/45/imported = false
+tracks/45/enabled = true
+tracks/45/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ) ]
+}
+tracks/46/type = "value"
+tracks/46/path = NodePath("Characters/PlayerBody/Boobs/FrontBoob:scale")
+tracks/46/interp = 2
+tracks/46/loop_wrap = true
+tracks/46/imported = false
+tracks/46/enabled = true
+tracks/46/keys = {
+"times": PoolRealArray( 0.246, 0.3905 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 0.9, 1.1 ), Vector2( 1.1, 0.9 ) ]
+}
+tracks/47/type = "value"
+tracks/47/path = NodePath("Characters/PlayerBody/Boobs/FrontBoob:rotation_degrees")
+tracks/47/interp = 2
+tracks/47/loop_wrap = true
+tracks/47/imported = false
+tracks/47/enabled = true
+tracks/47/keys = {
+"times": PoolRealArray( 0.246, 0.3905 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+tracks/48/type = "value"
+tracks/48/path = NodePath("Characters/PlayerBody/Boobs/FrontBoob:position")
+tracks/48/interp = 2
+tracks/48/loop_wrap = true
+tracks/48/imported = false
+tracks/48/enabled = true
+tracks/48/keys = {
+"times": PoolRealArray( 0.246, 0.3905 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 0.9365, 1.05252 ), Vector2( 14.0856, -11.7454 ) ]
+}
+tracks/49/type = "value"
+tracks/49/path = NodePath("Characters/PlayerBody/Boobs/BackBoob:position")
+tracks/49/interp = 2
+tracks/49/loop_wrap = true
+tracks/49/imported = false
+tracks/49/enabled = true
+tracks/49/keys = {
+"times": PoolRealArray( 0.249833, 0.3795, 0.383167 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 16.1939, -14.6477 ), Vector2( 15.85, -14.7335 ), Vector2( 15.8584, -14.7315 ) ]
+}
+tracks/50/type = "value"
+tracks/50/path = NodePath("Characters/PlayerBody/Boobs/BackBoob:rotation_degrees")
+tracks/50/interp = 2
+tracks/50/loop_wrap = true
+tracks/50/imported = false
+tracks/50/enabled = true
+tracks/50/keys = {
+"times": PoolRealArray( 0.249833, 0.3795, 0.383167 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0, 0.0 ]
+}
+tracks/51/type = "value"
+tracks/51/path = NodePath("Characters/PlayerBody/Boobs/BackBoob:scale")
+tracks/51/interp = 1
+tracks/51/loop_wrap = true
+tracks/51/imported = false
+tracks/51/enabled = true
+tracks/51/keys = {
+"times": PoolRealArray( 0.249833, 0.3795, 0.383167 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 0.9, 1.1 ), Vector2( 1.1, 0.9 ), Vector2( 1.1, 0.9 ) ]
+}
+tracks/52/type = "value"
+tracks/52/path = NodePath("Characters/PlayerBody/Arm/ForArm:position")
+tracks/52/interp = 1
+tracks/52/loop_wrap = true
+tracks/52/imported = false
+tracks/52/enabled = true
+tracks/52/keys = {
+"times": PoolRealArray( 0.033, 0.2475 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 37.3524, 324.259 ), Vector2( 40.5183, 323.709 ) ]
+}
+tracks/53/type = "value"
+tracks/53/path = NodePath("Characters/PlayerBody/Arm/ForArm:rotation_degrees")
+tracks/53/interp = 1
+tracks/53/loop_wrap = true
+tracks/53/imported = false
+tracks/53/enabled = true
+tracks/53/keys = {
+"times": PoolRealArray( 0.033, 0.2475 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -14.6845, -11.5863 ]
+}
+tracks/54/type = "value"
+tracks/54/path = NodePath("Characters/PlayerBody/Arm/ForArm:scale")
+tracks/54/interp = 1
+tracks/54/loop_wrap = true
+tracks/54/imported = false
+tracks/54/enabled = true
+tracks/54/keys = {
+"times": PoolRealArray( 0.033, 0.2475 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/55/type = "value"
+tracks/55/path = NodePath("Characters/PlayerBody/Arm:position")
+tracks/55/interp = 2
+tracks/55/loop_wrap = true
+tracks/55/imported = false
+tracks/55/enabled = true
+tracks/55/keys = {
+"times": PoolRealArray( 0, 0.2145 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 70.5275, -167.404 ), Vector2( 73.1526, -156.434 ) ]
+}
+tracks/56/type = "value"
+tracks/56/path = NodePath("Characters/PlayerBody/Arm:rotation_degrees")
+tracks/56/interp = 2
+tracks/56/loop_wrap = true
+tracks/56/imported = false
+tracks/56/enabled = true
+tracks/56/keys = {
+"times": PoolRealArray( 0, 0.2145 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -36.8881, -35.0447 ]
+}
+tracks/57/type = "value"
+tracks/57/path = NodePath("Characters/PlayerBody/Arm:scale")
+tracks/57/interp = 2
+tracks/57/loop_wrap = true
+tracks/57/imported = false
+tracks/57/enabled = true
+tracks/57/keys = {
+"times": PoolRealArray( 0, 0.2145 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=6]
+loop = true
+step = 0.01
+tracks/0/type = "value"
+tracks/0/path = NodePath("Characters/MattLegs/BackLeg:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.528 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 107.623, 244.022 ), Vector2( 65.1965, 252.507 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Characters/MattLegs/BackLeg:rotation_degrees")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.528 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -19.8739, -3.09946 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Characters/MattLegs/FrontLeg:position")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 0.528 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( -25.1832, 231.102 ), Vector2( -71.5622, 239.426 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Characters/MattLegs/FrontLeg:rotation_degrees")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0, 0.528 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -13.5463, 4.76008 ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Characters/MattLegs/Butt:position")
+tracks/4/interp = 2
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0, 0.528 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( -157.554, -78.8351 ), Vector2( -139.032, -103.694 ) ]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("Characters/MattLegs/Butt:rotation_degrees")
+tracks/5/interp = 2
+tracks/5/loop_wrap = true
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/keys = {
+"times": PoolRealArray( 0, 0.528 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -5.07602, -1.35108 ]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("Characters/MattLegs:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/keys = {
+"times": PoolRealArray( 0, 0.264, 0.528 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 841.028, 901.042 ), Vector2( 867.191, 898.921 ), Vector2( 858.937, 877.635 ) ]
+}
+tracks/7/type = "value"
+tracks/7/path = NodePath("Characters/MattLegs:rotation_degrees")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/keys = {
+"times": PoolRealArray( 0, 0.264, 0.528 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0, 0.0 ]
+}
+tracks/8/type = "value"
+tracks/8/path = NodePath("Characters/MattLegs/Dick/Dick:position")
+tracks/8/interp = 2
+tracks/8/loop_wrap = true
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/keys = {
+"times": PoolRealArray( 0.132, 0.30624, 0.459, 0.53, 0.533334, 0.61, 0.68 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( -5.9137, 12.5317 ), Vector2( -5.9137, 12.5317 ), Vector2( -5.9137, 12.5317 ), Vector2( -5.77588, 12.7637 ), Vector2( -6.50557, 10.8848 ), Vector2( -6.33283, 10.912 ), Vector2( -6.55652, 10.3234 ) ]
+}
+tracks/9/type = "value"
+tracks/9/path = NodePath("Characters/MattLegs/Dick/Dick:rotation_degrees")
+tracks/9/interp = 2
+tracks/9/loop_wrap = true
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/keys = {
+"times": PoolRealArray( 0.132, 0.30624, 0.459, 0.53, 0.533334, 0.61, 0.68 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1, 1, 1 ),
+"update": 0,
+"values": [ -1.25135, -8.67332, -9.36485, -8.9707, -8.96123, -9.03082, -8.41538 ]
+}
+tracks/10/type = "value"
+tracks/10/path = NodePath("Characters/MattBody:position")
+tracks/10/interp = 2
+tracks/10/loop_wrap = true
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/keys = {
+"times": PoolRealArray( 0.033, 0.297, 0.561 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 675.723, 801.456 ), Vector2( 695.522, 801.456 ), Vector2( 700.885, 779.819 ) ]
+}
+tracks/11/type = "value"
+tracks/11/path = NodePath("Characters/MattBody:rotation_degrees")
+tracks/11/interp = 2
+tracks/11/loop_wrap = true
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/keys = {
+"times": PoolRealArray( 0.033, 0.297, 0.561 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 3.3975, 0.0, -3.39048 ]
+}
+tracks/12/type = "value"
+tracks/12/path = NodePath("Characters/MattLegs/Dick/Balls:position")
+tracks/12/interp = 2
+tracks/12/loop_wrap = true
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/keys = {
+"times": PoolRealArray( 0, 0.33, 0.594 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( -24.3399, 39.243 ), Vector2( -26.6436, 39.8563 ), Vector2( -23.4709, 37.8791 ) ]
+}
+tracks/13/type = "value"
+tracks/13/path = NodePath("Characters/MattLegs/Dick/Balls:rotation_degrees")
+tracks/13/interp = 2
+tracks/13/loop_wrap = true
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/keys = {
+"times": PoolRealArray( 0, 0.33, 0.594 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 0.0, 9.43768, -1.54114 ]
+}
+tracks/14/type = "value"
+tracks/14/path = NodePath("Characters/MattLegs/Dick/Balls:scale")
+tracks/14/interp = 2
+tracks/14/loop_wrap = true
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/keys = {
+"times": PoolRealArray( 0, 0.33, 0.594 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 0.946032, 1.03996 ), Vector2( 1.01872, 0.944453 ) ]
+}
+tracks/15/type = "value"
+tracks/15/path = NodePath("Characters/MattBody:scale")
+tracks/15/interp = 2
+tracks/15/loop_wrap = true
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/keys = {
+"times": PoolRealArray( 0.033, 0.297, 0.561 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/16/type = "value"
+tracks/16/path = NodePath("Characters/MattBody/Neck/Head:position")
+tracks/16/interp = 2
+tracks/16/loop_wrap = true
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/keys = {
+"times": PoolRealArray( 0, 0.627 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 26.9271, -98.2604 ), Vector2( 26.9271, -98.2604 ) ]
+}
+tracks/17/type = "value"
+tracks/17/path = NodePath("Characters/MattBody/Neck/Head:rotation_degrees")
+tracks/17/interp = 2
+tracks/17/loop_wrap = true
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/keys = {
+"times": PoolRealArray( 0, 0.627 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 6.23289, -2.37199 ]
+}
+tracks/18/type = "value"
+tracks/18/path = NodePath("Characters/MattBody/Neck/Head:scale")
+tracks/18/interp = 2
+tracks/18/loop_wrap = true
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/keys = {
+"times": PoolRealArray( 0, 0.627 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/19/type = "value"
+tracks/19/path = NodePath("Characters/MattBody/Arm:position")
+tracks/19/interp = 2
+tracks/19/loop_wrap = true
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/keys = {
+"times": PoolRealArray( 0, 0.693 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( -153.782, -254.161 ), Vector2( -153.511, -254.127 ) ]
+}
+tracks/20/type = "value"
+tracks/20/path = NodePath("Characters/MattBody/Arm:rotation_degrees")
+tracks/20/interp = 2
+tracks/20/loop_wrap = true
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/keys = {
+"times": PoolRealArray( 0, 0.693 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, -1.16529 ]
+}
+tracks/21/type = "value"
+tracks/21/path = NodePath("Characters/MattBody/Arm:scale")
+tracks/21/interp = 2
+tracks/21/loop_wrap = true
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/keys = {
+"times": PoolRealArray( 0, 0.693 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1.04181, 0.963546 ) ]
+}
+tracks/22/type = "value"
+tracks/22/path = NodePath("Characters/MattBody/Arm/Hand:position")
+tracks/22/interp = 2
+tracks/22/loop_wrap = true
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/keys = {
+"times": PoolRealArray( 0, 0.627 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 103.804, 238.087 ), Vector2( 103.804, 238.087 ) ]
+}
+tracks/23/type = "value"
+tracks/23/path = NodePath("Characters/MattBody/Arm/Hand:rotation_degrees")
+tracks/23/interp = 2
+tracks/23/loop_wrap = true
+tracks/23/imported = false
+tracks/23/enabled = true
+tracks/23/keys = {
+"times": PoolRealArray( 0, 0.627 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 6.11249 ]
+}
+tracks/24/type = "value"
+tracks/24/path = NodePath("Characters/MattBody/Arm/Hand:scale")
+tracks/24/interp = 2
+tracks/24/loop_wrap = true
+tracks/24/imported = false
+tracks/24/enabled = true
+tracks/24/keys = {
+"times": PoolRealArray( 0, 0.627 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/25/type = "value"
+tracks/25/path = NodePath("Characters/MattBody/Arm/Hand/ShirtFolds:position")
+tracks/25/interp = 2
+tracks/25/loop_wrap = true
+tracks/25/imported = false
+tracks/25/enabled = true
+tracks/25/keys = {
+"times": PoolRealArray( 0, 0.495, 0.726 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 125.433, 74.0921 ), Vector2( 123.281, 74.7468 ), Vector2( 117.306, 82.1901 ) ]
+}
+tracks/26/type = "value"
+tracks/26/path = NodePath("Characters/MattBody/Arm/Hand/ShirtFolds:rotation_degrees")
+tracks/26/interp = 2
+tracks/26/loop_wrap = true
+tracks/26/imported = false
+tracks/26/enabled = true
+tracks/26/keys = {
+"times": PoolRealArray( 0, 0.495, 0.726 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 0.0, -6.29282, 4.29612 ]
+}
+tracks/27/type = "value"
+tracks/27/path = NodePath("Characters/MattBody/Arm/Hand/ShirtFolds:scale")
+tracks/27/interp = 2
+tracks/27/loop_wrap = true
+tracks/27/imported = false
+tracks/27/enabled = true
+tracks/27/keys = {
+"times": PoolRealArray( 0, 0.495, 0.726 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/28/type = "value"
+tracks/28/path = NodePath("Characters/MattBody/Neck/Head/Beannie/FrontHair1:position")
+tracks/28/interp = 2
+tracks/28/loop_wrap = true
+tracks/28/imported = false
+tracks/28/enabled = true
+tracks/28/keys = {
+"times": PoolRealArray( 0, 0.198, 0.495, 0.66 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( -7.36444, 17.5841 ), Vector2( -7.36444, 17.5841 ), Vector2( -7.36444, 17.5841 ), Vector2( -7.36444, 17.5841 ) ]
+}
+tracks/29/type = "value"
+tracks/29/path = NodePath("Characters/MattBody/Neck/Head/Beannie/FrontHair1:rotation_degrees")
+tracks/29/interp = 2
+tracks/29/loop_wrap = true
+tracks/29/imported = false
+tracks/29/enabled = true
+tracks/29/keys = {
+"times": PoolRealArray( 0, 0.198, 0.495, 0.66 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ 5.86186, -1.65459, -5.01542, 1.94564 ]
+}
+tracks/30/type = "value"
+tracks/30/path = NodePath("Characters/MattBody/Neck/Head/Beannie/FrontHair1:scale")
+tracks/30/interp = 1
+tracks/30/loop_wrap = true
+tracks/30/imported = false
+tracks/30/enabled = true
+tracks/30/keys = {
+"times": PoolRealArray( 0, 0.198, 0.495, 0.66 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/31/type = "value"
+tracks/31/path = NodePath("Characters/MattBody/Neck/Head/BackHair:position")
+tracks/31/interp = 2
+tracks/31/loop_wrap = true
+tracks/31/imported = false
+tracks/31/enabled = true
+tracks/31/keys = {
+"times": PoolRealArray( 0, 0.165, 0.561, 0.726 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 167.568, -18.4327 ), Vector2( 167.568, -18.4327 ), Vector2( 167.568, -18.4327 ), Vector2( 167.568, -18.4327 ) ]
+}
+tracks/32/type = "value"
+tracks/32/path = NodePath("Characters/MattBody/Neck/Head/BackHair:rotation_degrees")
+tracks/32/interp = 2
+tracks/32/loop_wrap = true
+tracks/32/imported = false
+tracks/32/enabled = true
+tracks/32/keys = {
+"times": PoolRealArray( 0, 0.165, 0.561, 0.726 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0, -6.15123, 0.652809 ]
+}
+tracks/33/type = "value"
+tracks/33/path = NodePath("Characters/MattBody/Neck/Head/BackHair:scale")
+tracks/33/interp = 2
+tracks/33/loop_wrap = true
+tracks/33/imported = false
+tracks/33/enabled = true
+tracks/33/keys = {
+"times": PoolRealArray( 0, 0.165, 0.561, 0.726 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/34/type = "value"
+tracks/34/path = NodePath("Characters/MattBody/Neck/Head/Beannie/FrontHair2:position")
+tracks/34/interp = 2
+tracks/34/loop_wrap = true
+tracks/34/imported = false
+tracks/34/enabled = true
+tracks/34/keys = {
+"times": PoolRealArray( 0, 0.165, 0.429, 0.627 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( -100.994, 22.8848 ), Vector2( -100.994, 22.8848 ), Vector2( -100.994, 22.8848 ), Vector2( -100.994, 22.8848 ) ]
+}
+tracks/35/type = "value"
+tracks/35/path = NodePath("Characters/MattBody/Neck/Head/Beannie/FrontHair2:rotation_degrees")
+tracks/35/interp = 2
+tracks/35/loop_wrap = true
+tracks/35/imported = false
+tracks/35/enabled = true
+tracks/35/keys = {
+"times": PoolRealArray( 0, 0.165, 0.429, 0.627 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ 6.29667, -2.42237, -4.76775, 3.82994 ]
+}
+tracks/36/type = "value"
+tracks/36/path = NodePath("Characters/MattBody/Neck/Head/Beannie/FrontHair2:scale")
+tracks/36/interp = 2
+tracks/36/loop_wrap = true
+tracks/36/imported = false
+tracks/36/enabled = true
+tracks/36/keys = {
+"times": PoolRealArray( 0, 0.165, 0.429, 0.627 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/37/type = "value"
+tracks/37/path = NodePath("Characters/PlayerBody:position")
+tracks/37/interp = 2
+tracks/37/loop_wrap = true
+tracks/37/imported = false
+tracks/37/enabled = true
+tracks/37/keys = {
+"times": PoolRealArray( 0, 0.198, 0.429, 0.693 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1034.88, 865.029 ), Vector2( 1038.03, 869.569 ), Vector2( 1038.76, 852.924 ), Vector2( 1036.82, 866.077 ) ]
+}
+tracks/38/type = "value"
+tracks/38/path = NodePath("Characters/PlayerBody:rotation_degrees")
+tracks/38/interp = 2
+tracks/38/loop_wrap = true
+tracks/38/imported = false
+tracks/38/enabled = true
+tracks/38/keys = {
+"times": PoolRealArray( 0, 0.429 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 2.27515 ]
+}
+tracks/39/type = "value"
+tracks/39/path = NodePath("Characters/PlayerBody:scale")
+tracks/39/interp = 2
+tracks/39/loop_wrap = true
+tracks/39/imported = false
+tracks/39/enabled = true
+tracks/39/keys = {
+"times": PoolRealArray( 0, 0.198, 0.429, 0.693 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/40/type = "value"
+tracks/40/path = NodePath("Characters/PlayerBody/HeadContorller:position")
+tracks/40/interp = 2
+tracks/40/loop_wrap = true
+tracks/40/imported = false
+tracks/40/enabled = true
+tracks/40/keys = {
+"times": PoolRealArray( 0.132, 0.528 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 42.7789, -271.429 ), Vector2( 42.7789, -271.429 ) ]
+}
+tracks/41/type = "value"
+tracks/41/path = NodePath("Characters/PlayerBody/HeadContorller:rotation_degrees")
+tracks/41/interp = 2
+tracks/41/loop_wrap = true
+tracks/41/imported = false
+tracks/41/enabled = true
+tracks/41/keys = {
+"times": PoolRealArray( 0.132, 0.528 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, -4.88575 ]
+}
+tracks/42/type = "value"
+tracks/42/path = NodePath("Characters/PlayerBody/HeadContorller:scale")
+tracks/42/interp = 2
+tracks/42/loop_wrap = true
+tracks/42/imported = false
+tracks/42/enabled = true
+tracks/42/keys = {
+"times": PoolRealArray( 0.132, 0.528 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/43/type = "value"
+tracks/43/path = NodePath("Characters/PlayerBody/Boobs:position")
+tracks/43/interp = 1
+tracks/43/loop_wrap = true
+tracks/43/imported = false
+tracks/43/enabled = true
+tracks/43/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( -34.6663, -139.083 ) ]
+}
+tracks/44/type = "value"
+tracks/44/path = NodePath("Characters/PlayerBody/Boobs:rotation_degrees")
+tracks/44/interp = 1
+tracks/44/loop_wrap = true
+tracks/44/imported = false
+tracks/44/enabled = true
+tracks/44/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ -4.03867 ]
+}
+tracks/45/type = "value"
+tracks/45/path = NodePath("Characters/PlayerBody/Boobs:scale")
+tracks/45/interp = 1
+tracks/45/loop_wrap = true
+tracks/45/imported = false
+tracks/45/enabled = true
+tracks/45/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ) ]
+}
+tracks/46/type = "value"
+tracks/46/path = NodePath("Characters/PlayerBody/Boobs/FrontBoob:scale")
+tracks/46/interp = 2
+tracks/46/loop_wrap = true
+tracks/46/imported = false
+tracks/46/enabled = true
+tracks/46/keys = {
+"times": PoolRealArray( 0.204, 0.459, 0.748, 0.918 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 0.9, 1.1 ), Vector2( 1.1, 0.9 ), Vector2( 1, 1 ) ]
+}
+tracks/47/type = "value"
+tracks/47/path = NodePath("Characters/PlayerBody/Boobs/FrontBoob:rotation_degrees")
+tracks/47/interp = 2
+tracks/47/loop_wrap = true
+tracks/47/imported = false
+tracks/47/enabled = true
+tracks/47/keys = {
+"times": PoolRealArray( 0.204, 0.459, 0.748, 0.918 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0, 0.0, 0.0 ]
+}
+tracks/48/type = "value"
+tracks/48/path = NodePath("Characters/PlayerBody/Boobs/FrontBoob:position")
+tracks/48/interp = 2
+tracks/48/loop_wrap = true
+tracks/48/imported = false
+tracks/48/enabled = true
+tracks/48/keys = {
+"times": PoolRealArray( 0.204, 0.459, 0.748, 0.918 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 2.2252, -0.201762 ), Vector2( 0.9365, 1.05252 ), Vector2( 14.0856, -11.7454 ), Vector2( 13.3525, -11.0318 ) ]
+}
+tracks/49/type = "value"
+tracks/49/path = NodePath("Characters/PlayerBody/Boobs/BackBoob:position")
+tracks/49/interp = 1
+tracks/49/loop_wrap = true
+tracks/49/imported = false
+tracks/49/enabled = true
+tracks/49/keys = {
+"times": PoolRealArray( 0.264, 0.466667, 0.726, 0.733333, 0.916667 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 16.4626, -14.5807 ), Vector2( 16.1939, -14.6477 ), Vector2( 15.85, -14.7335 ), Vector2( 15.8584, -14.7315 ), Vector2( 16.0671, -14.6794 ) ]
+}
+tracks/50/type = "value"
+tracks/50/path = NodePath("Characters/PlayerBody/Boobs/BackBoob:rotation_degrees")
+tracks/50/interp = 1
+tracks/50/loop_wrap = true
+tracks/50/imported = false
+tracks/50/enabled = true
+tracks/50/keys = {
+"times": PoolRealArray( 0.264, 0.466667, 0.726, 0.733333, 0.916667 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0, 0.0, 0.0, 0.0 ]
+}
+tracks/51/type = "value"
+tracks/51/path = NodePath("Characters/PlayerBody/Boobs/BackBoob:scale")
+tracks/51/interp = 1
+tracks/51/loop_wrap = true
+tracks/51/imported = false
+tracks/51/enabled = true
+tracks/51/keys = {
+"times": PoolRealArray( 0.264, 0.466667, 0.726, 0.733333, 0.916667 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 0.9, 1.1 ), Vector2( 1.1, 0.9 ), Vector2( 1.1, 0.9 ), Vector2( 1, 1 ) ]
+}
+tracks/52/type = "value"
+tracks/52/path = NodePath("Characters/PlayerBody/Arm/ForArm:position")
+tracks/52/interp = 1
+tracks/52/loop_wrap = true
+tracks/52/imported = false
+tracks/52/enabled = true
+tracks/52/keys = {
+"times": PoolRealArray( 0.033, 0.462 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 37.3524, 324.259 ), Vector2( 40.5183, 323.709 ) ]
+}
+tracks/53/type = "value"
+tracks/53/path = NodePath("Characters/PlayerBody/Arm/ForArm:rotation_degrees")
+tracks/53/interp = 1
+tracks/53/loop_wrap = true
+tracks/53/imported = false
+tracks/53/enabled = true
+tracks/53/keys = {
+"times": PoolRealArray( 0.033, 0.462 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -14.6845, -11.5863 ]
+}
+tracks/54/type = "value"
+tracks/54/path = NodePath("Characters/PlayerBody/Arm/ForArm:scale")
+tracks/54/interp = 1
+tracks/54/loop_wrap = true
+tracks/54/imported = false
+tracks/54/enabled = true
+tracks/54/keys = {
+"times": PoolRealArray( 0.033, 0.462 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/55/type = "value"
+tracks/55/path = NodePath("Characters/PlayerBody/Arm:position")
+tracks/55/interp = 2
+tracks/55/loop_wrap = true
+tracks/55/imported = false
+tracks/55/enabled = true
+tracks/55/keys = {
+"times": PoolRealArray( 0, 0.429 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 70.5275, -167.404 ), Vector2( 73.1526, -156.434 ) ]
+}
+tracks/56/type = "value"
+tracks/56/path = NodePath("Characters/PlayerBody/Arm:rotation_degrees")
+tracks/56/interp = 2
+tracks/56/loop_wrap = true
+tracks/56/imported = false
+tracks/56/enabled = true
+tracks/56/keys = {
+"times": PoolRealArray( 0, 0.429 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -36.8881, -35.0447 ]
+}
+tracks/57/type = "value"
+tracks/57/path = NodePath("Characters/PlayerBody/Arm:scale")
+tracks/57/interp = 2
+tracks/57/loop_wrap = true
+tracks/57/imported = false
+tracks/57/enabled = true
+tracks/57/keys = {
+"times": PoolRealArray( 0, 0.429 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=7]
+length = 40.0
+step = 1.0
+tracks/0/type = "method"
+tracks/0/path = NodePath(".")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 10, 20, 30 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"values": [ {
+"args": [ 0 ],
+"method": "set_sex_state"
+}, {
+"args": [ 1 ],
+"method": "set_sex_state"
+}, {
+"args": [ 2 ],
+"method": "set_sex_state"
+}, {
+"args": [ 3 ],
+"method": "set_sex_state"
+} ]
+}
+
+[sub_resource type="CanvasItemMaterial" id=8]
+blend_mode = 1
+
+[node name="MattBoobFuckSexScene" type="Node2D"]
+script = ExtResource( 27 )
+id = 101
+
+[node name="Background" type="TextureRect" parent="."]
+texture = ExtResource( 5 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Characters" type="Node2D" parent="."]
+script = ExtResource( 26 )
+
+[node name="MattLegs" type="Node2D" parent="Characters"]
+position = Vector2( 862.101, 883.425 )
+
+[node name="BodyMask" type="Sprite" parent="Characters/MattLegs"]
+position = Vector2( -29.4101, 7.55798 )
+texture = ExtResource( 15 )
+
+[node name="Butt" type="Sprite" parent="Characters/MattLegs"]
+position = Vector2( -141.11, -100.905 )
+rotation = -0.0308739
+scale = Vector2( 0.930918, 1 )
+texture = ExtResource( 13 )
+offset = Vector2( 24.2732, 105.844 )
+
+[node name="BackLeg" type="Sprite" parent="Characters/MattLegs"]
+position = Vector2( 69.9559, 251.555 )
+rotation = -0.0869388
+texture = ExtResource( 12 )
+offset = Vector2( -14.0649, -122.708 )
+
+[node name="FrontLeg" type="Sprite" parent="Characters/MattLegs"]
+position = Vector2( -66.3594, 238.492 )
+rotation = 0.0472366
+texture = ExtResource( 14 )
+offset = Vector2( -40.4371, -115.101 )
+
+[node name="Dick" type="Node2D" parent="Characters/MattLegs"]
+position = Vector2( 4.67188, -10.6788 )
+z_index = 2
+
+[node name="CummingParticle" type="Particles2D" parent="Characters/MattLegs/Dick"]
+position = Vector2( 92.1414, -172.657 )
+rotation = -0.160987
+z_index = 1
+amount = 60
+lifetime = 2.0
+explosiveness = 0.85
+randomness = 0.37
+process_material = SubResource( 19 )
+texture = ExtResource( 41 )
+
+[node name="Balls" type="Sprite" parent="Characters/MattLegs/Dick"]
+position = Vector2( -25.4753, 39.0711 )
+rotation = 0.0959349
+scale = Vector2( 0.972716, 1.00275 )
+texture = ExtResource( 17 )
+offset = Vector2( 12.2545, 39.4068 )
+
+[node name="Dick" type="Sprite" parent="Characters/MattLegs/Dick"]
+position = Vector2( -5.9137, 12.5317 )
+rotation = -0.160987
+scale = Vector2( 0.967006, 1.0918 )
+texture = ExtResource( 16 )
+offset = Vector2( 67.5781, -50.013 )
+
+[node name="MattBody" type="Sprite" parent="Characters"]
+position = Vector2( 699.677, 789.027 )
+rotation = -0.0372089
+texture = ExtResource( 4 )
+offset = Vector2( 80.696, -198.576 )
+
+[node name="Neck" type="Sprite" parent="Characters/MattBody"]
+show_behind_parent = true
+position = Vector2( 140.755, -491.85 )
+texture = ExtResource( 6 )
+offset = Vector2( 38.723, -20.7736 )
+
+[node name="Head" type="Sprite" parent="Characters/MattBody/Neck"]
+position = Vector2( 26.9271, -98.2604 )
+rotation = -0.00423105
+texture = ExtResource( 7 )
+offset = Vector2( 79.9321, -0.999619 )
+
+[node name="Beannie" type="Sprite" parent="Characters/MattBody/Neck/Head"]
+position = Vector2( 89.2266, -103.141 )
+texture = ExtResource( 10 )
+
+[node name="FrontHair1" type="Sprite" parent="Characters/MattBody/Neck/Head/Beannie"]
+show_behind_parent = true
+position = Vector2( -7.36444, 17.5841 )
+rotation = -0.0889936
+texture = ExtResource( 9 )
+offset = Vector2( -41.0585, 69.8467 )
+
+[node name="FrontHair2" type="Sprite" parent="Characters/MattBody/Neck/Head/Beannie"]
+show_behind_parent = true
+position = Vector2( -100.994, 22.8848 )
+rotation = -0.0712654
+texture = ExtResource( 11 )
+offset = Vector2( 17.4617, 56.6324 )
+
+[node name="BackHair" type="Sprite" parent="Characters/MattBody/Neck/Head"]
+show_behind_parent = true
+position = Vector2( 167.568, -18.4327 )
+rotation = -0.0891422
+texture = ExtResource( 8 )
+offset = Vector2( -56.1605, 42.9463 )
+
+[node name="Face" type="Node2D" parent="Characters/MattBody/Neck/Head"]
+
+[node name="BRows" type="Sprite" parent="Characters/MattBody/Neck/Head/Face"]
+position = Vector2( 94.4776, -15.3682 )
+texture = ExtResource( 32 )
+
+[node name="Eyes" type="Node2D" parent="Characters/MattBody/Neck/Head/Face"]
+rotation = -3.72529e-09
+script = ExtResource( 37 )
+
+[node name="Opened" type="Node2D" parent="Characters/MattBody/Neck/Head/Face/Eyes"]
+position = Vector2( 0.0186157, -11.2007 )
+
+[node name="Line" type="Sprite" parent="Characters/MattBody/Neck/Head/Face/Eyes/Opened"]
+position = Vector2( 88.9597, 14.6114 )
+texture = ExtResource( 35 )
+
+[node name="White" type="Sprite" parent="Characters/MattBody/Neck/Head/Face/Eyes/Opened/Line"]
+show_behind_parent = true
+position = Vector2( 0.616333, 0.340805 )
+rotation = -3.72529e-09
+texture = ExtResource( 31 )
+
+[node name="Pupil" parent="Characters/MattBody/Neck/Head/Face/Eyes/Opened/Line/White" instance=ExtResource( 36 )]
+position = Vector2( 26.1957, 21.0076 )
+scale = Vector2( 0.778656, 0.778656 )
+
+[node name="Pupil" parent="Characters/MattBody/Neck/Head/Face/Eyes/Opened/Line/White/Pupil" index="0"]
+modulate = Color( 0.894118, 0.733333, 0.509804, 1 )
+
+[node name="Pupil2" parent="Characters/MattBody/Neck/Head/Face/Eyes/Opened/Line/White" instance=ExtResource( 36 )]
+position = Vector2( -22.6437, -8.10318 )
+rotation = -2.05632
+scale = Vector2( 1.14846, 1.14846 )
+
+[node name="Pupil" parent="Characters/MattBody/Neck/Head/Face/Eyes/Opened/Line/White/Pupil2" index="0"]
+modulate = Color( 0.894118, 0.733333, 0.509804, 1 )
+
+[node name="pupilHighlight" parent="Characters/MattBody/Neck/Head/Face/Eyes/Opened/Line/White/Pupil2" index="1"]
+position = Vector2( 2.43407, -1.75899 )
+
+[node name="Closed" type="Node2D" parent="Characters/MattBody/Neck/Head/Face/Eyes"]
+visible = false
+position = Vector2( -0.983948, -7.91367 )
+
+[node name="LineClosed" type="Sprite" parent="Characters/MattBody/Neck/Head/Face/Eyes/Closed"]
+position = Vector2( 88.9597, 14.6114 )
+texture = ExtResource( 34 )
+
+[node name="Blinker" type="AnimationPlayer" parent="Characters/MattBody/Neck/Head/Face/Eyes"]
+autoplay = "blinker"
+anims/blinker = SubResource( 1 )
+
+[node name="Mouth" type="Sprite" parent="Characters/MattBody/Neck/Head/Face"]
+position = Vector2( 55.4207, 64.5445 )
+rotation = -1.11759e-08
+texture = ExtResource( 33 )
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Characters/MattBody/Neck/Head/Face"]
+"anims/New Anim" = SubResource( 2 )
+
+[node name="Arm" type="Sprite" parent="Characters/MattBody"]
+position = Vector2( -153.599, -254.138 )
+rotation = -0.0137159
+scale = Vector2( 1.0282, 0.975416 )
+texture = ExtResource( 3 )
+offset = Vector2( 70.984, 123.957 )
+
+[node name="Hand" type="Sprite" parent="Characters/MattBody/Arm"]
+show_behind_parent = true
+position = Vector2( 103.804, 238.087 )
+rotation = 0.0802807
+texture = ExtResource( 1 )
+offset = Vector2( 55.1543, 36.7696 )
+
+[node name="ShirtFolds" type="Sprite" parent="Characters/MattBody/Arm/Hand"]
+show_behind_parent = true
+position = Vector2( 123.666, 74.3992 )
+rotation = -0.110246
+texture = ExtResource( 2 )
+offset = Vector2( -34.6299, -24.5946 )
+
+[node name="PlayerBody" type="Sprite" parent="Characters" groups=[
+"female_skin",
+]]
+position = Vector2( 1038.71, 852.945 )
+rotation = 0.0396166
+z_index = 2
+texture = ExtResource( 20 )
+
+[node name="HeadContorller" type="Node2D" parent="Characters/PlayerBody"]
+position = Vector2( 42.7789, -271.429 )
+rotation = -0.0714516
+
+[node name="PlayerHead" parent="Characters/PlayerBody/HeadContorller" instance=ExtResource( 18 )]
+visible = false
+position = Vector2( -50.2927, -56.5037 )
+
+[node name="Head" parent="Characters/PlayerBody/HeadContorller" instance=ExtResource( 30 )]
+position = Vector2( -34.4697, -37.0468 )
+scale = Vector2( -1.04678, 1.04678 )
+
+[node name="neutral" parent="Characters/PlayerBody/HeadContorller/Head/EyesContainer/Eye1" index="0"]
+visible = false
+
+[node name="down" parent="Characters/PlayerBody/HeadContorller/Head/EyesContainer/Eye1" index="2"]
+visible = true
+
+[node name="neutral" parent="Characters/PlayerBody/HeadContorller/Head/EyesContainer/Eye2" index="0"]
+visible = false
+
+[node name="down" parent="Characters/PlayerBody/HeadContorller/Head/EyesContainer/Eye2" index="2"]
+visible = true
+
+[node name="neutral" parent="Characters/PlayerBody/HeadContorller/Head/EyesContainer/Eye3" index="0"]
+visible = false
+
+[node name="down" parent="Characters/PlayerBody/HeadContorller/Head/EyesContainer/Eye3" index="2"]
+visible = true
+
+[node name="Cumstains" type="Node2D" parent="Characters/PlayerBody/HeadContorller/Head"]
+scale = Vector2( 0.642384, 0.642384 )
+
+[node name="cumstains-1" type="Sprite" parent="Characters/PlayerBody/HeadContorller/Head/Cumstains"]
+self_modulate = Color( 1, 1, 1, 0 )
+position = Vector2( 42.977, 117.165 )
+scale = Vector2( 0.641277, 0.779944 )
+texture = ExtResource( 38 )
+
+[node name="cumstains-2" type="Sprite" parent="Characters/PlayerBody/HeadContorller/Head/Cumstains"]
+self_modulate = Color( 1, 1, 1, 0 )
+position = Vector2( 49.3073, 66.6929 )
+scale = Vector2( 0.724684, 0.767728 )
+texture = ExtResource( 39 )
+
+[node name="cumstains" type="Sprite" parent="Characters/PlayerBody/HeadContorller/Head/Cumstains"]
+self_modulate = Color( 1, 1, 1, 0 )
+position = Vector2( 64.6951, -46.3339 )
+texture = ExtResource( 40 )
+
+[node name="dynamicAnimator" type="AnimationPlayer" parent="Characters/PlayerBody/HeadContorller/Head/Cumstains"]
+autoplay = "New Anim"
+"anims/New Anim" = SubResource( 9 )
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Characters/PlayerBody/HeadContorller/Head/Cumstains"]
+anims/fadein = SubResource( 10 )
+
+[node name="Arm" type="Sprite" parent="Characters/PlayerBody" groups=[
+"female_skin",
+]]
+position = Vector2( 73.1465, -156.46 )
+rotation = -0.61172
+z_index = 4
+texture = ExtResource( 22 )
+offset = Vector2( -12.4266, 155.672 )
+
+[node name="ForArm" type="Sprite" parent="Characters/PlayerBody/Arm" groups=[
+"female_skin",
+]]
+position = Vector2( 40.3911, 323.731 )
+rotation = -0.204392
+texture = ExtResource( 21 )
+offset = Vector2( -107.441, -93.5968 )
+
+[node name="Hand" type="Sprite" parent="Characters/PlayerBody/Arm/ForArm" groups=[
+"female_skin",
+]]
+show_behind_parent = true
+position = Vector2( -192.639, -184.539 )
+rotation = 0.0182071
+texture = ExtResource( 23 )
+offset = Vector2( -89.2985, 13.2678 )
+
+[node name="Boobs" type="Node2D" parent="Characters/PlayerBody"]
+position = Vector2( -34.6663, -139.083 )
+rotation = -0.0704881
+
+[node name="BackBoob" type="Sprite" parent="Characters/PlayerBody/Boobs" groups=[
+"female_skin",
+]]
+position = Vector2( 16.2229, -14.6405 )
+scale = Vector2( 0.973133, 1.04497 )
+z_index = -1
+texture = ExtResource( 25 )
+offset = Vector2( -85.8411, 102.975 )
+
+[node name="FrontBoob" type="Sprite" parent="Characters/PlayerBody/Boobs" groups=[
+"female_skin",
+]]
+position = Vector2( 14.1612, -11.3074 )
+scale = Vector2( 0.969587, 1.00766 )
+z_index = 2
+texture = ExtResource( 24 )
+offset = Vector2( -90.9755, 109.128 )
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+autoplay = "boob_fuck_1"
+anims/boob_fuck_1 = SubResource( 3 )
+anims/boob_fuck_2 = SubResource( 4 )
+anims/boob_fuck_3 = SubResource( 5 )
+anims/cumming = SubResource( 6 )
+next/boob_fuck_1 = "boob_fuck_2"
+blend_times = [ "boob_fuck_1", "boob_fuck_1", 1.0, "boob_fuck_1", "boob_fuck_2", 1.0, "boob_fuck_1", "boob_fuck_3", 1.0 ]
+
+[node name="AutoPlayer" type="AnimationPlayer" parent="."]
+method_call_mode = 1
+anims/auto = SubResource( 7 )
+
+[node name="EyeCandy" type="Node2D" parent="."]
+
+[node name="projectorLight" type="Sprite" parent="EyeCandy"]
+material = SubResource( 8 )
+position = Vector2( 2543.99, 542.13 )
+scale = Vector2( 9.97818, 9.97818 )
+texture = ExtResource( 19 )
+offset = Vector2( -72, 12 )
+
+[node name="projectorLight2" type="Sprite" parent="EyeCandy"]
+material = SubResource( 8 )
+position = Vector2( 793.474, 542.13 )
+scale = Vector2( 9.97818, 9.97818 )
+texture = ExtResource( 19 )
+offset = Vector2( -72, 12 )
+flip_h = true
+
+[node name="SettingsPanel" type="PanelContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_left = 1606.86
+margin_top = 5.0
+margin_right = 1906.86
+margin_bottom = 1075.0
+rect_min_size = Vector2( 300, 1070 )
+theme = ExtResource( 28 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="SettingsPanel"]
+margin_left = 25.0
+margin_top = 27.0
+margin_right = 274.0
+margin_bottom = 1044.0
+custom_constants/separation = 50
+
+[node name="Label" type="Label" parent="SettingsPanel/VBoxContainer"]
+margin_right = 249.0
+margin_bottom = 39.0
+text = "CONTROLS :"
+align = 1
+
+[node name="AutoButton" type="Button" parent="SettingsPanel/VBoxContainer"]
+margin_top = 89.0
+margin_right = 249.0
+margin_bottom = 142.0
+group = ExtResource( 29 )
+text = "AUTO"
+
+[node name="Pussy Options" type="VBoxContainer" parent="SettingsPanel/VBoxContainer"]
+margin_top = 192.0
+margin_right = 249.0
+margin_bottom = 459.0
+
+[node name="Label" type="Label" parent="SettingsPanel/VBoxContainer/Pussy Options"]
+margin_right = 249.0
+margin_bottom = 39.0
+text = "BOOB FUCK"
+align = 1
+
+[node name="State0" type="Button" parent="SettingsPanel/VBoxContainer/Pussy Options"]
+margin_top = 43.0
+margin_right = 249.0
+margin_bottom = 96.0
+toggle_mode = true
+group = ExtResource( 29 )
+text = "IDLE"
+
+[node name="State1" type="Button" parent="SettingsPanel/VBoxContainer/Pussy Options"]
+margin_top = 100.0
+margin_right = 249.0
+margin_bottom = 153.0
+toggle_mode = true
+group = ExtResource( 29 )
+text = "SLOW"
+
+[node name="State2" type="Button" parent="SettingsPanel/VBoxContainer/Pussy Options"]
+margin_top = 157.0
+margin_right = 249.0
+margin_bottom = 210.0
+toggle_mode = true
+group = ExtResource( 29 )
+text = "FAST"
+
+[node name="State3" type="Button" parent="SettingsPanel/VBoxContainer/Pussy Options"]
+margin_top = 214.0
+margin_right = 249.0
+margin_bottom = 267.0
+toggle_mode = true
+group = ExtResource( 29 )
+text = "CUM"
+
+[node name="skip Button" type="Button" parent="SettingsPanel/VBoxContainer"]
+margin_top = 964.0
+margin_right = 249.0
+margin_bottom = 1017.0
+size_flags_vertical = 10
+text = "SKIP"
+
+[connection signal="pressed" from="SettingsPanel/VBoxContainer/AutoButton" to="." method="_on_AutoButton_pressed"]
+[connection signal="pressed" from="SettingsPanel/VBoxContainer/Pussy Options/State0" to="." method="_on_State0_pressed"]
+[connection signal="pressed" from="SettingsPanel/VBoxContainer/Pussy Options/State1" to="." method="_on_State1_pressed"]
+[connection signal="pressed" from="SettingsPanel/VBoxContainer/Pussy Options/State2" to="." method="_on_State2_pressed"]
+[connection signal="pressed" from="SettingsPanel/VBoxContainer/Pussy Options/State3" to="." method="_on_State3_pressed"]
+[connection signal="pressed" from="SettingsPanel/VBoxContainer/skip Button" to="." method="_on_skip_Button_pressed"]
+
+[editable path="Characters/MattBody/Neck/Head/Face/Eyes/Opened/Line/White/Pupil"]
+[editable path="Characters/MattBody/Neck/Head/Face/Eyes/Opened/Line/White/Pupil2"]
+[editable path="Characters/PlayerBody/HeadContorller/Head"]

@@ -1,0 +1,19 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/UniversalBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"character": "character-1630008648.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "[b]You can now use Anal positions.[/b]\nThere will be an animation when using dildos next update!"
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1637168316.json",
+		"name": "dildo_no_scene"
+	}
+}

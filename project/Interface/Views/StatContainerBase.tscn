@@ -1,0 +1,55 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://Interface/Views/StatContainerBase.gd" type="Script" id=2]
+
+[sub_resource type="StyleBoxFlat" id=1]
+bg_color = Color( 0.215686, 0.6, 0.121569, 1 )
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color( 0.109804, 0.407843, 0.0666667, 1 )
+
+[sub_resource type="StyleBoxFlat" id=2]
+bg_color = Color( 0.211765, 0.211765, 0.211765, 1 )
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color( 0, 0, 0, 1 )
+
+[node name="StatContainer" type="VBoxContainer"]
+margin_right = 500.0
+margin_bottom = 87.0
+rect_min_size = Vector2( 600, 0 )
+script = ExtResource( 2 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+margin_right = 600.0
+margin_bottom = 14.0
+
+[node name="StatLabel" type="Label" parent="HBoxContainer"]
+margin_right = 580.0
+margin_bottom = 14.0
+size_flags_horizontal = 3
+text = "Health : "
+
+[node name="ValueLabel" type="Label" parent="HBoxContainer"]
+margin_left = 584.0
+margin_right = 600.0
+margin_bottom = 14.0
+size_flags_horizontal = 9
+text = "50"
+
+[node name="ProgressBar" type="ProgressBar" parent="."]
+margin_top = 18.0
+margin_right = 600.0
+margin_bottom = 48.0
+rect_min_size = Vector2( 600, 30 )
+custom_styles/fg = SubResource( 1 )
+custom_styles/bg = SubResource( 2 )
+value = 50.0
+percent_visible = false

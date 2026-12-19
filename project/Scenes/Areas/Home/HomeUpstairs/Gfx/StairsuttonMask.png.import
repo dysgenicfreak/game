@@ -1,0 +1,15 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+path="res://.import/StairsuttonMask.png-011ed5310a1c4a904f06d0437a4f341f.res"
+
+[deps]
+
+source_file="res://Scenes/Areas/Home/HomeUpstairs/Gfx/StairsuttonMask.png"
+dest_files=[ "res://.import/StairsuttonMask.png-011ed5310a1c4a904f06d0437a4f341f.res" ]
+
+[params]
+
+create_from=1
+threshold=0.52

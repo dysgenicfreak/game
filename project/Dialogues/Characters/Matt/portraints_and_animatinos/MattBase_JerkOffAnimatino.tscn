@@ -1,0 +1,752 @@
+[gd_scene load_steps=31 format=2]
+
+[ext_resource path="res://Dialogues/Characters/Matt/Face.tscn" type="PackedScene" id=1]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/BackArms/Masterb/ForArmMasterb.png" type="Texture" id=2]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/BackArms/Masterb/HandMasterb.png" type="Texture" id=3]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/BackArms/Masterb/ArmMasterb.png" type="Texture" id=4]
+[ext_resource path="res://Dialogues/Characters/_COMMON/DialogueCharacter.gd" type="Script" id=5]
+[ext_resource path="res://Dialogues/Characters/_COMMON/SkinSetter.gd" type="Script" id=6]
+[ext_resource path="res://Dialogues/Characters/Matt/BodyController.gd" type="Script" id=7]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Torso/Torso.png" type="Texture" id=8]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/BackArms/BackArmWave.png" type="Texture" id=9]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Camera/CameraTakingFinger.png" type="Texture" id=10]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Pants/PantsDown.png" type="Texture" id=11]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Dick/Dick.png" type="Texture" id=12]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Head/HeadLookDow.png" type="Texture" id=13]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/BackArms/BackArmIdle.png" type="Texture" id=14]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/BackArms/BackArmThumbPointBackwards.png" type="Texture" id=15]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Head/Head_Normal.png" type="Texture" id=16]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Camera/CameraTakingPicture.png" type="Texture" id=17]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/BackArms/BackArmComplain.png" type="Texture" id=18]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/FrontArms/FrontArmIdle.png" type="Texture" id=19]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Camera/CameraIdle.png" type="Texture" id=20]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Dick/Balls.png" type="Texture" id=21]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/FrontArms/FrontArmTakingPicture.png" type="Texture" id=22]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Overlays/BulgeOverlay.png" type="Texture" id=23]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/BackArms/BackArmBehindHead.png" type="Texture" id=24]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Overlays/ExposedPantsOverlay.png" type="Texture" id=25]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/BackArms/BackArmTakingPicture.png" type="Texture" id=26]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Pants/PantsNormal.png" type="Texture" id=27]
+
+[sub_resource type="Animation" id=1]
+resource_name = "jerk_off"
+length = 1.5
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath("BodyController/Dick/hard/Dick:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.8 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( -52.2631, 243.283 ), Vector2( -52.2631, 243.283 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("BodyController/Dick/hard/Dick:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.8 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 3.83841 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("BodyController/Dick/hard/Balls:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 0.8 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( -41.0258, 252.273 ), Vector2( -40.3215, 252.454 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("BodyController/Dick/hard/Balls:rotation_degrees")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0, 0.8 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 1.0, 1.0 ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("BodyController/Dick/hard/Balls:scale")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 0.96835, 1.02878 ) ]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("BodyController/BackArm/ForArmMasterb:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/keys = {
+"times": PoolRealArray( 0, 0.9 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( -83.6713, 198.313 ), Vector2( -83.6713, 198.313 ) ]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("BodyController/BackArm/ForArmMasterb:rotation_degrees")
+tracks/6/interp = 2
+tracks/6/loop_wrap = true
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/keys = {
+"times": PoolRealArray( 0, 0.9 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -8.83073, -11.7571 ]
+}
+tracks/7/type = "value"
+tracks/7/path = NodePath("BodyController/BackArm/ForArmMasterb:scale")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/keys = {
+"times": PoolRealArray( 0, 0.9 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 0.898235, 1.04555 ), Vector2( 0.898235, 1.04555 ) ]
+}
+tracks/8/type = "value"
+tracks/8/path = NodePath("BodyController/Dick/hard/Dick/HandMasterb:position")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( -62.6054, -27.2176 ) ]
+}
+tracks/9/type = "value"
+tracks/9/path = NodePath("BodyController/Dick/hard/Dick/HandMasterb:rotation_degrees")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ 0.0 ]
+}
+tracks/10/type = "value"
+tracks/10/path = NodePath("BodyController/Dick/hard/Dick/HandMasterb:scale")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ) ]
+}
+tracks/11/type = "value"
+tracks/11/path = NodePath("BodyController/BackArm/ArmMasterb:position")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( -3.53321, 5.0422 ) ]
+}
+tracks/12/type = "value"
+tracks/12/path = NodePath("BodyController/BackArm/ArmMasterb:rotation_degrees")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ -0.993491 ]
+}
+tracks/13/type = "value"
+tracks/13/path = NodePath("BodyController/BackArm/ArmMasterb:scale")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 1, 0.897482 ) ]
+}
+
+[sub_resource type="Animation" id=2]
+resource_name = "jerk_off_fast"
+length = 0.5
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath("BodyController/Dick/hard/Dick/HandMasterb:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.25 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( -62.6054, -27.2176 ), Vector2( -86.7383, -27.2176 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("BodyController/Dick/hard/Dick/HandMasterb:rotation_degrees")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.25 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("BodyController/Dick/hard/Dick/HandMasterb:scale")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 0.25 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("BodyController/Dick/hard/Dick:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0, 0.25 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( -52.2631, 242.283 ), Vector2( -52.2631, 242.283 ) ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("BodyController/Dick/hard/Dick:rotation_degrees")
+tracks/4/interp = 2
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0, 0.25 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, -4.21883 ]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("BodyController/Dick/hard/Dick:scale")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/keys = {
+"times": PoolRealArray( 0, 0.25 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("BodyController/BackArm/ForArmMasterb:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/keys = {
+"times": PoolRealArray( 0, 0.25 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( -82.4114, 197.053 ), Vector2( -88.2977, 197.053 ) ]
+}
+tracks/7/type = "value"
+tracks/7/path = NodePath("BodyController/BackArm/ForArmMasterb:rotation_degrees")
+tracks/7/interp = 2
+tracks/7/loop_wrap = true
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/keys = {
+"times": PoolRealArray( 0, 0.25 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -8.83073, -3.1536 ]
+}
+tracks/8/type = "value"
+tracks/8/path = NodePath("BodyController/BackArm/ForArmMasterb:scale")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/keys = {
+"times": PoolRealArray( 0, 0.25 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 0.898235, 1.04555 ), Vector2( 0.898235, 1.04555 ) ]
+}
+tracks/9/type = "value"
+tracks/9/path = NodePath("BodyController/BackArm/ArmMasterb:position")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/keys = {
+"times": PoolRealArray( 0, 0.25 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( -3.53321, 5.0422 ), Vector2( -3.53321, 5.0422 ) ]
+}
+tracks/10/type = "value"
+tracks/10/path = NodePath("BodyController/BackArm/ArmMasterb:rotation_degrees")
+tracks/10/interp = 2
+tracks/10/loop_wrap = true
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/keys = {
+"times": PoolRealArray( 0, 0.25 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -0.993491, 0.646024 ]
+}
+tracks/11/type = "value"
+tracks/11/path = NodePath("BodyController/BackArm/ArmMasterb:scale")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/keys = {
+"times": PoolRealArray( 0, 0.25 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 0.897482 ), Vector2( 1, 0.897482 ) ]
+}
+tracks/12/type = "value"
+tracks/12/path = NodePath("BodyController/Dick/hard/Balls:position")
+tracks/12/interp = 2
+tracks/12/loop_wrap = true
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/keys = {
+"times": PoolRealArray( 0, 0.25 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( -40.5856, 252.386 ), Vector2( -42.1552, 251.987 ) ]
+}
+tracks/13/type = "value"
+tracks/13/path = NodePath("BodyController/Dick/hard/Balls:rotation_degrees")
+tracks/13/interp = 2
+tracks/13/loop_wrap = true
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/keys = {
+"times": PoolRealArray( 0, 0.25 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 1.0, 1.0 ]
+}
+tracks/14/type = "value"
+tracks/14/path = NodePath("BodyController/Dick/hard/Balls:scale")
+tracks/14/interp = 2
+tracks/14/loop_wrap = true
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/keys = {
+"times": PoolRealArray( 0, 0.25 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 0.96835, 1.02878 ), Vector2( 1.03888, 0.965498 ) ]
+}
+
+[sub_resource type="Animation" id=3]
+resource_name = "jerk_off_slow"
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath("BodyController/Dick/hard/Dick/HandMasterb:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( -62.6054, -27.2176 ), Vector2( -86.7383, -27.2176 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("BodyController/Dick/hard/Dick/HandMasterb:rotation_degrees")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("BodyController/Dick/hard/Dick/HandMasterb:scale")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("BodyController/Dick/hard/Dick:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( -52.2631, 242.283 ), Vector2( -52.2631, 242.283 ) ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("BodyController/Dick/hard/Dick:rotation_degrees")
+tracks/4/interp = 2
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, -4.21883 ]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("BodyController/Dick/hard/Dick:scale")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("BodyController/BackArm/ForArmMasterb:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( -82.4114, 197.053 ), Vector2( -88.2977, 197.053 ) ]
+}
+tracks/7/type = "value"
+tracks/7/path = NodePath("BodyController/BackArm/ForArmMasterb:rotation_degrees")
+tracks/7/interp = 2
+tracks/7/loop_wrap = true
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -8.83073, -3.1536 ]
+}
+tracks/8/type = "value"
+tracks/8/path = NodePath("BodyController/BackArm/ForArmMasterb:scale")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 0.898235, 1.04555 ), Vector2( 0.898235, 1.04555 ) ]
+}
+tracks/9/type = "value"
+tracks/9/path = NodePath("BodyController/BackArm/ArmMasterb:position")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( -3.53321, 5.0422 ), Vector2( -3.53321, 5.0422 ) ]
+}
+tracks/10/type = "value"
+tracks/10/path = NodePath("BodyController/BackArm/ArmMasterb:rotation_degrees")
+tracks/10/interp = 2
+tracks/10/loop_wrap = true
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -0.993491, 0.646024 ]
+}
+tracks/11/type = "value"
+tracks/11/path = NodePath("BodyController/BackArm/ArmMasterb:scale")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 0.897482 ), Vector2( 1, 0.897482 ) ]
+}
+tracks/12/type = "value"
+tracks/12/path = NodePath("BodyController/Dick/hard/Balls:position")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( -40.5856, 252.386 ) ]
+}
+tracks/13/type = "value"
+tracks/13/path = NodePath("BodyController/Dick/hard/Balls:rotation_degrees")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ 1.0 ]
+}
+tracks/14/type = "value"
+tracks/14/path = NodePath("BodyController/Dick/hard/Balls:scale")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 0.96835, 1.02878 ) ]
+}
+
+[node name="MattBase_JerkOffAnimatino" type="Node2D"]
+position = Vector2( 0, -549 )
+script = ExtResource( 5 )
+character_definition = "matt_expression"
+
+[node name="BodyController" type="Node2D" parent="."]
+script = ExtResource( 7 )
+
+[node name="BackArm" type="Node2D" parent="BodyController"]
+position = Vector2( -89.4544, -168.829 )
+script = ExtResource( 6 )
+
+[node name="ArmMasterb" type="Sprite" parent="BodyController/BackArm"]
+position = Vector2( -3.53321, 5.0422 )
+rotation = -0.0173397
+scale = Vector2( 1, 0.897482 )
+texture = ExtResource( 4 )
+offset = Vector2( -29.7485, 114.115 )
+
+[node name="ForArmMasterb" type="Sprite" parent="BodyController/BackArm"]
+position = Vector2( -82.4114, 197.053 )
+rotation = -0.154125
+scale = Vector2( 0.898235, 1.04555 )
+z_index = 1
+texture = ExtResource( 2 )
+offset = Vector2( 19.3246, 102.196 )
+
+[node name="behind_head" type="Sprite" parent="BodyController/BackArm"]
+visible = false
+position = Vector2( -29.4134, -55.7331 )
+texture = ExtResource( 24 )
+
+[node name="complain" type="Sprite" parent="BodyController/BackArm"]
+visible = false
+position = Vector2( -122.57, 189.154 )
+texture = ExtResource( 18 )
+
+[node name="idle" type="Sprite" parent="BodyController/BackArm"]
+visible = false
+position = Vector2( -23.41, 250.821 )
+texture = ExtResource( 14 )
+
+[node name="taking_picture" type="Sprite" parent="BodyController/BackArm"]
+visible = false
+position = Vector2( -43.2525, -30.9425 )
+texture = ExtResource( 26 )
+
+[node name="thumb_back" type="Sprite" parent="BodyController/BackArm"]
+visible = false
+position = Vector2( -71.032, 76.2071 )
+texture = ExtResource( 15 )
+
+[node name="wave" type="Sprite" parent="BodyController/BackArm"]
+visible = false
+position = Vector2( -108.336, 101.605 )
+texture = ExtResource( 9 )
+
+[node name="Pants" type="Node2D" parent="BodyController" groups=[
+"pants",
+]]
+script = ExtResource( 6 )
+
+[node name="normal" type="Sprite" parent="BodyController/Pants"]
+visible = false
+position = Vector2( -5.09384, 387.294 )
+texture = ExtResource( 27 )
+
+[node name="down" type="Sprite" parent="BodyController/Pants"]
+position = Vector2( -9.50848, 383.953 )
+texture = ExtResource( 11 )
+
+[node name="Torso" type="Node2D" parent="BodyController"]
+
+[node name="Torso" type="Sprite" parent="BodyController/Torso"]
+position = Vector2( 78.1652, 217.965 )
+rotation = -0.00203313
+texture = ExtResource( 8 )
+offset = Vector2( -85.6144, -241.137 )
+
+[node name="Overlays" type="Node2D" parent="BodyController" groups=[
+"overlay",
+]]
+script = ExtResource( 6 )
+
+[node name="bulge" type="Sprite" parent="BodyController/Overlays"]
+visible = false
+position = Vector2( -4.61132, 262.94 )
+texture = ExtResource( 23 )
+
+[node name="exposed" type="Sprite" parent="BodyController/Overlays"]
+visible = false
+position = Vector2( -15.8651, 229.79 )
+texture = ExtResource( 25 )
+
+[node name="Head" type="Node2D" parent="BodyController" groups=[
+"head",
+]]
+script = ExtResource( 6 )
+
+[node name="down" type="Sprite" parent="BodyController/Head"]
+visible = false
+position = Vector2( -29.4976, -315.793 )
+texture = ExtResource( 13 )
+
+[node name="Face" parent="BodyController/Head/down" instance=ExtResource( 1 )]
+position = Vector2( -15.4494, 18.9687 )
+rotation = -0.296557
+
+[node name="normal" type="Sprite" parent="BodyController/Head"]
+position = Vector2( -12.5078, -328.063 )
+texture = ExtResource( 16 )
+
+[node name="Face" parent="BodyController/Head/normal" instance=ExtResource( 1 )]
+
+[node name="Camera" type="Node2D" parent="BodyController"]
+script = ExtResource( 6 )
+
+[node name="idle" type="Sprite" parent="BodyController/Camera"]
+position = Vector2( -47.0363, -74.8392 )
+z_index = 1
+texture = ExtResource( 20 )
+
+[node name="taking_picture" type="Sprite" parent="BodyController/Camera"]
+visible = false
+position = Vector2( -61.6364, -244.956 )
+texture = ExtResource( 17 )
+
+[node name="CameraTakingFinger" type="Sprite" parent="BodyController/Camera/taking_picture"]
+position = Vector2( -86.6123, -92.0782 )
+texture = ExtResource( 10 )
+
+[node name="FrontArm" type="Node2D" parent="BodyController"]
+position = Vector2( 115.966, -166.877 )
+script = ExtResource( 6 )
+
+[node name="idle" type="Sprite" parent="BodyController/FrontArm"]
+position = Vector2( -36.8129, 108.924 )
+z_index = 1
+texture = ExtResource( 19 )
+
+[node name="taking_picture" type="Sprite" parent="BodyController/FrontArm"]
+visible = false
+position = Vector2( -53.7643, 33.7016 )
+texture = ExtResource( 22 )
+
+[node name="Dick" type="Node2D" parent="BodyController" groups=[
+"dick",
+]]
+position = Vector2( 7.07108, -1.41425 )
+z_index = 1
+script = ExtResource( 6 )
+
+[node name="off" type="Node2D" parent="BodyController/Dick"]
+visible = false
+
+[node name="hard" type="Node2D" parent="BodyController/Dick"]
+
+[node name="Balls" type="Sprite" parent="BodyController/Dick/hard"]
+position = Vector2( -40.5856, 252.386 )
+rotation = 0.0174533
+scale = Vector2( 0.96835, 1.02878 )
+texture = ExtResource( 21 )
+offset = Vector2( -13.1519, 33.6242 )
+
+[node name="Dick" type="Sprite" parent="BodyController/Dick/hard"]
+position = Vector2( -52.2631, 242.283 )
+texture = ExtResource( 12 )
+offset = Vector2( -69.7969, 10.7941 )
+
+[node name="HandMasterb" type="Sprite" parent="BodyController/Dick/hard/Dick"]
+position = Vector2( -62.6054, -27.2176 )
+texture = ExtResource( 3 )
+offset = Vector2( 23.9441, 32.1736 )
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+autoplay = "jerk_off"
+anims/jerk_off = SubResource( 1 )
+anims/jerk_off_fast = SubResource( 2 )
+anims/jerk_off_slow = SubResource( 3 )
+blend_times = [ "jerk_off", "jerk_off", 2.0 ]

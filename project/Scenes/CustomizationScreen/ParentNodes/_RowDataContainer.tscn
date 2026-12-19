@@ -1,0 +1,10 @@
+[gd_scene format=2]
+
+[node name="RowDataContainer" type="HBoxContainer"]
+margin_right = 786.0
+margin_bottom = 70.0
+rect_min_size = Vector2( 0, 70 )
+custom_constants/separation = 30
+__meta__ = {
+"_edit_use_anchors_": false
+}

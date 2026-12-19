@@ -1,0 +1,134 @@
+[gd_scene load_steps=11 format=2]
+
+[ext_resource path="res://Theme/Fonts/TT0468M_.TTF" type="DynamicFontData" id=1]
+[ext_resource path="res://Scenes/MainMenu/CampaignScreen/SaveSlotButton.tscn" type="PackedScene" id=2]
+[ext_resource path="res://Scenes/MainMenu/CampaignScreen/CampaignScreen.gd" type="Script" id=3]
+[ext_resource path="res://Theme/Fonts/counters_font.tres" type="DynamicFont" id=4]
+[ext_resource path="res://Theme/buttonsstyles/DarkGreyWithWhiteBorder_Pressed.tres" type="StyleBox" id=5]
+[ext_resource path="res://Theme/buttonsstyles/DarkGreyWithWhiteBorder_NORMAL.tres" type="StyleBox" id=6]
+[ext_resource path="res://Common/Dialogues/DialogueYN.tscn" type="PackedScene" id=7]
+[ext_resource path="res://Theme/PanelsStyle/DialoguePanels/DialguePanelBlueBorder.tres" type="StyleBox" id=8]
+
+[sub_resource type="DynamicFont" id=1]
+size = 52
+outline_size = 1
+outline_color = Color( 0.0862745, 0.0862745, 0.0862745, 1 )
+use_mipmaps = true
+use_filter = true
+font_data = ExtResource( 1 )
+
+[sub_resource type="StyleBoxFlat" id=2]
+bg_color = Color( 0.368627, 0.368627, 0.368627, 1 )
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color( 1, 1, 1, 1 )
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[node name="CampaignScreen" type="CenterContainer"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+rect_min_size = Vector2( 1920, 1080 )
+script = ExtResource( 3 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+margin_left = 35.0
+margin_top = 16.0
+margin_right = 1885.0
+margin_bottom = 1064.0
+
+[node name="TopPanel" type="HBoxContainer" parent="VBoxContainer"]
+margin_right = 1850.0
+margin_bottom = 64.0
+
+[node name="Label" type="Label" parent="VBoxContainer/TopPanel"]
+margin_right = 1646.0
+margin_bottom = 64.0
+size_flags_horizontal = 3
+custom_fonts/font = SubResource( 1 )
+text = "Choose a save file :"
+align = 1
+valign = 1
+
+[node name="Button" type="Button" parent="VBoxContainer/TopPanel"]
+margin_left = 1650.0
+margin_right = 1850.0
+margin_bottom = 64.0
+rect_min_size = Vector2( 200, 0 )
+mouse_default_cursor_shape = 2
+custom_styles/hover = SubResource( 2 )
+custom_styles/pressed = ExtResource( 5 )
+custom_styles/normal = ExtResource( 6 )
+custom_fonts/font = ExtResource( 4 )
+text = "BACK"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer"]
+margin_top = 68.0
+margin_right = 1850.0
+margin_bottom = 1048.0
+custom_constants/separation = 25
+
+[node name="SaveSlotContainer1" parent="VBoxContainer/HBoxContainer" instance=ExtResource( 2 )]
+
+[node name="SaveSlotContainer2" parent="VBoxContainer/HBoxContainer" instance=ExtResource( 2 )]
+margin_left = 625.0
+margin_right = 1225.0
+file_index = 1
+
+[node name="SaveSlotContainer3" parent="VBoxContainer/HBoxContainer" instance=ExtResource( 2 )]
+margin_left = 1250.0
+margin_right = 1850.0
+file_index = 2
+
+[node name="MessagesCOntainer" type="Node2D" parent="."]
+z_index = 600
+z_as_relative = false
+
+[node name="OverwriteDialogueYN" parent="MessagesCOntainer" instance=ExtResource( 7 )]
+self_modulate = Color( 1, 1, 1, 1 )
+margin_left = 510.0
+margin_right = 1410.0
+custom_styles/panel = ExtResource( 8 )
+
+[node name="VBoxContainer" parent="MessagesCOntainer/OverwriteDialogueYN" index="0"]
+margin_left = 5.0
+margin_top = 5.0
+margin_right = 895.0
+margin_bottom = 595.0
+
+[node name="Title" parent="MessagesCOntainer/OverwriteDialogueYN/VBoxContainer" index="0"]
+margin_right = 890.0
+text = "Warning!"
+
+[node name="Info" parent="MessagesCOntainer/OverwriteDialogueYN/VBoxContainer" index="1"]
+margin_right = 890.0
+text = "Are you sure you want to overwrite this save file ?
+All saved data will be lost"
+
+[node name="ButtonsContainer" parent="MessagesCOntainer/OverwriteDialogueYN/VBoxContainer" index="2"]
+margin_right = 890.0
+
+[node name="OkButton" parent="MessagesCOntainer/OverwriteDialogueYN/VBoxContainer/ButtonsContainer" index="0"]
+margin_left = 140.0
+margin_right = 420.0
+mouse_default_cursor_shape = 2
+
+[node name="NoButton" parent="MessagesCOntainer/OverwriteDialogueYN/VBoxContainer/ButtonsContainer" index="1"]
+margin_left = 470.0
+margin_right = 750.0
+mouse_default_cursor_shape = 2
+[connection signal="pressed" from="VBoxContainer/TopPanel/Button" to="." method="_on_Button_pressed"]
+[connection signal="slot_button_pressed" from="VBoxContainer/HBoxContainer/SaveSlotContainer1" to="." method="_on_SaveSlotContainer_slot_button_pressed"]
+[connection signal="slot_button_pressed" from="VBoxContainer/HBoxContainer/SaveSlotContainer2" to="." method="_on_SaveSlotContainer2_slot_button_pressed"]
+[connection signal="slot_button_pressed" from="VBoxContainer/HBoxContainer/SaveSlotContainer3" to="." method="_on_SaveSlotContainer3_slot_button_pressed"]
+[connection signal="no_button_pressed" from="MessagesCOntainer/OverwriteDialogueYN" to="." method="_on_OverwriteDialogueYN_no_button_pressed"]
+[connection signal="ok_button_pressed" from="MessagesCOntainer/OverwriteDialogueYN" to="." method="_on_OverwriteDialogueYN_ok_button_pressed"]
+
+[editable path="MessagesCOntainer/OverwriteDialogueYN"]

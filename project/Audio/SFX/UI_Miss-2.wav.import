@@ -1,0 +1,21 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/UI_Miss-2.wav-b0e467fb5c8cfbf64e9c601e2efb655e.sample"
+
+[deps]
+
+source_file="res://Audio/SFX/UI_Miss-2.wav"
+dest_files=[ "res://.import/UI_Miss-2.wav-b0e467fb5c8cfbf64e9c601e2efb655e.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop=false
+compress/mode=0

@@ -1,0 +1,71 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://CustomizableCharacter/Parts/DoubleOptionSwitcher.tscn" type="PackedScene" id=1]
+
+[sub_resource type="GDScript" id=1]
+script/source = "extends VBoxContainer
+
+signal eye_shape_changed(inc)
+signal eye_color_changed(inc)
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+func update_feature_name(new_name:String):
+	$OptionSwitcher/FeatureName.text = new_name
+
+func _on_LeftButton_pressed() -> void:
+	emit_signal(\"eye_shape_changed\", -1)
+	
+
+
+func _on_RightButton_pressed() -> void:
+	emit_signal(\"eye_shape_changed\", 1)
+
+
+func _on_LeftButton2_pressed() -> void:
+	emit_signal(\"eye_color_changed\", -1)
+
+
+func _on_RightButton2_pressed() -> void:
+	emit_signal(\"eye_color_changed\", 1)
+"
+
+[node name="EyesSwitcher" instance=ExtResource( 1 )]
+margin_right = 508.0
+margin_bottom = 267.0
+rect_min_size = Vector2( 500, 80 )
+script = SubResource( 1 )
+
+[node name="FeatureLabel" parent="." index="0"]
+margin_right = 508.0
+text = "Eyes"
+
+[node name="OptionSwitcher" parent="." index="1"]
+margin_left = 0.0
+margin_right = 508.0
+
+[node name="LeftButton" parent="OptionSwitcher" index="0"]
+margin_left = 0.0
+margin_right = 50.0
+
+[node name="RightButton" parent="OptionSwitcher" index="2"]
+margin_left = 458.0
+margin_right = 508.0
+
+[node name="SecondOption" parent="." index="2"]
+margin_right = 508.0
+
+[node name="LeftButton2" parent="SecondOption" index="0"]
+margin_left = 0.0
+margin_right = 50.0
+
+[node name="FeatureName2" parent="SecondOption" index="1"]
+margin_left = 54.0
+margin_right = 454.0
+text = "Brown"
+
+[node name="RightButton2" parent="SecondOption" index="2"]
+margin_left = 458.0
+margin_right = 508.0

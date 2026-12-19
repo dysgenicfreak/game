@@ -1,0 +1,786 @@
+[gd_scene load_steps=53 format=2]
+
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Head.png" type="Texture" id=1]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Hairs/Hair8.png" type="Texture" id=2]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Ear.png" type="Texture" id=3]
+[ext_resource path="res://Player/Scripts/SkinContainer.gd" type="Script" id=4]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Hairs/1/Hair1-3.png" type="Texture" id=5]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Hairs/1/Hair1-1.png" type="Texture" id=6]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Hairs/1/Hair1-2.png" type="Texture" id=7]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Hairs/2/Hair2-1.png" type="Texture" id=8]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Hairs/2/Hair2-2.png" type="Texture" id=9]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Hairs/2/Hair2-3.png" type="Texture" id=10]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Hairs/3/Hair3-1.png" type="Texture" id=11]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Hairs/3/Hair3-3.png" type="Texture" id=12]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Hairs/3/Hair3-2.png" type="Texture" id=13]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Hairs/4/Hair4-1.png" type="Texture" id=14]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Hairs/5/Hair5-2.png" type="Texture" id=15]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Hairs/5/Hair5-1.png" type="Texture" id=16]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Hairs/5/Hair5-4.png" type="Texture" id=17]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Hairs/5/Hair5-3.png" type="Texture" id=18]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Hairs/6/Hair6-3.png" type="Texture" id=19]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Hairs/6/Hair6-2.png" type="Texture" id=20]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Hairs/6/Hair6-1.png" type="Texture" id=21]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Hairs/7/Hair7.png" type="Texture" id=22]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Brows/Brow2.png" type="Texture" id=23]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Brows/Brow3.png" type="Texture" id=24]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Brows/Brows1.png" type="Texture" id=25]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Mouth/Fill.png" type="Texture" id=26]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Mouth/MouthLine].png" type="Texture" id=27]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Eye1.gd" type="Script" id=28]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Eyes/1/Line.png" type="Texture" id=29]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Eyes/1/LineClosed.png" type="Texture" id=30]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Eyes/1/Mask.png" type="Texture" id=31]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Eyes/1/White.png" type="Texture" id=32]
+[ext_resource path="res://Player/Scenes/Pupil.tscn" type="PackedScene" id=33]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Eyes/2/Line.png" type="Texture" id=34]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Eyes/2/White.png" type="Texture" id=35]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Eyes/2/Mask.png" type="Texture" id=36]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Eyes/3/LineClosed.png" type="Texture" id=37]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Eyes/3/White.png" type="Texture" id=38]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Eyes/3/Line.png" type="Texture" id=39]
+[ext_resource path="res://Scenes/SexScenes/HotelScenes/Doggystyle1/Graphics/Eyes/3/Mask.png" type="Texture" id=40]
+
+[sub_resource type="Animation" id=1]
+resource_name = "New Anim"
+length = 2.0
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath("Hair1-2:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( -189.126, -44.4427 ), Vector2( -189.126, -44.4427 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Hair1-2:rotation_degrees")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 2.40924 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Hair1-1:position")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( -177.106, -84.7479 ), Vector2( -177.106, -84.7479 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Hair1-1:rotation_degrees")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, -3.78272 ]
+}
+
+[sub_resource type="Animation" id=2]
+resource_name = "New Anim"
+length = 2.0
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath("Hair1-3:rotation_degrees")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 5.48657 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Hair1-2:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 17.9949, 27.4196 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Hair1-1:rotation_degrees")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 1.39583 ]
+}
+
+[sub_resource type="Animation" id=3]
+resource_name = "New Anim"
+length = 2.0
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath("Hair1-1:rotation_degrees")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ -1.40131, -3.60888 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Hair1-3:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, -3.85133 ]
+}
+
+[sub_resource type="Animation" id=4]
+resource_name = "New Anim"
+length = 2.0
+loop = true
+
+[sub_resource type="Animation" id=5]
+resource_name = "New Anim"
+length = 2.0
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath("Hair5-2:rotation_degrees")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 2.54424 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Hair5-3:rotation_degrees")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 2.35792 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Hair5-4:rotation_degrees")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 18.3284, 23.3354 ]
+}
+
+[sub_resource type="Animation" id=6]
+resource_name = "New Anim"
+length = 2.0
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath("Hair5-1/Hair5-2:rotation_degrees")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 5.57495 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Hair5-3:rotation_degrees")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 3.57426 ]
+}
+
+[sub_resource type="Animation" id=7]
+resource_name = "New Anim"
+length = 2.0
+loop = true
+
+[sub_resource type="Animation" id=8]
+resource_name = "New Anim"
+length = 2.0
+loop = true
+
+[sub_resource type="Animation" id=9]
+resource_name = "blinker"
+length = 10.0
+loop = true
+tracks/0/type = "method"
+tracks/0/path = NodePath(".")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0.8, 2.3, 3.1, 5.4, 6.5, 8.8, 9.1 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1, 1, 1 ),
+"values": [ {
+"args": [  ],
+"method": "blink"
+}, {
+"args": [  ],
+"method": "blink"
+}, {
+"args": [  ],
+"method": "blink"
+}, {
+"args": [  ],
+"method": "blink"
+}, {
+"args": [  ],
+"method": "blink"
+}, {
+"args": [  ],
+"method": "blink"
+}, {
+"args": [  ],
+"method": "blink"
+} ]
+}
+
+[sub_resource type="Animation" id=10]
+resource_name = "blinker"
+length = 10.0
+loop = true
+tracks/0/type = "method"
+tracks/0/path = NodePath(".")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0.8, 2.3, 3.1, 5.4, 6.5, 8.8, 9.1 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1, 1, 1 ),
+"values": [ {
+"args": [  ],
+"method": "blink"
+}, {
+"args": [  ],
+"method": "blink"
+}, {
+"args": [  ],
+"method": "blink"
+}, {
+"args": [  ],
+"method": "blink"
+}, {
+"args": [  ],
+"method": "blink"
+}, {
+"args": [  ],
+"method": "blink"
+}, {
+"args": [  ],
+"method": "blink"
+} ]
+}
+
+[sub_resource type="Animation" id=11]
+resource_name = "blinker"
+length = 10.0
+loop = true
+tracks/0/type = "method"
+tracks/0/path = NodePath(".")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0.8, 2.3, 3.1, 5.4, 6.5, 8.8, 9.1 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1, 1, 1 ),
+"values": [ {
+"args": [  ],
+"method": "blink"
+}, {
+"args": [  ],
+"method": "blink"
+}, {
+"args": [  ],
+"method": "blink"
+}, {
+"args": [  ],
+"method": "blink"
+}, {
+"args": [  ],
+"method": "blink"
+}, {
+"args": [  ],
+"method": "blink"
+}, {
+"args": [  ],
+"method": "blink"
+} ]
+}
+
+[sub_resource type="Animation" id=12]
+length = 2.0
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath("BrowsContainer:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 0, 0 ), Vector2( -2.22723, -2.22725 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("BrowsContainer:rotation_degrees")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+
+[node name="Head" type="Sprite" groups=[
+"female_skin",
+]]
+position = Vector2( -261.873, -137.306 )
+texture = ExtResource( 1 )
+
+[node name="Ear" type="Sprite" parent="." groups=[
+"female_skin",
+]]
+position = Vector2( 34.6845, -25.328 )
+z_index = 1
+texture = ExtResource( 3 )
+
+[node name="HairContinaer" type="Node2D" parent="."]
+script = ExtResource( 4 )
+
+[node name="Hair1" type="Node2D" parent="HairContinaer"]
+visible = false
+
+[node name="Hair1-3" type="Sprite" parent="HairContinaer/Hair1" groups=[
+"female_hair",
+]]
+position = Vector2( -33.5624, -118.689 )
+texture = ExtResource( 5 )
+
+[node name="Hair1-2" type="Sprite" parent="HairContinaer/Hair1" groups=[
+"female_hair",
+]]
+position = Vector2( -189.126, -44.4427 )
+rotation = 0.0405457
+texture = ExtResource( 7 )
+offset = Vector2( 67.8824, 146.371 )
+
+[node name="Hair1-1" type="Sprite" parent="HairContinaer/Hair1" groups=[
+"female_hair",
+]]
+position = Vector2( -177.106, -84.7479 )
+rotation = -0.0636602
+z_index = 1
+texture = ExtResource( 6 )
+offset = Vector2( 129.401, 106.066 )
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="HairContinaer/Hair1"]
+autoplay = "New Anim"
+"anims/New Anim" = SubResource( 1 )
+
+[node name="Hair2" type="Node2D" parent="HairContinaer"]
+visible = false
+
+[node name="Hair1-3" type="Sprite" parent="HairContinaer/Hair2" groups=[
+"female_hair",
+]]
+show_behind_parent = true
+position = Vector2( -172.235, -57.8459 )
+rotation = 0.0496852
+z_index = -1
+texture = ExtResource( 10 )
+offset = Vector2( 28.6729, 74.1568 )
+
+[node name="Hair1-2" type="Sprite" parent="HairContinaer/Hair2" groups=[
+"female_hair",
+]]
+position = Vector2( -160.178, -11.3798 )
+rotation = 0.398385
+texture = ExtResource( 9 )
+offset = Vector2( 5.4158, 10.443 )
+
+[node name="Hair1-1" type="Sprite" parent="HairContinaer/Hair2" groups=[
+"female_hair",
+]]
+position = Vector2( -184.343, -174.504 )
+rotation = 0.0126403
+z_index = 1
+texture = ExtResource( 8 )
+offset = Vector2( 129.401, 106.066 )
+
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="HairContinaer/Hair2"]
+autoplay = "New Anim"
+"anims/New Anim" = SubResource( 2 )
+
+[node name="Hair3" type="Node2D" parent="HairContinaer"]
+visible = false
+
+[node name="Hair1-3" type="Sprite" parent="HairContinaer/Hair3" groups=[
+"female_hair",
+]]
+show_behind_parent = true
+position = Vector2( -175.955, -53.2382 )
+rotation = -0.0512158
+z_index = -1
+texture = ExtResource( 12 )
+offset = Vector2( 121.117, 118.631 )
+
+[node name="Hair1-2" type="Sprite" parent="HairContinaer/Hair3" groups=[
+"female_hair",
+]]
+position = Vector2( -166.719, -20.8934 )
+texture = ExtResource( 13 )
+offset = Vector2( 5.4158, 10.443 )
+
+[node name="Hair1-1" type="Sprite" parent="HairContinaer/Hair3" groups=[
+"female_hair",
+]]
+position = Vector2( -178.28, -52.9403 )
+rotation = -0.0556449
+texture = ExtResource( 11 )
+offset = Vector2( 156.373, 55.2934 )
+
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="HairContinaer/Hair3"]
+autoplay = "New Anim"
+"anims/New Anim" = SubResource( 3 )
+
+[node name="Hair4" type="Node2D" parent="HairContinaer"]
+visible = false
+
+[node name="Hair1-1" type="Sprite" parent="HairContinaer/Hair4" groups=[
+"female_hair",
+]]
+position = Vector2( -187.804, -176.758 )
+texture = ExtResource( 14 )
+offset = Vector2( 156.373, 55.2934 )
+
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="HairContinaer/Hair4"]
+autoplay = "New Anim"
+"anims/New Anim" = SubResource( 4 )
+
+[node name="Hair5" type="Node2D" parent="HairContinaer"]
+
+[node name="Hair5-2" type="Sprite" parent="HairContinaer/Hair5" groups=[
+"female_hair",
+]]
+position = Vector2( -114.383, -150.261 )
+z_index = -1
+texture = ExtResource( 15 )
+offset = Vector2( 198.574, 193.007 )
+
+[node name="Hair5-1" type="Sprite" parent="HairContinaer/Hair5" groups=[
+"female_hair",
+]]
+position = Vector2( -33.4079, -98.9069 )
+texture = ExtResource( 16 )
+
+[node name="Hair5-3" type="Sprite" parent="HairContinaer/Hair5" groups=[
+"female_hair",
+]]
+position = Vector2( -78.5442, -61.879 )
+texture = ExtResource( 18 )
+offset = Vector2( 95.0267, 193.715 )
+
+[node name="Hair5-4" type="Sprite" parent="HairContinaer/Hair5" groups=[
+"female_hair",
+]]
+position = Vector2( -164.07, 20.9745 )
+rotation = 0.319891
+z_index = -2
+texture = ExtResource( 17 )
+offset = Vector2( 118.19, 153.625 )
+
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="HairContinaer/Hair5"]
+autoplay = "New Anim"
+"anims/New Anim" = SubResource( 5 )
+
+[node name="Hair6" type="Node2D" parent="HairContinaer"]
+visible = false
+
+[node name="Hair5-3" type="Sprite" parent="HairContinaer/Hair6" groups=[
+"female_hair",
+]]
+position = Vector2( 145.729, 12.0392 )
+rotation = 0.00210546
+z_index = -2
+texture = ExtResource( 19 )
+offset = Vector2( -61.7672, 161.311 )
+
+[node name="Hair5-1" type="Sprite" parent="HairContinaer/Hair6" groups=[
+"female_hair",
+]]
+position = Vector2( -14.8464, -46.8209 )
+texture = ExtResource( 21 )
+
+[node name="Hair5-2" type="Sprite" parent="HairContinaer/Hair6/Hair5-1" groups=[
+"female_hair",
+]]
+show_behind_parent = true
+position = Vector2( -114.019, 140.833 )
+rotation = 0.00328399
+z_index = -2
+texture = ExtResource( 20 )
+offset = Vector2( 22.7491, 29.597 )
+
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="HairContinaer/Hair6"]
+autoplay = "New Anim"
+"anims/New Anim" = SubResource( 6 )
+
+[node name="Hair7" type="Node2D" parent="HairContinaer"]
+visible = false
+
+[node name="Hair5-1" type="Sprite" parent="HairContinaer/Hair7" groups=[
+"female_hair",
+]]
+position = Vector2( -42.1982, -88.4431 )
+texture = ExtResource( 22 )
+
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="HairContinaer/Hair7"]
+autoplay = "New Anim"
+"anims/New Anim" = SubResource( 7 )
+
+[node name="Hair8" type="Node2D" parent="HairContinaer"]
+visible = false
+
+[node name="Hair8" type="Sprite" parent="HairContinaer/Hair8" groups=[
+"female_hair",
+]]
+self_modulate = Color( 1, 1, 1, 0.482353 )
+position = Vector2( -27.2169, -69.0083 )
+texture = ExtResource( 2 )
+
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="HairContinaer/Hair8"]
+autoplay = "New Anim"
+"anims/New Anim" = SubResource( 8 )
+
+[node name="BrowsContainer" type="Node2D" parent="."]
+modulate = Color( 0.901961, 0.901961, 0.901961, 1 )
+position = Vector2( -1.47242, -1.47243 )
+script = ExtResource( 4 )
+
+[node name="Brows1" type="Sprite" parent="BrowsContainer" groups=[
+"female_hair",
+]]
+position = Vector2( -81.3685, 39.6864 )
+texture = ExtResource( 25 )
+
+[node name="Brow2" type="Sprite" parent="BrowsContainer" groups=[
+"female_hair",
+]]
+position = Vector2( -81.3685, 39.6864 )
+texture = ExtResource( 23 )
+
+[node name="Brow3" type="Sprite" parent="BrowsContainer" groups=[
+"female_hair",
+]]
+position = Vector2( -81.3685, 39.6864 )
+texture = ExtResource( 24 )
+
+[node name="MouthContainer" type="Node2D" parent="."]
+
+[node name="Mouth1" type="Node2D" parent="MouthContainer"]
+position = Vector2( -21.952, 131.504 )
+rotation = 0.0252182
+
+[node name="MouthLine]" type="Sprite" parent="MouthContainer/Mouth1" groups=[
+"female_skin",
+]]
+position = Vector2( 22.3017, -5.50771 )
+texture = ExtResource( 27 )
+
+[node name="Fill" type="Sprite" parent="MouthContainer/Mouth1/MouthLine]"]
+show_behind_parent = true
+position = Vector2( 1.94452, -0.176777 )
+texture = ExtResource( 26 )
+
+[node name="EyesContainer" type="Node2D" parent="."]
+script = ExtResource( 4 )
+
+[node name="Eye1" type="Node2D" parent="EyesContainer"]
+script = ExtResource( 28 )
+
+[node name="Opened" type="Node2D" parent="EyesContainer/Eye1"]
+
+[node name="Line" type="Sprite" parent="EyesContainer/Eye1/Opened" groups=[
+"female_skin",
+]]
+position = Vector2( -65.526, 55.2548 )
+texture = ExtResource( 29 )
+
+[node name="White" type="Sprite" parent="EyesContainer/Eye1/Opened/Line"]
+show_behind_parent = true
+texture = ExtResource( 32 )
+
+[node name="Pupil" parent="EyesContainer/Eye1/Opened/Line/White" instance=ExtResource( 33 )]
+position = Vector2( 16.8386, -16.2171 )
+scale = Vector2( 1.35266, 1.35266 )
+
+[node name="Pupil2" parent="EyesContainer/Eye1/Opened/Line/White" instance=ExtResource( 33 )]
+position = Vector2( -18.0366, 25.3516 )
+scale = Vector2( 0.841729, 0.841729 )
+
+[node name="Mask" type="Light2D" parent="EyesContainer/Eye1/Opened"]
+position = Vector2( -64.4002, 55.4867 )
+texture = ExtResource( 31 )
+mode = 3
+range_item_cull_mask = 16
+
+[node name="Closed" type="Node2D" parent="EyesContainer/Eye1"]
+visible = false
+
+[node name="LineClosed" type="Sprite" parent="EyesContainer/Eye1/Closed" groups=[
+"female_skin",
+]]
+position = Vector2( -60.0987, 62.3338 )
+texture = ExtResource( 30 )
+
+[node name="Blinker" type="AnimationPlayer" parent="EyesContainer/Eye1"]
+autoplay = "blinker"
+anims/blinker = SubResource( 9 )
+
+[node name="Eye2" type="Node2D" parent="EyesContainer"]
+visible = false
+script = ExtResource( 28 )
+
+[node name="Opened" type="Node2D" parent="EyesContainer/Eye2"]
+
+[node name="Line" type="Sprite" parent="EyesContainer/Eye2/Opened" groups=[
+"female_skin",
+]]
+position = Vector2( -65.526, 55.2548 )
+texture = ExtResource( 34 )
+
+[node name="White" type="Sprite" parent="EyesContainer/Eye2/Opened/Line"]
+show_behind_parent = true
+texture = ExtResource( 35 )
+
+[node name="Pupil" parent="EyesContainer/Eye2/Opened/Line/White" instance=ExtResource( 33 )]
+position = Vector2( 16.8386, -16.2171 )
+scale = Vector2( 1.35266, 1.35266 )
+
+[node name="Pupil2" parent="EyesContainer/Eye2/Opened/Line/White" instance=ExtResource( 33 )]
+position = Vector2( -18.0366, 25.3516 )
+scale = Vector2( 0.841729, 0.841729 )
+
+[node name="Mask" type="Light2D" parent="EyesContainer/Eye2/Opened"]
+position = Vector2( -63.6511, 55.2058 )
+texture = ExtResource( 36 )
+mode = 3
+range_item_cull_mask = 16
+
+[node name="Closed" type="Node2D" parent="EyesContainer/Eye2"]
+visible = false
+
+[node name="LineClosed" type="Sprite" parent="EyesContainer/Eye2/Closed" groups=[
+"female_skin",
+]]
+position = Vector2( -60.0987, 62.3338 )
+texture = ExtResource( 30 )
+
+[node name="Blinker" type="AnimationPlayer" parent="EyesContainer/Eye2"]
+autoplay = "blinker"
+anims/blinker = SubResource( 10 )
+
+[node name="Eye3" type="Node2D" parent="EyesContainer"]
+visible = false
+script = ExtResource( 28 )
+
+[node name="Opened" type="Node2D" parent="EyesContainer/Eye3"]
+
+[node name="Line" type="Sprite" parent="EyesContainer/Eye3/Opened" groups=[
+"female_skin",
+]]
+position = Vector2( -62.2224, 61.8619 )
+texture = ExtResource( 39 )
+
+[node name="White" type="Sprite" parent="EyesContainer/Eye3/Opened/Line"]
+show_behind_parent = true
+position = Vector2( -0.529724, 1.05946 )
+texture = ExtResource( 38 )
+
+[node name="Pupil" parent="EyesContainer/Eye3/Opened/Line/White" instance=ExtResource( 33 )]
+position = Vector2( 15.1655, -19.0544 )
+scale = Vector2( 1.35266, 1.35266 )
+
+[node name="Pupil2" parent="EyesContainer/Eye3/Opened/Line/White" instance=ExtResource( 33 )]
+position = Vector2( -19.9811, 23.2303 )
+scale = Vector2( 0.841729, 0.841729 )
+
+[node name="Mask" type="Light2D" parent="EyesContainer/Eye3/Opened"]
+position = Vector2( -62.6105, 63.3816 )
+texture = ExtResource( 40 )
+mode = 3
+range_item_cull_mask = 16
+
+[node name="Closed" type="Node2D" parent="EyesContainer/Eye3"]
+visible = false
+
+[node name="LineClosed" type="Sprite" parent="EyesContainer/Eye3/Closed" groups=[
+"female_skin",
+]]
+position = Vector2( -60.0987, 62.3338 )
+texture = ExtResource( 37 )
+
+[node name="Blinker" type="AnimationPlayer" parent="EyesContainer/Eye3"]
+autoplay = "blinker"
+anims/blinker = SubResource( 11 )
+
+[node name="BrowAnimator" type="AnimationPlayer" parent="."]
+autoplay = "New Anim"
+"anims/New Anim" = SubResource( 12 )

@@ -1,0 +1,74 @@
+[gd_scene load_steps=11 format=2]
+
+[ext_resource path="res://Dialogues/Characters/_COMMON/DialogueCharacter.gd" type="Script" id=1]
+[ext_resource path="res://Dialogues/Characters/Judith/gfx/Body.png" type="Texture" id=2]
+[ext_resource path="res://Dialogues/Characters/Judith/gfx/Boobs.png" type="Texture" id=3]
+[ext_resource path="res://Dialogues/Characters/Judith/gfx/Hat.png" type="Texture" id=4]
+[ext_resource path="res://Dialogues/Characters/Judith/gfx/FrontHand.png" type="Texture" id=5]
+[ext_resource path="res://Dialogues/Characters/Judith/gfx/Face.png" type="Texture" id=6]
+[ext_resource path="res://Dialogues/Characters/Judith/gfx/Backhand.png" type="Texture" id=7]
+[ext_resource path="res://Dialogues/Characters/Judith/gfx/FrontArm.png" type="Texture" id=8]
+[ext_resource path="res://Dialogues/Characters/Judith/gfx/BackArm.png" type="Texture" id=9]
+[ext_resource path="res://Dialogues/Characters/_COMMON/SkinSetter.gd" type="Script" id=10]
+
+[node name="JudithDialogueCharacter" type="Node2D"]
+scale = Vector2( 0.98, 0.98 )
+script = ExtResource( 1 )
+character_definition = "judith_expression"
+
+[node name="Controller" type="Node2D" parent="." groups=[
+"body",
+]]
+
+[node name="BackArm" type="Node2D" parent="Controller" groups=[
+"barm",
+]]
+script = ExtResource( 10 )
+
+[node name="idle" type="Sprite" parent="Controller/BackArm"]
+position = Vector2( -94.5492, -683.306 )
+texture = ExtResource( 9 )
+offset = Vector2( -36.7392, 137.825 )
+
+[node name="Backhand" type="Sprite" parent="Controller/BackArm/idle"]
+position = Vector2( -85.4137, 264.04 )
+z_index = 2
+texture = ExtResource( 7 )
+
+[node name="Body" type="Sprite" parent="Controller"]
+position = Vector2( 26.3089, -433.512 )
+texture = ExtResource( 2 )
+
+[node name="Hat" type="Sprite" parent="Controller/Body"]
+position = Vector2( -42.0248, -521.365 )
+texture = ExtResource( 4 )
+
+[node name="Boobs" type="Sprite" parent="Controller/Body"]
+position = Vector2( -54.5732, -130.628 )
+z_index = 2
+texture = ExtResource( 3 )
+
+[node name="Face" type="Node2D" parent="Controller" groups=[
+"face",
+]]
+script = ExtResource( 10 )
+
+[node name="idle" type="Sprite" parent="Controller/Face"]
+position = Vector2( -13.9194, -842.478 )
+texture = ExtResource( 6 )
+
+[node name="FrontArm" type="Node2D" parent="Controller" groups=[
+"farm",
+]]
+script = ExtResource( 10 )
+
+[node name="idle" type="Sprite" parent="Controller/FrontArm"]
+position = Vector2( 163.303, -671.911 )
+texture = ExtResource( 8 )
+offset = Vector2( -45.1899, 126.056 )
+
+[node name="FrontHand" type="Sprite" parent="Controller/FrontArm/idle"]
+position = Vector2( -81.313, 237.451 )
+rotation = -0.0417927
+texture = ExtResource( 5 )
+offset = Vector2( -139.3, 1.41422 )

@@ -1,0 +1,32 @@
+{
+	"color": "#ff3b45d6",
+	"description": "matt_photographer",
+	"display_name": "",
+	"display_name_bool": false,
+	"id": "character-1629315684.json",
+	"mirror_portraits": false,
+	"name": "Matt",
+	"nickname": "",
+	"nickname_bool": false,
+	"offset_x": 0,
+	"offset_y": 0,
+	"portraits": [
+		{
+			"name": "Default",
+			"path": "res://Dialogues/Characters/Matt/MattDialogueCharacterBase.tscn"
+		},
+		{
+			"name": "MattBase_JerkOffAnimatino",
+			"path": "res://Dialogues/Characters/Matt/portraints_and_animatinos/MattBase_JerkOffAnimatino.tscn"
+		},
+		{
+			"name": "MattBase_JerkOffAnimatino_slow",
+			"path": "res://Dialogues/Characters/Matt/portraints_and_animatinos/MattBase_JerkOffAnimatino_slow.tscn"
+		},
+		{
+			"name": "MattBase_JerkOffAnimatino_fast",
+			"path": "res://Dialogues/Characters/Matt/portraints_and_animatinos/MattBase_JerkOffAnimatino_fast.tscn"
+		}
+	],
+	"scale": 100
+}

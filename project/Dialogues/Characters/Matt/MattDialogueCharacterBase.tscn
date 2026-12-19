@@ -1,0 +1,172 @@
+[gd_scene load_steps=25 format=2]
+
+[ext_resource path="res://Dialogues/Characters/_COMMON/DialogueCharacter.gd" type="Script" id=1]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Pants/PantsNormal.png" type="Texture" id=2]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Pants/PantsDown.png" type="Texture" id=3]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Torso/Torso.png" type="Texture" id=4]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/BackArms/BackArmComplain.png" type="Texture" id=5]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/BackArms/BackArmBehindHead.png" type="Texture" id=6]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/BackArms/BackArmIdle.png" type="Texture" id=7]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/BackArms/BackArmWave.png" type="Texture" id=8]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/BackArms/BackArmTakingPicture.png" type="Texture" id=9]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/BackArms/BackArmThumbPointBackwards.png" type="Texture" id=10]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Camera/CameraIdle.png" type="Texture" id=11]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Camera/CameraTakingPicture.png" type="Texture" id=12]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/FrontArms/FrontArmIdle.png" type="Texture" id=13]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/FrontArms/FrontArmTakingPicture.png" type="Texture" id=14]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Camera/CameraTakingFinger.png" type="Texture" id=15]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Head/HeadLookDow.png" type="Texture" id=16]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Head/Head_Normal.png" type="Texture" id=17]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Dick/Dick.png" type="Texture" id=18]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Dick/Balls.png" type="Texture" id=19]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Overlays/BulgeOverlay.png" type="Texture" id=20]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Overlays/ExposedPantsOverlay.png" type="Texture" id=21]
+[ext_resource path="res://Dialogues/Characters/Matt/Face.tscn" type="PackedScene" id=22]
+[ext_resource path="res://Dialogues/Characters/Matt/BodyController.gd" type="Script" id=24]
+[ext_resource path="res://Dialogues/Characters/_COMMON/SkinSetter.gd" type="Script" id=25]
+
+[node name="MattBase" type="Node2D"]
+position = Vector2( 0, -549 )
+script = ExtResource( 1 )
+character_definition = "matt_expression"
+
+[node name="BodyController" type="Node2D" parent="." groups=[
+"body",
+]]
+script = ExtResource( 24 )
+
+[node name="BackArm" type="Node2D" parent="BodyController"]
+position = Vector2( -89.4544, -168.829 )
+script = ExtResource( 25 )
+
+[node name="behind_head" type="Sprite" parent="BodyController/BackArm"]
+visible = false
+position = Vector2( -29.4134, -55.7331 )
+texture = ExtResource( 6 )
+
+[node name="complain" type="Sprite" parent="BodyController/BackArm"]
+visible = false
+position = Vector2( -122.57, 189.154 )
+texture = ExtResource( 5 )
+
+[node name="idle" type="Sprite" parent="BodyController/BackArm"]
+position = Vector2( -23.41, 250.821 )
+texture = ExtResource( 7 )
+
+[node name="taking_picture" type="Sprite" parent="BodyController/BackArm"]
+visible = false
+position = Vector2( -43.2525, -30.9425 )
+texture = ExtResource( 9 )
+
+[node name="thumb_back" type="Sprite" parent="BodyController/BackArm"]
+visible = false
+position = Vector2( -71.032, 76.2071 )
+texture = ExtResource( 10 )
+
+[node name="wave" type="Sprite" parent="BodyController/BackArm"]
+visible = false
+position = Vector2( -108.336, 101.605 )
+texture = ExtResource( 8 )
+
+[node name="Pants" type="Node2D" parent="BodyController" groups=[
+"pants",
+]]
+script = ExtResource( 25 )
+
+[node name="normal" type="Sprite" parent="BodyController/Pants"]
+position = Vector2( -5.09384, 387.294 )
+texture = ExtResource( 2 )
+
+[node name="down" type="Sprite" parent="BodyController/Pants"]
+visible = false
+position = Vector2( -9.50848, 383.953 )
+texture = ExtResource( 3 )
+
+[node name="Torso" type="Node2D" parent="BodyController"]
+
+[node name="Torso" type="Sprite" parent="BodyController/Torso"]
+position = Vector2( -6.11444, -21.8373 )
+texture = ExtResource( 4 )
+
+[node name="Overlays" type="Node2D" parent="BodyController" groups=[
+"overlay",
+]]
+script = ExtResource( 25 )
+
+[node name="bulge" type="Sprite" parent="BodyController/Overlays"]
+visible = false
+position = Vector2( -4.61132, 262.94 )
+texture = ExtResource( 20 )
+
+[node name="exposed" type="Sprite" parent="BodyController/Overlays"]
+visible = false
+position = Vector2( -15.8651, 229.79 )
+texture = ExtResource( 21 )
+
+[node name="Head" type="Node2D" parent="BodyController" groups=[
+"head",
+]]
+script = ExtResource( 25 )
+
+[node name="down" type="Sprite" parent="BodyController/Head"]
+visible = false
+position = Vector2( -29.4976, -315.793 )
+texture = ExtResource( 16 )
+
+[node name="Face" parent="BodyController/Head/down" instance=ExtResource( 22 )]
+position = Vector2( -15.4494, 18.9687 )
+rotation = -0.296557
+
+[node name="normal" type="Sprite" parent="BodyController/Head"]
+position = Vector2( -12.5078, -328.063 )
+texture = ExtResource( 17 )
+
+[node name="Face" parent="BodyController/Head/normal" instance=ExtResource( 22 )]
+
+[node name="Camera" type="Node2D" parent="BodyController"]
+script = ExtResource( 25 )
+
+[node name="idle" type="Sprite" parent="BodyController/Camera"]
+position = Vector2( -47.0363, -74.8392 )
+texture = ExtResource( 11 )
+
+[node name="taking_picture" type="Sprite" parent="BodyController/Camera"]
+visible = false
+position = Vector2( -61.6364, -244.956 )
+texture = ExtResource( 12 )
+
+[node name="CameraTakingFinger" type="Sprite" parent="BodyController/Camera/taking_picture"]
+position = Vector2( -86.6123, -92.0782 )
+texture = ExtResource( 15 )
+
+[node name="FrontArm" type="Node2D" parent="BodyController"]
+position = Vector2( 115.966, -166.877 )
+script = ExtResource( 25 )
+
+[node name="idle" type="Sprite" parent="BodyController/FrontArm"]
+position = Vector2( -36.8129, 108.924 )
+texture = ExtResource( 13 )
+
+[node name="taking_picture" type="Sprite" parent="BodyController/FrontArm"]
+visible = false
+position = Vector2( -53.7643, 33.7016 )
+texture = ExtResource( 14 )
+
+[node name="Dick" type="Node2D" parent="BodyController" groups=[
+"dick",
+]]
+position = Vector2( 7.07108, -1.41425 )
+script = ExtResource( 25 )
+
+[node name="off" type="Node2D" parent="BodyController/Dick"]
+
+[node name="hard" type="Node2D" parent="BodyController/Dick"]
+visible = false
+
+[node name="Balls" type="Sprite" parent="BodyController/Dick/hard"]
+position = Vector2( -54.1777, 285.897 )
+texture = ExtResource( 19 )
+
+[node name="Dick" type="Sprite" parent="BodyController/Dick/hard"]
+position = Vector2( -122.06, 254.077 )
+texture = ExtResource( 18 )

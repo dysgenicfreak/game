@@ -1,0 +1,19 @@
+[gd_resource type="Resource" load_steps=5 format=2]
+
+[ext_resource path="res://Interface/TimeLineMaker/GFX/SexIcons/Anal1_icon.png" type="Texture" id=1]
+[ext_resource path="res://Scripts/Classes/SexPosition.gd" type="Script" id=2]
+[ext_resource path="res://Resources/SexPositions/Thumbnails/Catalogue_Anal1.png" type="Texture" id=3]
+[ext_resource path="res://Resources/Items/Icons/magazine_anal_1.png" type="Texture" id=4]
+
+[resource]
+script = ExtResource( 2 )
+position_id = 4
+position_min_tier = 2
+min_fitness = 60
+scene_id = 205
+display_name = "Missionary anal"
+position_tags = [ 2 ]
+position_type = 5
+position_icon = ExtResource( 1 )
+position_thumbnail = ExtResource( 3 )
+magazine_icon = ExtResource( 4 )

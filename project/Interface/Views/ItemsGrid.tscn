@@ -1,0 +1,82 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://Interface/Views/ItemsGrid.gd" type="Script" id=1]
+[ext_resource path="res://Interface/Views/ItemSlot.tscn" type="PackedScene" id=2]
+
+[sub_resource type="StyleBoxFlat" id=1]
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color( 1, 1, 1, 1 )
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 3
+
+[node name="ItemsGrid" type="GridContainer"]
+margin_right = 500.0
+margin_bottom = 400.0
+rect_min_size = Vector2( 500, 400 )
+size_flags_horizontal = 4
+size_flags_vertical = 4
+columns = 4
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="ItemSlot" parent="." instance=ExtResource( 2 )]
+custom_styles/normal = SubResource( 1 )
+item_id = 100
+
+[node name="ItemSlot2" parent="." instance=ExtResource( 2 )]
+margin_left = 124.0
+margin_right = 244.0
+custom_styles/normal = SubResource( 1 )
+item_id = 101
+
+[node name="ItemSlot3" parent="." instance=ExtResource( 2 )]
+margin_left = 248.0
+margin_right = 368.0
+custom_styles/normal = SubResource( 1 )
+
+[node name="ItemSlot4" parent="." instance=ExtResource( 2 )]
+margin_left = 372.0
+margin_right = 492.0
+custom_styles/normal = SubResource( 1 )
+
+[node name="ItemSlot5" parent="." instance=ExtResource( 2 )]
+margin_top = 124.0
+margin_bottom = 244.0
+custom_styles/normal = SubResource( 1 )
+
+[node name="ItemSlot6" parent="." instance=ExtResource( 2 )]
+margin_left = 124.0
+margin_top = 124.0
+margin_right = 244.0
+margin_bottom = 244.0
+custom_styles/normal = SubResource( 1 )
+
+[node name="ItemSlot7" parent="." instance=ExtResource( 2 )]
+margin_left = 248.0
+margin_top = 124.0
+margin_right = 368.0
+margin_bottom = 244.0
+custom_styles/normal = SubResource( 1 )
+
+[node name="ItemSlot8" parent="." instance=ExtResource( 2 )]
+margin_left = 372.0
+margin_top = 124.0
+margin_right = 492.0
+margin_bottom = 244.0
+custom_styles/normal = SubResource( 1 )
+
+[connection signal="pressed" from="ItemSlot" to="ItemSlot" method="_on_ItemSlot_pressed"]
+[connection signal="pressed" from="ItemSlot2" to="ItemSlot2" method="_on_ItemSlot_pressed"]
+[connection signal="pressed" from="ItemSlot3" to="ItemSlot3" method="_on_ItemSlot_pressed"]
+[connection signal="pressed" from="ItemSlot4" to="ItemSlot4" method="_on_ItemSlot_pressed"]
+[connection signal="pressed" from="ItemSlot5" to="ItemSlot5" method="_on_ItemSlot_pressed"]
+[connection signal="pressed" from="ItemSlot6" to="ItemSlot6" method="_on_ItemSlot_pressed"]
+[connection signal="pressed" from="ItemSlot7" to="ItemSlot7" method="_on_ItemSlot_pressed"]
+[connection signal="pressed" from="ItemSlot8" to="ItemSlot8" method="_on_ItemSlot_pressed"]

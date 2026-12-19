@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://Interface/MiniStatCounter.tscn" type="PackedScene" id=1]
+[ext_resource path="res://Interface/gfx/Icons/HappyIcon.png" type="Texture" id=2]
+
+[node name="HappinessCounter" instance=ExtResource( 1 )]
+hint_tooltip = "Happiness : 
+Happiness controls your mood and help you perform certain activities better."
+
+[node name="TextureRect" parent="IconContainer" index="0"]
+margin_left = 8.0
+margin_right = -8.0
+hint_tooltip = "Happiness : 
+Happiness controls your mood and help you perform certain activities better."
+texture = ExtResource( 2 )
+stretch_mode = 6

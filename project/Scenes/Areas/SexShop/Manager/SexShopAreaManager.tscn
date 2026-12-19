@@ -1,0 +1,18 @@
+[gd_scene load_steps=2 format=2]
+
+[ext_resource path="res://Scenes/Areas/SexShop/Manager/SexShopAreaManager.gd" type="Script" id=1]
+
+[node name="SexShopAreaManager" type="Node2D" groups=[
+"sex_shop_area_manager",
+]]
+script = ExtResource( 1 )
+area_code = "5"
+area_name = "Sex Shop"
+default_area = "SexShopEntrance"
+GUID = "sex_shop_area_manager"
+locations = {
+"SexShopEntrance": "res://Scenes/Areas/SexShop/SexShopEntrance/SexShopEntranceScene.tscn",
+"SexShopShop": "res://Scenes/Areas/SexShop/SexShopShop/SexShopShopScene.tscn"
+}
+open_time = 9.0
+close_time = 24.0

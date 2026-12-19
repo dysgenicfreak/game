@@ -1,0 +1,50 @@
+extends PanelContainer
+
+var max_poses = 3
+var total_dems = 0
+var total_rights = 0
+
+
+func _ready() -> void :
+	$CenterContainer / PositionsSelector.visible = false
+	connect("visibility_changed", $CenterContainer / Hbox / ClientDemands, "populate")
+
+func open_selector(target):
+	$CenterContainer / PositionsSelector.visible = true
+	$CenterContainer / PositionsSelector / VBoxContainer / Selector.target = target
+
+
+func init(poss = 3):
+	GameData.emit_signal("show_ui", false)
+	self.max_poses = poss
+	$CenterContainer / Hbox / VBoxContainer / SexPositionsPicker.populate(max_poses)
+	
+
+
+func _on_StartButton_pressed() -> void :
+	
+	var ids = []
+	for button in $CenterContainer / Hbox / VBoxContainer / SexPositionsPicker.get_children():
+		if (button.is_valid()):
+			ids.append(button.get_scene())
+		else:
+			return
+	
+	_on_BackButton_pressed()
+	GameData.sex_scene_player().start_timeline(ids)
+	
+	var gnh_manager = GameData.get_area_manager("gnh")
+	if gnh_manager != null:
+		gnh_manager.current_sex_success_ratio = (total_rights / total_dems)
+	
+	Player.energy -= 5
+	GameData.emit_signal("update_counters")
+
+
+func _on_BackButton_pressed() -> void :
+	visible = false
+	GameData.emit_signal("show_ui", true)
+
+
+func _on_ExitBUtton_pressed():
+	$CenterContainer / PositionsSelector.visible = false

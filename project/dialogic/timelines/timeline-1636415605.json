@@ -1,0 +1,243 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/UniversalBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Hey, [CHAR_AMBER]!\nYour plants finally grew... Take a look at them."
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Oh Really?... let me see!\n....\nWait...\nIs this .... Weed?"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "OMG you're right!\nThis is not good... We need to get rid of it"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Why is that? I thought it was legal here"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Not anymore... They decided to ban it recently because of the increased crimes in the state"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "That doesn't make sense.\nIsn't that just gonna make people commit more crimes and use more dangerous drugs instead?"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Maybe... I dont know...\nI heard that people here mix it with other shit to make a much more powerful drug"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "What kind of drugs?"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I woud'nt know...\nSo..Are we burning the plant or not?"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Uhh...\nWait...I got an idea"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "What is it?"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Since weed is banned here...It's price should be higher right?"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I think so ... is that how it works.?"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "It must be...Think about it...\nIf there is a limited supply the value must go up."
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Sounds about right...So what is it that you are trying to say?"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Well... I was thinking instead of getting rid of the weed we got...\nMaybe we can sell it and make some money out of it."
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I dont know [CHAR_AMBER]...That doesn't seem right.. "
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Please [CHAR_PLAYER], My business is not going well...And I'm really desperate for money"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "What are you begging me for? .If you wanna sell it than feel free to do so.\n I was just giving you an advice"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Right... I guess I forgot to say that you're the one who's gonna sell it?"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "What? you wanna use me to sell your drugs?"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Ofcourse not...You'll get half!"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "You're kidding!"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Cmon [CHAR_PLAYER], you know this place better than me. Surely you can find some addicts willing to buy?"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "And what if I get into trouble?"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "You'r thinking too much...\nWhat's the worse that can happen?"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Oh I dont know ... Maybe be I'll end up in jail"
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "We're already in jail and this is our chance to get out."
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "That's not ..."
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Here...\nJust take this and try your luck"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Uhhhh.....Just so you know...If I get caught I'm snitching on you."
+		},
+		{
+			"character": "character-1633378811.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Fair enough!"
+		},
+		{
+			"call_node": {
+				"arguments": [
+
+				],
+				"method_name": "end_discover_weed",
+				"target_node_path": "/root/Game/Entities/Characters/Amber"
+			},
+			"event_id": "dialogic_042"
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1636415605.json",
+		"name": "amber_discover_weed"
+	}
+}

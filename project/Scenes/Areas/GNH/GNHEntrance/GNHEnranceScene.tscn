@@ -1,0 +1,217 @@
+[gd_scene load_steps=23 format=2]
+
+[ext_resource path="res://Scenes/Areas/GNH/GNHEntrance/GFX/gnh_entrance_bg.png" type="Texture" id=1]
+[ext_resource path="res://Scenes/Areas/GNH/GNHEntrance/GFX/Buttons/LanaButton.png" type="Texture" id=2]
+[ext_resource path="res://Scenes/Areas/GNH/GNHEntrance/GFX/Buttons/DininigButton.png" type="Texture" id=3]
+[ext_resource path="res://Scenes/Areas/GNH/GNHEntrance/GFX/Buttons/LanaButtonHover.png" type="Texture" id=4]
+[ext_resource path="res://Scenes/Areas/GNH/GNHEntrance/GFX/Buttons/DininigButtonHover.png" type="Texture" id=5]
+[ext_resource path="res://Scenes/Areas/GNH/GNHEntrance/GFX/LightLitEffect.png" type="Texture" id=6]
+[ext_resource path="res://Scenes/Areas/GNH/GNHEntrance/GFX/Buttons/StairsButtonHover.png" type="Texture" id=7]
+[ext_resource path="res://Scenes/Areas/GNH/GNHEntrance/GFX/Buttons/HotelElevatorButtonHover.png" type="Texture" id=8]
+[ext_resource path="res://Scenes/Areas/GNH/GNHEntrance/GFX/Buttons/HotelElevator.png" type="Texture" id=9]
+[ext_resource path="res://Scenes/Areas/Common/DetailedActionButton.tscn" type="PackedScene" id=10]
+[ext_resource path="res://Scripts/InteractiveTextureButton.gd" type="Script" id=11]
+[ext_resource path="res://Scenes/Areas/GNH/GNHEntrance/GFX/Buttons/StairsButton.png" type="Texture" id=12]
+[ext_resource path="res://Scenes/Areas/GNH/GNHEntrance/GFX/lightBulb.png" type="Texture" id=13]
+[ext_resource path="res://Scenes/Areas/GNH/GNHEntrance/GFX/FrontDesk.png" type="Texture" id=14]
+[ext_resource path="res://Scenes/Areas/GNH/GNHEntrance/GFX/Stairs.png" type="Texture" id=15]
+[ext_resource path="res://Scenes/Areas/Common/Gfx/spotlightmask.png" type="Texture" id=16]
+[ext_resource path="res://Scenes/Areas/GNH/GNHEntrance/GNHEnranceScene.gd" type="Script" id=17]
+[ext_resource path="res://Scenes/Areas/GNH/GNHEntrance/GFX/LightMaask.png" type="Texture" id=18]
+[ext_resource path="res://Scenes/Areas/GNH/GNHEntrance/Daylite.gd" type="Script" id=19]
+[ext_resource path="res://Scenes/Areas/Common/PawnController.gd" type="Script" id=20]
+[ext_resource path="res://Scenes/Areas/Common/WeedAddict.tscn" type="PackedScene" id=21]
+
+[sub_resource type="CanvasItemMaterial" id=1]
+blend_mode = 1
+
+[node name="GNHEnranceScene" type="Node2D"]
+script = ExtResource( 17 )
+location_name = "GNHEntrance"
+music_themes = [ "sexy1_theme", "sexy1_theme" ]
+
+[node name="Background" type="Node2D" parent="."]
+
+[node name="BG" type="TextureRect" parent="Background"]
+margin_right = 1920.0
+margin_bottom = 1080.0
+texture = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="CharButtons" type="Node2D" parent="Background"]
+
+[node name="LanaButton" type="Node2D" parent="Background/CharButtons"]
+script = ExtResource( 20 )
+
+[node name="idle" type="TextureButton" parent="Background/CharButtons/LanaButton"]
+margin_left = 1323.48
+margin_top = 323.567
+margin_right = 1419.48
+margin_bottom = 602.567
+texture_normal = ExtResource( 2 )
+texture_pressed = ExtResource( 2 )
+texture_hover = ExtResource( 4 )
+script = ExtResource( 11 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Reception"
+
+[node name="WeedAddict" parent="Background/CharButtons" instance=ExtResource( 21 )]
+position = Vector2( 415.31, 940.803 )
+scale = Vector2( -0.702, 0.695815 )
+z_index = 1
+my_area = 1
+
+[node name="FrontDesk" type="TextureRect" parent="Background"]
+margin_left = 858.818
+margin_top = 91.5557
+margin_right = 1715.82
+margin_bottom = 771.556
+mouse_filter = 2
+texture = ExtResource( 14 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Stairs" type="Sprite" parent="Background"]
+visible = false
+position = Vector2( 647.383, 430.166 )
+texture = ExtResource( 15 )
+
+[node name="Lamps" type="Node2D" parent="Background"]
+
+[node name="lightBulb" type="Sprite" parent="Background/Lamps"]
+position = Vector2( 944.022, 47.8893 )
+texture = ExtResource( 13 )
+
+[node name="lightBulb3" type="Sprite" parent="Background/Lamps"]
+position = Vector2( 1347.65, 197.569 )
+rotation = 0.00786621
+scale = Vector2( 0.766521, 0.766521 )
+texture = ExtResource( 13 )
+
+[node name="lightBulb2" type="Sprite" parent="Background/Lamps"]
+position = Vector2( 430.986, 157.711 )
+scale = Vector2( 0.774604, 0.774604 )
+texture = ExtResource( 13 )
+
+[node name="Daylite" type="Node2D" parent="Background"]
+script = ExtResource( 19 )
+
+[node name="On" type="Node2D" parent="Background/Daylite"]
+visible = false
+
+[node name="Off" type="Node2D" parent="Background/Daylite"]
+
+[node name="HaloLight2D" type="Sprite" parent="Background/Daylite/Off"]
+modulate = Color( 1, 1, 1, 0.164706 )
+material = SubResource( 1 )
+position = Vector2( 1341.83, 333.079 )
+scale = Vector2( 6.06536, 6.06536 )
+texture = ExtResource( 16 )
+offset = Vector2( 0.856445, 49.4759 )
+__meta__ = {
+"_editor_description_": "w"
+}
+
+[node name="HaloLight2D2" type="Sprite" parent="Background/Daylite/Off"]
+modulate = Color( 1, 1, 1, 0.164706 )
+material = SubResource( 1 )
+position = Vector2( 412.876, 240.184 )
+scale = Vector2( 6.06536, 6.06536 )
+texture = ExtResource( 16 )
+offset = Vector2( 0.856445, 49.4759 )
+__meta__ = {
+"_editor_description_": "w"
+}
+
+[node name="HaloLight2D3" type="Sprite" parent="Background/Daylite/Off"]
+modulate = Color( 1, 1, 1, 0.164706 )
+material = SubResource( 1 )
+position = Vector2( 916.307, 162.272 )
+scale = Vector2( 6.06536, 6.06536 )
+texture = ExtResource( 16 )
+offset = Vector2( 0.856445, 49.4759 )
+__meta__ = {
+"_editor_description_": "w"
+}
+
+[node name="LightMaask" type="TextureRect" parent="Background/Daylite/Off"]
+modulate = Color( 0.184314, 0.180392, 0.211765, 1 )
+margin_right = 1920.0
+margin_bottom = 1080.0
+mouse_filter = 2
+texture = ExtResource( 18 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="LightLitEffect" type="Sprite" parent="Background/Daylite/Off"]
+position = Vector2( 944.638, 49.8525 )
+texture = ExtResource( 6 )
+
+[node name="LightLitEffect3" type="Sprite" parent="Background/Daylite/Off"]
+position = Vector2( 1346.98, 199.044 )
+scale = Vector2( 0.77194, 0.77194 )
+texture = ExtResource( 6 )
+
+[node name="LightLitEffect2" type="Sprite" parent="Background/Daylite/Off"]
+position = Vector2( 428.81, 158.974 )
+scale = Vector2( 0.739087, 0.739087 )
+texture = ExtResource( 6 )
+
+[node name="StairssButton" type="TextureButton" parent="Background"]
+margin_left = 454.749
+margin_top = 363.644
+margin_right = 857.749
+margin_bottom = 804.644
+texture_normal = ExtResource( 12 )
+texture_pressed = ExtResource( 12 )
+texture_hover = ExtResource( 7 )
+script = ExtResource( 11 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Stairs"
+
+[node name="DinningButton" type="TextureButton" parent="Background"]
+margin_left = 1700.18
+margin_top = 271.589
+margin_right = 1914.18
+margin_bottom = 368.589
+texture_normal = ExtResource( 3 )
+texture_pressed = ExtResource( 3 )
+texture_hover = ExtResource( 5 )
+script = ExtResource( 11 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="ElevatorButton" type="TextureButton" parent="Background"]
+margin_left = 26.3876
+margin_top = 307.803
+margin_right = 254.388
+margin_bottom = 646.803
+texture_normal = ExtResource( 9 )
+texture_pressed = ExtResource( 9 )
+texture_hover = ExtResource( 8 )
+script = ExtResource( 11 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Elevator"
+
+[node name="ExitButton" parent="." instance=ExtResource( 10 )]
+margin_left = 519.797
+margin_top = 985.346
+margin_right = 919.797
+margin_bottom = 1045.35
+text = "Exit"
+[connection signal="pressed" from="Background/CharButtons/LanaButton/idle" to="." method="_on_LanaButton_pressed"]
+[connection signal="pressed" from="Background/StairssButton" to="." method="_on_StairssButton_pressed"]
+[connection signal="pressed" from="Background/DinningButton" to="." method="_on_DinningButton_pressed"]
+[connection signal="pressed" from="Background/ElevatorButton" to="." method="_on_ElevatorButton_pressed"]
+[connection signal="pressed" from="ExitButton" to="." method="_on_ExitButton_pressed"]

@@ -1,0 +1,20 @@
+{
+	"color": "#ffecff45",
+	"description": "Aurora is the most famous pornstar in the universe, she is also your idol.\nShe introdues you to the porn industry and gives you a general advice to\nwhat to do.",
+	"display_name": "",
+	"display_name_bool": false,
+	"id": "character-1628201818.json",
+	"mirror_portraits": false,
+	"name": "Aurora",
+	"nickname": "",
+	"nickname_bool": false,
+	"offset_x": 0,
+	"offset_y": 0,
+	"portraits": [
+		{
+			"name": "Default",
+			"path": "res://Dialogues/Characters/Aurora/idle_normal.png"
+		}
+	],
+	"scale": 100
+}

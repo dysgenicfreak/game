@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=2 format=2]
+
+[ext_resource path="res://Scripts/Classes/Outfit.gd" type="Script" id=1]
+
+[resource]
+script = ExtResource( 1 )
+id = 0
+outfit_group = "outfit0"
+max_colors = 0
+outfit_name = "Naked"
+outfit_price = 0
+type = -1
+patreon_only = false
+color_names = [ "Naked" ]
+presets = [ [ Color( 0, 0, 0, 1 ) ] ]

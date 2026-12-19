@@ -1,0 +1,33 @@
+{
+  "001":{
+    "Character": "reception",
+    "Expression": "neutral",
+    "Sentence": "You're an fbi informant, are you kidding me ?"
+  },
+  "002":{
+    "Character": "player",
+    "Expression": "neutral",
+    "Sentence": "Grow Up.... Ugh"
+  },
+  "003":{
+    "Character": "landlord",
+    "Expression": "neutral",
+    "Sentence": "Ofcourse i talk to the FBI"
+  },
+  "004":{
+    "Character": "landlord",
+    "Expression": "neutral",
+    "Sentence": "They know who I am ?"
+  },
+  "005":{
+    "Character": "landlord",
+    "Expression": "neutral",
+    "Sentence": "I never gave up anybody ...."
+  },
+  "006":{
+    "Character": "landlord",
+    "Expression": "neutral",
+    "Sentence": "Who wasn't going doing anyway"
+  }
+}
+ 

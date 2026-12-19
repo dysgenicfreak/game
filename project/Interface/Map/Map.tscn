@@ -1,0 +1,761 @@
+[gd_scene load_steps=49 format=2]
+
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/BarNormal.png" type="Texture" id=1]
+[ext_resource path="res://Interface/Map/CityAreaBaseButton.tscn" type="PackedScene" id=2]
+[ext_resource path="res://Interface/Map/Map.gd" type="Script" id=3]
+[ext_resource path="res://Interface/Map/PathPoint.gd" type="Script" id=4]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/BarHover.png" type="Texture" id=5]
+[ext_resource path="res://Interface/Map/PathTile.png" type="Texture" id=6]
+[ext_resource path="res://Interface/Map/Pathwalker.png" type="Texture" id=7]
+[ext_resource path="res://Interface/Map/Navigation.gd" type="Script" id=8]
+[ext_resource path="res://Interface/Map/Pathfinder.gd" type="Script" id=9]
+[ext_resource path="res://Interface/Map/AmbushPoint.tscn" type="PackedScene" id=10]
+[ext_resource path="res://Interface/Map/Portal.gd" type="Script" id=11]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/GNHDisabled.png" type="Texture" id=12]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/studio_hover.png" type="Texture" id=13]
+[ext_resource path="res://Interface/Map/ColorRect.gd" type="Script" id=14]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/BarDisabled.png" type="Texture" id=15]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/GNHNormal.png" type="Texture" id=16]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/GNHHover.png" type="Texture" id=17]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/GymNormal.png" type="Texture" id=18]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/SupermarketNormal.png" type="Texture" id=19]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/SupermarketDisabled.png" type="Texture" id=20]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/GymDisabled.png" type="Texture" id=21]
+[ext_resource path="res://Interface/Map/GFX/Map_ps.png" type="Texture" id=22]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/ClothesSHopDisabled.png" type="Texture" id=23]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/SupermarketHover.png" type="Texture" id=24]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/ClothesSHopHover.png" type="Texture" id=25]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/ClothesSHopNormal.png" type="Texture" id=26]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/GymHover.png" type="Texture" id=27]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/Studio_disabled.png" type="Texture" id=28]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/studio_normal.png" type="Texture" id=29]
+[ext_resource path="res://Interface/Map/WeedIcon.gd" type="Script" id=30]
+[ext_resource path="res://Resources/Items/Icons/cannabis_sativa_icon.png" type="Texture" id=31]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/SexShopNormal.png" type="Texture" id=32]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/SexShopHover.png" type="Texture" id=33]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/SexShopDisabled.png" type="Texture" id=34]
+
+[sub_resource type="Animation" id=1]
+resource_name = "upndown"
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( -0.5, -2 ),
+"update": 0,
+"values": [ Vector2( 0, 0 ), Vector2( 0, 6.54064 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+
+[sub_resource type="Animation" id=2]
+resource_name = "upndown"
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( -0.5, -2 ),
+"update": 0,
+"values": [ Vector2( 0, 0 ), Vector2( 0, 6.54064 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+
+[sub_resource type="Animation" id=3]
+resource_name = "upndown"
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( -0.5, -2 ),
+"update": 0,
+"values": [ Vector2( 0, 0 ), Vector2( 0, 6.54064 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+
+[sub_resource type="Animation" id=4]
+resource_name = "upndown"
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( -0.5, -2 ),
+"update": 0,
+"values": [ Vector2( 0, 0 ), Vector2( 0, 6.54064 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+
+[sub_resource type="Animation" id=5]
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( -0.5, -2 ),
+"update": 0,
+"values": [ Vector2( 0, 0 ), Vector2( 0, 6.54064 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+
+[sub_resource type="Animation" id=6]
+resource_name = "upndown"
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( -0.5, -2 ),
+"update": 0,
+"values": [ Vector2( 0, 0 ), Vector2( 0, 6.54064 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+
+[sub_resource type="Animation" id=7]
+resource_name = "upndown"
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( -0.5, -2 ),
+"update": 0,
+"values": [ Vector2( 0, 0 ), Vector2( 0, 6.54064 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+
+[sub_resource type="Animation" id=8]
+resource_name = "upndown"
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( -0.5, -2 ),
+"update": 0,
+"values": [ Vector2( 0, 0 ), Vector2( 0, 6.54064 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+
+[sub_resource type="NavigationPolygon" id=9]
+vertices = PoolVector2Array( 0, 0, 20, 0, 20, 20, 0, 20 )
+polygons = [ PoolIntArray( 0, 1, 2, 3 ) ]
+
+[sub_resource type="TileSet" id=10]
+0/name = "PathTile.png 0"
+0/texture = ExtResource( 6 )
+0/tex_offset = Vector2( 0, 0 )
+0/modulate = Color( 1, 1, 1, 1 )
+0/region = Rect2( 0, 0, 20, 20 )
+0/tile_mode = 0
+0/occluder_offset = Vector2( 0, 0 )
+0/navigation_offset = Vector2( 0, 0 )
+0/navigation = SubResource( 9 )
+0/shape_offset = Vector2( 0, 0 )
+0/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+0/shape_one_way = false
+0/shape_one_way_margin = 0.0
+0/shapes = [  ]
+0/z_index = 0
+1/name = "PathTile.png 1"
+1/texture = ExtResource( 6 )
+1/tex_offset = Vector2( 0, 0 )
+1/modulate = Color( 1, 1, 1, 1 )
+1/region = Rect2( 0, 0, 20, 20 )
+1/tile_mode = 0
+1/occluder_offset = Vector2( 0, 0 )
+1/navigation_offset = Vector2( 0, 0 )
+1/shape_offset = Vector2( 0, 0 )
+1/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+1/shape_one_way = false
+1/shape_one_way_margin = 0.0
+1/shapes = [  ]
+1/z_index = 0
+
+[sub_resource type="RectangleShape2D" id=11]
+extents = Vector2( 21.3425, 18.1085 )
+
+[sub_resource type="RectangleShape2D" id=12]
+extents = Vector2( 36.1962, 37 )
+
+[sub_resource type="Animation" id=13]
+resource_name = "daycycle"
+length = 24.0
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 12, 17.2, 20.2 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Color( 0.643137, 0.623529, 0.913725, 1 ), Color( 0.968627, 0.972549, 0.878431, 1 ), Color( 1, 0.984314, 0.733333, 1 ), Color( 1, 0.788235, 0.682353, 1 ) ]
+}
+
+[sub_resource type="Animation" id=14]
+resource_name = "New Anim"
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath("Sprite:scale")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 0.690482, 0.690482 ), Vector2( 0.724933, 0.724933 ) ]
+}
+
+[node name="CityMap" type="Node2D" groups=[
+"savable",
+]]
+script = ExtResource( 3 )
+__meta__ = {
+"_edit_horizontal_guides_": [ 376.364, 819.729 ],
+"_edit_vertical_guides_": [ 329.674, 1615.67, 868.936 ]
+}
+
+[node name="Map" type="Sprite" parent="."]
+z_index = -1
+texture = ExtResource( 22 )
+centered = false
+
+[node name="ButtonsContainer" type="Node2D" parent="."]
+__meta__ = {
+"_edit_lock_": true
+}
+
+[node name="HomeAreaButton" parent="ButtonsContainer" instance=ExtResource( 2 )]
+margin_left = 843.141
+margin_top = 834.529
+margin_right = 1120.14
+margin_bottom = 1022.53
+
+[node name="Indicator" parent="ButtonsContainer/HomeAreaButton" index="0"]
+position = Vector2( 135.92, 31.8394 )
+
+[node name="Position2D6" type="Position2D" parent="ButtonsContainer/HomeAreaButton" groups=[
+"area_point",
+]]
+position = Vector2( 146.271, 138.536 )
+script = ExtResource( 4 )
+
+[node name="BarAreaButton" parent="ButtonsContainer" instance=ExtResource( 2 )]
+margin_left = 303.241
+margin_top = 286.073
+margin_right = 482.241
+margin_bottom = 443.073
+texture_normal = ExtResource( 1 )
+texture_pressed = ExtResource( 1 )
+texture_hover = ExtResource( 5 )
+texture_disabled = ExtResource( 15 )
+area_code = 6
+
+[node name="Indicator" parent="ButtonsContainer/BarAreaButton" index="0"]
+position = Vector2( 86.3421, 15.4748 )
+
+[node name="AnimationPlayer" parent="ButtonsContainer/BarAreaButton/Indicator" index="0"]
+anims/upndown = SubResource( 1 )
+
+[node name="Position2D3" type="Position2D" parent="ButtonsContainer/BarAreaButton" groups=[
+"area_point",
+]]
+position = Vector2( 133.84, 139.229 )
+script = ExtResource( 4 )
+point_id = 6
+
+[node name="GNHAreaButton" parent="ButtonsContainer" instance=ExtResource( 2 )]
+margin_left = 996.992
+margin_top = 126.292
+margin_right = 1377.99
+margin_bottom = 561.292
+texture_normal = ExtResource( 16 )
+texture_pressed = ExtResource( 16 )
+texture_hover = ExtResource( 17 )
+texture_disabled = ExtResource( 12 )
+area_code = 1
+
+[node name="Indicator" parent="ButtonsContainer/GNHAreaButton" index="0"]
+position = Vector2( 188.212, 81.6404 )
+
+[node name="AnimationPlayer" parent="ButtonsContainer/GNHAreaButton/Indicator" index="0"]
+anims/upndown = SubResource( 2 )
+
+[node name="Position2D5" type="Position2D" parent="ButtonsContainer/GNHAreaButton" groups=[
+"area_point",
+]]
+position = Vector2( 188.703, 422.709 )
+script = ExtResource( 4 )
+point_id = 1
+
+[node name="PhotoStudioAreaButton" parent="ButtonsContainer" instance=ExtResource( 2 )]
+margin_left = -0.397148
+margin_top = 811.813
+margin_right = 221.603
+margin_bottom = 987.813
+texture_normal = ExtResource( 29 )
+texture_pressed = ExtResource( 29 )
+texture_hover = ExtResource( 13 )
+texture_disabled = ExtResource( 28 )
+area_code = 10
+
+[node name="Indicator" parent="ButtonsContainer/PhotoStudioAreaButton" index="0"]
+position = Vector2( 151.191, 47.6946 )
+offset = Vector2( 0, 1.85404 )
+
+[node name="AnimationPlayer" parent="ButtonsContainer/PhotoStudioAreaButton/Indicator" index="0"]
+anims/upndown = SubResource( 3 )
+
+[node name="Position2D7" type="Position2D" parent="ButtonsContainer/PhotoStudioAreaButton" groups=[
+"area_point",
+]]
+position = Vector2( 153.346, 128.899 )
+script = ExtResource( 4 )
+point_id = 10
+
+[node name="GymAreaButton" parent="ButtonsContainer" instance=ExtResource( 2 )]
+margin_left = 195.197
+margin_top = 537.499
+margin_right = 485.197
+margin_bottom = 741.499
+texture_normal = ExtResource( 18 )
+texture_pressed = ExtResource( 18 )
+texture_hover = ExtResource( 27 )
+texture_disabled = ExtResource( 21 )
+area_code = 2
+
+[node name="Indicator" parent="ButtonsContainer/GymAreaButton" index="0"]
+position = Vector2( 138.823, 34.6767 )
+offset = Vector2( 0, 1.85404 )
+
+[node name="AnimationPlayer" parent="ButtonsContainer/GymAreaButton/Indicator" index="0"]
+anims/upndown = SubResource( 4 )
+
+[node name="Position2D1" type="Position2D" parent="ButtonsContainer/GymAreaButton" groups=[
+"area_point",
+]]
+position = Vector2( 145.165, 177.003 )
+script = ExtResource( 4 )
+point_id = 2
+
+[node name="SexShopAreaButton" parent="ButtonsContainer" instance=ExtResource( 2 )]
+margin_left = 529.469
+margin_top = 249.455
+margin_right = 806.469
+margin_bottom = 463.455
+rect_scale = Vector2( 0.919087, 0.919087 )
+texture_normal = ExtResource( 32 )
+texture_pressed = ExtResource( 32 )
+texture_hover = ExtResource( 33 )
+texture_disabled = ExtResource( 34 )
+area_code = 5
+
+[node name="Indicator" parent="ButtonsContainer/SexShopAreaButton" index="0"]
+position = Vector2( 132.433, 15.7084 )
+offset = Vector2( 0, 1.85404 )
+
+[node name="AnimationPlayer" parent="ButtonsContainer/SexShopAreaButton/Indicator" index="0"]
+anims/upndown = SubResource( 5 )
+
+[node name="Position2D4" type="Position2D" parent="ButtonsContainer/SexShopAreaButton" groups=[
+"area_point",
+]]
+position = Vector2( 214.458, 154.765 )
+script = ExtResource( 4 )
+point_id = 5
+
+[node name="ClothesShopAreaButton" parent="ButtonsContainer" instance=ExtResource( 2 )]
+margin_left = 230.367
+margin_top = 825.023
+margin_right = 507.367
+margin_bottom = 1013.02
+texture_normal = ExtResource( 26 )
+texture_pressed = ExtResource( 26 )
+texture_hover = ExtResource( 25 )
+texture_disabled = ExtResource( 23 )
+area_code = 7
+
+[node name="Indicator" parent="ButtonsContainer/ClothesShopAreaButton" index="0"]
+position = Vector2( 112.957, 20.661 )
+
+[node name="AnimationPlayer" parent="ButtonsContainer/ClothesShopAreaButton/Indicator" index="0"]
+anims/upndown = SubResource( 6 )
+
+[node name="Position2D2" type="Position2D" parent="ButtonsContainer/ClothesShopAreaButton" groups=[
+"area_point",
+]]
+position = Vector2( 200.039, 140.392 )
+script = ExtResource( 4 )
+point_id = 7
+
+[node name="SuperMarketAreaButton2" parent="ButtonsContainer" instance=ExtResource( 2 )]
+margin_left = 1597.75
+margin_top = 505.591
+margin_right = 1921.75
+margin_bottom = 695.591
+texture_normal = ExtResource( 19 )
+texture_pressed = ExtResource( 19 )
+texture_hover = ExtResource( 24 )
+texture_disabled = ExtResource( 20 )
+area_code = 3
+
+[node name="Indicator" parent="ButtonsContainer/SuperMarketAreaButton2" index="0"]
+position = Vector2( 155.907, 28.1941 )
+offset = Vector2( 0, 1.85404 )
+
+[node name="AnimationPlayer" parent="ButtonsContainer/SuperMarketAreaButton2/Indicator" index="0"]
+anims/upndown = SubResource( 7 )
+
+[node name="Position2D8" type="Position2D" parent="ButtonsContainer/SuperMarketAreaButton2" groups=[
+"area_point",
+]]
+position = Vector2( 161.81, 164.676 )
+script = ExtResource( 4 )
+point_id = 3
+
+[node name="PharmacyAreaButton3" parent="ButtonsContainer" instance=ExtResource( 2 )]
+margin_left = -376.684
+margin_top = -134.991
+margin_right = -99.6838
+margin_bottom = 53.0088
+area_code = 8
+
+[node name="Indicator" parent="ButtonsContainer/PharmacyAreaButton3" index="0"]
+position = Vector2( 0, -97.6542 )
+offset = Vector2( 0, 1.85404 )
+
+[node name="AnimationPlayer" parent="ButtonsContainer/PharmacyAreaButton3/Indicator" index="0"]
+anims/upndown = SubResource( 8 )
+
+[node name="Position2D9" type="Position2D" parent="ButtonsContainer/PharmacyAreaButton3" groups=[
+"area_point",
+]]
+position = Vector2( 1566.48, 305.359 )
+script = ExtResource( 4 )
+point_id = 8
+
+[node name="Navigation" type="Node2D" parent="."]
+script = ExtResource( 8 )
+__meta__ = {
+"_edit_lock_": true
+}
+
+[node name="Navigation2D" type="Navigation2D" parent="Navigation"]
+
+[node name="NavigationTileMap" type="TileMap" parent="Navigation/Navigation2D"]
+z_index = -10
+z_as_relative = false
+tile_set = SubResource( 10 )
+cell_size = Vector2( 20, 20 )
+cell_quadrant_size = 1
+format = 1
+tile_data = PoolIntArray( 13, 0, 0, 14, 0, 0, 40, 0, 0, 41, 0, 0, 65549, 0, 0, 65550, 0, 0, 65576, 0, 0, 65577, 0, 0, 131085, 0, 0, 131086, 0, 0, 131112, 0, 0, 131113, 0, 0, 196621, 0, 0, 196622, 0, 0, 196648, 0, 0, 196649, 0, 0, 262157, 0, 0, 262158, 0, 0, 262184, 0, 0, 262185, 0, 0, 327693, 0, 0, 327694, 0, 0, 327720, 0, 0, 327721, 0, 0, 393229, 0, 0, 393230, 0, 0, 393256, 0, 0, 393257, 0, 0, 458765, 0, 0, 458766, 0, 0, 458792, 0, 0, 458793, 0, 0, 524301, 0, 0, 524302, 0, 0, 524328, 0, 0, 524329, 0, 0, 589837, 0, 0, 589838, 0, 0, 589864, 0, 0, 589865, 0, 0, 655373, 0, 0, 655374, 0, 0, 655400, 0, 0, 655401, 0, 0, 720909, 0, 0, 720910, 0, 0, 720936, 0, 0, 720937, 0, 0, 786445, 0, 0, 786446, 0, 0, 786472, 0, 0, 786473, 0, 0, 851981, 0, 0, 851982, 0, 0, 852008, 0, 0, 852009, 0, 0, 917517, 0, 0, 917518, 0, 0, 917544, 0, 0, 917545, 0, 0, 983053, 0, 0, 983054, 0, 0, 983080, 0, 0, 983081, 0, 0, 1048589, 0, 0, 1048590, 0, 0, 1048616, 0, 0, 1048617, 0, 0, 1114125, 0, 0, 1114126, 0, 0, 1114152, 0, 0, 1114153, 0, 0, 1179661, 0, 0, 1179662, 0, 0, 1179688, 0, 0, 1179689, 0, 0, 1245197, 0, 0, 1245198, 0, 0, 1245220, 0, 0, 1245224, 0, 0, 1245225, 0, 0, 1310733, 0, 0, 1310734, 0, 0, 1310741, 0, 0, 1310756, 0, 0, 1310760, 0, 0, 1310761, 0, 0, 1376269, 0, 0, 1376270, 0, 0, 1376277, 0, 0, 1376292, 0, 0, 1376296, 0, 0, 1376297, 0, 0, 1441805, 0, 0, 1441806, 0, 0, 1441813, 0, 0, 1441828, 0, 0, 1441832, 0, 0, 1441833, 0, 0, 1441868, 0, 0, 1441869, 0, 0, 1441870, 0, 0, 1441871, 0, 0, 1441872, 0, 0, 1441873, 0, 0, 1441874, 0, 0, 1441875, 0, 0, 1441876, 0, 0, 1441877, 0, 0, 1441878, 0, 0, 1441879, 0, 0, 1507328, 0, 0, 1507329, 0, 0, 1507330, 0, 0, 1507331, 0, 0, 1507332, 0, 0, 1507333, 0, 0, 1507334, 0, 0, 1507335, 0, 0, 1507336, 0, 0, 1507337, 0, 0, 1507338, 0, 0, 1507339, 0, 0, 1507340, 0, 0, 1507341, 0, 0, 1507342, 0, 0, 1507343, 0, 0, 1507344, 0, 0, 1507345, 0, 0, 1507346, 0, 0, 1507347, 0, 0, 1507348, 0, 0, 1507349, 0, 0, 1507350, 0, 0, 1507351, 0, 0, 1507352, 0, 0, 1507353, 0, 0, 1507354, 0, 0, 1507355, 0, 0, 1507356, 0, 0, 1507357, 0, 0, 1507358, 0, 0, 1507359, 0, 0, 1507360, 0, 0, 1507361, 0, 0, 1507362, 0, 0, 1507363, 0, 0, 1507364, 0, 0, 1507365, 0, 0, 1507366, 0, 0, 1507367, 0, 0, 1507368, 0, 0, 1507369, 0, 0, 1507404, 0, 0, 1507405, 0, 0, 1507406, 0, 0, 1507407, 0, 0, 1507408, 0, 0, 1507409, 0, 0, 1507410, 0, 0, 1507411, 0, 0, 1507412, 0, 0, 1507413, 0, 0, 1507414, 0, 0, 1507415, 0, 0, 1572864, 0, 0, 1572865, 0, 0, 1572866, 0, 0, 1572867, 0, 0, 1572868, 0, 0, 1572869, 0, 0, 1572870, 0, 0, 1572871, 0, 0, 1572872, 0, 0, 1572873, 0, 0, 1572874, 0, 0, 1572875, 0, 0, 1572876, 0, 0, 1572877, 0, 0, 1572878, 0, 0, 1572879, 0, 0, 1572880, 0, 0, 1572881, 0, 0, 1572882, 0, 0, 1572883, 0, 0, 1572884, 0, 0, 1572885, 0, 0, 1572886, 0, 0, 1572887, 0, 0, 1572888, 0, 0, 1572889, 0, 0, 1572890, 0, 0, 1572891, 0, 0, 1572892, 0, 0, 1572893, 0, 0, 1572894, 0, 0, 1572895, 0, 0, 1572896, 0, 0, 1572897, 0, 0, 1572898, 0, 0, 1572899, 0, 0, 1572900, 0, 0, 1572901, 0, 0, 1572902, 0, 0, 1572903, 0, 0, 1572904, 0, 0, 1572905, 0, 0, 1572940, 0, 0, 1572941, 0, 0, 1638424, 0, 0, 1638425, 0, 0, 1638440, 0, 0, 1638441, 0, 0, 1638459, 0, 0, 1638476, 0, 0, 1638477, 0, 0, 1703960, 0, 0, 1703961, 0, 0, 1703976, 0, 0, 1703977, 0, 0, 1703995, 0, 0, 1704012, 0, 0, 1704013, 0, 0, 1769496, 0, 0, 1769497, 0, 0, 1769512, 0, 0, 1769513, 0, 0, 1769531, 0, 0, 1769548, 0, 0, 1769549, 0, 0, 1835032, 0, 0, 1835033, 0, 0, 1835048, 0, 0, 1835049, 0, 0, 1835067, 0, 0, 1835084, 0, 0, 1835085, 0, 0, 1900568, 0, 0, 1900569, 0, 0, 1900584, 0, 0, 1900585, 0, 0, 1900586, 0, 0, 1900587, 0, 0, 1900588, 0, 0, 1900589, 0, 0, 1900590, 0, 0, 1900591, 0, 0, 1900592, 0, 0, 1900593, 0, 0, 1900594, 0, 0, 1900595, 0, 0, 1900596, 0, 0, 1900597, 0, 0, 1900598, 0, 0, 1900599, 0, 0, 1900600, 0, 0, 1900601, 0, 0, 1900602, 0, 0, 1900603, 0, 0, 1900604, 0, 0, 1900605, 0, 0, 1900606, 0, 0, 1900607, 0, 0, 1900608, 0, 0, 1900609, 0, 0, 1900610, 0, 0, 1900611, 0, 0, 1900612, 0, 0, 1900613, 0, 0, 1900614, 0, 0, 1900615, 0, 0, 1900616, 0, 0, 1900617, 0, 0, 1900618, 0, 0, 1900619, 0, 0, 1900620, 0, 0, 1900621, 0, 0, 1966104, 0, 0, 1966105, 0, 0, 1966120, 0, 0, 1966121, 0, 0, 1966122, 0, 0, 1966123, 0, 0, 1966124, 0, 0, 1966125, 0, 0, 1966126, 0, 0, 1966127, 0, 0, 1966128, 0, 0, 1966129, 0, 0, 1966130, 0, 0, 1966131, 0, 0, 1966132, 0, 0, 1966133, 0, 0, 1966134, 0, 0, 1966135, 0, 0, 1966136, 0, 0, 1966137, 0, 0, 1966138, 0, 0, 1966139, 0, 0, 1966140, 0, 0, 1966141, 0, 0, 1966142, 0, 0, 1966143, 0, 0, 1966144, 0, 0, 1966145, 0, 0, 1966146, 0, 0, 1966147, 0, 0, 1966148, 0, 0, 1966149, 0, 0, 1966150, 0, 0, 1966151, 0, 0, 1966152, 0, 0, 1966153, 0, 0, 1966154, 0, 0, 1966155, 0, 0, 1966156, 0, 0, 1966157, 0, 0, 2031640, 0, 0, 2031641, 0, 0, 2031656, 0, 0, 2031657, 0, 0, 2031692, 0, 0, 2031693, 0, 0, 2097168, 0, 0, 2097169, 0, 0, 2097176, 0, 0, 2097177, 0, 0, 2097192, 0, 0, 2097193, 0, 0, 2097228, 0, 0, 2097229, 0, 0, 2097239, 0, 0, 2097240, 0, 0, 2162704, 0, 0, 2162705, 0, 0, 2162712, 0, 0, 2162713, 0, 0, 2162728, 0, 0, 2162729, 0, 0, 2162764, 0, 0, 2162765, 0, 0, 2162775, 0, 0, 2162776, 0, 0, 2228240, 0, 0, 2228241, 0, 0, 2228248, 0, 0, 2228249, 0, 0, 2228264, 0, 0, 2228265, 0, 0, 2228300, 0, 0, 2228301, 0, 0, 2228311, 0, 0, 2228312, 0, 0, 2293776, 0, 0, 2293777, 0, 0, 2293784, 0, 0, 2293785, 0, 0, 2293800, 0, 0, 2293801, 0, 0, 2293836, 0, 0, 2293837, 0, 0, 2293847, 0, 0, 2293848, 0, 0, 2359312, 0, 0, 2359313, 0, 0, 2359320, 0, 0, 2359321, 0, 0, 2359336, 0, 0, 2359337, 0, 0, 2359372, 0, 0, 2359373, 0, 0, 2359374, 0, 0, 2359375, 0, 0, 2359376, 0, 0, 2359377, 0, 0, 2359378, 0, 0, 2359379, 0, 0, 2359380, 0, 0, 2359381, 0, 0, 2359382, 0, 0, 2359383, 0, 0, 2359384, 0, 0, 2359385, 0, 0, 2359386, 0, 0, 2359387, 0, 0, 2359388, 0, 0, 2359389, 0, 0, 2359390, 0, 0, 2359391, 0, 0, 2424848, 0, 0, 2424849, 0, 0, 2424856, 0, 0, 2424857, 0, 0, 2424872, 0, 0, 2424873, 0, 0, 2424908, 0, 0, 2424909, 0, 0, 2424910, 0, 0, 2424911, 0, 0, 2424912, 0, 0, 2424913, 0, 0, 2424914, 0, 0, 2424915, 0, 0, 2424916, 0, 0, 2424917, 0, 0, 2424918, 0, 0, 2424919, 0, 0, 2424920, 0, 0, 2424921, 0, 0, 2424922, 0, 0, 2424923, 0, 0, 2424924, 0, 0, 2424925, 0, 0, 2424926, 0, 0, 2424927, 0, 0, 2490368, 0, 0, 2490369, 0, 0, 2490370, 0, 0, 2490371, 0, 0, 2490372, 0, 0, 2490373, 0, 0, 2490374, 0, 0, 2490375, 0, 0, 2490376, 0, 0, 2490377, 0, 0, 2490378, 0, 0, 2490379, 0, 0, 2490380, 0, 0, 2490381, 0, 0, 2490382, 0, 0, 2490383, 0, 0, 2490384, 0, 0, 2490385, 0, 0, 2490386, 0, 0, 2490387, 0, 0, 2490388, 0, 0, 2490389, 0, 0, 2490390, 0, 0, 2490391, 0, 0, 2490392, 0, 0, 2490393, 0, 0, 2490408, 0, 0, 2490409, 0, 0, 2490444, 0, 0, 2490445, 0, 0, 2555928, 0, 0, 2555929, 0, 0, 2555944, 0, 0, 2555945, 0, 0, 2555980, 0, 0, 2555981, 0, 0, 2621464, 0, 0, 2621465, 0, 0, 2621466, 0, 0, 2621467, 0, 0, 2621468, 0, 0, 2621469, 0, 0, 2621470, 0, 0, 2621471, 0, 0, 2621472, 0, 0, 2621473, 0, 0, 2621474, 0, 0, 2621475, 0, 0, 2621476, 0, 0, 2621477, 0, 0, 2621478, 0, 0, 2621479, 0, 0, 2621480, 0, 0, 2621481, 0, 0, 2621482, 0, 0, 2621483, 0, 0, 2621484, 0, 0, 2621485, 0, 0, 2621486, 0, 0, 2621487, 0, 0, 2621488, 0, 0, 2621489, 0, 0, 2621490, 0, 0, 2621491, 0, 0, 2621492, 0, 0, 2621493, 0, 0, 2621494, 0, 0, 2621495, 0, 0, 2621496, 0, 0, 2621497, 0, 0, 2621498, 0, 0, 2621499, 0, 0, 2621500, 0, 0, 2621501, 0, 0, 2621502, 0, 0, 2621503, 0, 0, 2621504, 0, 0, 2621505, 0, 0, 2621506, 0, 0, 2621507, 0, 0, 2621508, 0, 0, 2621509, 0, 0, 2621510, 0, 0, 2621511, 0, 0, 2621512, 0, 0, 2621513, 0, 0, 2621514, 0, 0, 2621515, 0, 0, 2621516, 0, 0, 2621517, 0, 0, 2687000, 0, 0, 2687001, 0, 0, 2687002, 0, 0, 2687003, 0, 0, 2687004, 0, 0, 2687005, 0, 0, 2687006, 0, 0, 2687007, 0, 0, 2687008, 0, 0, 2687009, 0, 0, 2687010, 0, 0, 2687011, 0, 0, 2687012, 0, 0, 2687013, 0, 0, 2687014, 0, 0, 2687015, 0, 0, 2687016, 0, 0, 2687017, 0, 0, 2687018, 0, 0, 2687019, 0, 0, 2687020, 0, 0, 2687021, 0, 0, 2687022, 0, 0, 2687023, 0, 0, 2687024, 0, 0, 2687025, 0, 0, 2687026, 0, 0, 2687027, 0, 0, 2687028, 0, 0, 2687029, 0, 0, 2687030, 0, 0, 2687031, 0, 0, 2687032, 0, 0, 2687033, 0, 0, 2687034, 0, 0, 2687035, 0, 0, 2687036, 0, 0, 2687037, 0, 0, 2687038, 0, 0, 2687039, 0, 0, 2687040, 0, 0, 2687041, 0, 0, 2687042, 0, 0, 2687043, 0, 0, 2687044, 0, 0, 2687045, 0, 0, 2687046, 0, 0, 2687047, 0, 0, 2687048, 0, 0, 2687049, 0, 0, 2687050, 0, 0, 2687051, 0, 0, 2687052, 0, 0, 2687053, 0, 0, 2752536, 0, 0, 2752537, 0, 0, 2752550, 0, 0, 2752588, 0, 0, 2752589, 0, 0, 2818072, 0, 0, 2818073, 0, 0, 2818086, 0, 0, 2818124, 0, 0, 2818125, 0, 0, 2883608, 0, 0, 2883609, 0, 0, 2883622, 0, 0, 2883660, 0, 0, 2883661, 0, 0, 2949144, 0, 0, 2949145, 0, 0, 2949158, 0, 0, 2949196, 0, 0, 2949197, 0, 0, 3014680, 0, 0, 3014681, 0, 0, 3014694, 0, 0, 3014732, 0, 0, 3014733, 0, 0, 3080196, 0, 0, 3080197, 0, 0, 3080212, 0, 0, 3080213, 0, 0, 3080216, 0, 0, 3080217, 0, 0, 3080230, 0, 0, 3080268, 0, 0, 3080269, 0, 0, 3145732, 0, 0, 3145733, 0, 0, 3145749, 0, 0, 3145752, 0, 0, 3145753, 0, 0, 3145766, 0, 0, 3145777, 0, 0, 3145804, 0, 0, 3145805, 0, 0, 3211269, 0, 0, 3211285, 0, 0, 3211288, 0, 0, 3211289, 0, 0, 3211302, 0, 0, 3211313, 0, 0, 3211340, 0, 0, 3211341, 0, 0, 3276800, 0, 0, 3276801, 0, 0, 3276802, 0, 0, 3276803, 0, 0, 3276804, 0, 0, 3276805, 0, 0, 3276806, 0, 0, 3276807, 0, 0, 3276808, 0, 0, 3276809, 0, 0, 3276810, 0, 0, 3276811, 0, 0, 3276812, 0, 0, 3276813, 0, 0, 3276814, 0, 0, 3276815, 0, 0, 3276816, 0, 0, 3276817, 0, 0, 3276818, 0, 0, 3276819, 0, 0, 3276820, 0, 0, 3276821, 0, 0, 3276822, 0, 0, 3276823, 0, 0, 3276824, 0, 0, 3276825, 0, 0, 3276838, 0, 0, 3276849, 0, 0, 3276876, 0, 0, 3276877, 0, 0, 3342360, 0, 0, 3342361, 0, 0, 3342362, 0, 0, 3342363, 0, 0, 3342364, 0, 0, 3342365, 0, 0, 3342366, 0, 0, 3342367, 0, 0, 3342368, 0, 0, 3342369, 0, 0, 3342370, 0, 0, 3342371, 0, 0, 3342372, 0, 0, 3342373, 0, 0, 3342374, 0, 0, 3342375, 0, 0, 3342376, 0, 0, 3342377, 0, 0, 3342378, 0, 0, 3342379, 0, 0, 3342380, 0, 0, 3342381, 0, 0, 3342382, 0, 0, 3342383, 0, 0, 3342384, 0, 0, 3342385, 0, 0, 3342386, 0, 0, 3342387, 0, 0, 3342388, 0, 0, 3342389, 0, 0, 3342390, 0, 0, 3342391, 0, 0, 3342392, 0, 0, 3342393, 0, 0, 3342394, 0, 0, 3342395, 0, 0, 3342396, 0, 0, 3342397, 0, 0, 3342398, 0, 0, 3342399, 0, 0, 3342400, 0, 0, 3342401, 0, 0, 3342402, 0, 0, 3342403, 0, 0, 3342404, 0, 0, 3342405, 0, 0, 3342406, 0, 0, 3342407, 0, 0, 3342408, 0, 0, 3342409, 0, 0, 3342410, 0, 0, 3342411, 0, 0, 3342412, 0, 0, 3342413, 0, 0, 3407896, 0, 0, 3407897, 0, 0, 3407948, 0, 0, 3407949, 0, 0, 3473432, 0, 0, 3473433, 0, 0, 3473484, 0, 0, 3473485, 0, 0 )
+
+[node name="Line2D" type="Line2D" parent="Navigation"]
+
+[node name="Pathwalker" type="Area2D" parent="Navigation"]
+position = Vector2( 765.93, 819.84 )
+z_index = 10
+script = ExtResource( 9 )
+
+[node name="Sprite" type="Sprite" parent="Navigation/Pathwalker"]
+scale = Vector2( 0.5, 0.5 )
+texture = ExtResource( 7 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Navigation/Pathwalker"]
+shape = SubResource( 11 )
+
+[node name="Portals" type="Node2D" parent="."]
+__meta__ = {
+"_edit_lock_": true
+}
+
+[node name="SexShop" type="Area2D" parent="Portals" groups=[
+"area_body",
+]]
+position = Vector2( 728.389, 409.978 )
+script = ExtResource( 11 )
+building_id = 5
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Portals/SexShop"]
+position = Vector2( 2.62207, -14.9831 )
+shape = SubResource( 12 )
+
+[node name="GNH" type="Area2D" parent="Portals" groups=[
+"area_body",
+]]
+position = Vector2( 1188.43, 521.56 )
+script = ExtResource( 11 )
+building_id = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Portals/GNH"]
+shape = SubResource( 12 )
+
+[node name="Pharmacy" type="Area2D" parent="Portals" groups=[
+"area_body",
+]]
+position = Vector2( 1569, 300.523 )
+script = ExtResource( 11 )
+building_id = 8
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Portals/Pharmacy"]
+position = Vector2( 0.374512, -7.20605 )
+shape = SubResource( 12 )
+
+[node name="Cinema" type="Area2D" parent="Portals" groups=[
+"area_body",
+]]
+position = Vector2( 1437.25, 481.487 )
+script = ExtResource( 11 )
+building_id = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Portals/Cinema"]
+position = Vector2( 0, -1.5874 )
+shape = SubResource( 12 )
+
+[node name="Supermarket" type="Area2D" parent="Portals" groups=[
+"area_body",
+]]
+position = Vector2( 1758.85, 664.973 )
+script = ExtResource( 11 )
+building_id = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Portals/Supermarket"]
+shape = SubResource( 12 )
+
+[node name="PhotoStudio" type="Area2D" parent="Portals" groups=[
+"area_body",
+]]
+position = Vector2( 107.813, 949.746 )
+script = ExtResource( 11 )
+building_id = 10
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Portals/PhotoStudio"]
+position = Vector2( 0, -7.57269 )
+shape = SubResource( 12 )
+
+[node name="Home" type="Area2D" parent="Portals" groups=[
+"area_body",
+]]
+position = Vector2( 984.95, 977.68 )
+script = ExtResource( 11 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Portals/Home"]
+position = Vector2( 7.07904, -13.6862 )
+shape = SubResource( 12 )
+
+[node name="Bar" type="Area2D" parent="Portals" groups=[
+"area_body",
+]]
+position = Vector2( 439.064, 408.589 )
+script = ExtResource( 11 )
+building_id = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Portals/Bar"]
+shape = SubResource( 12 )
+
+[node name="ClothesStore" type="Area2D" parent="Portals" groups=[
+"area_body",
+]]
+position = Vector2( 412.141, 930.392 )
+script = ExtResource( 11 )
+building_id = 7
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Portals/ClothesStore"]
+shape = SubResource( 12 )
+
+[node name="Gym" type="Area2D" parent="Portals" groups=[
+"area_body",
+]]
+position = Vector2( 349.132, 691.52 )
+script = ExtResource( 11 )
+building_id = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Portals/Gym"]
+position = Vector2( -11.0538, 0 )
+shape = SubResource( 12 )
+
+[node name="Ambush" type="Node2D" parent="."]
+__meta__ = {
+"_edit_lock_": true
+}
+
+[node name="AmbushPoint" parent="Ambush" instance=ExtResource( 10 )]
+position = Vector2( 916.29, 599.345 )
+
+[node name="AmbushPoint6" parent="Ambush" instance=ExtResource( 10 )]
+position = Vector2( 496.466, 545.702 )
+
+[node name="AmbushPoint7" parent="Ambush" instance=ExtResource( 10 )]
+position = Vector2( 626.082, 817.635 )
+
+[node name="AmbushPoint8" parent="Ambush" instance=ExtResource( 10 )]
+position = Vector2( 1287.66, 814.348 )
+
+[node name="AmbushPoint9" parent="Ambush" instance=ExtResource( 10 )]
+position = Vector2( 1538.55, 600.441 )
+
+[node name="CanvasModualte" type="CanvasModulate" parent="."]
+color = Color( 0.891887, 0.890262, 0.886752, 1 )
+script = ExtResource( 14 )
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="CanvasModualte"]
+autoplay = "daycycle"
+anims/daycycle = SubResource( 13 )
+
+[node name="WeedIcon" type="Node2D" parent="."]
+script = ExtResource( 30 )
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="WeedIcon"]
+autoplay = "New Anim"
+"anims/New Anim" = SubResource( 14 )
+
+[node name="Sprite" type="Sprite" parent="WeedIcon"]
+scale = Vector2( 0.69369, 0.69369 )
+texture = ExtResource( 31 )
+[connection signal="find_path" from="." to="." method="_on_CityMap_find_path"]
+[connection signal="area_entered" from="Navigation/Pathwalker" to="Navigation" method="_on_Pathwalker_area_entered"]
+
+[editable path="ButtonsContainer/HomeAreaButton"]
+
+[editable path="ButtonsContainer/BarAreaButton"]
+
+[editable path="ButtonsContainer/GNHAreaButton"]
+
+[editable path="ButtonsContainer/PhotoStudioAreaButton"]
+
+[editable path="ButtonsContainer/GymAreaButton"]
+
+[editable path="ButtonsContainer/SexShopAreaButton"]
+
+[editable path="ButtonsContainer/ClothesShopAreaButton"]
+
+[editable path="ButtonsContainer/SuperMarketAreaButton2"]
+
+[editable path="ButtonsContainer/PharmacyAreaButton3"]

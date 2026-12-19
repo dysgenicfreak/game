@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://Dialogues/DialogueLoader.gd" type="Script" id=1]
+[ext_resource path="res://Common/TransitionManager/TransitionManager.tscn" type="PackedScene" id=2]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource( 1 )
+dialogue_json_path = "res://Dialogues/Resources/Conversations/Tests/dialogue_1.json"
+
+[node name="TransitionManager" parent="." instance=ExtResource( 2 )]

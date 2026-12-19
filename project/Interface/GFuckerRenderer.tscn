@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://GFuckerRenderer.gd" type="Script" id=1]
+[ext_resource path="res://CustomCharacter/CharacterFrontView1.tscn" type="PackedScene" id=2]
+
+[sub_resource type="StyleBoxFlat" id=1]
+bg_color = Color( 0.76, 0.948, 1, 1 )
+
+[node name="GFuckerRenderer" type="PanelContainer"]
+margin_right = 14.0
+margin_bottom = 14.0
+rect_min_size = Vector2( 140, 140 )
+rect_clip_content = true
+custom_styles/panel = SubResource( 1 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="character" parent="." instance=ExtResource( 2 )]
+position = Vector2( -372.763, 3.07498 )
+rotation = 0.044924
+scale = Vector2( 0.495327, 0.495327 )
+z_index = 50

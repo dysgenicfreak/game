@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=2]
+
+[ext_resource path="res://Dialogues/Characters/Addict/AddictSO.png" type="Texture" id=1]
+
+[node name="AddictDialogueChartacter" type="Node2D"]
+position = Vector2( 0, 20.1815 )
+scale = Vector2( 0.744769, 0.744769 )
+
+[node name="AddictSO" type="Sprite" parent="."]
+position = Vector2( 64.6492, -422.184 )
+texture = ExtResource( 1 )

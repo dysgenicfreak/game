@@ -1,0 +1,632 @@
+[gd_scene load_steps=39 format=2]
+
+[ext_resource path="res://Scenes/MainMenu/CampaignScreen/CampaignScreen.tscn" type="PackedScene" id=1]
+[ext_resource path="res://Scenes/MainMenu/ContinueButton.tscn" type="PackedScene" id=2]
+[ext_resource path="res://Scenes/MainMenu/OptionsButton.tscn" type="PackedScene" id=3]
+[ext_resource path="res://Scenes/MainMenu/QuitButton.tscn" type="PackedScene" id=4]
+[ext_resource path="res://Scenes/MainMenu/NewGameButton.tscn" type="PackedScene" id=5]
+[ext_resource path="res://Scenes/MainMenu/MainMenu.gd" type="Script" id=6]
+[ext_resource path="res://Scenes/MainMenu/gfx/SunRise.png" type="Texture" id=7]
+[ext_resource path="res://Scenes/MainMenu/gfx/Logo.png" type="Texture" id=8]
+[ext_resource path="res://Scenes/MainMenu/Bubble.tscn" type="PackedScene" id=10]
+[ext_resource path="res://Scenes/MainMenu/VersionName.gd" type="Script" id=11]
+[ext_resource path="res://Theme/Fonts/Archivo-Regular.ttf" type="DynamicFontData" id=12]
+[ext_resource path="res://Interface/DonationScreen/DonationScreen.tscn" type="PackedScene" id=13]
+[ext_resource path="res://Interface/Views/SettingsView.tscn" type="PackedScene" id=14]
+[ext_resource path="res://Theme/RXG-Theme/RXG-Theme.tres" type="Theme" id=15]
+[ext_resource path="res://Theme/Fonts/Archivo-SemiBold.ttf" type="DynamicFontData" id=16]
+[ext_resource path="res://Scenes/MainMenu/Button.gd" type="Script" id=17]
+[ext_resource path="res://Common/SocialIcons/Patreon/patreon_pressed.png" type="Texture" id=18]
+[ext_resource path="res://Common/SocialIcons/Patreon/patreon_hover.png" type="Texture" id=19]
+[ext_resource path="res://Common/SocialIcons/Patreon/patreon_normal.png" type="Texture" id=20]
+[ext_resource path="res://Scenes/MainMenu/SocialButton.gd" type="Script" id=21]
+[ext_resource path="res://Common/SocialIcons/Dicosrd/discord_hover.png" type="Texture" id=22]
+[ext_resource path="res://Common/SocialIcons/Dicosrd/discord_pressed.png" type="Texture" id=23]
+[ext_resource path="res://Common/SocialIcons/Dicosrd/discord_normal.png" type="Texture" id=24]
+[ext_resource path="res://Scripts/HTML5Hider.gd" type="Script" id=25]
+[ext_resource path="res://Theme/Fonts/Archivo-Bold.ttf" type="DynamicFontData" id=26]
+[ext_resource path="res://Scenes/MainMenu/CreditsScreen.gd" type="Script" id=27]
+
+[sub_resource type="StyleBoxFlat" id=1]
+bg_color = Color( 0.831373, 0.831373, 0.831373, 1 )
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color( 0, 0.207843, 0.917647, 1 )
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxEmpty" id=2]
+
+[sub_resource type="DynamicFont" id=3]
+size = 30
+use_filter = true
+font_data = ExtResource( 16 )
+
+[sub_resource type="DynamicFont" id=4]
+size = 48
+outline_size = 1
+use_filter = true
+font_data = ExtResource( 16 )
+
+[sub_resource type="StyleBoxFlat" id=5]
+content_margin_left = 10.0
+content_margin_right = 10.0
+content_margin_top = 10.0
+content_margin_bottom = 10.0
+bg_color = Color( 0.0745098, 0.0745098, 0.0745098, 1 )
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+
+[sub_resource type="DynamicFont" id=6]
+size = 40
+use_filter = true
+font_data = ExtResource( 16 )
+
+[sub_resource type="DynamicFont" id=7]
+size = 22
+use_filter = true
+font_data = ExtResource( 26 )
+
+[sub_resource type="DynamicFont" id=8]
+size = 22
+use_filter = true
+font_data = ExtResource( 12 )
+
+[sub_resource type="DynamicFont" id=9]
+size = 32
+outline_size = 2
+outline_color = Color( 0.109804, 0.0823529, 0.415686, 1 )
+use_filter = true
+extra_spacing_char = 1
+font_data = ExtResource( 16 )
+
+[sub_resource type="StyleBoxFlat" id=10]
+bg_color = Color( 0.0705882, 0.0705882, 0.0705882, 1 )
+expand_margin_left = 10.0
+expand_margin_top = 10.0
+
+[sub_resource type="DynamicFont" id=11]
+size = 32
+use_filter = true
+font_data = ExtResource( 26 )
+
+[sub_resource type="DynamicFont" id=12]
+size = 32
+use_filter = true
+font_data = ExtResource( 12 )
+
+[node name="MainMenu" type="PanelContainer"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_right = 14.0
+margin_bottom = 14.0
+rect_min_size = Vector2( 1920, 1080 )
+size_flags_horizontal = 0
+size_flags_vertical = 0
+script = ExtResource( 6 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="BG" type="ColorRect" parent="."]
+margin_left = 7.0
+margin_top = 7.0
+margin_right = 1927.0
+margin_bottom = 1087.0
+rect_min_size = Vector2( 1920, 1080 )
+color = Color( 0.105882, 0.054902, 0.270588, 1 )
+
+[node name="SunRise2" type="Sprite" parent="."]
+modulate = Color( 0.686275, 0.541176, 1, 0.0392157 )
+position = Vector2( 964.978, 531.533 )
+texture = ExtResource( 7 )
+
+[node name="SunRise" type="Sprite" parent="."]
+visible = false
+position = Vector2( 960, 540 )
+texture = ExtResource( 7 )
+
+[node name="Bubbles" type="Node2D" parent="."]
+
+[node name="Bubble" parent="Bubbles" instance=ExtResource( 10 )]
+position = Vector2( 1535.84, 548.715 )
+
+[node name="Bubble2" parent="Bubbles" instance=ExtResource( 10 )]
+position = Vector2( 540.23, 845.7 )
+
+[node name="Bubble3" parent="Bubbles" instance=ExtResource( 10 )]
+position = Vector2( 1255.82, 958.837 )
+
+[node name="Bubble4" parent="Bubbles" instance=ExtResource( 10 )]
+position = Vector2( 288.5, 135.764 )
+
+[node name="Bubble5" parent="Bubbles" instance=ExtResource( 10 )]
+position = Vector2( 158.392, 857.013 )
+
+[node name="Bubble6" parent="Bubbles" instance=ExtResource( 10 )]
+position = Vector2( 1507.55, 141.421 )
+
+[node name="Bubble7" parent="Bubbles" instance=ExtResource( 10 )]
+position = Vector2( 1770.6, 910.754 )
+
+[node name="Bubble8" parent="Bubbles" instance=ExtResource( 10 )]
+position = Vector2( 294.156, 483.661 )
+
+[node name="Bubble9" parent="Bubbles" instance=ExtResource( 10 )]
+position = Vector2( 1142.68, 305.47 )
+
+[node name="Bubble10" parent="Bubbles" instance=ExtResource( 10 )]
+position = Vector2( 36.7695, 135.764 )
+
+[node name="Bubble11" parent="Bubbles" instance=ExtResource( 10 )]
+position = Vector2( 1804.54, 305.47 )
+
+[node name="Bubble12" parent="Bubbles" instance=ExtResource( 10 )]
+position = Vector2( 1170.97, 627.911 )
+
+[node name="Bubble13" parent="Bubbles" instance=ExtResource( 10 )]
+position = Vector2( -11.3137, 653.367 )
+
+[node name="Bubble14" parent="Bubbles" instance=ExtResource( 10 )]
+position = Vector2( 319.612, 1088.94 )
+
+[node name="Bubble15" parent="Bubbles" instance=ExtResource( 10 )]
+position = Vector2( 789.131, -2.82837 )
+
+[node name="Bubble16" parent="Bubbles" instance=ExtResource( 10 )]
+position = Vector2( 1445.33, 777.818 )
+
+[node name="Bubble17" parent="Bubbles" instance=ExtResource( 10 )]
+position = Vector2( 1883.73, 28.2844 )
+
+[node name="MainMenu" type="HBoxContainer" parent="."]
+margin_left = 7.0
+margin_top = 67.0
+margin_right = 1927.0
+margin_bottom = 1027.0
+size_flags_vertical = 4
+custom_constants/separation = 50
+alignment = 1
+
+[node name="HBoxContainer" type="VBoxContainer" parent="MainMenu"]
+margin_left = 135.0
+margin_right = 935.0
+margin_bottom = 960.0
+size_flags_horizontal = 0
+size_flags_vertical = 0
+custom_constants/separation = 50
+
+[node name="BorderCotainer" type="Node2D" parent="MainMenu/HBoxContainer"]
+position = Vector2( -100, -97 )
+
+[node name="BG2" type="ColorRect" parent="MainMenu/HBoxContainer/BorderCotainer"]
+visible = false
+margin_top = 259.0
+margin_right = 1920.0
+margin_bottom = 526.0
+rect_min_size = Vector2( 1920, 0 )
+color = Color( 1, 1, 1, 0.705882 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="BG3" type="ColorRect" parent="MainMenu/HBoxContainer/BorderCotainer"]
+margin_left = 923.67
+margin_top = 88.515
+margin_right = 2029.67
+margin_bottom = 919.515
+rect_rotation = 90.0
+color = Color( 0.027451, 0.0313726, 0.0901961, 0.270588 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Logo" type="TextureRect" parent="MainMenu/HBoxContainer"]
+margin_right = 800.0
+margin_bottom = 350.0
+rect_min_size = Vector2( 800, 350 )
+rect_pivot_offset = Vector2( 647.697, 305.805 )
+size_flags_horizontal = 0
+size_flags_vertical = 0
+texture = ExtResource( 8 )
+expand = true
+stretch_mode = 6
+
+[node name="MainPanel" type="PanelContainer" parent="MainMenu/HBoxContainer"]
+margin_left = 175.0
+margin_top = 400.0
+margin_right = 625.0
+margin_bottom = 960.0
+rect_min_size = Vector2( 450, 300 )
+size_flags_horizontal = 4
+size_flags_vertical = 0
+custom_styles/panel = SubResource( 1 )
+
+[node name="MainMenu Options" type="VBoxContainer" parent="MainMenu/HBoxContainer/MainPanel"]
+margin_left = 5.0
+margin_top = 5.0
+margin_right = 445.0
+margin_bottom = 555.0
+custom_constants/separation = 10
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="NewGameButton" parent="MainMenu/HBoxContainer/MainPanel/MainMenu Options" instance=ExtResource( 5 )]
+margin_left = 0.0
+margin_top = 0.0
+margin_right = 440.0
+margin_bottom = 70.0
+
+[node name="ContinueButton" parent="MainMenu/HBoxContainer/MainPanel/MainMenu Options" instance=ExtResource( 2 )]
+margin_left = 0.0
+margin_top = 80.0
+margin_right = 440.0
+margin_bottom = 150.0
+mouse_default_cursor_shape = 2
+custom_styles/normal = SubResource( 2 )
+
+[node name="OptionsButton" parent="MainMenu/HBoxContainer/MainPanel/MainMenu Options" instance=ExtResource( 3 )]
+margin_left = 0.0
+margin_top = 160.0
+margin_right = 440.0
+margin_bottom = 230.0
+mouse_default_cursor_shape = 2
+custom_styles/normal = SubResource( 2 )
+
+[node name="GalleryButton" parent="MainMenu/HBoxContainer/MainPanel/MainMenu Options" instance=ExtResource( 3 )]
+margin_left = 0.0
+margin_top = 240.0
+margin_right = 440.0
+margin_bottom = 310.0
+mouse_default_cursor_shape = 2
+custom_styles/normal = SubResource( 2 )
+text = "GALLERY"
+
+[node name="DonateButton" parent="MainMenu/HBoxContainer/MainPanel/MainMenu Options" instance=ExtResource( 3 )]
+margin_left = 0.0
+margin_top = 320.0
+margin_right = 440.0
+margin_bottom = 390.0
+mouse_default_cursor_shape = 2
+custom_styles/normal = SubResource( 2 )
+text = "DONATE"
+
+[node name="CreditsButton" parent="MainMenu/HBoxContainer/MainPanel/MainMenu Options" instance=ExtResource( 3 )]
+margin_left = 0.0
+margin_top = 400.0
+margin_right = 440.0
+margin_bottom = 470.0
+mouse_default_cursor_shape = 2
+custom_styles/normal = SubResource( 2 )
+text = "CREDITS"
+
+[node name="QuitButton" parent="MainMenu/HBoxContainer/MainPanel/MainMenu Options" instance=ExtResource( 4 )]
+margin_left = 0.0
+margin_top = 480.0
+margin_right = 440.0
+margin_bottom = 550.0
+mouse_default_cursor_shape = 2
+custom_styles/normal = SubResource( 2 )
+script = ExtResource( 25 )
+
+[node name="SidePanel" type="VBoxContainer" parent="MainMenu"]
+margin_left = 985.0
+margin_right = 1785.0
+margin_bottom = 960.0
+custom_constants/separation = 10
+
+[node name="CenterContainer" type="CenterContainer" parent="MainMenu/SidePanel"]
+margin_right = 800.0
+margin_bottom = 60.0
+size_flags_horizontal = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MainMenu/SidePanel/CenterContainer"]
+margin_left = 50.0
+margin_right = 749.0
+margin_bottom = 60.0
+custom_constants/separation = 50
+
+[node name="SocialButtons" type="HBoxContainer" parent="MainMenu/SidePanel/CenterContainer/VBoxContainer"]
+visible = false
+margin_right = 699.0
+margin_bottom = 244.0
+custom_constants/separation = 50
+alignment = 1
+
+[node name="Patreon" type="VBoxContainer" parent="MainMenu/SidePanel/CenterContainer/VBoxContainer/SocialButtons"]
+margin_left = 124.0
+margin_right = 324.0
+margin_bottom = 244.0
+custom_constants/separation = 10
+alignment = 1
+
+[node name="PatreonButton" type="TextureButton" parent="MainMenu/SidePanel/CenterContainer/VBoxContainer/SocialButtons/Patreon"]
+margin_right = 200.0
+margin_bottom = 200.0
+rect_min_size = Vector2( 200, 200 )
+size_flags_horizontal = 4
+size_flags_vertical = 0
+texture_normal = ExtResource( 20 )
+texture_pressed = ExtResource( 18 )
+texture_hover = ExtResource( 19 )
+script = ExtResource( 21 )
+url = "https://patreon.com/rxg"
+
+[node name="Label" type="Label" parent="MainMenu/SidePanel/CenterContainer/VBoxContainer/SocialButtons/Patreon"]
+margin_top = 210.0
+margin_right = 200.0
+margin_bottom = 244.0
+custom_fonts/font = SubResource( 3 )
+custom_colors/font_color = Color( 0.964706, 0.345098, 0.137255, 1 )
+text = "Support"
+align = 1
+
+[node name="Discrod" type="VBoxContainer" parent="MainMenu/SidePanel/CenterContainer/VBoxContainer/SocialButtons"]
+margin_left = 374.0
+margin_right = 574.0
+margin_bottom = 244.0
+custom_constants/separation = 10
+alignment = 1
+
+[node name="DiscordButton" type="TextureButton" parent="MainMenu/SidePanel/CenterContainer/VBoxContainer/SocialButtons/Discrod"]
+margin_right = 200.0
+margin_bottom = 200.0
+rect_min_size = Vector2( 200, 200 )
+size_flags_horizontal = 4
+size_flags_vertical = 0
+texture_normal = ExtResource( 24 )
+texture_pressed = ExtResource( 23 )
+texture_hover = ExtResource( 22 )
+script = ExtResource( 21 )
+url = "https://discord.gg/2fRH7PGGK6"
+
+[node name="Label" type="Label" parent="MainMenu/SidePanel/CenterContainer/VBoxContainer/SocialButtons/Discrod"]
+margin_top = 210.0
+margin_right = 200.0
+margin_bottom = 244.0
+custom_fonts/font = SubResource( 3 )
+custom_colors/font_color = Color( 0.137255, 0.615686, 0.964706, 1 )
+text = "Discord"
+align = 1
+
+[node name="DownloadButton" type="Button" parent="MainMenu/SidePanel/CenterContainer/VBoxContainer"]
+margin_right = 699.0
+margin_bottom = 60.0
+size_flags_horizontal = 3
+custom_fonts/font = SubResource( 4 )
+custom_colors/font_color = Color( 1, 0.972549, 0.478431, 1 )
+text = "Download the Desktop Version"
+script = ExtResource( 17 )
+
+[node name="PanelContainer" type="PanelContainer" parent="MainMenu/SidePanel"]
+margin_top = 70.0
+margin_right = 800.0
+margin_bottom = 960.0
+rect_min_size = Vector2( 800, 500 )
+size_flags_vertical = 3
+custom_styles/panel = SubResource( 5 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MainMenu/SidePanel/PanelContainer"]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 790.0
+margin_bottom = 880.0
+
+[node name="ChangeLogsTitle" type="Label" parent="MainMenu/SidePanel/PanelContainer/VBoxContainer"]
+visible = false
+margin_right = 780.0
+margin_bottom = 45.0
+custom_fonts/font = SubResource( 6 )
+text = "Changelog :"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MainMenu/SidePanel/PanelContainer/VBoxContainer"]
+margin_right = 780.0
+margin_bottom = 870.0
+size_flags_vertical = 3
+scroll_horizontal_enabled = false
+
+[node name="RichTextLabel" type="RichTextLabel" parent="MainMenu/SidePanel/PanelContainer/VBoxContainer/ScrollContainer"]
+margin_right = 780.0
+margin_bottom = 870.0
+focus_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+custom_fonts/bold_font = SubResource( 7 )
+custom_fonts/normal_font = SubResource( 8 )
+bbcode_enabled = true
+bbcode_text = "[b][color=lime]Changelog:[/color][/b]
+[b][color=lime]0.2.2:[/color][/b]
+	
+	[color=yellow][b]What's new:[/b][/color]
+		-Inventory System 
+		-Gallery System 
+		-More characters 
+		-5 New Scenes 
+		-New locations : Gym, Sex Shop and the bathroom
+		-New Side jobs
+		-New Characters Tasks 
+		-Working out system
+		-You can now buy items at the supermarket and the sex shop
+		-Updated the GNH App 
+		-You can now rename characters in the Patreon version
+		And many more!"
+text = "Changelog:
+0.2.2:
+	
+	What's new:
+		-Inventory System 
+		-Gallery System 
+		-More characters 
+		-5 New Scenes 
+		-New locations : Gym, Sex Shop and the bathroom
+		-New Side jobs
+		-New Characters Tasks 
+		-Working out system
+		-You can now buy items at the supermarket and the sex shop
+		-Updated the GNH App 
+		-You can now rename characters in the Patreon version
+		And many more!"
+scroll_active = false
+selection_enabled = true
+
+[node name="VersionContianer" type="Node2D" parent="."]
+
+[node name="VersionName" type="Label" parent="VersionContianer"]
+margin_left = 834.96
+margin_top = 414.643
+margin_right = 910.96
+margin_bottom = 450.643
+grow_horizontal = 0
+custom_fonts/font = SubResource( 9 )
+custom_colors/font_color = Color( 1, 0.898039, 0.0705882, 1 )
+text = "0.2.0"
+align = 2
+script = ExtResource( 11 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="CampaignScreen" parent="." instance=ExtResource( 1 )]
+visible = false
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_right = 1920.0
+margin_bottom = 1080.0
+
+[node name="SettingsView" parent="." instance=ExtResource( 14 )]
+visible = false
+margin_top = 0.0
+margin_right = 1920.0
+theme = ExtResource( 15 )
+
+[node name="DonationScreen" parent="." instance=ExtResource( 13 )]
+visible = false
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_left = 7.0
+margin_top = 7.0
+margin_right = 1927.0
+margin_bottom = 1087.0
+rect_min_size = Vector2( 1920, 1080 )
+
+[node name="CreditsScreen" type="PanelContainer" parent="."]
+visible = false
+margin_left = 7.0
+margin_top = 7.0
+margin_right = 1927.0
+margin_bottom = 1087.0
+custom_styles/panel = SubResource( 10 )
+script = ExtResource( 27 )
+
+[node name="CenterContainer" type="CenterContainer" parent="CreditsScreen"]
+margin_right = 1920.0
+margin_bottom = 1080.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CreditsScreen/CenterContainer"]
+margin_left = 360.0
+margin_top = 20.0
+margin_right = 1560.0
+margin_bottom = 1060.0
+rect_min_size = Vector2( 1200, 1040 )
+size_flags_vertical = 3
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CreditsScreen/CenterContainer/VBoxContainer"]
+margin_right = 1200.0
+margin_bottom = 936.0
+size_flags_vertical = 3
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CreditsScreen/CenterContainer/VBoxContainer/ScrollContainer"]
+margin_right = 1200.0
+margin_bottom = 999.0
+rect_min_size = Vector2( 1000, 100 )
+size_flags_horizontal = 3
+size_flags_vertical = 3
+custom_fonts/bold_font = SubResource( 11 )
+custom_fonts/normal_font = SubResource( 12 )
+bbcode_enabled = true
+bbcode_text = "[center]
+Created  by
+[b][color=red]RedXGames[/color][/b]
+
+This game is availaible thanks to all the amazing supporters on [color=#FF424D][url=https://www.patreon.com/rxg][b]patreon[/b][/url][/color]
+
+
+[b][color=yellow]Special Thanks:[/color][/b]
+
+Hakim Hathroubi
+xiberras
+
+
+[b][color=lime]Supporters:[/color][/b]
+
+Kyren Goodra
+Good Game
+Prucki
+Robert Gstöhl
+Shannon Kelso
+[/center]
+
+[b]About:[/b]
+This game was made using Godot game engine.
+Dialogue system was made using the Dialogic plugin by Emilio Coppola.
+Huge thank you to everyone who contributed to Godot and the Dialogic plugin.
+"
+text = "
+Created  by
+RedXGames
+
+This game is availaible thanks to all the amazing supporters on patreon
+
+
+Special Thanks:
+
+Hakim Hathroubi
+xiberras
+
+
+Supporters:
+
+Kyren Goodra
+Good Game
+Prucki
+Robert Gstöhl
+Shannon Kelso
+
+
+About:
+This game was made using Godot game engine.
+Dialogue system was made using the Dialogic plugin by Emilio Coppola.
+Huge thank you to everyone who contributed to Godot and the Dialogic plugin.
+"
+fit_content_height = true
+
+[node name="Button" type="Button" parent="CreditsScreen/CenterContainer/VBoxContainer"]
+margin_left = 350.0
+margin_top = 940.0
+margin_right = 850.0
+margin_bottom = 1040.0
+rect_min_size = Vector2( 500, 100 )
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme = ExtResource( 15 )
+text = "Back"
+[connection signal="pressed" from="MainMenu/HBoxContainer/MainPanel/MainMenu Options/NewGameButton" to="." method="_on_NewGameButton_pressed"]
+[connection signal="pressed" from="MainMenu/HBoxContainer/MainPanel/MainMenu Options/ContinueButton" to="." method="_on_ContinueButton_pressed"]
+[connection signal="pressed" from="MainMenu/HBoxContainer/MainPanel/MainMenu Options/OptionsButton" to="." method="_on_OptionsButton_pressed"]
+[connection signal="pressed" from="MainMenu/HBoxContainer/MainPanel/MainMenu Options/GalleryButton" to="." method="_on_GalleryButton_pressed"]
+[connection signal="pressed" from="MainMenu/HBoxContainer/MainPanel/MainMenu Options/DonateButton" to="." method="_on_DonateButton_pressed"]
+[connection signal="pressed" from="MainMenu/HBoxContainer/MainPanel/MainMenu Options/CreditsButton" to="." method="_on_CreditsButton_pressed"]
+[connection signal="pressed" from="MainMenu/HBoxContainer/MainPanel/MainMenu Options/QuitButton" to="." method="_on_QuitButton_pressed"]
+[connection signal="pressed" from="MainMenu/SidePanel/CenterContainer/VBoxContainer/SocialButtons/Patreon/PatreonButton" to="MainMenu/SidePanel/CenterContainer/VBoxContainer/SocialButtons/Patreon/PatreonButton" method="_on_donatebtn_pressed"]
+[connection signal="pressed" from="MainMenu/SidePanel/CenterContainer/VBoxContainer/SocialButtons/Discrod/DiscordButton" to="MainMenu/SidePanel/CenterContainer/VBoxContainer/SocialButtons/Discrod/DiscordButton" method="_on_donatebtn_pressed"]
+[connection signal="pressed" from="MainMenu/SidePanel/CenterContainer/VBoxContainer/DownloadButton" to="MainMenu/SidePanel/CenterContainer/VBoxContainer/DownloadButton" method="_on_donatebtn_pressed"]
+[connection signal="back_button_pressed" from="CampaignScreen" to="." method="_on_CampaignScreen_back_button_pressed"]
+[connection signal="meta_clicked" from="CreditsScreen/CenterContainer/VBoxContainer/ScrollContainer/RichTextLabel" to="CreditsScreen" method="_on_RichTextLabel_meta_clicked"]
+[connection signal="pressed" from="CreditsScreen/CenterContainer/VBoxContainer/Button" to="CreditsScreen" method="_on_Button_pressed"]

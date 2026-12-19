@@ -1,0 +1,19 @@
+[gd_scene load_steps=2 format=2]
+
+[sub_resource type="GDScript" id=1]
+script/source = "extends \"res://Scripts/AreaManager.gd\"
+
+"
+
+[node name="CityManager" type="Node2D" groups=[
+"city1_area_manager",
+]]
+visible = false
+script = SubResource( 1 )
+area_code = "-1"
+area_name = "Map"
+default_area = "City1"
+GUID = "city_area_manager"
+locations = {
+"City1": "res://Interface/Map/Map.tscn"
+}

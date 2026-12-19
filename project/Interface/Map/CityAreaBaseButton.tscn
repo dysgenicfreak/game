@@ -1,0 +1,57 @@
+[gd_scene load_steps=8 format=2]
+
+[ext_resource path="res://Interface/Map/CityAreaBaseButton.gd" type="Script" id=1]
+[ext_resource path="res://Interface/Map/Indicator.gd" type="Script" id=2]
+[ext_resource path="res://Interface/Map/GFX/Indicator.png" type="Texture" id=3]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/SimpleHouse1Normal.png" type="Texture" id=4]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/SimpleHouse1Disabled.png" type="Texture" id=5]
+[ext_resource path="res://Interface/Map/GFX/BuildingsButtons/SimpleHouse1Hover.png" type="Texture" id=6]
+
+[sub_resource type="Animation" id=1]
+resource_name = "upndown"
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( -0.5, -2 ),
+"update": 0,
+"values": [ Vector2( 0, 0 ), Vector2( 0, 6.54064 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0 ]
+}
+
+[node name="CityAreaBaseButton" type="TextureButton" groups=[
+"city_area_button",
+]]
+texture_normal = ExtResource( 4 )
+texture_pressed = ExtResource( 4 )
+texture_hover = ExtResource( 6 )
+texture_disabled = ExtResource( 5 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Indicator" type="Sprite" parent="."]
+texture = ExtResource( 3 )
+script = ExtResource( 2 )
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Indicator"]
+anims/upndown = SubResource( 1 )
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

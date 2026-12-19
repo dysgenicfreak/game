@@ -1,0 +1,122 @@
+{
+   "scene": {
+	"background" : "bar",
+	"music" : "main_theme"
+  },
+  "001":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "Hello Lilli"
+  },
+  "002":{
+    "character": "lilli",
+    "expression": "neutral",
+    "sentence": "Hey, [PLAYER_NAME], Nice to see you again"
+  },
+  "003":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "It's been a while since we last met"
+  },
+  "004":{
+    "character": "lilli",
+    "expression": "neutral",
+    "sentence": "Yeah... well I'm finally in town"
+  },
+  "005":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "So, is this your new job ?"
+  },
+  "006":{
+    "character": "lilli",
+    "expression": "neutral",
+    "sentence": "Why yes! it aint much but it pays the bills."
+  },
+  "007":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "You look really great in that ourfit"
+  },
+  "008":{
+    "character": "lilli",
+    "expression": "neutral",
+    "sentence": "Oh, thank you dear"
+  },
+  "009":{
+    "character": "lilli",
+    "expression": "neutral",
+    "sentence": "And what about you did you find a job ?"
+  },
+  "010":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "Things are really rough to be honest, I'm doing some part time jobs every now and then but i am still behind in debt"
+  },
+  "011":{
+    "character": "lilli",
+    "expression": "neutral",
+    "sentence": "If you're looking for a better job i got just the offer for you!"
+  },
+  "012":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "Really ? "
+  },
+  "013":{
+    "character": "lilli",
+    "expression": "neutral",
+    "sentence": "Yes, listen, tomorrow is the grand opening for the new hotel in town, I know the manager there maybe you can work as a receptionist or even better "
+  },
+  "014":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "That is great, but I dont think i can get a beter job than a receptionist"
+  },
+  "015":{
+    "character": "lilli",
+    "expression": "neutral",
+    "sentence": "Oh I think you will "
+  },
+  "016":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "What do you mean  ? "
+  },
+  "017":{
+    "character": "lilli",
+    "expression": "neutral",
+    "sentence": "Just swing by the hotel tomorrow and see what they have to offer"
+  },
+  "018":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "Okay, I will check it out"
+  },
+  "019":{
+    "character": "lilli",
+    "expression": "neutral",
+    "sentence": "By the way, my shift ends at 8 pm, so if you wanna make some quick money, come here and work as a bartender for couple of hours"
+  },
+  "020":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "Oh thats great!"
+  },
+  "021":{
+    "character": "lilli",
+    "expression": "neutral",
+    "sentence": "Anyway, Want a beer? it's on the house!"
+  },
+  "022":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "If you say so",
+    "event":{
+      "id":2,
+      "items":[
+        {"id":103, "count":1}
+      ]
+    }
+  }
+}

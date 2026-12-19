@@ -1,0 +1,183 @@
+[gd_scene load_steps=20 format=2]
+
+[ext_resource path="res://Player/GFX/Body/Body.png" type="Texture" id=1]
+[ext_resource path="res://Player/GFX/Clothes/underwear_String/String.png" type="Texture" id=2]
+[ext_resource path="res://Player/GFX/Clothes/underwear_Lingerie/FlowerCrap.png" type="Texture" id=3]
+[ext_resource path="res://Player/GFX/Clothes/underwear_Lingerie/Strings.png" type="Texture" id=4]
+[ext_resource path="res://Player/GFX/Clothes/underwear_Lingerie/SideFills.png" type="Texture" id=5]
+[ext_resource path="res://Player/GFX/Clothes/underwear_Lingerie/MIddleFill.png" type="Texture" id=6]
+[ext_resource path="res://Player/GFX/Clothes/pants_yoga/pants.png" type="Texture" id=7]
+[ext_resource path="res://Player/GFX/Clothes/pants_casual/pants.png" type="Texture" id=8]
+[ext_resource path="res://Player/GFX/Clothes/pants_casual/Belt.png" type="Texture" id=9]
+[ext_resource path="res://Player/GFX/Clothes/pants_casual/BelotHolder.png" type="Texture" id=10]
+[ext_resource path="res://Player/GFX/Clothes/pants_yoga/TopString.png" type="Texture" id=11]
+[ext_resource path="res://Player/GFX/Clothes/pants_casual/Stripes.png" type="Texture" id=12]
+[ext_resource path="res://Player/GFX/Clothes/pants_shorts/Beltt.png" type="Texture" id=13]
+[ext_resource path="res://Player/GFX/Clothes/pants_shorts/shorts.png" type="Texture" id=14]
+[ext_resource path="res://Player/Scripts/SkinContainer.gd" type="Script" id=15]
+[ext_resource path="res://Player/GFX/Pubs/Style1.png" type="Texture" id=16]
+[ext_resource path="res://Player/GFX/Pubs/Styl32.png" type="Texture" id=17]
+[ext_resource path="res://Player/GFX/Clothes/bra_lingerie/BodyHolder.png" type="Texture" id=18]
+[ext_resource path="res://Player/GFX/Clothes/top_workout_bra/BodyBack.png" type="Texture" id=19]
+
+[node name="Body" type="Sprite" groups=[
+"female_skin",
+]]
+position = Vector2( 480.186, 626.865 )
+texture = ExtResource( 1 )
+
+[node name="PubsContainer" type="Node2D" parent="."]
+position = Vector2( -482.491, -616.989 )
+script = ExtResource( 15 )
+
+[node name="Shaved" type="Node2D" parent="PubsContainer"]
+
+[node name="Style1" type="Sprite" parent="PubsContainer" groups=[
+"female_hair",
+]]
+visible = false
+position = Vector2( 551.172, 745.218 )
+texture = ExtResource( 16 )
+
+[node name="Styl32" type="Sprite" parent="PubsContainer" groups=[
+"female_hair",
+]]
+position = Vector2( 544.172, 735.218 )
+texture = ExtResource( 17 )
+
+[node name="OutfitsContainer" type="Node2D" parent="."]
+
+[node name="Outfit1" type="Node2D" parent="OutfitsContainer" groups=[
+"outfit",
+"outfit1",
+]]
+visible = false
+
+[node name="String" type="Sprite" parent="OutfitsContainer/Outfit1" groups=[
+"outfit_color_1",
+]]
+position = Vector2( 30.1672, 96.9512 )
+texture = ExtResource( 2 )
+
+[node name="Outfit2" type="Node2D" parent="OutfitsContainer" groups=[
+"outfit",
+"outfit2",
+]]
+visible = false
+
+[node name="FlowerCrap" type="Sprite" parent="OutfitsContainer/Outfit2" groups=[
+"outfit_color_3",
+]]
+position = Vector2( 23.4669, 104.487 )
+texture = ExtResource( 3 )
+
+[node name="MIddleFill" type="Sprite" parent="OutfitsContainer/Outfit2" groups=[
+"outfit_color_2",
+"outfit_unlock_alpha",
+]]
+position = Vector2( 57.599, 119.157 )
+texture = ExtResource( 6 )
+
+[node name="SideFills" type="Sprite" parent="OutfitsContainer/Outfit2" groups=[
+"outfit_color_1",
+"outfit_unlock_alpha",
+]]
+position = Vector2( 24.205, 97.462 )
+texture = ExtResource( 5 )
+
+[node name="Strings" type="Sprite" parent="OutfitsContainer/Outfit2" groups=[
+"outfit_color_1",
+]]
+position = Vector2( 23.3721, 96.465 )
+texture = ExtResource( 4 )
+
+[node name="Outfit3" type="Node2D" parent="OutfitsContainer" groups=[
+"outfit",
+"outfit3",
+]]
+visible = false
+
+[node name="pants" type="Sprite" parent="OutfitsContainer/Outfit3" groups=[
+"outfit_color_1",
+"outfit_unlock_alpha",
+]]
+position = Vector2( -0.805939, 221.356 )
+texture = ExtResource( 7 )
+
+[node name="TopString" type="Sprite" parent="OutfitsContainer/Outfit3" groups=[
+"outfit_color_2",
+]]
+position = Vector2( 30.0102, 23.1602 )
+texture = ExtResource( 11 )
+
+[node name="Outfit4" type="Node2D" parent="OutfitsContainer" groups=[
+"outfit",
+"outfit4",
+]]
+visible = false
+
+[node name="pants" type="Sprite" parent="OutfitsContainer/Outfit4" groups=[
+"outfit_color_1",
+]]
+position = Vector2( -0.985352, 220.439 )
+texture = ExtResource( 8 )
+
+[node name="Belt" type="Sprite" parent="OutfitsContainer/Outfit4" groups=[
+"outfit_color_2",
+]]
+position = Vector2( 28.3421, 47.1756 )
+texture = ExtResource( 9 )
+
+[node name="Stripes" type="Sprite" parent="OutfitsContainer/Outfit4/Belt" groups=[
+"outfit_color_1",
+]]
+position = Vector2( 16.8631, 1.69617 )
+texture = ExtResource( 12 )
+
+[node name="BelotHolder" type="Sprite" parent="OutfitsContainer/Outfit4/Belt" groups=[
+"outfit_color_3",
+]]
+position = Vector2( 33.4747, 18.5831 )
+texture = ExtResource( 10 )
+
+[node name="Outfit5" type="Node2D" parent="OutfitsContainer" groups=[
+"outfit",
+"outfit5",
+]]
+visible = false
+
+[node name="shorts" type="Sprite" parent="OutfitsContainer/Outfit5" groups=[
+"outfit_color_1",
+]]
+position = Vector2( 22.5993, 107.229 )
+texture = ExtResource( 14 )
+
+[node name="Beltt" type="Sprite" parent="OutfitsContainer/Outfit5" groups=[
+"outfit_color_2",
+]]
+position = Vector2( 32.0285, 26.8956 )
+texture = ExtResource( 13 )
+
+[node name="Outfit6" type="Node2D" parent="OutfitsContainer" groups=[
+"outfit",
+"outfit6",
+]]
+visible = false
+
+[node name="BodyHolder" type="Sprite" parent="OutfitsContainer/Outfit6" groups=[
+"outfit_color_1",
+]]
+position = Vector2( -40.8455, -192.162 )
+texture = ExtResource( 18 )
+
+[node name="Outfit7" type="Node2D" parent="OutfitsContainer" groups=[
+"outfit",
+"outfit7",
+]]
+visible = false
+
+[node name="BodyHolder" type="Sprite" parent="OutfitsContainer/Outfit7" groups=[
+"outfit_color_1",
+]]
+position = Vector2( -37.5419, -183.195 )
+texture = ExtResource( 19 )

@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=2]
+
+[ext_resource path="res://Theme/RXG-Theme/RXG-Theme.tres" type="Theme" id=1]
+
+[node name="DialoguePanel" type="PanelContainer"]
+self_modulate = Color( 0.472656, 0.616852, 1, 1 )
+margin_left = 509.0
+margin_top = 240.0
+margin_right = 1409.0
+margin_bottom = 840.0
+rect_min_size = Vector2( 900, 600 )
+theme = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}

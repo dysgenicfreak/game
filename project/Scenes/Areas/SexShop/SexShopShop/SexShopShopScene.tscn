@@ -1,0 +1,694 @@
+[gd_scene load_steps=29 format=2]
+
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShop/ItemDisplayer.tscn" type="PackedScene" id=1]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShop/StoryItemDisplayer.tscn" type="PackedScene" id=2]
+[ext_resource path="res://Dialogues/Backgrounds/SexShopEntranceBG.tscn" type="PackedScene" id=3]
+[ext_resource path="res://Scenes/Areas/Common/DetailedActionButton.tscn" type="PackedScene" id=4]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_normal.tres" type="StyleBox" id=5]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_pressed.tres" type="StyleBox" id=6]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_hover.tres" type="StyleBox" id=7]
+[ext_resource path="res://Scenes/Areas/SexShop/SexShopShop/SexShopShopScene.gd" type="Script" id=9]
+[ext_resource path="res://Theme/Fonts/Archivo-Bold.ttf" type="DynamicFontData" id=10]
+[ext_resource path="res://Resources/Items/Icons/magazine_boob_job_1.png" type="Texture" id=11]
+[ext_resource path="res://Theme/Fonts/Archivo-Regular.ttf" type="DynamicFontData" id=12]
+
+[sub_resource type="StyleBoxFlat" id=1]
+content_margin_left = 20.0
+content_margin_right = 20.0
+content_margin_top = 20.0
+content_margin_bottom = 20.0
+bg_color = Color( 0.584314, 0.329412, 0.482353, 1 )
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color( 0.270588, 0.0470588, 0.0901961, 1 )
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="GDScript" id=2]
+script/source = "extends PanelContainer
+
+signal items_changed(cart_items, total)
+
+export(NodePath) var cart_path 
+var cart_items = []
+var total := 0
+
+
+
+func _ready():
+	var cart = get_node(cart_path)
+	connect(\"items_changed\", cart, 'update_items')
+	emit_signal(\"items_changed\", cart_items, total)
+
+
+func add_item(id:int):
+	var d = {
+		'id' : id,
+	}
+	
+	var found = false
+	for item in cart_items:
+		if item['id'] == id:
+			found = true 
+			break
+	if not found:
+		cart_items.append(d)
+
+	# RECALCUALTE the totla 
+	calculate_total() 
+	emit_signal(\"items_changed\", cart_items, total)
+	print('The total after sending is '+str(total))
+
+
+func remove_item(id:int):
+	for item in cart_items:
+		if item['id'] == id:
+			cart_items.erase(item)
+			break 
+	
+	calculate_total()
+	emit_signal(\"items_changed\", cart_items, total)
+	
+
+func calculate_total():
+	total = 0 
+	for item in cart_items:
+		var data = StoryItem.get_item_data(item['id']) as StoryItem
+		var item_total = data.item_price
+		total += item_total
+
+
+func checkout():
+	if cart_items.size() < 1:
+		return 
+	
+	if Player.money >= total:
+		# find the player and add the items to it 
+		var pl = GameData.get_entity('player')
+		if pl == null:
+			return 
+		
+		# add the items 
+		for item in cart_items:
+			pl.add_story_item(item['id'])
+		Player.money -= total
+		cart_items = []
+		total = 0 
+		emit_signal(\"items_changed\", cart_items, total)
+		GameData.emit_signal(\"update_counters\")
+		# recheck the items unity 
+		for child in $HBoxContainer/Shop/ScrollContainer/Items.get_children():
+			child.check_unique()
+	else:
+		print(\"Not Enough Money to buy cart items!\")
+	pass
+"
+
+[sub_resource type="DynamicFont" id=3]
+size = 36
+use_mipmaps = true
+use_filter = true
+font_data = ExtResource( 10 )
+
+[sub_resource type="StyleBoxFlat" id=4]
+bg_color = Color( 0.368627, 0.203922, 0.458824, 1 )
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color( 1, 1, 1, 1 )
+
+[sub_resource type="GDScript" id=5]
+script/source = "extends PanelContainer
+
+export(NodePath) var item_info_path
+export(NodePath) var shop_manager_path
+export(StoryItem.ID) var item_id
+export(bool) var unique = false
+
+
+var owned = false
+
+func _ready():
+	$OwnedLasbel.visible = false 
+	render()
+	$VBoxContainer/TextureButton.connect(\"mouse_entered\", self, '_on_mouse_entered')
+	$VBoxContainer/TextureButton.connect(\"mouse_exited\", self, '_on_mouse_left')
+	$VBoxContainer/TextureButton.connect(\"pressed\", self, '_on_pressed')
+	
+	# check if the player has it
+	check_unique()
+
+func check_unique():
+	if unique:
+		var pl = GameData.get_entity('player')
+		if pl == null:
+			return 
+		if pl.has_story_item(item_id):
+			owned = true
+			$OwnedLasbel.visible = owned
+			$VBoxContainer/TextureButton.modulate.a = 0.5
+
+
+func render():
+	var data = StoryItem.get_item_data(item_id) as StoryItem
+	
+	# Item price 
+	$VBoxContainer/Label.text = str(data.item_price) +' $'
+	
+	# item Icon
+	$VBoxContainer/TextureButton.texture_normal = data.item_texture
+
+
+func _on_pressed():
+	if not owned:
+		get_node(shop_manager_path).add_item(item_id)
+
+
+func _on_mouse_entered():
+	var info = get_node(item_info_path)
+	info.render(item_id)
+
+func _on_mouse_left():
+	var info = get_node(item_info_path)
+	info.clear()
+"
+
+[sub_resource type="StyleBoxFlat" id=6]
+content_margin_bottom = 10.0
+bg_color = Color( 0.180392, 0.160784, 0.160784, 1 )
+border_width_top = 4
+border_color = Color( 0.921569, 0.913725, 0.87451, 1 )
+
+[sub_resource type="DynamicFont" id=7]
+size = 24
+use_mipmaps = true
+use_filter = true
+font_data = ExtResource( 12 )
+
+[sub_resource type="DynamicFont" id=8]
+size = 32
+outline_size = 2
+outline_color = Color( 0.0705882, 0.211765, 0.862745, 1 )
+use_filter = true
+font_data = ExtResource( 10 )
+
+[sub_resource type="StyleBoxFlat" id=9]
+content_margin_left = 10.0
+content_margin_right = 10.0
+content_margin_top = 10.0
+content_margin_bottom = 10.0
+bg_color = Color( 0.457031, 0.312482, 0.25592, 1 )
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color( 0.294118, 0.14902, 0.0745098, 1 )
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="GDScript" id=10]
+script/source = "extends PanelContainer
+
+
+func render(id:int):
+	var data = StoryItem.get_item_data(id) as StoryItem
+	
+	# item name 
+	$VBoxContainer/ItemName.text = data.item_name
+	# desciption 
+	$VBoxContainer/ItermDesc.bbcode_enabled = false
+	$VBoxContainer/ItermDesc.bbcode_enabled = true
+	$VBoxContainer/ItermDesc.bbcode_text = data.item_description
+	# effects -- skipped for now
+	$VBoxContainer/ItemEffects.text = generate_item_desc(data)
+
+
+func clear():
+	$VBoxContainer/ItemName.text = ''
+	$VBoxContainer/ItermDesc.bbcode_text = ''
+	$VBoxContainer/ItemEffects.text = ''
+
+
+func generate_item_desc(data) -> String:
+	var d = data as StoryItem 
+	
+	return ''
+"
+
+[sub_resource type="DynamicFont" id=11]
+size = 30
+use_mipmaps = true
+font_data = ExtResource( 10 )
+
+[sub_resource type="DynamicFont" id=12]
+size = 28
+use_filter = true
+font_data = ExtResource( 10 )
+
+[sub_resource type="DynamicFont" id=13]
+size = 28
+use_filter = true
+font_data = ExtResource( 12 )
+
+[sub_resource type="StyleBoxFlat" id=14]
+content_margin_left = 10.0
+content_margin_right = 10.0
+content_margin_top = 10.0
+content_margin_bottom = 10.0
+bg_color = Color( 0.541176, 0.454902, 0.317647, 1 )
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color( 0.294118, 0.14902, 0.0745098, 1 )
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="GDScript" id=15]
+script/source = "extends PanelContainer
+
+export(PackedScene) var item_displayer
+export(NodePath) var shop_manager_path 
+
+func update_items(cart_items, total):
+	# displat the items
+	var container = $VBoxContainer/ScrollContainer/CartItems
+	# clear all this previous children 
+	for child in container.get_children():
+		child.queue_free()
+	
+	# repopulate
+	for item in cart_items:
+		var i = item_displayer.instance()
+		container.add_child(i)
+		i.render(item['id'])
+		i.shop_manager = get_node(shop_manager_path)
+		
+	#show the price
+	$VBoxContainer/TotalLabel/TotalPrice.text = str(total) +' $'
+"
+
+[sub_resource type="StyleBoxFlat" id=16]
+bg_color = Color( 0.905882, 0.905882, 0.905882, 1 )
+border_width_top = 8
+
+[sub_resource type="DynamicFont" id=17]
+size = 38
+use_mipmaps = true
+use_filter = true
+font_data = ExtResource( 10 )
+
+[node name="SexShopShopScene" type="Node2D"]
+script = ExtResource( 9 )
+location_name = "SexShopShop"
+
+[node name="BarEntranceBG" parent="." instance=ExtResource( 3 )]
+
+[node name="ShopController" type="PanelContainer" parent="."]
+margin_left = 188.005
+margin_top = 142.0
+margin_right = 1726.01
+margin_bottom = 932.0
+rect_min_size = Vector2( 1538, 0 )
+size_flags_horizontal = 8
+size_flags_vertical = 8
+custom_styles/panel = SubResource( 1 )
+script = SubResource( 2 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+cart_path = NodePath("HBoxContainer/Cart")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ShopController"]
+margin_left = 20.0
+margin_top = 20.0
+margin_right = 1518.01
+margin_bottom = 770.0
+size_flags_vertical = 0
+
+[node name="Shop" type="VBoxContainer" parent="ShopController/HBoxContainer"]
+margin_right = 994.0
+margin_bottom = 750.0
+rect_min_size = Vector2( 675, 750 )
+size_flags_horizontal = 3
+
+[node name="ItemsLabel" type="Label" parent="ShopController/HBoxContainer/Shop"]
+margin_right = 994.0
+margin_bottom = 40.0
+custom_fonts/font = SubResource( 3 )
+text = "Items:"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="ShopController/HBoxContainer/Shop"]
+margin_top = 44.0
+margin_right = 994.0
+margin_bottom = 596.0
+size_flags_vertical = 3
+scroll_horizontal_enabled = false
+
+[node name="Items" type="GridContainer" parent="ShopController/HBoxContainer/Shop/ScrollContainer"]
+margin_right = 978.0
+margin_bottom = 552.0
+size_flags_vertical = 3
+custom_constants/vseparation = 10
+custom_constants/hseparation = 10
+columns = 4
+
+[node name="Magazine" type="PanelContainer" parent="ShopController/HBoxContainer/Shop/ScrollContainer/Items"]
+margin_right = 237.0
+margin_bottom = 306.0
+rect_min_size = Vector2( 237, 306 )
+custom_styles/panel = SubResource( 4 )
+script = SubResource( 5 )
+item_info_path = NodePath("../../../ItemInfo")
+shop_manager_path = NodePath("../../../../..")
+item_id = 8
+unique = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ShopController/HBoxContainer/Shop/ScrollContainer/Items/Magazine"]
+margin_left = 4.0
+margin_top = 4.0
+margin_right = 233.0
+margin_bottom = 302.0
+
+[node name="TextureButton" type="TextureButton" parent="ShopController/HBoxContainer/Shop/ScrollContainer/Items/Magazine/VBoxContainer"]
+margin_right = 229.0
+margin_bottom = 252.0
+rect_min_size = Vector2( 150, 150 )
+mouse_default_cursor_shape = 2
+size_flags_vertical = 3
+texture_normal = ExtResource( 11 )
+expand = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="ShopController/HBoxContainer/Shop/ScrollContainer/Items/Magazine/VBoxContainer"]
+margin_top = 256.0
+margin_right = 229.0
+margin_bottom = 298.0
+custom_styles/normal = SubResource( 6 )
+custom_fonts/font = SubResource( 7 )
+custom_colors/font_color = Color( 0.243137, 0.92549, 0.239216, 1 )
+text = "450$"
+align = 1
+valign = 1
+
+[node name="OwnedLasbel" type="Label" parent="ShopController/HBoxContainer/Shop/ScrollContainer/Items/Magazine"]
+visible = false
+margin_left = 4.0
+margin_top = 135.0
+margin_right = 233.0
+margin_bottom = 171.0
+custom_fonts/font = SubResource( 8 )
+custom_colors/font_color_shadow = Color( 0, 0, 0, 0.470588 )
+custom_constants/shadow_offset_x = 5
+custom_constants/shadow_offset_y = 5
+text = "OWNED"
+align = 1
+
+[node name="Magazine2" type="PanelContainer" parent="ShopController/HBoxContainer/Shop/ScrollContainer/Items"]
+margin_left = 247.0
+margin_right = 484.0
+margin_bottom = 306.0
+rect_min_size = Vector2( 237, 306 )
+custom_styles/panel = SubResource( 4 )
+script = SubResource( 5 )
+item_info_path = NodePath("../../../ItemInfo")
+shop_manager_path = NodePath("../../../../..")
+item_id = 10
+unique = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ShopController/HBoxContainer/Shop/ScrollContainer/Items/Magazine2"]
+margin_left = 4.0
+margin_top = 4.0
+margin_right = 233.0
+margin_bottom = 302.0
+
+[node name="TextureButton" type="TextureButton" parent="ShopController/HBoxContainer/Shop/ScrollContainer/Items/Magazine2/VBoxContainer"]
+margin_right = 229.0
+margin_bottom = 252.0
+rect_min_size = Vector2( 150, 150 )
+mouse_default_cursor_shape = 2
+size_flags_vertical = 3
+texture_normal = ExtResource( 11 )
+expand = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="ShopController/HBoxContainer/Shop/ScrollContainer/Items/Magazine2/VBoxContainer"]
+margin_top = 256.0
+margin_right = 229.0
+margin_bottom = 298.0
+custom_styles/normal = SubResource( 6 )
+custom_fonts/font = SubResource( 7 )
+custom_colors/font_color = Color( 0.243137, 0.92549, 0.239216, 1 )
+text = "450$"
+align = 1
+valign = 1
+
+[node name="OwnedLasbel" type="Label" parent="ShopController/HBoxContainer/Shop/ScrollContainer/Items/Magazine2"]
+visible = false
+margin_left = 4.0
+margin_top = 135.0
+margin_right = 233.0
+margin_bottom = 171.0
+custom_fonts/font = SubResource( 8 )
+custom_colors/font_color_shadow = Color( 0, 0, 0, 0.470588 )
+custom_constants/shadow_offset_x = 5
+custom_constants/shadow_offset_y = 5
+text = "OWNED"
+align = 1
+
+[node name="Dildo1" type="PanelContainer" parent="ShopController/HBoxContainer/Shop/ScrollContainer/Items"]
+margin_left = 494.0
+margin_right = 731.0
+margin_bottom = 306.0
+rect_min_size = Vector2( 237, 306 )
+custom_styles/panel = SubResource( 4 )
+script = SubResource( 5 )
+item_info_path = NodePath("../../../ItemInfo")
+shop_manager_path = NodePath("../../../../..")
+item_id = 4
+unique = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ShopController/HBoxContainer/Shop/ScrollContainer/Items/Dildo1"]
+margin_left = 4.0
+margin_top = 4.0
+margin_right = 233.0
+margin_bottom = 302.0
+
+[node name="TextureButton" type="TextureButton" parent="ShopController/HBoxContainer/Shop/ScrollContainer/Items/Dildo1/VBoxContainer"]
+margin_right = 229.0
+margin_bottom = 252.0
+rect_min_size = Vector2( 150, 150 )
+mouse_default_cursor_shape = 2
+size_flags_vertical = 3
+texture_normal = ExtResource( 11 )
+expand = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="ShopController/HBoxContainer/Shop/ScrollContainer/Items/Dildo1/VBoxContainer"]
+margin_top = 256.0
+margin_right = 229.0
+margin_bottom = 298.0
+custom_styles/normal = SubResource( 6 )
+custom_fonts/font = SubResource( 7 )
+custom_colors/font_color = Color( 0.243137, 0.92549, 0.239216, 1 )
+text = "450$"
+align = 1
+valign = 1
+
+[node name="OwnedLasbel" type="Label" parent="ShopController/HBoxContainer/Shop/ScrollContainer/Items/Dildo1"]
+visible = false
+margin_left = 4.0
+margin_top = 135.0
+margin_right = 233.0
+margin_bottom = 171.0
+custom_fonts/font = SubResource( 8 )
+custom_colors/font_color_shadow = Color( 0, 0, 0, 0.470588 )
+custom_constants/shadow_offset_x = 5
+custom_constants/shadow_offset_y = 5
+text = "OWNED"
+align = 1
+
+[node name="Dildo2" type="PanelContainer" parent="ShopController/HBoxContainer/Shop/ScrollContainer/Items"]
+margin_left = 741.0
+margin_right = 978.0
+margin_bottom = 306.0
+rect_min_size = Vector2( 237, 306 )
+custom_styles/panel = SubResource( 4 )
+script = SubResource( 5 )
+item_info_path = NodePath("../../../ItemInfo")
+shop_manager_path = NodePath("../../../../..")
+item_id = 5
+unique = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ShopController/HBoxContainer/Shop/ScrollContainer/Items/Dildo2"]
+margin_left = 4.0
+margin_top = 4.0
+margin_right = 233.0
+margin_bottom = 302.0
+
+[node name="TextureButton" type="TextureButton" parent="ShopController/HBoxContainer/Shop/ScrollContainer/Items/Dildo2/VBoxContainer"]
+margin_right = 229.0
+margin_bottom = 252.0
+rect_min_size = Vector2( 150, 150 )
+mouse_default_cursor_shape = 2
+size_flags_vertical = 3
+texture_normal = ExtResource( 11 )
+expand = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="ShopController/HBoxContainer/Shop/ScrollContainer/Items/Dildo2/VBoxContainer"]
+margin_top = 256.0
+margin_right = 229.0
+margin_bottom = 298.0
+custom_styles/normal = SubResource( 6 )
+custom_fonts/font = SubResource( 7 )
+custom_colors/font_color = Color( 0.243137, 0.92549, 0.239216, 1 )
+text = "450$"
+align = 1
+valign = 1
+
+[node name="OwnedLasbel" type="Label" parent="ShopController/HBoxContainer/Shop/ScrollContainer/Items/Dildo2"]
+visible = false
+margin_left = 4.0
+margin_top = 135.0
+margin_right = 233.0
+margin_bottom = 171.0
+custom_fonts/font = SubResource( 8 )
+custom_colors/font_color_shadow = Color( 0, 0, 0, 0.470588 )
+custom_constants/shadow_offset_x = 5
+custom_constants/shadow_offset_y = 5
+text = "OWNED"
+align = 1
+
+[node name="ItemInfo" type="PanelContainer" parent="ShopController/HBoxContainer/Shop"]
+margin_top = 600.0
+margin_right = 994.0
+margin_bottom = 750.0
+rect_min_size = Vector2( 0, 150 )
+custom_styles/panel = SubResource( 9 )
+script = SubResource( 10 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ShopController/HBoxContainer/Shop/ItemInfo"]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 984.0
+margin_bottom = 140.0
+
+[node name="ItemName" type="Label" parent="ShopController/HBoxContainer/Shop/ItemInfo/VBoxContainer"]
+margin_right = 974.0
+margin_bottom = 34.0
+custom_fonts/font = SubResource( 11 )
+
+[node name="ItermDesc" type="RichTextLabel" parent="ShopController/HBoxContainer/Shop/ItemInfo/VBoxContainer"]
+margin_top = 38.0
+margin_right = 974.0
+margin_bottom = 70.0
+custom_fonts/bold_font = SubResource( 12 )
+custom_fonts/normal_font = SubResource( 13 )
+fit_content_height = true
+
+[node name="ItemEffects" type="RichTextLabel" parent="ShopController/HBoxContainer/Shop/ItemInfo/VBoxContainer"]
+margin_top = 74.0
+margin_right = 974.0
+margin_bottom = 74.0
+
+[node name="Cart" type="PanelContainer" parent="ShopController/HBoxContainer"]
+margin_left = 998.0
+margin_right = 1498.0
+margin_bottom = 750.0
+rect_min_size = Vector2( 500, 0 )
+custom_styles/panel = SubResource( 14 )
+script = SubResource( 15 )
+item_displayer = ExtResource( 2 )
+shop_manager_path = NodePath("../..")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ShopController/HBoxContainer/Cart"]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 490.0
+margin_bottom = 740.0
+
+[node name="Label" type="Label" parent="ShopController/HBoxContainer/Cart/VBoxContainer"]
+margin_right = 480.0
+margin_bottom = 40.0
+custom_fonts/font = SubResource( 3 )
+text = "Bag :"
+
+[node name="Separator2" type="HSeparator" parent="ShopController/HBoxContainer/Cart/VBoxContainer"]
+margin_top = 44.0
+margin_right = 480.0
+margin_bottom = 52.0
+custom_styles/separator = SubResource( 16 )
+custom_constants/separation = 8
+
+[node name="ScrollContainer" type="ScrollContainer" parent="ShopController/HBoxContainer/Cart/VBoxContainer"]
+margin_top = 56.0
+margin_right = 480.0
+margin_bottom = 620.0
+size_flags_vertical = 3
+
+[node name="CartItems" type="VBoxContainer" parent="ShopController/HBoxContainer/Cart/VBoxContainer/ScrollContainer"]
+margin_right = 480.0
+margin_bottom = 36.0
+size_flags_horizontal = 3
+
+[node name="ItemDisplayer" parent="ShopController/HBoxContainer/Cart/VBoxContainer/ScrollContainer/CartItems" instance=ExtResource( 1 )]
+margin_right = 480.0
+
+[node name="Separator" type="HSeparator" parent="ShopController/HBoxContainer/Cart/VBoxContainer"]
+margin_top = 624.0
+margin_right = 480.0
+margin_bottom = 632.0
+custom_styles/separator = SubResource( 16 )
+custom_constants/separation = 8
+
+[node name="TotalLabel" type="HBoxContainer" parent="ShopController/HBoxContainer/Cart/VBoxContainer"]
+margin_top = 636.0
+margin_right = 480.0
+margin_bottom = 676.0
+
+[node name="Total" type="Label" parent="ShopController/HBoxContainer/Cart/VBoxContainer/TotalLabel"]
+margin_right = 238.0
+margin_bottom = 40.0
+size_flags_horizontal = 3
+custom_fonts/font = SubResource( 3 )
+text = "Total:"
+
+[node name="TotalPrice" type="Label" parent="ShopController/HBoxContainer/Cart/VBoxContainer/TotalLabel"]
+margin_left = 242.0
+margin_right = 480.0
+margin_bottom = 40.0
+size_flags_horizontal = 3
+custom_fonts/font = SubResource( 3 )
+custom_colors/font_color = Color( 0.388235, 1, 0.443137, 1 )
+text = "00 $"
+align = 2
+
+[node name="CheckoutButton" type="Button" parent="ShopController/HBoxContainer/Cart/VBoxContainer"]
+margin_top = 680.0
+margin_right = 480.0
+margin_bottom = 730.0
+size_flags_vertical = 8
+custom_styles/hover = ExtResource( 7 )
+custom_styles/pressed = ExtResource( 6 )
+custom_styles/normal = ExtResource( 5 )
+custom_fonts/font = SubResource( 17 )
+text = "Checkout"
+
+[node name="DetailedActionButton" parent="." instance=ExtResource( 4 )]
+margin_left = 793.237
+margin_top = 974.422
+margin_right = 1193.24
+margin_bottom = 1034.42
+text = "Exit"
+[connection signal="pressed" from="ShopController/HBoxContainer/Cart/VBoxContainer/CheckoutButton" to="ShopController" method="checkout"]
+[connection signal="pressed" from="DetailedActionButton" to="." method="_on_DetailedActionButton_pressed"]

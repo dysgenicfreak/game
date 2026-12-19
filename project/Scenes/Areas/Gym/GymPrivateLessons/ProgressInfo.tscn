@@ -1,0 +1,74 @@
+[gd_scene load_steps=6 format=2]
+
+[ext_resource path="res://Theme/Fonts/Archivo-Bold.ttf" type="DynamicFontData" id=1]
+[ext_resource path="res://Scenes/Areas/Gym/GymPrivateLessons/ProgressInfo.gd" type="Script" id=2]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/tasks types/task_done.png" type="Texture" id=3]
+
+[sub_resource type="DynamicFont" id=9]
+size = 32
+font_data = ExtResource( 1 )
+
+[sub_resource type="StyleBoxFlat" id=8]
+content_margin_left = 10.0
+content_margin_right = 10.0
+content_margin_top = 10.0
+content_margin_bottom = 10.0
+bg_color = Color( 0.337255, 0.317647, 0.317647, 1 )
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color( 0.996078, 0.996078, 0.996078, 1 )
+
+[node name="ProgressInfo" type="VBoxContainer"]
+margin_right = 195.0
+margin_bottom = 115.0
+alignment = 1
+script = ExtResource( 2 )
+
+[node name="Label" type="Label" parent="."]
+margin_right = 195.0
+margin_bottom = 36.0
+custom_fonts/font = SubResource( 9 )
+text = "+10 "
+align = 1
+valign = 1
+
+[node name="ProgressPoint" type="HBoxContainer" parent="."]
+margin_top = 40.0
+margin_right = 195.0
+margin_bottom = 115.0
+size_flags_vertical = 8
+custom_constants/separation = 0
+alignment = 1
+
+[node name="FirstPipe" type="ColorRect" parent="ProgressPoint"]
+margin_top = 32.0
+margin_right = 60.0
+margin_bottom = 42.0
+rect_min_size = Vector2( 60, 10 )
+size_flags_vertical = 4
+
+[node name="PanelContainer" type="PanelContainer" parent="ProgressPoint"]
+margin_left = 60.0
+margin_right = 135.0
+margin_bottom = 75.0
+rect_min_size = Vector2( 75, 75 )
+custom_styles/panel = SubResource( 8 )
+
+[node name="Done" type="TextureRect" parent="ProgressPoint/PanelContainer"]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 65.0
+margin_bottom = 65.0
+texture = ExtResource( 3 )
+expand = true
+stretch_mode = 6
+
+[node name="SecondPipe" type="ColorRect" parent="ProgressPoint"]
+margin_left = 135.0
+margin_top = 32.0
+margin_right = 195.0
+margin_bottom = 42.0
+rect_min_size = Vector2( 60, 10 )
+size_flags_vertical = 4

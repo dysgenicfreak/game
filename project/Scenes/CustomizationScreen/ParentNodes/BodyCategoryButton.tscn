@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://Scenes/CustomizationScreen/ParentNodes/_CategoryButton.tscn" type="PackedScene" id=1]
+
+[sub_resource type="ButtonGroup" id=1]
+resource_name = "CategoryGroup"
+
+[node name="BodyCategoryButton" instance=ExtResource( 1 )]
+group = SubResource( 1 )
+text = "Body"

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://Scripts/Classes/StoryItem.gd" type="Script" id=1]
+[ext_resource path="res://Resources/Items/Icons/magazine_anal_1.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+item_id = 10
+item_name = "SexEndeavor - Anal #1"
+item_texture = ExtResource( 2 )
+item_description = "A sex magazine. 
+Obtaining this will unlock a new sex position \"Missionary anal\"."
+item_price = 600

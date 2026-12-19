@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://Scripts/Classes/StoryItem.gd" type="Script" id=1]
+[ext_resource path="res://Resources/Items/Icons/dildo_black_icon.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+item_id = 5
+item_name = "Black Dildo"
+item_texture = ExtResource( 2 )
+item_description = "It's a huge black dildo
+-Can bhe used in the bathroom"
+item_price = 350

@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/club3.ogg-650a898bcf96b8feff52e253f1196ffa.oggstr"
+
+[deps]
+
+source_file="res://Audio/Music/club3.ogg"
+dest_files=[ "res://.import/club3.ogg-650a898bcf96b8feff52e253f1196ffa.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0

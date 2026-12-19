@@ -1,0 +1,61 @@
+[gd_scene load_steps=6 format=2]
+
+[ext_resource path="res://Scenes/CustomizationScreen/ParentNodes/_ColorChangeer.gd" type="Script" id=1]
+[ext_resource path="res://Scenes/CustomizationScreen/ParentNodes/IncButton.tscn" type="PackedScene" id=2]
+[ext_resource path="res://Scenes/CustomizationScreen/ParentNodes/DecButton.tscn" type="PackedScene" id=3]
+
+[sub_resource type="StyleBoxFlat" id=1]
+bg_color = Color( 0.6, 0.6, 0.6, 0 )
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color( 1, 1, 1, 1 )
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id=2]
+bg_color = Color( 1, 1, 1, 1 )
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="ColorChangeer" type="HBoxContainer"]
+margin_right = 210.0
+margin_bottom = 70.0
+rect_min_size = Vector2( 210, 70 )
+custom_constants/separation = 20
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="DecButton" parent="." instance=ExtResource( 3 )]
+margin_left = 0.0
+margin_right = 50.0
+
+[node name="ColorPanel" type="PanelContainer" parent="."]
+margin_left = 70.0
+margin_top = 2.0
+margin_right = 140.0
+margin_bottom = 67.0
+rect_min_size = Vector2( 70, 65 )
+size_flags_vertical = 4
+custom_styles/panel = SubResource( 1 )
+
+[node name="Color" type="PanelContainer" parent="ColorPanel"]
+modulate = Color( 1, 0.235294, 0.235294, 1 )
+margin_left = 4.0
+margin_top = 4.0
+margin_right = 66.0
+margin_bottom = 61.0
+custom_styles/panel = SubResource( 2 )
+
+[node name="IncButton" parent="." instance=ExtResource( 2 )]
+margin_left = 159.0
+margin_right = 209.0
+[connection signal="pressed" from="DecButton" to="." method="_on_DecButton_pressed"]
+[connection signal="pressed" from="IncButton" to="." method="_on_IncButton_pressed"]

@@ -1,0 +1,218 @@
+[gd_scene load_steps=15 format=2]
+
+[ext_resource path="res://Scenes/MainMenu/CampaignScreen/SaveSlot_.gd" type="Script" id=1]
+[ext_resource path="res://Theme/Fonts/TT0468M_.TTF" type="DynamicFontData" id=2]
+[ext_resource path="res://Interface/gfx/Energy.png" type="Texture" id=3]
+[ext_resource path="res://Interface/gfx/Cash.png" type="Texture" id=4]
+[ext_resource path="res://Theme/Fonts/counters_font.tres" type="DynamicFont" id=5]
+[ext_resource path="res://Dialogues/Backgrounds/UniversalBG.tscn" type="PackedScene" id=6]
+[ext_resource path="res://Interface/BGs/pattern2.png" type="Texture" id=7]
+[ext_resource path="res://Player/Scenes/PlayerGraphics.tscn" type="PackedScene" id=8]
+
+[sub_resource type="StyleBoxFlat" id=1]
+bg_color = Color( 0.462745, 0.462745, 0.462745, 1 )
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color( 0.94902, 0.94902, 0.94902, 1 )
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id=2]
+draw_center = false
+
+[sub_resource type="DynamicFont" id=3]
+size = 62
+outline_size = 1
+outline_color = Color( 0.0862745, 0.0862745, 0.0862745, 1 )
+use_mipmaps = true
+use_filter = true
+font_data = ExtResource( 2 )
+
+[sub_resource type="DynamicFont" id=4]
+size = 52
+outline_size = 4
+outline_color = Color( 0.219608, 0.235294, 0.0588235, 1 )
+use_mipmaps = true
+use_filter = true
+font_data = ExtResource( 2 )
+
+[sub_resource type="StyleBoxFlat" id=5]
+bg_color = Color( 0, 0, 0, 1 )
+
+[sub_resource type="DynamicFont" id=6]
+size = 46
+outline_size = 1
+outline_color = Color( 0.0862745, 0.0862745, 0.0862745, 1 )
+use_mipmaps = true
+use_filter = true
+font_data = ExtResource( 2 )
+
+[node name="SaveSlot" type="PanelContainer"]
+self_modulate = Color( 1, 1, 1, 0 )
+margin_top = -1.0
+margin_right = 600.0
+margin_bottom = 879.0
+rect_min_size = Vector2( 600, 880 )
+size_flags_horizontal = 4
+size_flags_vertical = 4
+custom_styles/panel = SubResource( 1 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="CharacterPanel" type="PanelContainer" parent="."]
+self_modulate = Color( 1, 1, 1, 0 )
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 590.0
+margin_bottom = 870.0
+rect_clip_content = true
+custom_styles/panel = SubResource( 2 )
+
+[node name="TextureRect" type="TextureRect" parent="CharacterPanel"]
+self_modulate = Color( 0.615686, 0.615686, 0.615686, 1 )
+margin_right = 580.0
+margin_bottom = 860.0
+texture = ExtResource( 7 )
+stretch_mode = 2
+
+[node name="UniversalBG" parent="CharacterPanel" instance=ExtResource( 6 )]
+visible = false
+position = Vector2( -573.739, 0 )
+z_index = 0
+override = true
+
+[node name="Character" parent="CharacterPanel" instance=ExtResource( 8 )]
+position = Vector2( -73.4296, 75.3041 )
+scale = Vector2( 0.7322, 0.7322 )
+z_index = 10
+
+[node name="GUIContainer" type="Node2D" parent="."]
+position = Vector2( -1.88774, 0 )
+z_index = 500
+z_as_relative = false
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="EmptyLabel" type="Label" parent="GUIContainer"]
+margin_left = 10.0
+margin_top = 402.0
+margin_right = 590.0
+margin_bottom = 477.0
+custom_fonts/font = SubResource( 3 )
+text = "EMPTY"
+align = 1
+valign = 1
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="PlayerName" type="Label" parent="GUIContainer"]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 590.0
+margin_bottom = 74.0
+size_flags_vertical = 0
+custom_fonts/font = SubResource( 4 )
+custom_colors/font_color = Color( 0.964706, 1, 0.262745, 1 )
+custom_colors/font_outline_modulate = Color( 1, 1, 1, 1 )
+custom_colors/font_color_shadow = Color( 0.12549, 0.12549, 0.0980392, 1 )
+custom_constants/shadow_offset_x = 0
+custom_constants/shadow_offset_y = 0
+text = "WWWWWWWW"
+align = 1
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="PanelContainer" type="PanelContainer" parent="GUIContainer"]
+self_modulate = Color( 1, 1, 1, 0.631373 )
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_left = 10.0
+margin_top = 666.0
+margin_right = 591.0
+margin_bottom = 869.0
+size_flags_vertical = 8
+custom_styles/panel = SubResource( 5 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="InfoContainer" type="VBoxContainer" parent="GUIContainer/PanelContainer"]
+margin_top = 19.0
+margin_right = 581.0
+margin_bottom = 203.0
+size_flags_vertical = 8
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="DayLabel" type="Label" parent="GUIContainer/PanelContainer/InfoContainer"]
+margin_right = 581.0
+margin_bottom = 90.0
+rect_min_size = Vector2( 0, 90 )
+custom_fonts/font = SubResource( 6 )
+text = "Day : 1"
+align = 1
+valign = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="GUIContainer/PanelContainer/InfoContainer"]
+margin_left = 82.0
+margin_top = 94.0
+margin_right = 499.0
+margin_bottom = 184.0
+size_flags_horizontal = 4
+custom_constants/separation = 125
+
+[node name="LevelLabel" type="HBoxContainer" parent="GUIContainer/PanelContainer/InfoContainer/HBoxContainer"]
+margin_right = 120.0
+margin_bottom = 90.0
+
+[node name="TextureRect" type="TextureRect" parent="GUIContainer/PanelContainer/InfoContainer/HBoxContainer/LevelLabel"]
+margin_right = 90.0
+margin_bottom = 90.0
+rect_min_size = Vector2( 90, 0 )
+texture = ExtResource( 3 )
+stretch_mode = 4
+
+[node name="LevelLabelText" type="Label" parent="GUIContainer/PanelContainer/InfoContainer/HBoxContainer/LevelLabel"]
+margin_left = 94.0
+margin_right = 120.0
+margin_bottom = 90.0
+size_flags_vertical = 7
+custom_fonts/font = ExtResource( 5 )
+text = "1"
+align = 1
+valign = 1
+
+[node name="MoneyLabel" type="HBoxContainer" parent="GUIContainer/PanelContainer/InfoContainer/HBoxContainer"]
+margin_left = 245.0
+margin_right = 417.0
+margin_bottom = 90.0
+size_flags_horizontal = 10
+
+[node name="MoneyLabelText" type="Label" parent="GUIContainer/PanelContainer/InfoContainer/HBoxContainer/MoneyLabel"]
+margin_right = 78.0
+margin_bottom = 90.0
+size_flags_vertical = 7
+custom_fonts/font = ExtResource( 5 )
+text = "100"
+align = 1
+valign = 1
+
+[node name="TextureRect" type="TextureRect" parent="GUIContainer/PanelContainer/InfoContainer/HBoxContainer/MoneyLabel"]
+margin_left = 82.0
+margin_right = 172.0
+margin_bottom = 90.0
+rect_min_size = Vector2( 90, 90 )
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource( 4 )
+stretch_mode = 4

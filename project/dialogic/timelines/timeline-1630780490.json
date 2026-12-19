@@ -1,0 +1,144 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/GNHEntranceBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_010",
+			"options": [
+
+			],
+			"portrait": "",
+			"question": ""
+		},
+		{
+			"choice": "What do I need to register?",
+			"condition": "",
+			"definition": "1630773899-648",
+			"event_id": "dialogic_011",
+			"value": "0"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "What do I need in order to register here?"
+		},
+		{
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "You need to bring a [b]nude picture[/b].\nYou can take one at the photo studio"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Alright, Thanks"
+		},
+		{
+			"choice": "I got the picture with me",
+			"condition": "",
+			"definition": "1630773899-648",
+			"event_id": "dialogic_011",
+			"value": "1"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I got the picture with me"
+		},
+		{
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Perfect.\nWe will start preparing your portfolio in our system.\nYou will get notified when you're eligible to work and you will get access to the [b]GNH App[/b] on your phone."
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "How long will that take?"
+		},
+		{
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Not more than a day!\nIn the mean time, Feel free to look around."
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Alright, Thank you [CHAR_LANA]"
+		},
+		{
+			"call_node": {
+				"arguments": [
+
+				],
+				"method_name": "registration_end",
+				"target_node_path": "/root/Game/Entities/Characters/Lana"
+			},
+			"event_id": "dialogic_042"
+		},
+		{
+			"choice": "just looking around",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "just looking around"
+		},
+		{
+			"character": "character-1626128643.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Ofcourse!"
+		},
+		{
+			"event_id": "dialogic_013"
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1630780490.json",
+		"name": "lana_interaction_0"
+	}
+}

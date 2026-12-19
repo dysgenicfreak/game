@@ -1,0 +1,21 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/GUI Sound Effects_026.wav-08e9fe73bc78b110044403133d2525ba.sample"
+
+[deps]
+
+source_file="res://Audio/SFX/GUI Sound Effects_026.wav"
+dest_files=[ "res://.import/GUI Sound Effects_026.wav-08e9fe73bc78b110044403133d2525ba.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop=false
+compress/mode=0

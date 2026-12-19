@@ -1,0 +1,239 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/UniversalBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1636386416.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"character": "",
+			"event_id": "dialogic_010",
+			"options": [
+
+			],
+			"portrait": "",
+			"question": ""
+		},
+		{
+			"choice": "Hello",
+			"condition": "",
+			"definition": "1637606796-648",
+			"event_id": "dialogic_011",
+			"value": "0"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Hello there!"
+		},
+		{
+			"character": "character-1636386416.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "The hell you want ?"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Jeez....Nevermind"
+		},
+		{
+			"choice": "About the weed",
+			"condition": "",
+			"definition": "1636481759-648",
+			"event_id": "dialogic_011",
+			"value": "1"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Would you be interesed in some good quality home grown weed?"
+		},
+		{
+			"character": "character-1636386416.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "What are you? A cop trying to get a promotion by catching criminals?\nFuck off!"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I'm not a cop I swear"
+		},
+		{
+			"character": "character-1636386416.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Prove it."
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Well I ....am not eating a donut?"
+		},
+		{
+			"character": "character-1636386416.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Hmm...Fair enough.\nAnyway...I dont smoke weed that shit is for pussies."
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "And... you wouldn't know any one who wants it, right?"
+		},
+		{
+			"character": "character-1636386416.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Maybe I do"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "...."
+		},
+		{
+			"character": "character-1636386416.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "..."
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "So are you gonna tell me or what?"
+		},
+		{
+			"character": "character-1636386416.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Alright, listen carefully to what I'm gonna say.\nBut we gotta make it low key"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I'm listening"
+		},
+		{
+			"character": "character-1636386416.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "You go to the bar and start serving the drinks\nIf a client is interested He will give you a [b]coaster[/b] with some writings on it.\nAssuming that you wont fuck up their order that is...\nYou bring the coaster to me and I'll arrange a meeting for you to sell your stuff"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "That sounds extremly complicated.\nWhy can't I just sell it to the guy directly?"
+		},
+		{
+			"character": "character-1636386416.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Are you mental?\nThis place is full of undercovers if they find out about this, you'll end up in jail."
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "And what's with the coasters bullshit?"
+		},
+		{
+			"character": "character-1636386416.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "They contain the location of the meeting...\nOfcourse it's encrypted....Nobody can read it but me\nThat's why you give it to me...in exchange for some money"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I see....\nAlright....Well I'll see you soon I guess."
+		},
+		{
+			"call_node": {
+				"arguments": [
+
+				],
+				"method_name": "know_about_drugs",
+				"target_node_path": "/root/Game/Entities/Characters/Christy"
+			},
+			"event_id": "dialogic_042"
+		},
+		{
+			"choice": "Arrange a drug deal (50$)",
+			"condition": "",
+			"definition": "1637606796-648",
+			"event_id": "dialogic_011",
+			"value": "1"
+		},
+		{
+			"call_node": {
+				"arguments": [
+
+				],
+				"method_name": "arrange_deal",
+				"target_node_path": "/root/Game/Entities/Characters/Christy"
+			},
+			"event_id": "dialogic_042"
+		},
+		{
+			"choice": "Nevermind",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Nervermind"
+		},
+		{
+			"event_id": "dialogic_013"
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1636474946.json",
+		"name": "christy_interactoin_0"
+	}
+}

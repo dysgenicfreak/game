@@ -1,0 +1,15 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+path="res://.import/TableButtonMask.png-ba73dac9cb34b3393799e1ccb9fc3115.res"
+
+[deps]
+
+source_file="res://Interface/Views/Home/GFX/TableButtonMask.png"
+dest_files=[ "res://.import/TableButtonMask.png-ba73dac9cb34b3393799e1ccb9fc3115.res" ]
+
+[params]
+
+create_from=1
+threshold=0.5

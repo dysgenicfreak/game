@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=2]
+
+[ext_resource path="res://Interface/MiniStatCounter.tscn" type="PackedScene" id=1]
+
+[node name="FitnessCounter" instance=ExtResource( 1 )]
+hint_tooltip = "Fitness : 
+Fitness controls how well you perform on certain actions."
+
+[node name="TextureRect" parent="IconContainer" index="0"]
+margin_left = 8.0
+margin_right = -8.0
+hint_tooltip = "Fitness : 
+Fitness controls how well you perform on certain actions."
+stretch_mode = 6

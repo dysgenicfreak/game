@@ -1,0 +1,167 @@
+{
+   "scene": {
+	"background" : "hotel_lobby",
+	"music" : "main_theme"
+  },
+  "001":{
+    "character": "lana",
+    "expression": "neutral",
+    "sentence": "Good morning. This is Lana, Welcome to The Good Night Hotel."
+  },
+  "002":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "Hello Lana, My name is [PLAYER_NAME], My friend Lilli sent me here, She said the hotel is hiring if im not mistaking"
+  },
+  "003":{
+    "character": "lana",
+    "expression": "neutral",
+    "sentence": "Indeed, The manager is always looking for new talents."
+  },
+  "004":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "Lucky Me, So what job positions are open ?"
+  },
+  "005":{
+    "character": "lana",
+    "expression": "neutral",
+    "sentence": "Right now, We are lacking Escort Girls"
+  },
+  "006":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "Escort girl? I dont think that's for me, I was thing more like a receptionist or something."
+  },
+  "007":{
+    "character": "lana",
+    "expression": "neutral",
+    "sentence": "Unfortunatley, that position is already taken, By me, hehe... "
+  },
+  "008":{
+    "character": "lana",
+    "expression": "neutral",
+    "sentence": "Well, as far as i know, the owner of the hotel is planing on opening a casino on the top floor next month, So we might need some hosts there "
+  },
+  "009":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "That sounds more like it, Will you let me know when they are hiring?"
+  },
+  "010":{
+    "character": "lana",
+    "expression": "neutral",
+    "sentence": "Sure, Give me your number and i will give you a call "
+  },
+  "011":{
+    "character": "lana",
+    "expression": "neutral",
+    "sentence": "But I gotta say, you are really missing out...If i had a body like yours i would make a fortune."
+  },
+  "012":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "Huh ?... How is that ?"
+  },
+  "013":{
+    "character": "lana",
+    "expression": "neutral",
+    "sentence": "So has it ever corossed your mind, the idea of working as an escort girl before... like never?"
+  },
+  "014":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "I actually thought about it a lot, especially when im struggling to pay the rent."
+  },
+  "015":{
+    "character": "lana",
+    "expression": "neutral",
+    "sentence": "Really ? I'm pretty sure you wont have to think aboout paying rent if you started working as one?"
+  },
+  "016":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "Hey, Can i ask you something ?"
+  },
+  "017":{
+    "character": "lana",
+    "expression": "neutral",
+    "sentence": "Ofcourse"
+  },
+  "018":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "So how much does an average escort girl make?"
+  },
+  "019":{
+    "character": "lana",
+    "expression": "neutral",
+    "sentence": "I heard that girls from other branches of the hotel make between 1k-2k a week easily and the popular ones can make up to 20k a month!"
+  },
+  "020":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "Wow that is a lot of money."
+  },
+  "021":{
+    "character": "lana",
+    "expression": "neutral",
+    "sentence": "Yes it is, well i can't promise that you would make that much money from the start but the popular you get the more money you can charge"
+  },
+  "022":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "You know what, Escoring doesn't sound bad at all. I might give it a try "
+  },
+  "023":{
+    "character": "lana",
+    "expression": "neutral",
+    "sentence": "I'm sure the manager will accept you, would you like to apply for it?"
+  },
+  "024":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "Yes..., sure, let's give it a try "
+  },
+  "025":{
+    "character": "lana",
+    "expression": "neutral",
+    "sentence": "Alright, So it's [PLAYER_NAME], right ?"
+  },
+  "026":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "Yes it is."
+  },
+  "027":{
+    "character": "lana",
+    "expression": "neutral",
+    "sentence": "Well, The manager is not here at the moment, usually he would need to see you first, but to not waste time I'm just gonna take a picture of you and show it to him, Is that okay?"
+  },
+  "028":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "Uh, sure."
+  },
+  "029":{
+    "character": "lana",
+    "expression": "neutral",
+    "sentence": "*SNAP",
+    "effect":"snap"
+  },
+  "030":{
+    "character": "lana",
+    "expression": "neutral",
+    "sentence": "Okay, [PLAYER_NAME] I will send you a message as soon as the manager treats the request and based on my experience your position shoud be pretty much guaranteed"
+  },
+  "031":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "I hope so, See you later Lana"
+  },
+  "032":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "Have a good day!"
+  }
+}

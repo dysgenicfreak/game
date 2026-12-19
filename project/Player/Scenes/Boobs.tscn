@@ -1,0 +1,97 @@
+[gd_scene load_steps=10 format=2]
+
+[ext_resource path="res://Player/GFX/Body/Boobs.png" type="Texture" id=1]
+[ext_resource path="res://Player/GFX/Body/PushedBoobs.png" type="Texture" id=2]
+[ext_resource path="res://Player/GFX/Clothes/bra_lingerie/FlowerShit.png" type="Texture" id=3]
+[ext_resource path="res://Player/GFX/Clothes/bra_lingerie/Holder.png" type="Texture" id=4]
+[ext_resource path="res://Player/GFX/Clothes/bra_lingerie/SeeThrough.png" type="Texture" id=5]
+[ext_resource path="res://Player/Scripts/SkinReplacer.gd" type="Script" id=6]
+[ext_resource path="res://Player/GFX/Clothes/top_workout_bra/TitsHolderss.png" type="Texture" id=7]
+[ext_resource path="res://Player/GFX/Clothes/fulloutfit_patreon_outfit/Stripe.png" type="Texture" id=8]
+[ext_resource path="res://Player/GFX/Clothes/fulloutfit_patreon_outfit/Dress.png" type="Texture" id=9]
+
+[node name="Boobs" type="Sprite" groups=[
+"base",
+"female_skin",
+]]
+position = Vector2( 548.377, 426.745 )
+texture = ExtResource( 1 )
+
+[node name="outfitsContainer" type="Node2D" parent="."]
+position = Vector2( 8.89301, 0 )
+
+[node name="Outfit6" type="Node2D" parent="outfitsContainer" groups=[
+"outfit",
+"outfit6",
+"replacer",
+]]
+visible = false
+position = Vector2( -553.691, -425.711 )
+script = ExtResource( 6 )
+part_to_hide = "Boobs"
+
+[node name="PushedBoobs" type="Sprite" parent="outfitsContainer/Outfit6" groups=[
+"female_skin",
+]]
+position = Vector2( 547.105, 428.412 )
+texture = ExtResource( 2 )
+
+[node name="SeeThrough" type="Sprite" parent="outfitsContainer/Outfit6" groups=[
+"outfit_color_2",
+"outfit_unlock_alpha",
+]]
+position = Vector2( 551.028, 430.454 )
+texture = ExtResource( 5 )
+
+[node name="FlowerShit" type="Sprite" parent="outfitsContainer/Outfit6" groups=[
+"outfit_color_3",
+]]
+position = Vector2( 535.809, 409.121 )
+texture = ExtResource( 3 )
+
+[node name="Holder" type="Sprite" parent="outfitsContainer/Outfit6" groups=[
+"outfit_color_1",
+]]
+position = Vector2( 547.006, 393.158 )
+texture = ExtResource( 4 )
+
+[node name="Outfit7" type="Node2D" parent="outfitsContainer" groups=[
+"outfit",
+"outfit7",
+"replacer",
+]]
+visible = false
+position = Vector2( -553.691, -425.711 )
+script = ExtResource( 6 )
+part_to_hide = "Boobs"
+
+[node name="PushedBoobs" type="Sprite" parent="outfitsContainer/Outfit7" groups=[
+"female_skin",
+]]
+position = Vector2( 547.105, 428.412 )
+texture = ExtResource( 2 )
+
+[node name="Holder" type="Sprite" parent="outfitsContainer/Outfit7" groups=[
+"outfit_color_1",
+]]
+position = Vector2( 553.68, 384.815 )
+texture = ExtResource( 7 )
+
+[node name="Outfit13" type="Node2D" parent="outfitsContainer" groups=[
+"outfit",
+"outfit13",
+]]
+visible = false
+position = Vector2( -72.1356, 206.625 )
+
+[node name="Dress" type="Sprite" parent="outfitsContainer/Outfit13" groups=[
+"outfit_color_1",
+]]
+position = Vector2( 7.63263, -10.4668 )
+texture = ExtResource( 9 )
+
+[node name="Stripe" type="Sprite" parent="outfitsContainer/Outfit13/Dress" groups=[
+"outfit_color_2",
+]]
+position = Vector2( 30.5, -9.5 )
+texture = ExtResource( 8 )

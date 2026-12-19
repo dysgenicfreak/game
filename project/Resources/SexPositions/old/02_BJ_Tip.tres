@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://Scripts/Classes/SexPosition.gd" type="Script" id=1]
+[ext_resource path="res://Resources/SexPositions/Icons/Untitled-1.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+id = 2
+position_label = "Stroke And Blow"
+position_name = 2
+position_category = [ 0, 3 ]
+min_rating = 1
+price = 150
+icon = ExtResource( 2 )
+scene_path = "res://Acts/03-BJ_Tip/BlowJob_Tip.tscn"

@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://Scenes/Areas/Home/HomeBathroom/HomeBathroomScene.gd" type="Script" id=1]
+[ext_resource path="res://Scenes/Areas/Common/DetailedActionButton.tscn" type="PackedScene" id=2]
+[ext_resource path="res://Scenes/Areas/Home/HomeBathroom/HomeBathroomCore.tscn" type="PackedScene" id=3]
+
+[node name="HomeBathroomScene" type="Node2D"]
+script = ExtResource( 1 )
+location_name = "HomeBathroom"
+
+[node name="HomeBathroomCore" parent="." instance=ExtResource( 3 )]
+
+[node name="ExitButton" parent="." instance=ExtResource( 2 )]
+margin_left = 1358.58
+margin_top = 983.423
+margin_right = 1758.58
+margin_bottom = 1043.42
+text = "Exit"
+[connection signal="pressed" from="ExitButton" to="." method="_on_ExitButton_pressed"]

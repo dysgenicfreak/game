@@ -1,0 +1,108 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/UniversalBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1633529097.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"character": "",
+			"event_id": "dialogic_010",
+			"options": [
+
+			],
+			"portrait": "",
+			"question": ""
+		},
+		{
+			"choice": "About private lessons",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "What can  I learn from private lessons?"
+		},
+		{
+			"character": "character-1633529097.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I'm glad you asked!\nBy purchasing private lessons you will be able to learn certain exercices\nThose exercices will help you increase your maximum stats\nAnd they can even teach you some new positions.\nKeep in mind that private lessons begin after 18:00 PM"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Alright. That sounds great"
+		},
+		{
+			"choice": "Buy private lessons (250$)",
+			"condition": "",
+			"definition": "1636637285-648",
+			"event_id": "dialogic_011",
+			"value": "0"
+		},
+		{
+			"call_node": {
+				"arguments": [
+
+				],
+				"method_name": "purchase_tutoring",
+				"target_node_path": "/root/Game/Entities/Characters/Clark"
+			},
+			"event_id": "dialogic_042"
+		},
+		{
+			"choice": "Nevermind",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I gotta go!"
+		},
+		{
+			"event_id": "dialogic_013"
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1636637128.json",
+		"name": "clark_interaction_0"
+	}
+}

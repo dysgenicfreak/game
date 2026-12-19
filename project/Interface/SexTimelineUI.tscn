@@ -1,0 +1,139 @@
+[gd_scene load_steps=12 format=2]
+
+[ext_resource path="res://Theme/RXG-Theme/RXG-Theme.tres" type="Theme" id=1]
+[ext_resource path="res://Interface/SexTimelineUI.gd" type="Script" id=2]
+[ext_resource path="res://Theme/Fonts/CARLITO-BOLD.TTF" type="DynamicFontData" id=3]
+[ext_resource path="res://Interface/gfx/Cash.png" type="Texture" id=4]
+[ext_resource path="res://Theme/UIGFX/PanelBG.png" type="Texture" id=5]
+[ext_resource path="res://Theme/UIGFX/NextButton.png" type="Texture" id=6]
+[ext_resource path="res://Theme/UIGFX/NextButton/NextButtonPressed.png" type="Texture" id=7]
+[ext_resource path="res://Theme/UIGFX/NextButton/NextButtonHovered.png" type="Texture" id=8]
+[ext_resource path="res://Theme/UIGFX/NextButton/NextButtonDisabled.png" type="Texture" id=9]
+
+[sub_resource type="StyleBoxFlat" id=1]
+content_margin_left = 50.0
+content_margin_right = 50.0
+content_margin_top = 50.0
+content_margin_bottom = 50.0
+bg_color = Color( 0.0745098, 0.0745098, 0.0745098, 0 )
+
+[sub_resource type="DynamicFont" id=2]
+size = 110
+outline_size = 1
+use_filter = true
+font_data = ExtResource( 3 )
+
+[node name="SexTimelineUI" type="CanvasLayer"]
+layer = 128
+script = ExtResource( 2 )
+
+[node name="PanelContainer" type="PanelContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+custom_styles/panel = SubResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="NextButton" type="TextureButton" parent="PanelContainer"]
+margin_left = 1620.0
+margin_top = 924.0
+margin_right = 1870.0
+margin_bottom = 1030.0
+rect_min_size = Vector2( 200, 100 )
+rect_pivot_offset = Vector2( 125, 53 )
+size_flags_horizontal = 8
+size_flags_vertical = 8
+theme = ExtResource( 1 )
+texture_normal = ExtResource( 6 )
+texture_pressed = ExtResource( 7 )
+texture_hover = ExtResource( 8 )
+texture_disabled = ExtResource( 9 )
+texture_focused = ExtResource( 6 )
+stretch_mode = 5
+
+[node name="ResultContainer" type="CenterContainer" parent="PanelContainer"]
+margin_left = 50.0
+margin_top = 50.0
+margin_right = 1870.0
+margin_bottom = 1030.0
+theme = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Panel" type="PanelContainer" parent="PanelContainer/ResultContainer"]
+self_modulate = Color( 1, 1, 1, 0 )
+margin_left = 484.0
+margin_top = 133.0
+margin_right = 1335.0
+margin_bottom = 846.0
+rect_min_size = Vector2( 600, 400 )
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/ResultContainer/Panel"]
+self_modulate = Color( 1, 1, 1, 0.921569 )
+margin_left = 25.0
+margin_top = 27.0
+margin_right = 825.0
+margin_bottom = 687.0
+texture = ExtResource( 5 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/ResultContainer/Panel"]
+margin_left = 225.0
+margin_top = 107.0
+margin_right = 625.0
+margin_bottom = 607.0
+rect_min_size = Vector2( 0, 500 )
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="Result" type="Label" parent="PanelContainer/ResultContainer/Panel/VBoxContainer"]
+margin_right = 400.0
+margin_bottom = 111.0
+custom_fonts/font = SubResource( 2 )
+custom_colors/font_color = Color( 1, 1, 1, 1 )
+custom_colors/font_outline_modulate = Color( 0.317647, 0.321569, 0.141176, 1 )
+custom_colors/font_color_shadow = Color( 0, 0, 0, 0.811765 )
+custom_constants/shadow_offset_x = 3
+custom_constants/shadow_offset_y = 3
+text = "Result :"
+align = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/ResultContainer/Panel/VBoxContainer"]
+margin_top = 165.0
+margin_right = 400.0
+margin_bottom = 255.0
+size_flags_vertical = 6
+alignment = 1
+
+[node name="Earning" type="Label" parent="PanelContainer/ResultContainer/Panel/VBoxContainer/HBoxContainer"]
+margin_left = 115.0
+margin_top = 25.0
+margin_right = 191.0
+margin_bottom = 64.0
+text = "+250"
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/ResultContainer/Panel/VBoxContainer/HBoxContainer"]
+margin_left = 195.0
+margin_right = 285.0
+margin_bottom = 90.0
+rect_min_size = Vector2( 90, 90 )
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource( 4 )
+expand = true
+stretch_mode = 6
+
+[node name="OkatButton" type="Button" parent="PanelContainer/ResultContainer/Panel/VBoxContainer"]
+margin_top = 425.0
+margin_right = 400.0
+margin_bottom = 500.0
+rect_min_size = Vector2( 400, 75 )
+size_flags_horizontal = 4
+size_flags_vertical = 10
+text = "Okay"
+
+[connection signal="pressed" from="PanelContainer/NextButton" to="." method="_on_NextButton_pressed"]
+[connection signal="pressed" from="PanelContainer/ResultContainer/Panel/VBoxContainer/OkatButton" to="." method="_on_OkatButton_pressed"]

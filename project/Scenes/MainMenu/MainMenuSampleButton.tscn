@@ -1,0 +1,28 @@
+[gd_scene load_steps=5 format=2]
+
+[ext_resource path="res://Theme/Fonts/counters_font.tres" type="DynamicFont" id=1]
+
+[sub_resource type="StyleBoxFlat" id=1]
+bg_color = Color( 0, 0.262745, 0.713726, 1 )
+
+[sub_resource type="StyleBoxFlat" id=2]
+bg_color = Color( 0.0957, 0.11513, 0.29, 0.564706 )
+
+[sub_resource type="StyleBoxFlat" id=3]
+bg_color = Color( 0.207843, 0.207843, 0.207843, 1 )
+
+[node name="Button" type="Button"]
+margin_left = 830.0
+margin_top = 515.0
+margin_right = 1230.0
+margin_bottom = 585.0
+rect_min_size = Vector2( 400, 70 )
+custom_styles/hover = SubResource( 1 )
+custom_styles/pressed = SubResource( 2 )
+custom_styles/normal = SubResource( 3 )
+custom_fonts/font = ExtResource( 1 )
+custom_colors/font_color = Color( 0.109804, 0.270588, 0.886275, 1 )
+text = "New Game"
+__meta__ = {
+"_edit_use_anchors_": false
+}

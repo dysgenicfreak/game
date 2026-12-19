@@ -1,0 +1,15 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+path="res://.import/ShopManager_PawnMask.png-6eee69484fee0f2a107bc16367195c70.res"
+
+[deps]
+
+source_file="res://Interface/Pawns/ShopManager_PawnMask.png"
+dest_files=[ "res://.import/ShopManager_PawnMask.png-6eee69484fee0f2a107bc16367195c70.res" ]
+
+[params]
+
+create_from=1
+threshold=0.45

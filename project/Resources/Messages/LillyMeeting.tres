@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://Scripts/Classes/PhoneMessage.gd" type="Script" id=1]
+[ext_resource path="res://Interface/PlayerUI/Phone/GFX/CharacterIcons/LillyIcon.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+message_id = 1
+sender_name = "Lilly"
+sender_icon = ExtResource( 2 )
+message_title = "Old Friend"
+message_text = "Come meet me at the bar!
+I'm waiting for you."

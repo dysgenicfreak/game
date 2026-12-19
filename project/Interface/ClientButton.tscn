@@ -1,0 +1,177 @@
+[gd_scene load_steps=8 format=2]
+
+[ext_resource path="res://Interface/ClientButton.gd" type="Script" id=1]
+[ext_resource path="res://Theme/RXG-Theme/RXG-Theme.tres" type="Theme" id=2]
+[ext_resource path="res://Theme/Fonts/CARLITO-BOLD.TTF" type="DynamicFontData" id=3]
+[ext_resource path="res://Interface/gfx/Cash.png" type="Texture" id=4]
+[ext_resource path="res://Interface/gfx/Energy.png" type="Texture" id=5]
+
+[sub_resource type="StyleBoxFlat" id=1]
+content_margin_left = 10.0
+content_margin_right = 10.0
+content_margin_top = 10.0
+content_margin_bottom = 10.0
+bg_color = Color( 0.192157, 0.192157, 0.192157, 1 )
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color( 1, 1, 1, 1 )
+
+[sub_resource type="DynamicFont" id=2]
+size = 50
+outline_size = 1
+outline_color = Color( 0.501961, 0.490196, 0.129412, 1 )
+use_filter = true
+font_data = ExtResource( 3 )
+
+[node name="ClientButton" type="PanelContainer"]
+margin_left = 369.0
+margin_right = 720.0
+margin_bottom = 149.0
+theme = ExtResource( 2 )
+custom_styles/panel = SubResource( 1 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="ClientButton" type="VBoxContainer" parent="."]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 346.0
+margin_bottom = 333.0
+rect_min_size = Vector2( 300, 0 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ClientButton"]
+margin_right = 336.0
+margin_bottom = 266.0
+
+[node name="Name" type="Label" parent="ClientButton/VBoxContainer"]
+margin_right = 336.0
+margin_bottom = 51.0
+custom_fonts/font = SubResource( 2 )
+custom_colors/font_color = Color( 0.964706, 0.945098, 0.0941176, 1 )
+custom_colors/font_color_shadow = Color( 0, 0, 0, 0.819608 )
+custom_constants/shadow_offset_x = 3
+custom_constants/shadow_offset_y = 3
+text = "Customer Name"
+align = 1
+
+[node name="ActionsLabel" type="Label" parent="ClientButton/VBoxContainer"]
+margin_top = 55.0
+margin_right = 336.0
+margin_bottom = 94.0
+text = "Requirements:"
+
+[node name="Actions" type="Label" parent="ClientButton/VBoxContainer"]
+margin_top = 98.0
+margin_right = 336.0
+margin_bottom = 137.0
+
+[node name="Money" type="HBoxContainer" parent="ClientButton/VBoxContainer"]
+margin_top = 141.0
+margin_right = 336.0
+margin_bottom = 180.0
+
+[node name="Label" type="Label" parent="ClientButton/VBoxContainer/Money"]
+margin_right = 250.0
+margin_bottom = 39.0
+size_flags_horizontal = 3
+text = "Rewards :"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ClientButton/VBoxContainer/Money"]
+margin_left = 254.0
+margin_right = 336.0
+margin_bottom = 39.0
+
+[node name="MoneyValue" type="Label" parent="ClientButton/VBoxContainer/Money/HBoxContainer"]
+margin_right = 38.0
+margin_bottom = 39.0
+text = "45"
+
+[node name="TextureRect" type="TextureRect" parent="ClientButton/VBoxContainer/Money/HBoxContainer"]
+margin_left = 42.0
+margin_right = 82.0
+margin_bottom = 39.0
+rect_min_size = Vector2( 40, 0 )
+texture = ExtResource( 4 )
+expand = true
+stretch_mode = 6
+
+[node name="Save" type="HBoxContainer" parent="ClientButton/VBoxContainer"]
+margin_top = 184.0
+margin_right = 336.0
+margin_bottom = 223.0
+
+[node name="Label" type="Label" parent="ClientButton/VBoxContainer/Save"]
+margin_right = 281.0
+margin_bottom = 39.0
+size_flags_horizontal = 3
+text = "Safe :"
+
+[node name="SafeValue" type="Label" parent="ClientButton/VBoxContainer/Save"]
+margin_left = 285.0
+margin_right = 336.0
+margin_bottom = 39.0
+text = "yes"
+
+[node name="STD" type="HBoxContainer" parent="ClientButton/VBoxContainer"]
+margin_top = 227.0
+margin_right = 336.0
+margin_bottom = 266.0
+
+[node name="Label" type="Label" parent="ClientButton/VBoxContainer/STD"]
+margin_right = 267.0
+margin_bottom = 39.0
+size_flags_horizontal = 3
+text = "STD potential :"
+
+[node name="STDValue" type="Label" parent="ClientButton/VBoxContainer/STD"]
+margin_left = 271.0
+margin_right = 336.0
+margin_bottom = 39.0
+text = "45%"
+
+[node name="SelectButon" type="Button" parent="ClientButton"]
+margin_top = 270.0
+margin_right = 336.0
+margin_bottom = 323.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ClientButton/SelectButon"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+alignment = 1
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="EnergyCount" type="Label" parent="ClientButton/SelectButon/HBoxContainer"]
+margin_left = 79.0
+margin_top = 7.0
+margin_right = 98.0
+margin_bottom = 46.0
+text = "1"
+
+[node name="EnergyIcon" type="TextureRect" parent="ClientButton/SelectButon/HBoxContainer"]
+margin_left = 102.0
+margin_top = 6.0
+margin_right = 142.0
+margin_bottom = 46.0
+rect_min_size = Vector2( 40, 40 )
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource( 5 )
+expand = true
+stretch_mode = 6
+
+[node name="Label2" type="Label" parent="ClientButton/SelectButon/HBoxContainer"]
+margin_left = 146.0
+margin_top = 7.0
+margin_right = 257.0
+margin_bottom = 46.0
+text = "  Select"
+
+[connection signal="pressed" from="ClientButton/SelectButon" to="." method="_on_SelectButon_pressed"]

@@ -1,0 +1,215 @@
+[gd_scene load_steps=31 format=2]
+
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/BarEntranceScene.gd" type="Script" id=1]
+[ext_resource path="res://Scripts/InteractiveTextureButton.gd" type="Script" id=2]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/TableButtonHover.png" type="Texture" id=3]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/BackDoorButtonNormal.png" type="Texture" id=4]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/FloorAndCounter.png" type="Texture" id=5]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/FrontTable.png" type="Texture" id=6]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/BG.png" type="Texture" id=7]
+[ext_resource path="res://Scenes/Areas/Common/DetailedActionButton.tscn" type="PackedScene" id=8]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/TVButtonNormal.png" type="Texture" id=9]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/FrontLight-Off.png" type="Texture" id=10]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/FrontLight-On.png" type="Texture" id=11]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/BasckLight-On.png" type="Texture" id=12]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/TableButtonNormal.png" type="Texture" id=13]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/Backlight-Off.png" type="Texture" id=14]
+[ext_resource path="res://Scenes/Areas/Common/illuminatorNodeOutside.tscn" type="PackedScene" id=15]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/TvButtonHover.png" type="Texture" id=16]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/BackDoorButtonHover.png" type="Texture" id=17]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/BarFog.png" type="Texture" id=18]
+[ext_resource path="res://Interface/Pawns/Lilly/Lilly_PawnHover.png" type="Texture" id=19]
+[ext_resource path="res://Interface/Pawns/Lilly/Lilly_PawnNormall.png" type="Texture" id=20]
+[ext_resource path="res://Scenes/Areas/Common/PawnController.gd" type="Script" id=21]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/onoff.gd" type="Script" id=22]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/Poster.png" type="Texture" id=23]
+[ext_resource path="res://Scenes/Areas/Common/DetailedActionButton.gd" type="Script" id=24]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/tv/static/static_3.png" type="Texture" id=25]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/tv/static/static_1.png" type="Texture" id=26]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/GFX/tv/static/static_2.png" type="Texture" id=27]
+[ext_resource path="res://Scenes/Areas/Bar/BarEntrance/TvScreen.gd" type="Script" id=28]
+
+[sub_resource type="Gradient" id=1]
+offsets = PoolRealArray( 0.5 )
+colors = PoolColorArray( 1, 1, 1, 1 )
+
+[sub_resource type="SpriteFrames" id=2]
+animations = [ {
+"frames": [ null ],
+"loop": true,
+"name": "off",
+"speed": 5.0
+}, {
+"frames": [ ExtResource( 26 ), ExtResource( 27 ), ExtResource( 25 ) ],
+"loop": true,
+"name": "static",
+"speed": 5.0
+}, {
+"frames": [ null ],
+"loop": true,
+"name": "show1",
+"speed": 5.0
+} ]
+
+[node name="BarEntranceScene" type="Node2D"]
+script = ExtResource( 1 )
+location_name = "BarEntrance"
+
+[node name="Illuminator" parent="." instance=ExtResource( 15 )]
+light_gradient = SubResource( 1 )
+
+[node name="Background" type="TextureRect" parent="Illuminator"]
+margin_right = 1920.0
+margin_bottom = 1080.0
+texture = ExtResource( 7 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="StaffDoorButton" type="TextureButton" parent="Illuminator"]
+margin_left = 852.78
+margin_top = 436.553
+margin_right = 1033.78
+margin_bottom = 847.553
+texture_normal = ExtResource( 4 )
+texture_pressed = ExtResource( 4 )
+texture_hover = ExtResource( 17 )
+script = ExtResource( 2 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Work in progress"
+
+[node name="LillyButton" type="Node2D" parent="Illuminator"]
+position = Vector2( 576.068, 962.085 )
+rotation = 3.14159
+scale = Vector2( 0.823011, -0.823011 )
+script = ExtResource( 21 )
+
+[node name="idle" type="TextureButton" parent="Illuminator/LillyButton"]
+margin_left = -103.267
+margin_top = -677.967
+margin_right = 151.733
+margin_bottom = 22.033
+texture_normal = ExtResource( 20 )
+texture_pressed = ExtResource( 20 )
+texture_hover = ExtResource( 19 )
+script = ExtResource( 2 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Lilly"
+
+[node name="FloorAndCounter" type="Sprite" parent="Illuminator"]
+position = Vector2( 923.081, 852.195 )
+texture = ExtResource( 5 )
+
+[node name="TableButton" type="TextureButton" parent="Illuminator"]
+margin_left = 1456.7
+margin_top = 631.579
+margin_right = 1936.7
+margin_bottom = 962.579
+texture_normal = ExtResource( 13 )
+texture_pressed = ExtResource( 13 )
+texture_hover = ExtResource( 3 )
+script = ExtResource( 2 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Work in progress"
+
+[node name="FrontTable" type="Sprite" parent="Illuminator"]
+position = Vector2( 1488.59, 941.08 )
+texture = ExtResource( 6 )
+
+[node name="TvButton" type="TextureButton" parent="Illuminator"]
+margin_left = 1228.14
+margin_top = 247.994
+margin_right = 1423.14
+margin_bottom = 432.994
+texture_normal = ExtResource( 9 )
+texture_pressed = ExtResource( 9 )
+texture_hover = ExtResource( 16 )
+script = ExtResource( 2 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Work in progress"
+
+[node name="TvScreen" type="AnimatedSprite" parent="Illuminator/TvButton"]
+position = Vector2( 97.6252, 122.23 )
+frames = SubResource( 2 )
+animation = "off"
+playing = true
+script = ExtResource( 28 )
+
+[node name="Poster" type="Sprite" parent="Illuminator"]
+position = Vector2( 1767.19, 440.862 )
+texture = ExtResource( 23 )
+
+[node name="FogLamp" type="Node2D" parent="Illuminator"]
+script = ExtResource( 22 )
+
+[node name="On" type="Sprite" parent="Illuminator/FogLamp"]
+modulate = Color( 0, 0, 0, 0.698039 )
+position = Vector2( 962.888, 543.079 )
+scale = Vector2( 1, 1.00468 )
+texture = ExtResource( 18 )
+
+[node name="Off" type="Node2D" parent="Illuminator/FogLamp"]
+visible = false
+
+[node name="Off" type="Sprite" parent="Illuminator/FogLamp/Off"]
+modulate = Color( 0.00784314, 0.0196078, 0.152941, 1 )
+position = Vector2( 962.888, 544.028 )
+scale = Vector2( 1, 1.00468 )
+texture = ExtResource( 18 )
+
+[node name="Off2" type="Sprite" parent="Illuminator/FogLamp/Off"]
+modulate = Color( 0.00784314, 0.0196078, 0.152941, 1 )
+position = Vector2( 962.888, 543.467 )
+scale = Vector2( -1, 1.00676 )
+texture = ExtResource( 18 )
+
+[node name="Lamp1" type="Node2D" parent="Illuminator"]
+script = ExtResource( 22 )
+
+[node name="On" type="Sprite" parent="Illuminator/Lamp1"]
+position = Vector2( 960.041, 522.495 )
+texture = ExtResource( 11 )
+
+[node name="Off" type="Sprite" parent="Illuminator/Lamp1"]
+visible = false
+position = Vector2( 969.834, 15.1242 )
+texture = ExtResource( 10 )
+
+[node name="Lamp2" type="Node2D" parent="Illuminator"]
+script = ExtResource( 22 )
+
+[node name="Off" type="Sprite" parent="Illuminator/Lamp2"]
+visible = false
+position = Vector2( 1554.51, 177.891 )
+texture = ExtResource( 14 )
+
+[node name="On" type="Sprite" parent="Illuminator/Lamp2"]
+position = Vector2( 1546.36, 611.435 )
+texture = ExtResource( 12 )
+
+[node name="ExitButton" parent="." instance=ExtResource( 8 )]
+margin_left = 125.584
+margin_top = 938.671
+margin_right = 525.584
+margin_bottom = 998.671
+text = "Exit"
+
+[node name="WorkButton" parent="." instance=ExtResource( 8 )]
+margin_left = 125.584
+margin_top = 867.399
+margin_right = 525.584
+margin_bottom = 927.399
+text = "Work"
+script = ExtResource( 24 )
+[connection signal="pressed" from="Illuminator/LillyButton/idle" to="." method="_on_LillyButton_pressed"]
+[connection signal="pressed" from="Illuminator/TvButton" to="." method="_on_TvButton_pressed"]
+[connection signal="pressed" from="ExitButton" to="." method="_on_ExitButton_pressed"]
+[connection signal="pressed" from="WorkButton" to="." method="_on_WorkButton_pressed"]

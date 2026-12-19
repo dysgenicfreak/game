@@ -1,0 +1,50 @@
+[gd_scene load_steps=9 format=2]
+
+[ext_resource path="res://Dialogues/Characters/_COMMON/SkinSetter.gd" type="Script" id=1]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Expressions/FaceSmile2.png" type="Texture" id=2]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Expressions/FaceShyLookAway.png" type="Texture" id=3]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Expressions/FaceSmile1.png" type="Texture" id=4]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Expressions/FaceConcerned.png" type="Texture" id=5]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Expressions/FaceLittleSad.png" type="Texture" id=6]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Expressions/FaceNeutral.png" type="Texture" id=7]
+[ext_resource path="res://Dialogues/Characters/Matt/gfx/Expressions/FaceSurprised.png" type="Texture" id=8]
+
+[node name="Face" type="Node2D" groups=[
+"face",
+]]
+position = Vector2( -23.0952, 16.5558 )
+script = ExtResource( 1 )
+
+[node name="neutral" type="Sprite" parent="."]
+position = Vector2( -5.90962, 34.3116 )
+texture = ExtResource( 7 )
+
+[node name="smile1" type="Sprite" parent="."]
+visible = false
+position = Vector2( -5.55606, 34.3116 )
+texture = ExtResource( 4 )
+
+[node name="smile2" type="Sprite" parent="."]
+visible = false
+position = Vector2( -5.90961, 32.1903 )
+texture = ExtResource( 2 )
+
+[node name="surprised" type="Sprite" parent="."]
+visible = false
+position = Vector2( -6.61673, 32.1903 )
+texture = ExtResource( 8 )
+
+[node name="shylookaway" type="Sprite" parent="."]
+visible = false
+position = Vector2( -5.90961, 32.8974 )
+texture = ExtResource( 3 )
+
+[node name="sad" type="Sprite" parent="."]
+visible = false
+position = Vector2( -7.32384, 35.3722 )
+texture = ExtResource( 6 )
+
+[node name="concerned" type="Sprite" parent="."]
+visible = false
+position = Vector2( -6.26317, 31.4832 )
+texture = ExtResource( 5 )

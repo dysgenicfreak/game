@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://Interface/MiniStatCounter.tscn" type="PackedScene" id=1]
+[ext_resource path="res://Interface/gfx/Icons/food.png" type="Texture" id=2]
+
+[node name="HungerCounter" instance=ExtResource( 1 )]
+hint_tooltip = "Hunger :
+ You consume hunger points every day."
+
+[node name="TextureRect" parent="IconContainer" index="0"]
+margin_left = 8.0
+margin_right = -8.0
+hint_tooltip = "Hunger :
+ You consume hunger points every day."
+texture = ExtResource( 2 )
+stretch_mode = 6

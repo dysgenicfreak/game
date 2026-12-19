@@ -1,0 +1,56 @@
+{
+	"color": "#ff20ff00",
+	"description": "",
+	"display_name": "",
+	"display_name_bool": false,
+	"id": "character-1626128488.json",
+	"mirror_portraits": false,
+	"name": "Lilly",
+	"nickname": "",
+	"nickname_bool": false,
+	"offset_x": 0,
+	"offset_y": 0,
+	"portraits": [
+		{
+			"name": "Default",
+			"path": "res://Dialogues/Characters/Lilly/lilly_idle_normal.png"
+		},
+		{
+			"name": "lilly_hand_in_mouth_normal",
+			"path": "res://Dialogues/Characters/Lilly/lilly_hand_in_mouth_normal.png"
+		},
+		{
+			"name": "lilly_hand_in_mouth_shocked",
+			"path": "res://Dialogues/Characters/Lilly/lilly_hand_in_mouth_shocked.png"
+		},
+		{
+			"name": "lilly_hand_in_mouth_smile",
+			"path": "res://Dialogues/Characters/Lilly/lilly_hand_in_mouth_smile.png"
+		},
+		{
+			"name": "lilly_hand_in_mouth_surprised2",
+			"path": "res://Dialogues/Characters/Lilly/lilly_hand_in_mouth_surprised2.png"
+		},
+		{
+			"name": "lilly_idle_normal",
+			"path": "res://Dialogues/Characters/Lilly/lilly_idle_normal.png"
+		},
+		{
+			"name": "lilly_idle_shocked",
+			"path": "res://Dialogues/Characters/Lilly/lilly_idle_shocked.png"
+		},
+		{
+			"name": "Lilly_idle_smile",
+			"path": "res://Dialogues/Characters/Lilly/Lilly_idle_smile.png"
+		},
+		{
+			"name": "lilly_idle_surprised1",
+			"path": "res://Dialogues/Characters/Lilly/lilly_idle_surprised1.png"
+		},
+		{
+			"name": "lilly_idle_surprised2",
+			"path": "res://Dialogues/Characters/Lilly/lilly_idle_surprised2.png"
+		}
+	],
+	"scale": 100
+}

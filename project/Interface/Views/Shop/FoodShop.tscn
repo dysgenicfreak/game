@@ -1,0 +1,39 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://Interface/Views/Shop/ShopItemsContainer.tscn" type="PackedScene" id=1]
+[ext_resource path="res://Interface/Views/Shop/ItemPurchaseBase.tscn" type="PackedScene" id=2]
+
+[node name="FoodShop" instance=ExtResource( 1 )]
+size_flags_horizontal = 3
+
+[node name="ItemPurchaseBase" parent="." index="0" instance=ExtResource( 2 )]
+
+[node name="ItemPurchaseBase2" parent="." index="1" instance=ExtResource( 2 )]
+margin_top = 140.0
+margin_bottom = 276.0
+item_id = 101
+
+[node name="ItemPurchaseBase3" parent="." index="2" instance=ExtResource( 2 )]
+margin_top = 280.0
+margin_bottom = 416.0
+item_id = 104
+
+[node name="ItemPurchaseBase4" parent="." index="3" instance=ExtResource( 2 )]
+margin_top = 420.0
+margin_bottom = 556.0
+item_id = 106
+
+[node name="ItemPurchaseBase5" parent="." index="4" instance=ExtResource( 2 )]
+margin_top = 560.0
+margin_bottom = 696.0
+item_id = 108
+
+[node name="ItemPurchaseBase6" parent="." index="5" instance=ExtResource( 2 )]
+margin_top = 700.0
+margin_bottom = 836.0
+item_id = 119
+
+[node name="ItemPurchaseBase7" parent="." index="6" instance=ExtResource( 2 )]
+margin_top = 840.0
+margin_bottom = 976.0
+item_id = 120

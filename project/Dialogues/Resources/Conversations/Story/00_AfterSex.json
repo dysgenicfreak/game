@@ -1,0 +1,33 @@
+{
+   "scene": {
+	"background" : "home_garden",
+	"music" : "fight_theme"
+  },
+  "001":{
+    "character": "landlord",
+    "expression": "neutral",
+    "sentence": "Okay...Let me just make it very clear that what just happened was a one time thing"
+  },
+  "002":{
+    "character": "landlord",
+    "expression": "neutral",
+    "sentence": "You'll get a pass this time, but next time You'll pay me in cash"
+  },
+  "003":{
+    "character": "player",
+    "expression": "neutral",
+    "sentence": "Understood "
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+

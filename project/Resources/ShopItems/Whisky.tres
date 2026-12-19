@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://Scripts/Classes/ShopItem.gd" type="Script" id=1]
+[ext_resource path="res://Interface/Views/Shop/icons/Food/Whiskey.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+item_id = 119
+item_name = "Whisky"
+price = 60
+selling_price = 30
+icon = ExtResource( 2 )
+happiness_change = 5
+energy_change = 0
+fitness_change = 0
+hunger_change = 0
+health_change = 0

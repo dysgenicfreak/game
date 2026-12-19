@@ -1,0 +1,48 @@
+[gd_scene load_steps=8 format=2]
+
+[ext_resource path="res://Scenes/MainMenu/CampaignScreen/SaveSlotButton.gd" type="Script" id=1]
+[ext_resource path="res://Scenes/MainMenu/CampaignScreen/SaveSlot.tscn" type="PackedScene" id=2]
+[ext_resource path="res://Theme/Fonts/counters_font.tres" type="DynamicFont" id=3]
+[ext_resource path="res://Theme/buttonsstyles/DarkGreyWithWhiteBorder_HOVER.tres" type="StyleBox" id=4]
+[ext_resource path="res://Theme/buttonsstyles/DarkGreyWithWhiteBorder_Pressed.tres" type="StyleBox" id=5]
+[ext_resource path="res://Theme/buttonsstyles/DarkGreyWithWhiteBorder_NORMAL.tres" type="StyleBox" id=6]
+
+[sub_resource type="StyleBoxFlat" id=1]
+bg_color = Color( 0.462745, 0.462745, 0.462745, 1 )
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color( 0.94902, 0.94902, 0.94902, 1 )
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[node name="SaveSlotContainer" type="VBoxContainer"]
+margin_right = 600.0
+margin_bottom = 980.0
+custom_constants/separation = 10
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="SaveSlot" parent="." instance=ExtResource( 2 )]
+margin_top = 0.0
+margin_bottom = 880.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="SaveSlotButton" type="Button" parent="."]
+margin_top = 890.0
+margin_right = 600.0
+margin_bottom = 980.0
+rect_min_size = Vector2( 0, 90 )
+mouse_default_cursor_shape = 2
+custom_styles/hover = ExtResource( 4 )
+custom_styles/pressed = ExtResource( 5 )
+custom_styles/normal = ExtResource( 6 )
+custom_fonts/font = ExtResource( 3 )
+text = "SELECT"
+
+[connection signal="pressed" from="SaveSlotButton" to="." method="_on_SaveSlotButton_pressed"]

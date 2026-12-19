@@ -1,0 +1,122 @@
+[gd_scene load_steps=15 format=2]
+
+[ext_resource path="res://Player/Scenes/Boobs.tscn" type="PackedScene" id=1]
+[ext_resource path="res://Player/Scenes/Body.tscn" type="PackedScene" id=2]
+[ext_resource path="res://Player/GFX/Body/FrontArm.png" type="Texture" id=3]
+[ext_resource path="res://Player/Scenes/Head.tscn" type="PackedScene" id=4]
+[ext_resource path="res://Player/GFX/Body/FrontArm/spreaddown.png" type="Texture" id=5]
+[ext_resource path="res://Player/GFX/Body/BackArm/spreaddown.png" type="Texture" id=6]
+[ext_resource path="res://Player/Scenes/PlayerGraphics.gd" type="Script" id=7]
+[ext_resource path="res://Player/GFX/Body/BackArm/TThingking.png" type="Texture" id=8]
+[ext_resource path="res://Dialogues/Characters/_COMMON/SkinSetter.gd" type="Script" id=9]
+[ext_resource path="res://Player/GFX/Body/BackArm/Angry.png" type="Texture" id=10]
+[ext_resource path="res://Player/GFX/Body/Backarm.png" type="Texture" id=11]
+[ext_resource path="res://Player/GFX/Body/FrontArm/angry.png" type="Texture" id=12]
+[ext_resource path="res://Player/GFX/Body/BackArm/pointing.png" type="Texture" id=13]
+[ext_resource path="res://Player/GFX/Body/FrontArm/wave.png" type="Texture" id=14]
+
+[node name="PlayerGraphics" type="Node2D" groups=[
+"body",
+]]
+script = ExtResource( 7 )
+
+[node name="BackArm" type="Node2D" parent="." groups=[
+"barm",
+]]
+script = ExtResource( 9 )
+
+[node name="idle" type="Sprite" parent="BackArm" groups=[
+"female_skin",
+]]
+position = Vector2( 649.661, 591.966 )
+texture = ExtResource( 11 )
+
+[node name="spreaddown" type="Sprite" parent="BackArm" groups=[
+"female_skin",
+]]
+visible = false
+position = Vector2( 591.739, 303.959 )
+texture = ExtResource( 6 )
+offset = Vector2( 140.253, 238.732 )
+
+[node name="thinking" type="Sprite" parent="BackArm" groups=[
+"female_skin",
+]]
+visible = false
+position = Vector2( 595.536, 297.019 )
+texture = ExtResource( 8 )
+offset = Vector2( 71.3723, 48.0404 )
+
+[node name="angry" type="Sprite" parent="BackArm" groups=[
+"female_skin",
+]]
+visible = false
+position = Vector2( 597.24, 300.918 )
+texture = ExtResource( 10 )
+offset = Vector2( 124.393, 258.897 )
+
+[node name="pointing" type="Sprite" parent="BackArm" groups=[
+"female_skin",
+]]
+visible = false
+position = Vector2( 594.039, 303.629 )
+rotation = -0.0655556
+texture = ExtResource( 13 )
+offset = Vector2( 277.336, 50.2718 )
+
+[node name="pointingdown" type="Sprite" parent="BackArm" groups=[
+"female_skin",
+]]
+visible = false
+position = Vector2( 594.039, 303.629 )
+rotation = 0.339702
+texture = ExtResource( 13 )
+offset = Vector2( 277.336, 50.2718 )
+
+[node name="Body" type="Node2D" parent="."]
+
+[node name="Body" parent="Body" instance=ExtResource( 2 )]
+
+[node name="Head" parent="." groups=[
+"face",
+] instance=ExtResource( 4 )]
+position = Vector2( 515.114, 126.689 )
+
+[node name="Boobs" parent="." instance=ExtResource( 1 )]
+position = Vector2( 540.941, 418.54 )
+
+[node name="FrontArm" type="Node2D" parent="." groups=[
+"farm",
+]]
+script = ExtResource( 9 )
+
+[node name="idle" type="Sprite" parent="FrontArm" groups=[
+"female_skin",
+]]
+position = Vector2( 580.255, 392.07 )
+texture = ExtResource( 3 )
+offset = Vector2( -214.465, 80.8775 )
+
+[node name="spreaddown" type="Sprite" parent="FrontArm" groups=[
+"female_skin",
+]]
+visible = false
+position = Vector2( 409.994, 297.252 )
+texture = ExtResource( 5 )
+offset = Vector2( -221.851, 257.183 )
+
+[node name="angry" type="Sprite" parent="FrontArm" groups=[
+"female_skin",
+]]
+visible = false
+position = Vector2( 409.606, 291.529 )
+texture = ExtResource( 12 )
+offset = Vector2( -215.957, 270.404 )
+
+[node name="wave" type="Sprite" parent="FrontArm" groups=[
+"female_skin",
+]]
+visible = false
+position = Vector2( 403.618, 284.794 )
+texture = ExtResource( 14 )
+offset = Vector2( -83.4312, 87.479 )

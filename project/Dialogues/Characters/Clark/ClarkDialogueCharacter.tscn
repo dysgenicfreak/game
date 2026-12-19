@@ -1,0 +1,72 @@
+[gd_scene load_steps=10 format=2]
+
+[ext_resource path="res://Dialogues/Characters/_COMMON/DialogueCharacter.gd" type="Script" id=1]
+[ext_resource path="res://Dialogues/Characters/Clark/Gfx/FrontHand.png" type="Texture" id=2]
+[ext_resource path="res://Dialogues/Characters/Clark/Gfx/Face.png" type="Texture" id=3]
+[ext_resource path="res://Dialogues/Characters/Clark/Gfx/BackArm.png" type="Texture" id=4]
+[ext_resource path="res://Dialogues/Characters/Clark/Gfx/handoverlay.png" type="Texture" id=5]
+[ext_resource path="res://Dialogues/Characters/Clark/Gfx/Body.png" type="Texture" id=6]
+[ext_resource path="res://Dialogues/Characters/_COMMON/SkinSetter.gd" type="Script" id=7]
+[ext_resource path="res://Dialogues/Characters/Clark/Gfx/Body_shirtless.png" type="Texture" id=8]
+[ext_resource path="res://Dialogues/Characters/Clark/Controller .gd" type="Script" id=9]
+
+[node name="ClarDialogueCharacter" type="Node2D"]
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_horizontal_guides_": [ -991.788 ]
+}
+character_definition = "clark_expression"
+
+[node name="Controller " type="Node2D" parent="." groups=[
+"body",
+]]
+script = ExtResource( 9 )
+
+[node name="BackArm" type="Node2D" parent="Controller " groups=[
+"barm",
+]]
+position = Vector2( -149.965, -542.507 )
+script = ExtResource( 7 )
+
+[node name="BackArm" type="Sprite" parent="Controller /BackArm"]
+position = Vector2( 40.3326, -197.81 )
+texture = ExtResource( 4 )
+offset = Vector2( -40.3326, 197.81 )
+
+[node name="handoverlay" type="Sprite" parent="Controller /BackArm"]
+position = Vector2( 26.1219, 159.726 )
+z_index = 1
+texture = ExtResource( 5 )
+
+[node name="Body" type="Node2D" parent="Controller "]
+script = ExtResource( 7 )
+
+[node name="idle" type="Sprite" parent="Controller /Body"]
+position = Vector2( -1.9274, -487.122 )
+texture = ExtResource( 6 )
+
+[node name="shirtless" type="Sprite" parent="Controller /Body"]
+visible = false
+position = Vector2( -1.9274, -487.122 )
+texture = ExtResource( 8 )
+
+[node name="Face" type="Node2D" parent="Controller " groups=[
+"face",
+]]
+position = Vector2( -573.955, -946.289 )
+script = ExtResource( 7 )
+
+[node name="idle" type="Sprite" parent="Controller /Face"]
+position = Vector2( 514.405, 92.0681 )
+texture = ExtResource( 3 )
+
+[node name="FrontArm" type="Node2D" parent="Controller " groups=[
+"farm",
+]]
+position = Vector2( 164.432, -542.508 )
+script = ExtResource( 7 )
+
+[node name="idle" type="Sprite" parent="Controller /FrontArm"]
+position = Vector2( -51.8796, -200.804 )
+texture = ExtResource( 2 )
+offset = Vector2( 51.8796, 200.804 )

@@ -1,0 +1,510 @@
+{
+	"files": [
+
+	],
+	"folders": {
+		"Characters": {
+			"files": [
+				"character-1626128488.json",
+				"character-1626128623.json",
+				"character-1626128643.json",
+				"character-1626128681.json",
+				"character-1626204914.json",
+				"character-1628201818.json",
+				"character-1628294925.json",
+				"character-1629315684.json",
+				"character-1630008648.json",
+				"character-1632608048.json",
+				"character-1633378811.json",
+				"character-1633529097.json",
+				"character-1633818933.json",
+				"character-1636386416.json",
+				"character-1637672604.json"
+			],
+			"folders": {
+				"Enemies": {
+					"files": [
+
+					],
+					"folders": {
+						"Burglars": {
+							"files": [
+								"character-1626452988.json",
+								"character-1626453016.json"
+							],
+							"folders": {
+
+							},
+							"metadata": {
+								"color": null,
+								"folded": true
+							}
+						},
+						"Mafia": {
+							"files": [
+								"character-1626560658.json",
+								"character-1626614527.json",
+								"character-1626908591.json"
+							],
+							"folders": {
+
+							},
+							"metadata": {
+								"color": null,
+								"folded": true
+							}
+						}
+					},
+					"metadata": {
+						"color": null,
+						"folded": false
+					}
+				}
+			},
+			"metadata": {
+				"color": null,
+				"folded": false
+			}
+		},
+		"Definitions": {
+			"files": [
+				"1629930641-934"
+			],
+			"folders": {
+				"CharacterNames": {
+					"files": [
+						"1626175409-499",
+						"1626175428-795",
+						"1626175441-691",
+						"1626175471-655",
+						"1626184008-921",
+						"1629365966-648",
+						"1634321115-648",
+						"1634321134-787",
+						"1634321149-366",
+						"1634321171-146",
+						"1636384830-648"
+					],
+					"folders": {
+
+					},
+					"metadata": {
+						"color": null,
+						"folded": true
+					}
+				},
+				"CharactersExpressoins": {
+					"files": [
+						"1629384624-787",
+						"1629931290-648",
+						"1632608036-648",
+						"1633379481-648",
+						"1633528764-648",
+						"1633818916-648",
+						"1636385934-787"
+					],
+					"folders": {
+
+					},
+					"metadata": {
+						"color": null,
+						"folded": true
+					}
+				},
+				"General": {
+					"files": [
+						"1626698544-991"
+					],
+					"folders": {
+
+					},
+					"metadata": {
+						"color": null,
+						"folded": true
+					}
+				},
+				"Lana": {
+					"files": [
+						"1630788797-787"
+					],
+					"folders": {
+
+					},
+					"metadata": {
+						"color": null,
+						"folded": true
+					}
+				},
+				"Lilly": {
+					"files": [
+						"1628088694-787",
+						"1628088843-366"
+					],
+					"folders": {
+
+					},
+					"metadata": {
+						"color": null,
+						"folded": true
+					}
+				},
+				"Matt": {
+					"files": [
+						"1630773899-648"
+					],
+					"folders": {
+
+					},
+					"metadata": {
+						"color": null,
+						"folded": true
+					}
+				},
+				"Places": {
+					"files": [
+						"1626189927-702"
+					],
+					"folders": {
+
+					},
+					"metadata": {
+						"color": null,
+						"folded": true
+					}
+				},
+				"Player": {
+					"files": [
+						"1626130510-429",
+						"1626130630-922",
+						"1626656643-648",
+						"1628088227-648",
+						"1636481759-648",
+						"1636637285-648",
+						"1637606796-648",
+						"1637608827-787"
+					],
+					"folders": {
+
+					},
+					"metadata": {
+						"color": null,
+						"folded": false
+					}
+				}
+			},
+			"metadata": {
+				"color": null,
+				"folded": false
+			}
+		},
+		"Themes": {
+			"files": [
+				"theme-1626129237.cfg",
+				"theme-1628982822.cfg"
+			],
+			"folders": {
+
+			},
+			"metadata": {
+				"color": null,
+				"folded": true
+			}
+		},
+		"Timelines": {
+			"files": [
+				"timeline-1630438448.json",
+				"timeline-1629366093.json~RF25740ff.TMP",
+				"timeline-1632608523.json"
+			],
+			"folders": {
+				"Encounters": {
+					"files": [
+						"timeline-1626130391.json"
+					],
+					"folders": {
+
+					},
+					"metadata": {
+						"color": null,
+						"folded": true
+					}
+				},
+				"MainStory": {
+					"files": [
+
+					],
+					"folders": {
+						"Amber": {
+							"files": [
+								"timeline-1634213556.json",
+								"timeline-1636415605.json",
+								"timeline-1637668649.json",
+								"timeline-1637670375.json"
+							],
+							"folders": {
+
+							},
+							"metadata": {
+								"color": null,
+								"folded": false
+							}
+						},
+						"Dealings": {
+							"files": [
+								"timeline-1636474946.json",
+								"timeline-1637608973.json",
+								"timeline-1637609172.json",
+								"timeline-1637609232.json",
+								"timeline-1637609326.json",
+								"timeline-1637609394.json",
+								"timeline-1637609507.json",
+								"timeline-1637672738.json"
+							],
+							"folders": {
+
+							},
+							"metadata": {
+								"color": null,
+								"folded": true
+							}
+						},
+						"GNH": {
+							"files": [
+								"timeline-1626212263.json",
+								"timeline-1630780490.json",
+								"timeline-1630788581.json"
+							],
+							"folders": {
+
+							},
+							"metadata": {
+								"color": null,
+								"folded": true
+							}
+						},
+						"Lilly": {
+							"files": [
+								"timeline-1626182900.json",
+								"timeline-1628086808.json",
+								"timeline-1635542959.json",
+								"timeline-1635543021.json",
+								"timeline-1637669271.json"
+							],
+							"folders": {
+
+							},
+							"metadata": {
+								"color": null,
+								"folded": true
+							}
+						},
+						"PhotoStudio": {
+							"files": [
+								"timeline-1629331864.json",
+								"timeline-1629333782.json",
+								"timeline-1629366093.json",
+								"timeline-1630766826.json"
+							],
+							"folders": {
+
+							},
+							"metadata": {
+								"color": null,
+								"folded": true
+							}
+						},
+						"_Intro": {
+							"files": [
+								"timeline-1626449625.json"
+							],
+							"folders": {
+
+							},
+							"metadata": {
+								"color": null,
+								"folded": true
+							}
+						},
+						"rent_payment": {
+							"files": [
+								"timeline-1626128768.json",
+								"timeline-1626182514.json"
+							],
+							"folders": {
+
+							},
+							"metadata": {
+								"color": null,
+								"folded": true
+							}
+						}
+					},
+					"metadata": {
+						"color": null,
+						"folded": false
+					}
+				},
+				"ObjectsInteractions": {
+					"files": [
+						"timeline-1636501650.json",
+						"timeline-1637419758.json"
+					],
+					"folders": {
+						"Bar": {
+							"files": [
+								"timeline-1630763815.json",
+								"timeline-1636065600.json",
+								"timeline-1636068129.json"
+							],
+							"folders": {
+
+							},
+							"metadata": {
+								"color": null,
+								"folded": true
+							}
+						},
+						"Common": {
+							"files": [
+								"timeline-1631265883.json"
+							],
+							"folders": {
+
+							},
+							"metadata": {
+								"color": null,
+								"folded": true
+							}
+						},
+						"GNH": {
+							"files": [
+								"timeline-1631124342.json",
+								"timeline-1631124401.json",
+								"timeline-1631124736.json",
+								"timeline-1635345078.json",
+								"timeline-1635348183.json",
+								"timeline-1636214191.json"
+							],
+							"folders": {
+
+							},
+							"metadata": {
+								"color": null,
+								"folded": true
+							}
+						},
+						"Gym": {
+							"files": [
+								"timeline-1636636055.json",
+								"timeline-1636637128.json",
+								"timeline-1636644167.json",
+								"timeline-1636644186.json",
+								"timeline-1636646880.json",
+								"timeline-1636675413.json",
+								"timeline-1636677234.json",
+								"timeline-1637512554.json",
+								"timeline-1637682081.json",
+								"timeline-1637682306.json"
+							],
+							"folders": {
+
+							},
+							"metadata": {
+								"color": null,
+								"folded": true
+							}
+						},
+						"HomeInteractions": {
+							"files": [
+								"timeline-1626656596.json",
+								"timeline-1627083084.json",
+								"timeline-1627140766.json",
+								"timeline-1627144919.json",
+								"timeline-1634932556.json",
+								"timeline-1635246283.json",
+								"timeline-1636587508.json",
+								"timeline-1636846144.json",
+								"timeline-1636846192.json",
+								"timeline-1637168316.json",
+								"timeline-1637670897.json"
+							],
+							"folders": {
+
+							},
+							"metadata": {
+								"color": null,
+								"folded": true
+							}
+						},
+						"PhotoStudio": {
+							"files": [
+								"timeline-1629363530.json",
+								"timeline-1629363623.json",
+								"timeline-1629363724.json",
+								"timeline-1629395633.json"
+							],
+							"folders": {
+
+							},
+							"metadata": {
+								"color": null,
+								"folded": true
+							}
+						},
+						"SexShop": {
+							"files": [
+								"timeline-1632919355.json",
+								"timeline-1637353158.json"
+							],
+							"folders": {
+
+							},
+							"metadata": {
+								"color": null,
+								"folded": true
+							}
+						},
+						"SupermarketInteractions": {
+							"files": [
+								"timeline-1627589618.json",
+								"timeline-1627590670.json",
+								"timeline-1627590714.json"
+							],
+							"folders": {
+
+							},
+							"metadata": {
+								"color": null,
+								"folded": true
+							}
+						},
+						"weed_plant": {
+							"files": [
+								"timeline-1635031354.json",
+								"timeline-1635031433.json",
+								"timeline-1635032566.json",
+								"timeline-1635032737.json",
+								"timeline-1637511589.json"
+							],
+							"folders": {
+
+							},
+							"metadata": {
+								"color": null,
+								"folded": true
+							}
+						}
+					},
+					"metadata": {
+						"color": null,
+						"folded": false
+					}
+				}
+			},
+			"metadata": {
+				"color": null,
+				"folded": false
+			}
+		}
+	}
+}

@@ -1,0 +1,117 @@
+[gd_scene load_steps=18 format=2]
+
+[ext_resource path="res://Scenes/Areas/Supermarket/Entrance/SupermarketEntranceScene.gd" type="Script" id=1]
+[ext_resource path="res://Scenes/Areas/Common/DetailedActionButton.tscn" type="PackedScene" id=2]
+[ext_resource path="res://Scenes/Areas/Common/illuminatorNodeOutside.tscn" type="PackedScene" id=3]
+[ext_resource path="res://Scenes/Areas/Supermarket/Entrance/GFX/CashierButtonNormal.png" type="Texture" id=4]
+[ext_resource path="res://Scenes/Areas/Supermarket/Entrance/GFX/Counter.png" type="Texture" id=5]
+[ext_resource path="res://Interface/Pawns/PawnShadow.png" type="Texture" id=6]
+[ext_resource path="res://Scenes/Areas/Supermarket/Entrance/GFX/CartsButtonHover.png" type="Texture" id=7]
+[ext_resource path="res://Scenes/Areas/Supermarket/Entrance/GFX/CartsButtonNormal.png" type="Texture" id=8]
+[ext_resource path="res://Scenes/Areas/Supermarket/Entrance/GFX/SupermarketEntranceBG.png" type="Texture" id=9]
+[ext_resource path="res://Interface/Pawns/ShopManager_PawnMask.png" type="BitMap" id=10]
+[ext_resource path="res://Scenes/Areas/Common/PawnController.gd" type="Script" id=11]
+[ext_resource path="res://Scenes/Areas/Supermarket/Entrance/GFX/CashierButtonHover.png" type="Texture" id=12]
+[ext_resource path="res://Scripts/InteractiveTextureButton.gd" type="Script" id=13]
+[ext_resource path="res://Scenes/Areas/Supermarket/Entrance/GFX/Barrier.png" type="Texture" id=14]
+[ext_resource path="res://Scenes/Areas/Common/WeedAddict.tscn" type="PackedScene" id=15]
+[ext_resource path="res://Interface/Pawns/ShopManager_PawnHover.png" type="Texture" id=17]
+[ext_resource path="res://Interface/Pawns/ShopManager_PawnNormal.png" type="Texture" id=18]
+
+[node name="SupermarketEntranceScene" type="Node2D"]
+script = ExtResource( 1 )
+location_name = "SupermarketEntrance"
+
+[node name="illuminator" parent="." instance=ExtResource( 3 )]
+
+[node name="Background" type="TextureRect" parent="illuminator"]
+margin_right = 1920.0
+margin_bottom = 1080.0
+texture = ExtResource( 9 )
+expand = true
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="ButtonsContainer" type="Node2D" parent="illuminator"]
+
+[node name="WorkButton" type="TextureButton" parent="illuminator/ButtonsContainer"]
+margin_left = 399.227
+margin_top = 590.45
+margin_right = 831.227
+margin_bottom = 855.45
+texture_normal = ExtResource( 4 )
+texture_pressed = ExtResource( 4 )
+texture_hover = ExtResource( 12 )
+script = ExtResource( 13 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Work"
+
+[node name="ManagerButton" type="Node2D" parent="illuminator/ButtonsContainer"]
+position = Vector2( 1137.39, 837.86 )
+rotation = -0.0389241
+scale = Vector2( -0.521, 0.521 )
+script = ExtResource( 11 )
+
+[node name="idle" type="Node2D" parent="illuminator/ButtonsContainer/ManagerButton"]
+
+[node name="PawnShadow" type="Sprite" parent="illuminator/ButtonsContainer/ManagerButton/idle"]
+position = Vector2( 7.54834, 15.6935 )
+rotation = -3.72529e-09
+texture = ExtResource( 6 )
+
+[node name="Manager" type="TextureButton" parent="illuminator/ButtonsContainer/ManagerButton/idle"]
+margin_left = -138.782
+margin_top = -667.376
+margin_right = 137.218
+margin_bottom = 23.6245
+texture_normal = ExtResource( 18 )
+texture_pressed = ExtResource( 18 )
+texture_hover = ExtResource( 17 )
+texture_click_mask = ExtResource( 10 )
+script = ExtResource( 13 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Manager"
+
+[node name="Counter" type="Sprite" parent="illuminator/ButtonsContainer"]
+position = Vector2( 938.331, 768.445 )
+rotation = -0.000174768
+texture = ExtResource( 5 )
+
+[node name="Barrier" type="Sprite" parent="illuminator/ButtonsContainer"]
+position = Vector2( 1200.07, 843.858 )
+texture = ExtResource( 14 )
+
+[node name="BuyButton" type="TextureButton" parent="illuminator/ButtonsContainer"]
+margin_left = 1358.87
+margin_top = 684.458
+margin_right = 1781.87
+margin_bottom = 992.458
+texture_normal = ExtResource( 8 )
+texture_pressed = ExtResource( 8 )
+texture_hover = ExtResource( 7 )
+script = ExtResource( 13 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Shop"
+
+[node name="WeedAddict" parent="illuminator/ButtonsContainer" instance=ExtResource( 15 )]
+position = Vector2( 837.445, 994.243 )
+scale = Vector2( 0.569005, 0.569005 )
+my_area = 3
+
+[node name="ExitButton" parent="." instance=ExtResource( 2 )]
+margin_left = 28.3972
+margin_top = 966.673
+margin_right = 428.397
+margin_bottom = 1026.67
+text = "Exit"
+[connection signal="pressed" from="illuminator/ButtonsContainer/WorkButton" to="." method="_on_WorkButton_pressed"]
+[connection signal="pressed" from="illuminator/ButtonsContainer/ManagerButton/idle/Manager" to="." method="_on_Manager_pressed"]
+[connection signal="pressed" from="illuminator/ButtonsContainer/BuyButton" to="." method="_on_BuyButton_pressed"]
+[connection signal="pressed" from="ExitButton" to="." method="_on_ExitButton_pressed"]

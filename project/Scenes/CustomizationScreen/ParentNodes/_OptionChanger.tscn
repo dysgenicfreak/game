@@ -1,0 +1,47 @@
+[gd_scene load_steps=6 format=2]
+
+[ext_resource path="res://Scenes/CustomizationScreen/ParentNodes/IncButton.tscn" type="PackedScene" id=1]
+[ext_resource path="res://Scenes/CustomizationScreen/ParentNodes/DecButton.tscn" type="PackedScene" id=2]
+[ext_resource path="res://Scenes/CustomizationScreen/ParentNodes/_OptionChangeer.gd" type="Script" id=3]
+[ext_resource path="res://Theme/Fonts/TT0468M_.TTF" type="DynamicFontData" id=4]
+
+[sub_resource type="DynamicFont" id=1]
+size = 38
+outline_size = 1
+outline_color = Color( 0.0862745, 0.0862745, 0.0862745, 1 )
+use_mipmaps = true
+use_filter = true
+font_data = ExtResource( 4 )
+
+[node name="OptionChanger" type="HBoxContainer"]
+margin_right = 210.0
+margin_bottom = 70.0
+rect_min_size = Vector2( 400, 70 )
+custom_constants/separation = 20
+script = ExtResource( 3 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="DecButton" parent="." instance=ExtResource( 2 )]
+margin_left = 0.0
+margin_top = 9.0
+margin_right = 50.0
+margin_bottom = 60.0
+
+[node name="Label" type="Label" parent="."]
+margin_left = 70.0
+margin_top = 12.0
+margin_right = 320.0
+margin_bottom = 58.0
+rect_min_size = Vector2( 250, 0 )
+custom_fonts/font = SubResource( 1 )
+text = "Palette"
+align = 1
+valign = 1
+
+[node name="IncButton" parent="." instance=ExtResource( 1 )]
+margin_left = 340.0
+margin_right = 390.0
+[connection signal="pressed" from="DecButton" to="." method="_on_DecButton_pressed"]
+[connection signal="pressed" from="IncButton" to="." method="_on_IncButton_pressed"]

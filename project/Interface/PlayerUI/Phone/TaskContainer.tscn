@@ -1,0 +1,46 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://Interface/PlayerUI/Phone/TaskContainer.gd" type="Script" id=1]
+
+[sub_resource type="StyleBoxFlat" id=1]
+content_margin_left = 10.0
+content_margin_right = 10.0
+content_margin_top = 5.0
+content_margin_bottom = 5.0
+
+[node name="TaskContainer" type="PanelContainer"]
+self_modulate = Color( 1, 1, 1, 0.0627451 )
+margin_right = 405.0
+margin_bottom = 50.0
+custom_styles/panel = SubResource( 1 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Task_data" type="HBoxContainer" parent="."]
+margin_left = 10.0
+margin_top = 5.0
+margin_right = 395.0
+margin_bottom = 45.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Task_data"]
+margin_right = 359.0
+margin_bottom = 40.0
+
+[node name="DashLabel" type="Label" parent="Task_data/HBoxContainer"]
+margin_right = 5.0
+margin_bottom = 14.0
+size_flags_vertical = 0
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+text = "-"
+
+[node name="TaskInstructinos" type="RichTextLabel" parent="Task_data/HBoxContainer"]
+margin_left = 9.0
+margin_right = 359.0
+margin_bottom = 40.0
+rect_min_size = Vector2( 350, 0 )
+custom_colors/default_color = Color( 0, 0, 0, 1 )
+bbcode_enabled = true
+fit_content_height = true
+scroll_active = false

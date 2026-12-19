@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/music_sad_theme..ogg-a3b670998819ecf9e75952aaa7ffeb18.oggstr"
+
+[deps]
+
+source_file="res://Audio/Music/music_sad_theme..ogg"
+dest_files=[ "res://.import/music_sad_theme..ogg-a3b670998819ecf9e75952aaa7ffeb18.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0

@@ -1,0 +1,516 @@
+[gd_scene load_steps=41 format=2]
+
+[ext_resource path="res://Interface/Interface.tscn" type="PackedScene" id=1]
+[ext_resource path="res://Scenes/MainScreen.gd" type="Script" id=2]
+[ext_resource path="res://Scenes/Areas/PhotoStudio/Manager/PhotoStudioAreaManager.tscn" type="PackedScene" id=3]
+[ext_resource path="res://Interface/BGs/pattern2.png" type="Texture" id=4]
+[ext_resource path="res://Interface/ResultContainerCenter.tscn" type="PackedScene" id=5]
+[ext_resource path="res://Theme/Fonts/CARLITO-BOLD.TTF" type="DynamicFontData" id=6]
+[ext_resource path="res://Scenes/DayAnnouncer.gd" type="Script" id=7]
+[ext_resource path="res://Theme/RXG-Theme/RXG-Theme.tres" type="Theme" id=8]
+[ext_resource path="res://Scenes/Landlord.gd" type="Script" id=9]
+[ext_resource path="res://Scenes/SupermarketManager.gd" type="Script" id=10]
+[ext_resource path="res://Scenes/PlayerEntiry.gd" type="Script" id=11]
+[ext_resource path="res://Scenes/Lilly.gd" type="Script" id=12]
+[ext_resource path="res://Scenes/Areas/GNH/Manager/GNHAreaManager.tscn" type="PackedScene" id=13]
+[ext_resource path="res://Scenes/Areas/Bar/Manager/BarAreaManagerr.tscn" type="PackedScene" id=14]
+[ext_resource path="res://Scenes/Areas/Gym/Manager/GymAreaManager.tscn" type="PackedScene" id=15]
+[ext_resource path="res://Scenes/Areas/Home/Manager/HomeAreaManager.tscn" type="PackedScene" id=16]
+[ext_resource path="res://Scenes/Areas/Supermarket/Manager/SupermarketAreaManager.tscn" type="PackedScene" id=17]
+[ext_resource path="res://Scenes/Areas/CitiesArea/Manager/CityManager.tscn" type="PackedScene" id=18]
+[ext_resource path="res://Scenes/Matt.gd" type="Script" id=19]
+[ext_resource path="res://Scenes/Clark.gd" type="Script" id=20]
+[ext_resource path="res://Scenes/NotificationNamager.gd" type="Script" id=21]
+[ext_resource path="res://Theme/Fonts/Archivo-SemiBold.ttf" type="DynamicFontData" id=22]
+[ext_resource path="res://Scenes/OkayNotification.gd" type="Script" id=23]
+[ext_resource path="res://Scenes/Lana.gd" type="Script" id=24]
+[ext_resource path="res://Scenes/Areas/SexShop/Manager/SexShopAreaManager.tscn" type="PackedScene" id=25]
+[ext_resource path="res://Scenes/Mandy.gd" type="Script" id=26]
+[ext_resource path="res://Scenes/Judith.gd" type="Script" id=27]
+[ext_resource path="res://Scenes/Amber.gd" type="Script" id=28]
+[ext_resource path="res://Scenes/WeedPlant.gd" type="Script" id=29]
+[ext_resource path="res://Scenes/Aurora.gd" type="Script" id=30]
+[ext_resource path="res://Scenes/Christy.gd" type="Script" id=31]
+
+[sub_resource type="StyleBoxFlat" id=1]
+content_margin_left = 10.0
+content_margin_right = 10.0
+content_margin_top = 10.0
+content_margin_bottom = 10.0
+bg_color = Color( 0.192157, 0.192157, 0.192157, 0.533333 )
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+border_color = Color( 1, 1, 1, 1 )
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+expand_margin_left = 5.0
+expand_margin_right = 5.0
+expand_margin_top = 5.0
+expand_margin_bottom = 5.0
+
+[sub_resource type="DynamicFont" id=2]
+size = 32
+outline_color = Color( 0.109804, 0.0823529, 0.415686, 1 )
+use_filter = true
+extra_spacing_char = 1
+font_data = ExtResource( 22 )
+
+[sub_resource type="Animation" id=3]
+length = 1.5
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.2, 1.3, 1.5 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 1.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 1,
+"values": [ true, false ]
+}
+
+[sub_resource type="StyleBoxFlat" id=4]
+content_margin_left = 40.0
+content_margin_right = 40.0
+content_margin_top = 40.0
+content_margin_bottom = 30.0
+bg_color = Color( 0.192157, 0.192157, 0.192157, 1 )
+border_width_left = 12
+border_width_top = 12
+border_width_right = 12
+border_width_bottom = 12
+border_color = Color( 1, 1, 1, 1 )
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+expand_margin_left = 5.0
+expand_margin_right = 5.0
+expand_margin_top = 5.0
+expand_margin_bottom = 5.0
+
+[sub_resource type="Animation" id=5]
+length = 0.2
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.2 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0.2 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ false ]
+}
+
+[sub_resource type="Animation" id=6]
+length = 0.4
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.3 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ true ]
+}
+
+[sub_resource type="DynamicFont" id=7]
+size = 220
+outline_size = 5
+outline_color = Color( 0.109804, 0.109804, 0.109804, 1 )
+use_filter = true
+font_data = ExtResource( 6 )
+
+[sub_resource type="RichTextEffect" id=8]
+
+[sub_resource type="Animation" id=9]
+length = 3.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("DayText:self_modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1, 2.5, 3 ),
+"transitions": PoolRealArray( -2, 1, 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("BG:self_modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.6, 2.5, 3 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Color( 0.427451, 0.635294, 0.996078, 0 ), Color( 0.427451, 0.635294, 0.996078, 1 ), Color( 0.427451, 0.635294, 0.996078, 1 ), Color( 0.427451, 0.635294, 0.996078, 0 ) ]
+}
+
+[node name="Game" type="Node2D" groups=[
+"game_controller",
+]]
+script = ExtResource( 2 )
+__meta__ = {
+"_edit_horizontal_guides_": [ 111.335 ]
+}
+
+[node name="BgContainer" type="Node2D" parent="."]
+visible = false
+z_index = -10
+
+[node name="Background " type="TextureRect" parent="BgContainer"]
+modulate = Color( 0.517647, 0.623529, 0.937255, 1 )
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_right = 1920.0
+margin_bottom = 1080.0
+rect_min_size = Vector2( 1920, 1080 )
+mouse_filter = 2
+texture = ExtResource( 4 )
+stretch_mode = 2
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Interface" parent="." instance=ExtResource( 1 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+
+[node name="NotificationNamager" type="CanvasLayer" parent="." groups=[
+"savable",
+]]
+layer = 20
+script = ExtResource( 21 )
+
+[node name="LabelNotification" type="PanelContainer" parent="NotificationNamager"]
+visible = false
+modulate = Color( 1, 1, 1, 0 )
+margin_top = 149.0
+margin_right = 120.0
+margin_bottom = 265.0
+rect_min_size = Vector2( 120, 80 )
+mouse_filter = 1
+size_flags_horizontal = 0
+custom_styles/panel = SubResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="HBoxContainer" parent="NotificationNamager/LabelNotification"]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 110.0
+margin_bottom = 106.0
+size_flags_horizontal = 0
+
+[node name="TextureRect" type="TextureRect" parent="NotificationNamager/LabelNotification/VBoxContainer"]
+margin_right = 96.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 96, 96 )
+expand = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="NotificationNamager/LabelNotification/VBoxContainer"]
+margin_left = 100.0
+margin_top = 30.0
+margin_right = 100.0
+margin_bottom = 66.0
+size_flags_horizontal = 0
+custom_fonts/font = SubResource( 2 )
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="NotificationNamager/LabelNotification"]
+anims/notificatino = SubResource( 3 )
+
+[node name="OkayNotification" type="PanelContainer" parent="NotificationNamager"]
+visible = false
+modulate = Color( 1, 1, 1, 0 )
+margin_left = 702.402
+margin_top = 387.0
+margin_right = 1202.4
+margin_bottom = 862.0
+rect_min_size = Vector2( 500, 475 )
+mouse_filter = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+theme = ExtResource( 8 )
+custom_styles/panel = SubResource( 4 )
+script = ExtResource( 23 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="NotificationNamager/OkayNotification"]
+margin_left = 40.0
+margin_top = 40.0
+margin_right = 460.0
+margin_bottom = 475.0
+size_flags_vertical = 0
+custom_constants/separation = 20
+
+[node name="Title" type="Label" parent="NotificationNamager/OkayNotification/VBoxContainer"]
+margin_right = 420.0
+margin_bottom = 36.0
+size_flags_horizontal = 3
+custom_fonts/font = SubResource( 2 )
+text = "New Area Unlocked"
+align = 1
+
+[node name="Label" type="Label" parent="NotificationNamager/OkayNotification/VBoxContainer"]
+margin_top = 56.0
+margin_right = 420.0
+margin_bottom = 92.0
+size_flags_horizontal = 3
+custom_fonts/font = SubResource( 2 )
+text = "New Area Unlocked"
+align = 1
+
+[node name="TextureRect" type="TextureRect" parent="NotificationNamager/OkayNotification/VBoxContainer"]
+margin_top = 112.0
+margin_right = 420.0
+margin_bottom = 362.0
+rect_min_size = Vector2( 250, 250 )
+expand = true
+stretch_mode = 6
+
+[node name="OkayButton" type="Button" parent="NotificationNamager/OkayNotification/VBoxContainer"]
+margin_top = 382.0
+margin_right = 420.0
+margin_bottom = 435.0
+size_flags_horizontal = 3
+text = "Okay"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="NotificationNamager/OkayNotification"]
+anims/fadeout = SubResource( 5 )
+anims/notificatino = SubResource( 6 )
+
+[node name="DayAnnouncer" type="Node2D" parent="."]
+pause_mode = 2
+z_index = 60
+script = ExtResource( 7 )
+
+[node name="PanelContainer" type="CenterContainer" parent="DayAnnouncer"]
+self_modulate = Color( 1, 1, 1, 0 )
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_right = 1920.0
+margin_bottom = 1080.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="BG" type="TextureRect" parent="DayAnnouncer/PanelContainer"]
+self_modulate = Color( 0.427451, 0.635294, 0.996078, 0 )
+margin_right = 1920.0
+margin_bottom = 1080.0
+rect_min_size = Vector2( 1920, 1080 )
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource( 4 )
+stretch_mode = 2
+
+[node name="DayText" type="RichTextLabel" parent="DayAnnouncer/PanelContainer"]
+self_modulate = Color( 1, 1, 1, 0 )
+margin_left = 420.0
+margin_top = 440.0
+margin_right = 1500.0
+margin_bottom = 640.0
+rect_min_size = Vector2( 1080, 200 )
+rect_clip_content = false
+size_flags_horizontal = 3
+size_flags_vertical = 0
+custom_fonts/normal_font = SubResource( 7 )
+custom_colors/font_color_shadow = Color( 0, 0, 0, 0.705882 )
+custom_constants/shadow_offset_x = 10
+custom_constants/shadow_offset_y = 10
+bbcode_enabled = true
+bbcode_text = "[center][wave amp=50 freq=2]DAY_HOLDER[/wave][/center]"
+text = "DAY_HOLDER"
+scroll_active = false
+custom_effects = [ SubResource( 8 ), null ]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="DayAnnouncer/PanelContainer"]
+anims/fadein = SubResource( 9 )
+
+[node name="Entities" type="Node2D" parent="."]
+
+[node name="Characters" type="Node2D" parent="Entities"]
+
+[node name="Player" type="Node2D" parent="Entities/Characters"]
+script = ExtResource( 11 )
+guid = "player_entity"
+entity_id = "player"
+
+[node name="Landlord" type="Node2D" parent="Entities/Characters"]
+script = ExtResource( 9 )
+guid = "landlord_entity"
+entity_id = "jim"
+
+[node name="SupermarketManager" type="Node2D" parent="Entities/Characters"]
+script = ExtResource( 10 )
+guid = "supermarket_manager_entity"
+
+[node name="Lilly" type="Node2D" parent="Entities/Characters"]
+script = ExtResource( 12 )
+guid = "lilly_entity"
+entity_id = "lilly"
+
+[node name="Lana" type="Node2D" parent="Entities/Characters"]
+script = ExtResource( 24 )
+guid = "lana_entity"
+entity_id = "lana"
+
+[node name="Mandy" type="Node2D" parent="Entities/Characters"]
+script = ExtResource( 26 )
+guid = "mandy_entity"
+entity_id = "mandy"
+
+[node name="Matt" type="Node2D" parent="Entities/Characters"]
+script = ExtResource( 19 )
+guid = "matt_entity"
+entity_id = "matt"
+
+[node name="Clark" type="Node2D" parent="Entities/Characters"]
+script = ExtResource( 20 )
+guid = "clark_entity"
+entity_id = "clark"
+
+[node name="Judith" type="Node2D" parent="Entities/Characters"]
+script = ExtResource( 27 )
+guid = "judith_entity"
+entity_id = "judith"
+
+[node name="Amber" type="Node2D" parent="Entities/Characters"]
+script = ExtResource( 28 )
+guid = "amber_entity"
+entity_id = "amber"
+
+[node name="Aurora" type="Node2D" parent="Entities/Characters"]
+script = ExtResource( 30 )
+guid = "aurora_entity"
+entity_id = "aurora"
+
+[node name="Christy" type="Node2D" parent="Entities/Characters"]
+script = ExtResource( 31 )
+guid = "christy_entity"
+entity_id = "christy"
+
+[node name="Objects" type="Node2D" parent="Entities"]
+
+[node name="WeedPlant" type="Node2D" parent="Entities/Objects"]
+script = ExtResource( 29 )
+guid = "weed_plant_entitiy"
+
+[node name="Areas" type="Node2D" parent="."]
+
+[node name="CityManager" parent="Areas" instance=ExtResource( 18 )]
+locations = {
+"City1": "res://Interface/Map/Map.tscn"
+}
+
+[node name="HomeAreaManager" parent="Areas" instance=ExtResource( 16 )]
+locations = {
+"HomeBathroom": "res://Scenes/Areas/Home/HomeBathroom/HomeBathroomScene.tscn",
+"HomeEntrance": "res://Scenes/Areas/Home/HomeEntrance/HomeEntrance.tscn",
+"HomeOutside": "res://Scenes/Areas/Home/HomeOutside/HomeOutsideScene.tscn",
+"PlayersRoom": "res://Scenes/Areas/Home/HomeRoom/HomeRoomScene.tscn",
+"RoomCloset": "res://Scenes/Areas/Home/Closet/ClosetScene.tscn",
+"Upstairs": "res://Scenes/Areas/Home/HomeUpstairs/HomeUpstairsScene.tscn"
+}
+
+[node name="SupermarketAreaManager" parent="Areas" instance=ExtResource( 17 )]
+visible = false
+locations = {
+"SupermarketEntrance": "res://Scenes/Areas/Supermarket/Entrance/SupermarketEntranceScene.tscn",
+"SupermarketShift": "res://Scenes/Areas/Supermarket/SupermarketShift/SupermarketShiftScene.tscn",
+"SupermarketShop": "res://Scenes/Areas/Supermarket/SupermarketShop/SupermarketShopScene.tscn"
+}
+
+[node name="BarAreaManagerr" parent="Areas" instance=ExtResource( 14 )]
+locations = {
+"BarEntrance": "res://Scenes/Areas/Bar/BarEntrance/BarEntranceScene.tscn",
+"BarMiniGame": "res://Scenes/Areas/Bar/BarMiniGame/BarMiniGameScene.tscn",
+"BarOutside": "res://Scenes/Areas/Bar/BarOutside/BarOutsideScene.tscn"
+}
+
+[node name="GNHAreaManager" parent="Areas" instance=ExtResource( 13 )]
+locations = {
+"GNHElevator": "res://Scenes/Areas/GNH/GNHElevator/GNHElevatoScene.tscn",
+"GNHEntrance": "res://Scenes/Areas/GNH/GNHEntrance/GNHEnranceScene.tscn",
+"GNHFloor1": "res://Scenes/Areas/GNH/GNHFloor1/GNHFloor1Scene.tscn",
+"GNHVIPFloor": "res://Scenes/Areas/GNH/GNHVIPFloor/GNHFloorVIPScene.tscn"
+}
+
+[node name="GymAreaManager" parent="Areas" instance=ExtResource( 15 )]
+locations = {
+"GymEntrance": "res://Scenes/Areas/Gym/GymEntrance/GymEnranceScene.tscn",
+"GymPrivateLessons": "res://Scenes/Areas/Gym/GymPrivateLessons/GymPrivateLessonsScene.tscn"
+}
+
+[node name="PhotoStudioAreaManager" parent="Areas" instance=ExtResource( 3 )]
+visible = false
+locations = {
+"PhotoStudioChangingRoom": "res://Scenes/Areas/PhotoStudio/PhotoStudioChangingRoom/PhotoStudioChangingRoom.tscn",
+"PhotoStudioEntrance": "res://Scenes/Areas/PhotoStudio/PhotoStudioEntrance/PhotoStudioEntranceScene.tscn",
+"PhotoStudioStudio": "res://Scenes/Areas/PhotoStudio/PhotoStudioStudio/PhotoStudioStudio.tscn"
+}
+
+[node name="SexShopAreaManager" parent="Areas" instance=ExtResource( 25 )]
+visible = false
+locations = {
+"SexShopEntrance": "res://Scenes/Areas/SexShop/SexShopEntrance/SexShopEntranceScene.tscn",
+"SexShopShop": "res://Scenes/Areas/SexShop/SexShopShop/SexShopShopScene.tscn"
+}
+
+[node name="GameResultContainer" parent="." instance=ExtResource( 5 )]
+visible = false
+theme = ExtResource( 8 )
+[connection signal="render_character" from="Interface" to="." method="_on_Interface_render_character"]
+[connection signal="pressed" from="NotificationNamager/OkayNotification/VBoxContainer/OkayButton" to="NotificationNamager/OkayNotification" method="_on_OkayButton_pressed"]
+[connection signal="animation_finished" from="DayAnnouncer/PanelContainer/AnimationPlayer" to="DayAnnouncer" method="_on_AnimationPlayer_animation_finished"]
+[connection signal="messages_updated" from="Entities/Characters/Player" to="Interface" method="check_notifications"]
+[connection signal="tasks_updated" from="Entities/Characters/Player" to="Interface" method="check_notifications"]

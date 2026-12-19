@@ -1,0 +1,437 @@
+[gd_scene load_steps=18 format=2]
+
+[ext_resource path="res://Scenes/Areas/Gym/GymPrivateLessons/GymPrivateLessonsScene.gd" type="Script" id=1]
+[ext_resource path="res://Dialogues/Backgrounds/GymEntranceBG.tscn" type="PackedScene" id=2]
+[ext_resource path="res://Theme/Fonts/Archivo-Bold.ttf" type="DynamicFontData" id=3]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_hover.tres" type="StyleBox" id=4]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_pressed.tres" type="StyleBox" id=5]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_normal.tres" type="StyleBox" id=6]
+[ext_resource path="res://Interface/gfx/Energy.png" type="Texture" id=7]
+[ext_resource path="res://Scenes/Areas/Gym/GymPrivateLessons/ProgressInfo.tscn" type="PackedScene" id=8]
+
+[sub_resource type="StyleBoxFlat" id=1]
+content_margin_left = 40.0
+content_margin_right = 40.0
+content_margin_top = 10.0
+content_margin_bottom = 40.0
+bg_color = Color( 0.317647, 0.317647, 0.317647, 0 )
+
+[sub_resource type="DynamicFont" id=2]
+size = 72
+use_mipmaps = true
+use_filter = true
+font_data = ExtResource( 3 )
+
+[sub_resource type="StyleBoxFlat" id=3]
+content_margin_left = 20.0
+content_margin_right = 20.0
+content_margin_top = 20.0
+content_margin_bottom = 20.0
+bg_color = Color( 0.584314, 0.372549, 0.364706, 0.329412 )
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color( 1, 0.564706, 0.564706, 1 )
+
+[sub_resource type="DynamicFont" id=4]
+size = 48
+use_mipmaps = true
+use_filter = true
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=5]
+size = 32
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=6]
+size = 48
+use_mipmaps = true
+use_filter = true
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=7]
+size = 48
+use_mipmaps = true
+use_filter = true
+font_data = ExtResource( 3 )
+
+[sub_resource type="StyleBoxFlat" id=8]
+content_margin_left = 20.0
+content_margin_right = 20.0
+content_margin_top = 20.0
+content_margin_bottom = 20.0
+bg_color = Color( 0.376471, 0.364706, 0.584314, 0.329412 )
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color( 0.572549, 0.564706, 1, 1 )
+
+[sub_resource type="DynamicFont" id=9]
+size = 52
+use_filter = true
+font_data = ExtResource( 3 )
+
+[node name="GymPrivateLessonsScene" type="Node2D"]
+script = ExtResource( 1 )
+location_name = "GymPrivateLessons"
+hp_progress_container = NodePath("TrainingPanel/VBox/HealthPanel/VBoxContainer/Progress")
+fit_progress_container = NodePath("TrainingPanel/VBox/FitnessPanel/VBoxContainer/Progress")
+
+[node name="GymEntranceBG" parent="." instance=ExtResource( 2 )]
+modulate = Color( 0.670588, 0.670588, 0.670588, 1 )
+
+[node name="TrainingPanel" type="PanelContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_right = 1920.0
+margin_bottom = 1080.0
+rect_min_size = Vector2( 1920, 1080 )
+custom_styles/panel = SubResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBox" type="VBoxContainer" parent="TrainingPanel"]
+margin_left = 40.0
+margin_top = 10.0
+margin_right = 1880.0
+margin_bottom = 1057.0
+custom_constants/separation = 40
+
+[node name="Title" type="Label" parent="TrainingPanel/VBox"]
+margin_right = 1840.0
+margin_bottom = 80.0
+custom_fonts/font = SubResource( 2 )
+custom_colors/font_color = Color( 0.552941, 1, 0.247059, 1 )
+text = "Private Lessons"
+align = 1
+
+[node name="HealthPanel" type="PanelContainer" parent="TrainingPanel/VBox"]
+margin_top = 120.0
+margin_right = 1840.0
+margin_bottom = 511.0
+custom_styles/panel = SubResource( 3 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TrainingPanel/VBox/HealthPanel"]
+margin_left = 20.0
+margin_top = 20.0
+margin_right = 1820.0
+margin_bottom = 371.0
+custom_constants/separation = 10
+alignment = 2
+
+[node name="Title" type="Label" parent="TrainingPanel/VBox/HealthPanel/VBoxContainer"]
+margin_right = 1800.0
+margin_bottom = 54.0
+custom_fonts/font = SubResource( 4 )
+text = "Incrase your Max Health"
+align = 1
+
+[node name="ExtraRewardsSpace" type="PanelContainer" parent="TrainingPanel/VBox/HealthPanel/VBoxContainer"]
+self_modulate = Color( 1, 1, 1, 0 )
+margin_top = 64.0
+margin_right = 1800.0
+margin_bottom = 114.0
+rect_min_size = Vector2( 0, 50 )
+
+[node name="MaxEnergy" type="Node2D" parent="TrainingPanel/VBox/HealthPanel/VBoxContainer/ExtraRewardsSpace"]
+position = Vector2( 478, 19.7456 )
+
+[node name="Label" type="Label" parent="TrainingPanel/VBox/HealthPanel/VBoxContainer/ExtraRewardsSpace/MaxEnergy"]
+margin_right = 40.0
+margin_bottom = 14.0
+custom_fonts/font = SubResource( 5 )
+custom_colors/font_color = Color( 0.317647, 0.894118, 0.368627, 1 )
+text = "+5 Max Energy"
+align = 1
+valign = 1
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="MaxEnergy2" type="Node2D" parent="TrainingPanel/VBox/HealthPanel/VBoxContainer/ExtraRewardsSpace"]
+position = Vector2( 1276.23, 19.7456 )
+
+[node name="Label" type="Label" parent="TrainingPanel/VBox/HealthPanel/VBoxContainer/ExtraRewardsSpace/MaxEnergy2"]
+margin_right = 40.0
+margin_bottom = 14.0
+custom_fonts/font = SubResource( 5 )
+custom_colors/font_color = Color( 0.317647, 0.894118, 0.368627, 1 )
+text = "+5 Max Energy"
+align = 1
+valign = 1
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Progress" type="HBoxContainer" parent="TrainingPanel/VBox/HealthPanel/VBoxContainer"]
+margin_left = 120.0
+margin_top = 124.0
+margin_right = 1680.0
+margin_bottom = 239.0
+size_flags_horizontal = 4
+custom_constants/separation = 0
+
+[node name="ProgressInfo" parent="TrainingPanel/VBox/HealthPanel/VBoxContainer/Progress" instance=ExtResource( 8 )]
+
+[node name="FirstPipe" parent="TrainingPanel/VBox/HealthPanel/VBoxContainer/Progress/ProgressInfo/ProgressPoint" index="0"]
+modulate = Color( 1, 1, 1, 0 )
+
+[node name="ProgressInfo2" parent="TrainingPanel/VBox/HealthPanel/VBoxContainer/Progress" instance=ExtResource( 8 )]
+margin_left = 195.0
+margin_right = 390.0
+
+[node name="ProgressInfo3" parent="TrainingPanel/VBox/HealthPanel/VBoxContainer/Progress" instance=ExtResource( 8 )]
+margin_left = 390.0
+margin_right = 585.0
+
+[node name="ProgressInfo5" parent="TrainingPanel/VBox/HealthPanel/VBoxContainer/Progress" instance=ExtResource( 8 )]
+margin_left = 585.0
+margin_right = 780.0
+
+[node name="ProgressInfo6" parent="TrainingPanel/VBox/HealthPanel/VBoxContainer/Progress" instance=ExtResource( 8 )]
+margin_left = 780.0
+margin_right = 975.0
+
+[node name="ProgressInfo7" parent="TrainingPanel/VBox/HealthPanel/VBoxContainer/Progress" instance=ExtResource( 8 )]
+margin_left = 975.0
+margin_right = 1170.0
+
+[node name="ProgressInfo8" parent="TrainingPanel/VBox/HealthPanel/VBoxContainer/Progress" instance=ExtResource( 8 )]
+margin_left = 1170.0
+margin_right = 1365.0
+
+[node name="ProgressInfo9" parent="TrainingPanel/VBox/HealthPanel/VBoxContainer/Progress" instance=ExtResource( 8 )]
+margin_left = 1365.0
+margin_right = 1560.0
+
+[node name="SecondPipe" parent="TrainingPanel/VBox/HealthPanel/VBoxContainer/Progress/ProgressInfo9/ProgressPoint" index="2"]
+modulate = Color( 1, 1, 1, 0 )
+
+[node name="HSeparator" type="HSeparator" parent="TrainingPanel/VBox/HealthPanel/VBoxContainer"]
+modulate = Color( 1, 1, 1, 0 )
+margin_top = 249.0
+margin_right = 1800.0
+margin_bottom = 279.0
+rect_min_size = Vector2( 0, 30 )
+
+[node name="HpTrainingButton" type="Button" parent="TrainingPanel/VBox/HealthPanel/VBoxContainer"]
+margin_left = 750.0
+margin_top = 289.0
+margin_right = 1050.0
+margin_bottom = 351.0
+rect_min_size = Vector2( 300, 50 )
+size_flags_horizontal = 4
+custom_styles/hover = ExtResource( 4 )
+custom_styles/pressed = ExtResource( 5 )
+custom_styles/normal = ExtResource( 6 )
+custom_fonts/font = SubResource( 6 )
+custom_colors/font_color = Color( 0.341176, 0.964706, 0.305882, 1 )
+
+[node name="HBoxContainer" type="HBoxContainer" parent="TrainingPanel/VBox/HealthPanel/VBoxContainer/HpTrainingButton"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+alignment = 1
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="EnergyLogo" type="TextureRect" parent="TrainingPanel/VBox/HealthPanel/VBoxContainer/HpTrainingButton/HBoxContainer"]
+margin_left = 41.0
+margin_right = 81.0
+margin_bottom = 62.0
+rect_min_size = Vector2( 40, 0 )
+texture = ExtResource( 7 )
+expand = true
+stretch_mode = 5
+
+[node name="EnergyAmmount" type="Label" parent="TrainingPanel/VBox/HealthPanel/VBoxContainer/HpTrainingButton/HBoxContainer"]
+margin_left = 85.0
+margin_top = 4.0
+margin_right = 112.0
+margin_bottom = 58.0
+custom_fonts/font = SubResource( 7 )
+custom_colors/font_color = Color( 0.54902, 1, 0.498039, 1 )
+text = "5"
+
+[node name="Train" type="Label" parent="TrainingPanel/VBox/HealthPanel/VBoxContainer/HpTrainingButton/HBoxContainer"]
+margin_left = 116.0
+margin_top = 4.0
+margin_right = 259.0
+margin_bottom = 58.0
+custom_fonts/font = SubResource( 6 )
+text = "  Train"
+
+[node name="FitnessPanel" type="PanelContainer" parent="TrainingPanel/VBox"]
+margin_top = 551.0
+margin_right = 1840.0
+margin_bottom = 942.0
+custom_styles/panel = SubResource( 8 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TrainingPanel/VBox/FitnessPanel"]
+margin_left = 20.0
+margin_top = 20.0
+margin_right = 1820.0
+margin_bottom = 371.0
+custom_constants/separation = 10
+alignment = 2
+
+[node name="Title" type="Label" parent="TrainingPanel/VBox/FitnessPanel/VBoxContainer"]
+margin_right = 1800.0
+margin_bottom = 54.0
+custom_fonts/font = SubResource( 4 )
+text = "Incrase your Max Fitness"
+align = 1
+
+[node name="ExtraRewardsSpace" type="PanelContainer" parent="TrainingPanel/VBox/FitnessPanel/VBoxContainer"]
+self_modulate = Color( 1, 1, 1, 0 )
+margin_top = 64.0
+margin_right = 1800.0
+margin_bottom = 114.0
+rect_min_size = Vector2( 0, 50 )
+
+[node name="MaxEnergy" type="Node2D" parent="TrainingPanel/VBox/FitnessPanel/VBoxContainer/ExtraRewardsSpace"]
+position = Vector2( 490.347, 17.9819 )
+
+[node name="Label" type="Label" parent="TrainingPanel/VBox/FitnessPanel/VBoxContainer/ExtraRewardsSpace/MaxEnergy"]
+margin_right = 40.0
+margin_bottom = 14.0
+custom_fonts/font = SubResource( 5 )
+custom_colors/font_color = Color( 0.317647, 0.894118, 0.368627, 1 )
+text = "New Position"
+align = 1
+valign = 1
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="MaxEnergy2" type="Node2D" parent="TrainingPanel/VBox/FitnessPanel/VBoxContainer/ExtraRewardsSpace"]
+position = Vector2( 1276.23, 17.9819 )
+
+[node name="Label" type="Label" parent="TrainingPanel/VBox/FitnessPanel/VBoxContainer/ExtraRewardsSpace/MaxEnergy2"]
+margin_right = 40.0
+margin_bottom = 14.0
+custom_fonts/font = SubResource( 5 )
+custom_colors/font_color = Color( 0.317647, 0.894118, 0.368627, 1 )
+text = "New Position"
+align = 1
+valign = 1
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Progress" type="HBoxContainer" parent="TrainingPanel/VBox/FitnessPanel/VBoxContainer"]
+margin_left = 120.0
+margin_top = 124.0
+margin_right = 1680.0
+margin_bottom = 239.0
+size_flags_horizontal = 4
+custom_constants/separation = 0
+
+[node name="ProgressInfo" parent="TrainingPanel/VBox/FitnessPanel/VBoxContainer/Progress" instance=ExtResource( 8 )]
+
+[node name="ProgressInfo2" parent="TrainingPanel/VBox/FitnessPanel/VBoxContainer/Progress" instance=ExtResource( 8 )]
+margin_left = 195.0
+margin_right = 390.0
+
+[node name="ProgressInfo3" parent="TrainingPanel/VBox/FitnessPanel/VBoxContainer/Progress" instance=ExtResource( 8 )]
+margin_left = 390.0
+margin_right = 585.0
+
+[node name="ProgressInfo5" parent="TrainingPanel/VBox/FitnessPanel/VBoxContainer/Progress" instance=ExtResource( 8 )]
+margin_left = 585.0
+margin_right = 780.0
+
+[node name="ProgressInfo6" parent="TrainingPanel/VBox/FitnessPanel/VBoxContainer/Progress" instance=ExtResource( 8 )]
+margin_left = 780.0
+margin_right = 975.0
+
+[node name="ProgressInfo7" parent="TrainingPanel/VBox/FitnessPanel/VBoxContainer/Progress" instance=ExtResource( 8 )]
+margin_left = 975.0
+margin_right = 1170.0
+
+[node name="ProgressInfo8" parent="TrainingPanel/VBox/FitnessPanel/VBoxContainer/Progress" instance=ExtResource( 8 )]
+margin_left = 1170.0
+margin_right = 1365.0
+
+[node name="ProgressInfo9" parent="TrainingPanel/VBox/FitnessPanel/VBoxContainer/Progress" instance=ExtResource( 8 )]
+margin_left = 1365.0
+margin_right = 1560.0
+
+[node name="HSeparator" type="HSeparator" parent="TrainingPanel/VBox/FitnessPanel/VBoxContainer"]
+modulate = Color( 1, 1, 1, 0 )
+margin_top = 249.0
+margin_right = 1800.0
+margin_bottom = 279.0
+rect_min_size = Vector2( 0, 30 )
+
+[node name="FitnessTrainingButton" type="Button" parent="TrainingPanel/VBox/FitnessPanel/VBoxContainer"]
+margin_left = 750.0
+margin_top = 289.0
+margin_right = 1050.0
+margin_bottom = 351.0
+rect_min_size = Vector2( 300, 50 )
+size_flags_horizontal = 4
+custom_styles/hover = ExtResource( 4 )
+custom_styles/pressed = ExtResource( 5 )
+custom_styles/normal = ExtResource( 6 )
+custom_fonts/font = SubResource( 6 )
+custom_colors/font_color = Color( 0.341176, 0.964706, 0.305882, 1 )
+
+[node name="HBoxContainer" type="HBoxContainer" parent="TrainingPanel/VBox/FitnessPanel/VBoxContainer/FitnessTrainingButton"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+alignment = 1
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="EnergyLogo" type="TextureRect" parent="TrainingPanel/VBox/FitnessPanel/VBoxContainer/FitnessTrainingButton/HBoxContainer"]
+margin_left = 41.0
+margin_right = 81.0
+margin_bottom = 62.0
+rect_min_size = Vector2( 40, 0 )
+texture = ExtResource( 7 )
+expand = true
+stretch_mode = 5
+
+[node name="EnergyAmmount" type="Label" parent="TrainingPanel/VBox/FitnessPanel/VBoxContainer/FitnessTrainingButton/HBoxContainer"]
+margin_left = 85.0
+margin_top = 4.0
+margin_right = 112.0
+margin_bottom = 58.0
+custom_fonts/font = SubResource( 7 )
+custom_colors/font_color = Color( 0.54902, 1, 0.498039, 1 )
+text = "5"
+
+[node name="Train" type="Label" parent="TrainingPanel/VBox/FitnessPanel/VBoxContainer/FitnessTrainingButton/HBoxContainer"]
+margin_left = 116.0
+margin_top = 4.0
+margin_right = 259.0
+margin_bottom = 58.0
+custom_fonts/font = SubResource( 6 )
+text = "  Train"
+
+[node name="ExitButton" type="Button" parent="TrainingPanel/VBox"]
+margin_left = 720.0
+margin_top = 982.0
+margin_right = 1120.0
+margin_bottom = 1047.0
+rect_min_size = Vector2( 400, 0 )
+size_flags_horizontal = 4
+size_flags_vertical = 10
+custom_styles/hover = ExtResource( 4 )
+custom_styles/pressed = ExtResource( 5 )
+custom_styles/normal = ExtResource( 6 )
+custom_fonts/font = SubResource( 9 )
+custom_colors/font_color = Color( 1, 1, 1, 1 )
+text = "BACK"
+[connection signal="pressed" from="TrainingPanel/VBox/HealthPanel/VBoxContainer/HpTrainingButton" to="." method="_on_HpTrainingButton_pressed"]
+[connection signal="pressed" from="TrainingPanel/VBox/FitnessPanel/VBoxContainer/FitnessTrainingButton" to="." method="_on_FitnessTrainingButton_pressed"]
+[connection signal="pressed" from="TrainingPanel/VBox/ExitButton" to="." method="_on_ExitButton_pressed"]
+
+[editable path="TrainingPanel/VBox/HealthPanel/VBoxContainer/Progress/ProgressInfo"]
+
+[editable path="TrainingPanel/VBox/HealthPanel/VBoxContainer/Progress/ProgressInfo9"]

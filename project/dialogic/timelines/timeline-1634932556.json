@@ -1,0 +1,63 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/HomeUpstairsBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_010",
+			"options": [
+
+			],
+			"portrait": "",
+			"question": "[b][CHAR_AMBER][/b] is in there right now!"
+		},
+		{
+			"choice": "Take a look",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"call_node": {
+				"arguments": [
+
+				],
+				"method_name": "show_shower_scene",
+				"target_node_path": "/root/Game/Entities/Characters/Amber"
+			},
+			"event_id": "dialogic_042"
+		},
+		{
+			"choice": "leave",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"event_id": "dialogic_013"
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1634932556.json",
+		"name": "bathroom_amber_shower"
+	}
+}

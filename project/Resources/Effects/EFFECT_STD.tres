@@ -1,0 +1,14 @@
+[gd_resource type="Resource" load_steps=2 format=2]
+
+[ext_resource path="res://Scripts/Classes/Effects.gd" type="Script" id=1]
+
+[resource]
+script = ExtResource( 1 )
+effect_id = 2
+good_effect = false
+effect_name = "STD"
+effect_description = "-You lose 10 Health points each day.
+-You can not work at the hotel.
+-(Lasts for 3 days)"
+effect_condition = "Caught from Sexual activities."
+notification_message = "You caught an STD!"

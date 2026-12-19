@@ -1,0 +1,19 @@
+[gd_scene load_steps=2 format=2]
+
+[ext_resource path="res://Scenes/Areas/PhotoStudio/Manager/PhotoStudioAreaManager.gd" type="Script" id=1]
+
+[node name="PhotoStudioAreaManager" type="Node2D" groups=[
+"photo_studio_area_manager",
+]]
+script = ExtResource( 1 )
+area_code = "10"
+area_name = "Photo Studio"
+default_area = "PhotoStudioEntrance"
+GUID = "photo_studio_manager"
+locations = {
+"PhotoStudioChangingRoom": "res://Scenes/Areas/PhotoStudio/PhotoStudioChangingRoom/PhotoStudioChangingRoom.tscn",
+"PhotoStudioEntrance": "res://Scenes/Areas/PhotoStudio/PhotoStudioEntrance/PhotoStudioEntranceScene.tscn",
+"PhotoStudioStudio": "res://Scenes/Areas/PhotoStudio/PhotoStudioStudio/PhotoStudioStudio.tscn"
+}
+open_time = 8.0
+close_time = 20.0

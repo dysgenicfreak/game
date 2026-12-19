@@ -1,0 +1,1500 @@
+[gd_scene load_steps=70 format=2]
+
+[ext_resource path="res://Scenes/Areas/Bar/BarMiniGame/BarMiniGameScene.gd" type="Script" id=1]
+[ext_resource path="res://Scenes/Areas/Bar/BarMiniGame/gfx/Ingredients/current_indexer.png" type="Texture" id=2]
+[ext_resource path="res://Scenes/Areas/Bar/BarMiniGame/gfx/Ingredients/bourbon_ingredient.png" type="Texture" id=3]
+[ext_resource path="res://Scenes/Areas/Bar/BarMiniGame/IngredientButton.gd" type="Script" id=4]
+[ext_resource path="res://Scenes/Areas/Bar/BarMiniGame/MixedIngredient.gd" type="Script" id=5]
+[ext_resource path="res://Scenes/Areas/Bar/BarMiniGame/gfx/Ingredients/no_ingredient_no_bg.png" type="Texture" id=6]
+[ext_resource path="res://Scenes/Areas/Bar/BarMiniGame/CocktailResult.gd" type="Script" id=7]
+[ext_resource path="res://Scenes/Areas/Bar/BarMiniGame/ProgressBar.gd" type="Script" id=8]
+[ext_resource path="res://Theme/Fonts/Archivo-Regular.ttf" type="DynamicFontData" id=9]
+[ext_resource path="res://Scenes/Areas/Bar/BarMiniGame/gfx/Ingredients/sugar_ingredient.png" type="Texture" id=10]
+[ext_resource path="res://Scenes/Areas/Bar/BarMiniGame/gfx/Ingredients/cherry_ingredient.png" type="Texture" id=11]
+[ext_resource path="res://Scenes/Areas/Bar/BarMiniGame/gfx/Ingredients/lemon_ingredient.png" type="Texture" id=12]
+[ext_resource path="res://Scenes/Areas/Bar/BarMiniGame/gfx/Ingredients/orange_ingredient.png" type="Texture" id=13]
+[ext_resource path="res://Scenes/Areas/Bar/BarMiniGame/gfx/Ingredients/honey_ingredient.png" type="Texture" id=14]
+[ext_resource path="res://Scenes/Areas/Bar/BarMiniGame/gfx/Ingredients/vermouth_ingredient.png" type="Texture" id=15]
+[ext_resource path="res://Scenes/Areas/Bar/BarMiniGame/gfx/Ingredients/whiskey_ingredient.png" type="Texture" id=16]
+[ext_resource path="res://Scenes/Areas/Bar/BarMiniGame/gfx/Ingredients/equal_sign.png" type="Texture" id=17]
+[ext_resource path="res://Scenes/Areas/Bar/BarMiniGame/gfx/Ingredients/plus_sign.png" type="Texture" id=18]
+[ext_resource path="res://Theme/Fonts/Archivo-Bold.ttf" type="DynamicFontData" id=19]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_normal.tres" type="StyleBox" id=20]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_hover.tres" type="StyleBox" id=21]
+[ext_resource path="res://Theme/buttonsstyles/transparent/trs_pressed.tres" type="StyleBox" id=22]
+[ext_resource path="res://Scenes/Areas/Bar/BarMiniGame/gfx/Ingredients/no_ingredient.png" type="Texture" id=23]
+[ext_resource path="res://Dialogues/Backgrounds/BarEntranceBG.tscn" type="PackedScene" id=24]
+[ext_resource path="res://Scenes/Areas/Bar/BarMiniGame/gfx/results/old_fashioned_cocktail.png" type="Texture" id=25]
+[ext_resource path="res://Scenes/Areas/Bar/BarMiniGame/gfx/results/whiskey_sour_cocktail.png" type="Texture" id=26]
+[ext_resource path="res://Scenes/Areas/Bar/BarMiniGame/gfx/results/manhattan_cocktail.png" type="Texture" id=27]
+[ext_resource path="res://Scenes/Areas/Bar/BarMiniGame/gfx/results/boulvarider_cocktail.png" type="Texture" id=28]
+[ext_resource path="res://Scenes/Areas/Bar/BarMiniGame/ResultContainer.gd" type="Script" id=29]
+[ext_resource path="res://Interface/gfx/Cash.png" type="Texture" id=30]
+[ext_resource path="res://Interface/gfx/Energy.png" type="Texture" id=31]
+[ext_resource path="res://Resources/Items/Icons/cannabis_sativa_icon.png" type="Texture" id=32]
+
+[sub_resource type="StyleBoxFlat" id=1]
+bg_color = Color( 0, 0, 0, 0.301961 )
+
+[sub_resource type="StyleBoxEmpty" id=2]
+content_margin_left = 0.0
+content_margin_right = 0.0
+content_margin_top = 20.0
+content_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxEmpty" id=3]
+content_margin_left = 10.0
+content_margin_right = 10.0
+content_margin_top = 10.0
+content_margin_bottom = 10.0
+
+[sub_resource type="DynamicFont" id=4]
+size = 28
+use_filter = true
+font_data = ExtResource( 9 )
+
+[sub_resource type="StyleBoxFlat" id=5]
+bg_color = Color( 1, 1, 1, 1 )
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color( 0.180392, 0.180392, 0.180392, 1 )
+
+[sub_resource type="StyleBoxEmpty" id=6]
+
+[sub_resource type="DynamicFont" id=7]
+size = 48
+use_filter = true
+font_data = ExtResource( 19 )
+
+[sub_resource type="StyleBoxFlat" id=8]
+content_margin_left = 10.0
+content_margin_right = 10.0
+content_margin_top = 10.0
+content_margin_bottom = 10.0
+bg_color = Color( 0, 0, 0, 0.576471 )
+
+[sub_resource type="DynamicFont" id=9]
+size = 32
+use_filter = true
+font_data = ExtResource( 19 )
+
+[sub_resource type="StyleBoxFlat" id=10]
+content_margin_left = 5.0
+content_margin_right = 5.0
+content_margin_top = 5.0
+content_margin_bottom = 5.0
+bg_color = Color( 0.207843, 0.207843, 0.207843, 1 )
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+expand_margin_left = 2.0
+expand_margin_right = 2.0
+expand_margin_top = 2.0
+expand_margin_bottom = 2.0
+
+[sub_resource type="Animation" id=11]
+resource_name = "pulse"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:rect_scale")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.2, 0.3, 0.4 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 0.8, 0.8 ), Vector2( 1, 1 ), Vector2( 0.9, 0.9 ), Vector2( 1, 1 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.3 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=12]
+resource_name = "pulse"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:rect_scale")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.2, 0.3, 0.4 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 0.8, 0.8 ), Vector2( 1, 1 ), Vector2( 0.9, 0.9 ), Vector2( 1, 1 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.3 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=13]
+resource_name = "pulse"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:rect_scale")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.2, 0.3, 0.4 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 0.8, 0.8 ), Vector2( 1, 1 ), Vector2( 0.9, 0.9 ), Vector2( 1, 1 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.3 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+
+[sub_resource type="StyleBoxFlat" id=14]
+content_margin_left = 5.0
+content_margin_right = 5.0
+content_margin_top = 5.0
+content_margin_bottom = 5.0
+bg_color = Color( 0.458824, 0.6, 0.384314, 1 )
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+expand_margin_left = 2.0
+expand_margin_right = 2.0
+expand_margin_top = 2.0
+expand_margin_bottom = 2.0
+
+[sub_resource type="Animation" id=15]
+resource_name = "pulse"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:rect_scale")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.2, 0.3, 0.4 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 0.8, 0.8 ), Vector2( 1, 1 ), Vector2( 0.9, 0.9 ), Vector2( 1, 1 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.3 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=16]
+length = 0.3
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:rect_scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.3 ),
+"transitions": PoolRealArray( 0.5, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1.1, 1.1 ) ]
+}
+
+[sub_resource type="Animation" id=17]
+length = 0.3
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:rect_scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.3 ),
+"transitions": PoolRealArray( 2, 1 ),
+"update": 0,
+"values": [ Vector2( 1.1, 1.1 ), Vector2( 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=18]
+length = 0.3
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:rect_scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.3 ),
+"transitions": PoolRealArray( 0.5, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1.1, 1.1 ) ]
+}
+
+[sub_resource type="Animation" id=19]
+length = 0.3
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:rect_scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.3 ),
+"transitions": PoolRealArray( 2, 1 ),
+"update": 0,
+"values": [ Vector2( 1.1, 1.1 ), Vector2( 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=20]
+length = 0.3
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:rect_scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.3 ),
+"transitions": PoolRealArray( 0.5, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1.1, 1.1 ) ]
+}
+
+[sub_resource type="Animation" id=21]
+length = 0.3
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:rect_scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.3 ),
+"transitions": PoolRealArray( 2, 1 ),
+"update": 0,
+"values": [ Vector2( 1.1, 1.1 ), Vector2( 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=22]
+length = 0.3
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:rect_scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.3 ),
+"transitions": PoolRealArray( 0.5, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1.1, 1.1 ) ]
+}
+
+[sub_resource type="Animation" id=23]
+length = 0.3
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:rect_scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.3 ),
+"transitions": PoolRealArray( 2, 1 ),
+"update": 0,
+"values": [ Vector2( 1.1, 1.1 ), Vector2( 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=24]
+length = 0.3
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:rect_scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.3 ),
+"transitions": PoolRealArray( 0.5, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1.1, 1.1 ) ]
+}
+
+[sub_resource type="Animation" id=25]
+length = 0.3
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:rect_scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.3 ),
+"transitions": PoolRealArray( 2, 1 ),
+"update": 0,
+"values": [ Vector2( 1.1, 1.1 ), Vector2( 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=26]
+length = 0.3
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:rect_scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.3 ),
+"transitions": PoolRealArray( 0.5, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1.1, 1.1 ) ]
+}
+
+[sub_resource type="Animation" id=27]
+length = 0.3
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:rect_scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.3 ),
+"transitions": PoolRealArray( 2, 1 ),
+"update": 0,
+"values": [ Vector2( 1.1, 1.1 ), Vector2( 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=28]
+length = 0.3
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:rect_scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.3 ),
+"transitions": PoolRealArray( 0.5, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1.1, 1.1 ) ]
+}
+
+[sub_resource type="Animation" id=29]
+length = 0.3
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:rect_scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.3 ),
+"transitions": PoolRealArray( 2, 1 ),
+"update": 0,
+"values": [ Vector2( 1.1, 1.1 ), Vector2( 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=30]
+length = 0.3
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:rect_scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.3 ),
+"transitions": PoolRealArray( 0.5, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1.1, 1.1 ) ]
+}
+
+[sub_resource type="Animation" id=31]
+length = 0.3
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:rect_scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.3 ),
+"transitions": PoolRealArray( 2, 1 ),
+"update": 0,
+"values": [ Vector2( 1.1, 1.1 ), Vector2( 1, 1 ) ]
+}
+
+[sub_resource type="StyleBoxFlat" id=32]
+content_margin_left = 5.0
+content_margin_right = 5.0
+content_margin_top = 20.0
+content_margin_bottom = 5.0
+bg_color = Color( 0.247059, 0.203922, 0.156863, 0.866667 )
+border_width_left = 4
+
+[sub_resource type="StyleBoxFlat" id=33]
+border_width_top = 4
+border_color = Color( 1, 1, 1, 0.619608 )
+
+[sub_resource type="DynamicFont" id=34]
+size = 40
+use_filter = true
+font_data = ExtResource( 19 )
+
+[sub_resource type="StyleBoxFlat" id=35]
+content_margin_left = 10.0
+content_margin_right = 10.0
+content_margin_top = 20.0
+content_margin_bottom = 25.0
+bg_color = Color( 0.321569, 0.164706, 0.152941, 1 )
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+
+[sub_resource type="DynamicFont" id=36]
+size = 72
+use_filter = true
+font_data = ExtResource( 19 )
+
+[sub_resource type="DynamicFont" id=37]
+size = 48
+font_data = ExtResource( 19 )
+
+[node name="BarMiniGameScene" type="Node2D"]
+script = ExtResource( 1 )
+location_name = "BarMiniGame"
+ing_container_path = NodePath("PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients")
+result_path = NodePath("PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Mixer/CocktailResult")
+progress_path = NodePath("PanelContainer/HBoxContainer/GameScreen/Vbox/ProgressTracker/HBoxContainer/Progress")
+
+[node name="BarEntranceBG" parent="." instance=ExtResource( 24 )]
+
+[node name="PanelContainer" type="PanelContainer" parent="."]
+margin_right = 1920.0
+margin_bottom = 1080.0
+rect_min_size = Vector2( 1920, 1080 )
+size_flags_vertical = 0
+custom_styles/panel = SubResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer"]
+margin_right = 1920.0
+margin_bottom = 1080.0
+
+[node name="GameScreen" type="PanelContainer" parent="PanelContainer/HBoxContainer"]
+margin_right = 1300.0
+margin_bottom = 1080.0
+rect_min_size = Vector2( 1300, 0 )
+custom_styles/panel = SubResource( 2 )
+
+[node name="Vbox" type="VBoxContainer" parent="PanelContainer/HBoxContainer/GameScreen"]
+margin_top = 20.0
+margin_right = 1300.0
+margin_bottom = 1075.0
+
+[node name="ProgressTracker" type="PanelContainer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox"]
+margin_right = 1300.0
+margin_bottom = 52.0
+custom_styles/panel = SubResource( 3 )
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/ProgressTracker"]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 1290.0
+margin_bottom = 42.0
+alignment = 1
+
+[node name="StartTime" type="Label" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/ProgressTracker/HBoxContainer"]
+margin_left = 229.0
+margin_right = 301.0
+margin_bottom = 31.0
+custom_fonts/font = SubResource( 4 )
+text = "12:00"
+align = 2
+
+[node name="Progress" type="HBoxContainer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/ProgressTracker/HBoxContainer"]
+margin_left = 305.0
+margin_right = 975.0
+margin_bottom = 32.0
+custom_constants/separation = 2
+
+[node name="ProgressBar" type="PanelContainer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/ProgressTracker/HBoxContainer/Progress"]
+margin_right = 110.0
+margin_bottom = 32.0
+rect_min_size = Vector2( 110, 32 )
+custom_styles/panel = SubResource( 5 )
+script = ExtResource( 8 )
+
+[node name="ProgressBar2" type="PanelContainer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/ProgressTracker/HBoxContainer/Progress"]
+margin_left = 112.0
+margin_right = 222.0
+margin_bottom = 32.0
+rect_min_size = Vector2( 110, 32 )
+custom_styles/panel = SubResource( 5 )
+script = ExtResource( 8 )
+
+[node name="ProgressBar3" type="PanelContainer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/ProgressTracker/HBoxContainer/Progress"]
+margin_left = 224.0
+margin_right = 334.0
+margin_bottom = 32.0
+rect_min_size = Vector2( 110, 32 )
+custom_styles/panel = SubResource( 5 )
+script = ExtResource( 8 )
+
+[node name="ProgressBar4" type="PanelContainer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/ProgressTracker/HBoxContainer/Progress"]
+margin_left = 336.0
+margin_right = 446.0
+margin_bottom = 32.0
+rect_min_size = Vector2( 110, 32 )
+custom_styles/panel = SubResource( 5 )
+script = ExtResource( 8 )
+
+[node name="ProgressBar5" type="PanelContainer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/ProgressTracker/HBoxContainer/Progress"]
+margin_left = 448.0
+margin_right = 558.0
+margin_bottom = 32.0
+rect_min_size = Vector2( 110, 32 )
+custom_styles/panel = SubResource( 5 )
+script = ExtResource( 8 )
+
+[node name="ProgressBar6" type="PanelContainer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/ProgressTracker/HBoxContainer/Progress"]
+margin_left = 560.0
+margin_right = 670.0
+margin_bottom = 32.0
+rect_min_size = Vector2( 110, 32 )
+custom_styles/panel = SubResource( 5 )
+script = ExtResource( 8 )
+
+[node name="EndTime" type="Label" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/ProgressTracker/HBoxContainer"]
+margin_left = 979.0
+margin_right = 1051.0
+margin_bottom = 31.0
+custom_fonts/font = SubResource( 4 )
+text = "12:00"
+align = 2
+
+[node name="GameInfo" type="PanelContainer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox"]
+margin_top = 56.0
+margin_right = 1300.0
+margin_bottom = 715.0
+size_flags_vertical = 3
+custom_styles/panel = SubResource( 6 )
+
+[node name="HB" type="HBoxContainer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/GameInfo"]
+margin_right = 1300.0
+margin_bottom = 659.0
+custom_constants/separation = 10
+alignment = 1
+
+[node name="DemandIcon" type="TextureRect" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/GameInfo/HB"]
+margin_left = 433.0
+margin_top = 253.0
+margin_right = 585.0
+margin_bottom = 405.0
+rect_min_size = Vector2( 152, 152 )
+size_flags_horizontal = 0
+size_flags_vertical = 4
+expand = true
+stretch_mode = 6
+
+[node name="DemandText" type="Label" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/GameInfo/HB"]
+margin_left = 595.0
+margin_top = 302.0
+margin_right = 867.0
+margin_bottom = 356.0
+custom_fonts/font = SubResource( 7 )
+custom_colors/font_color = Color( 1, 1, 1, 1 )
+text = "RECEPIES :"
+align = 1
+
+[node name="IngredientsMixer" type="PanelContainer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox"]
+margin_top = 719.0
+margin_right = 1300.0
+margin_bottom = 1055.0
+custom_styles/panel = SubResource( 8 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer"]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 1290.0
+margin_bottom = 326.0
+custom_constants/separation = 25
+
+[node name="ClientDemand" type="TextureRect" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer"]
+margin_right = 1280.0
+
+[node name="Mixer" type="HBoxContainer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer"]
+margin_top = 25.0
+margin_right = 1280.0
+margin_bottom = 163.0
+custom_constants/separation = 25
+alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Mixer"]
+margin_left = 38.0
+margin_right = 158.0
+margin_bottom = 138.0
+custom_constants/separation = 10
+alignment = 1
+
+[node name="ClearButton" type="Button" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Mixer/VBoxContainer"]
+margin_top = 4.0
+margin_right = 120.0
+margin_bottom = 64.0
+rect_min_size = Vector2( 120, 60 )
+custom_styles/hover = ExtResource( 21 )
+custom_styles/pressed = ExtResource( 22 )
+custom_styles/normal = ExtResource( 20 )
+custom_fonts/font = SubResource( 9 )
+custom_colors/font_color = Color( 0.447059, 0.921569, 1, 1 )
+text = "CLEAR"
+
+[node name="EndButton" type="Button" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Mixer/VBoxContainer"]
+margin_top = 74.0
+margin_right = 120.0
+margin_bottom = 134.0
+rect_min_size = Vector2( 120, 60 )
+custom_styles/hover = ExtResource( 21 )
+custom_styles/pressed = ExtResource( 22 )
+custom_styles/normal = ExtResource( 20 )
+custom_fonts/font = SubResource( 9 )
+custom_colors/font_color = Color( 1, 0.447059, 0.447059, 1 )
+text = "QUIT"
+
+[node name="MixedIngredient1" type="PanelContainer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Mixer"]
+margin_left = 183.0
+margin_right = 321.0
+margin_bottom = 138.0
+rect_min_size = Vector2( 128, 128 )
+custom_styles/panel = SubResource( 10 )
+script = ExtResource( 5 )
+
+[node name="Icon" type="TextureRect" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Mixer/MixedIngredient1"]
+margin_left = 5.0
+margin_top = 5.0
+margin_right = 133.0
+margin_bottom = 133.0
+rect_min_size = Vector2( 128, 128 )
+rect_pivot_offset = Vector2( 64, 64 )
+texture = ExtResource( 23 )
+expand = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Mixer/MixedIngredient1/Icon"]
+anims/pulse = SubResource( 11 )
+
+[node name="PlusSign" type="TextureRect" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Mixer"]
+margin_left = 346.0
+margin_right = 410.0
+margin_bottom = 138.0
+rect_min_size = Vector2( 64, 64 )
+texture = ExtResource( 18 )
+expand = true
+stretch_mode = 6
+
+[node name="MixedIngredient2" type="PanelContainer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Mixer"]
+margin_left = 435.0
+margin_right = 573.0
+margin_bottom = 138.0
+rect_min_size = Vector2( 128, 128 )
+custom_styles/panel = SubResource( 10 )
+script = ExtResource( 5 )
+
+[node name="Icon" type="TextureRect" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Mixer/MixedIngredient2"]
+margin_left = 5.0
+margin_top = 5.0
+margin_right = 133.0
+margin_bottom = 133.0
+rect_min_size = Vector2( 128, 128 )
+rect_pivot_offset = Vector2( 64, 64 )
+texture = ExtResource( 23 )
+expand = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Mixer/MixedIngredient2/Icon"]
+anims/pulse = SubResource( 12 )
+
+[node name="PlusSign2" type="TextureRect" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Mixer"]
+margin_left = 598.0
+margin_right = 662.0
+margin_bottom = 138.0
+rect_min_size = Vector2( 64, 64 )
+texture = ExtResource( 18 )
+expand = true
+stretch_mode = 6
+
+[node name="MixedIngredient3" type="PanelContainer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Mixer"]
+margin_left = 687.0
+margin_right = 825.0
+margin_bottom = 138.0
+rect_min_size = Vector2( 128, 128 )
+custom_styles/panel = SubResource( 10 )
+script = ExtResource( 5 )
+
+[node name="Icon" type="TextureRect" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Mixer/MixedIngredient3"]
+margin_left = 5.0
+margin_top = 5.0
+margin_right = 133.0
+margin_bottom = 133.0
+rect_min_size = Vector2( 128, 128 )
+rect_pivot_offset = Vector2( 64, 64 )
+texture = ExtResource( 23 )
+expand = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Mixer/MixedIngredient3/Icon"]
+anims/pulse = SubResource( 13 )
+
+[node name="EqualSign" type="TextureRect" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Mixer"]
+margin_left = 850.0
+margin_right = 914.0
+margin_bottom = 138.0
+rect_min_size = Vector2( 64, 64 )
+texture = ExtResource( 17 )
+expand = true
+stretch_mode = 6
+
+[node name="CocktailResult" type="PanelContainer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Mixer"]
+margin_left = 939.0
+margin_right = 1077.0
+margin_bottom = 138.0
+rect_min_size = Vector2( 128, 128 )
+custom_styles/panel = SubResource( 14 )
+script = ExtResource( 7 )
+
+[node name="Icon" type="TextureRect" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Mixer/CocktailResult"]
+margin_left = 5.0
+margin_top = 5.0
+margin_right = 133.0
+margin_bottom = 133.0
+rect_min_size = Vector2( 128, 128 )
+rect_pivot_offset = Vector2( 64, 64 )
+texture = ExtResource( 6 )
+expand = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Mixer/CocktailResult/Icon"]
+anims/pulse = SubResource( 15 )
+
+[node name="ServeButton" type="Button" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Mixer"]
+margin_left = 1102.0
+margin_right = 1242.0
+margin_bottom = 138.0
+rect_min_size = Vector2( 140, 0 )
+custom_styles/hover = ExtResource( 21 )
+custom_styles/pressed = ExtResource( 22 )
+custom_styles/normal = ExtResource( 20 )
+custom_fonts/font = SubResource( 9 )
+custom_colors/font_color = Color( 0.392157, 1, 0.184314, 1 )
+text = "SERVE"
+
+[node name="Ingredients" type="HBoxContainer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer"]
+margin_top = 188.0
+margin_right = 1280.0
+margin_bottom = 316.0
+custom_constants/separation = 15
+alignment = 1
+
+[node name="Whiskey" type="TextureRect" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients"]
+margin_left = 75.0
+margin_right = 203.0
+margin_bottom = 128.0
+rect_min_size = Vector2( 128, 128 )
+rect_pivot_offset = Vector2( 64, 64 )
+texture = ExtResource( 16 )
+expand = true
+stretch_mode = 6
+script = ExtResource( 4 )
+item_id = 2
+manager_path = NodePath("../../../../../../../..")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Whiskey"]
+anims/grow = SubResource( 16 )
+anims/shrink = SubResource( 17 )
+
+[node name="Vermouth" type="TextureRect" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients"]
+margin_left = 218.0
+margin_right = 346.0
+margin_bottom = 128.0
+rect_min_size = Vector2( 128, 128 )
+rect_pivot_offset = Vector2( 64, 64 )
+texture = ExtResource( 15 )
+expand = true
+stretch_mode = 6
+script = ExtResource( 4 )
+item_id = 6
+manager_path = NodePath("../../../../../../../..")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Vermouth"]
+anims/grow = SubResource( 18 )
+anims/shrink = SubResource( 19 )
+
+[node name="Bourbon" type="TextureRect" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients"]
+margin_left = 361.0
+margin_right = 489.0
+margin_bottom = 128.0
+rect_min_size = Vector2( 128, 128 )
+rect_pivot_offset = Vector2( 64, 64 )
+texture = ExtResource( 3 )
+expand = true
+stretch_mode = 6
+script = ExtResource( 4 )
+item_id = 3
+manager_path = NodePath("../../../../../../../..")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Bourbon"]
+anims/grow = SubResource( 20 )
+anims/shrink = SubResource( 21 )
+
+[node name="Honey" type="TextureRect" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients"]
+margin_left = 504.0
+margin_right = 632.0
+margin_bottom = 128.0
+rect_min_size = Vector2( 128, 128 )
+rect_pivot_offset = Vector2( 64, 64 )
+texture = ExtResource( 14 )
+expand = true
+stretch_mode = 6
+script = ExtResource( 4 )
+item_id = 1
+manager_path = NodePath("../../../../../../../..")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Honey"]
+anims/grow = SubResource( 22 )
+anims/shrink = SubResource( 23 )
+
+[node name="Sugar" type="TextureRect" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients"]
+margin_left = 647.0
+margin_right = 775.0
+margin_bottom = 128.0
+rect_min_size = Vector2( 128, 128 )
+rect_pivot_offset = Vector2( 64, 64 )
+texture = ExtResource( 10 )
+expand = true
+stretch_mode = 6
+script = ExtResource( 4 )
+item_id = 4
+manager_path = NodePath("../../../../../../../..")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Sugar"]
+anims/grow = SubResource( 24 )
+anims/shrink = SubResource( 25 )
+
+[node name="Lemon" type="TextureRect" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients"]
+margin_left = 790.0
+margin_right = 918.0
+margin_bottom = 128.0
+rect_min_size = Vector2( 128, 128 )
+rect_pivot_offset = Vector2( 64, 64 )
+texture = ExtResource( 12 )
+expand = true
+stretch_mode = 6
+script = ExtResource( 4 )
+manager_path = NodePath("../../../../../../../..")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Lemon"]
+anims/grow = SubResource( 26 )
+anims/shrink = SubResource( 27 )
+
+[node name="Orange" type="TextureRect" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients"]
+margin_left = 933.0
+margin_right = 1061.0
+margin_bottom = 128.0
+rect_min_size = Vector2( 128, 128 )
+rect_pivot_offset = Vector2( 64, 64 )
+texture = ExtResource( 13 )
+expand = true
+stretch_mode = 6
+script = ExtResource( 4 )
+item_id = 5
+manager_path = NodePath("../../../../../../../..")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Orange"]
+anims/grow = SubResource( 28 )
+anims/shrink = SubResource( 29 )
+
+[node name="Cherry" type="TextureRect" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients"]
+margin_left = 1076.0
+margin_right = 1204.0
+margin_bottom = 128.0
+rect_min_size = Vector2( 128, 128 )
+rect_pivot_offset = Vector2( 64, 64 )
+texture = ExtResource( 11 )
+expand = true
+stretch_mode = 6
+script = ExtResource( 4 )
+item_id = 7
+manager_path = NodePath("../../../../../../../..")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Cherry"]
+anims/grow = SubResource( 30 )
+anims/shrink = SubResource( 31 )
+
+[node name="RecepiesContainer" type="PanelContainer" parent="PanelContainer/HBoxContainer"]
+margin_left = 1304.0
+margin_right = 1920.0
+margin_bottom = 1080.0
+size_flags_horizontal = 3
+custom_styles/panel = SubResource( 32 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/HBoxContainer/RecepiesContainer"]
+margin_left = 5.0
+margin_top = 20.0
+margin_right = 611.0
+margin_bottom = 1075.0
+custom_constants/separation = 40
+
+[node name="Title" type="Label" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer"]
+margin_right = 606.0
+margin_bottom = 54.0
+custom_fonts/font = SubResource( 7 )
+custom_colors/font_color = Color( 1, 1, 1, 1 )
+text = "RECEPIES :"
+align = 1
+
+[node name="Cocktails" type="VBoxContainer" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer"]
+margin_top = 94.0
+margin_right = 606.0
+margin_bottom = 938.0
+custom_constants/separation = 5
+
+[node name="HSeparator" type="HSeparator" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails"]
+margin_right = 606.0
+margin_bottom = 4.0
+custom_styles/separator = SubResource( 33 )
+
+[node name="WhiskeySour" type="VBoxContainer" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails"]
+margin_top = 9.0
+margin_right = 606.0
+margin_bottom = 205.0
+
+[node name="HotToddy" type="HBoxContainer" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/WhiskeySour"]
+margin_right = 606.0
+margin_bottom = 96.0
+
+[node name="Icon" type="TextureRect" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/WhiskeySour/HotToddy"]
+margin_right = 96.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 96, 96 )
+texture = ExtResource( 26 )
+expand = true
+stretch_mode = 6
+
+[node name="Name" type="Label" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/WhiskeySour/HotToddy"]
+margin_left = 100.0
+margin_top = 25.0
+margin_right = 371.0
+margin_bottom = 70.0
+custom_fonts/font = SubResource( 34 )
+custom_colors/font_color = Color( 0.329412, 0.831373, 0.52549, 1 )
+text = "Whiskey sour:"
+align = 1
+
+[node name="recepie" type="HBoxContainer" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/WhiskeySour"]
+margin_top = 100.0
+margin_right = 606.0
+margin_bottom = 196.0
+
+[node name="ingrenient" type="TextureRect" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/WhiskeySour/recepie"]
+margin_right = 96.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 96, 96 )
+texture = ExtResource( 16 )
+expand = true
+stretch_mode = 6
+
+[node name="sign" type="TextureRect" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/WhiskeySour/recepie"]
+margin_left = 100.0
+margin_right = 132.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 32, 96 )
+texture = ExtResource( 18 )
+expand = true
+stretch_mode = 6
+
+[node name="ingrenient2" type="TextureRect" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/WhiskeySour/recepie"]
+margin_left = 136.0
+margin_right = 232.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 96, 96 )
+texture = ExtResource( 12 )
+expand = true
+stretch_mode = 6
+
+[node name="sign2" type="TextureRect" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/WhiskeySour/recepie"]
+margin_left = 236.0
+margin_right = 268.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 32, 96 )
+texture = ExtResource( 18 )
+expand = true
+stretch_mode = 6
+
+[node name="ingrenient3" type="TextureRect" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/WhiskeySour/recepie"]
+margin_left = 272.0
+margin_right = 368.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 96, 96 )
+texture = ExtResource( 14 )
+expand = true
+stretch_mode = 6
+
+[node name="HSeparator2" type="HSeparator" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails"]
+margin_top = 210.0
+margin_right = 606.0
+margin_bottom = 214.0
+custom_styles/separator = SubResource( 33 )
+
+[node name="OldFashioned" type="VBoxContainer" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails"]
+margin_top = 219.0
+margin_right = 606.0
+margin_bottom = 415.0
+
+[node name="HotToddy" type="HBoxContainer" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/OldFashioned"]
+margin_right = 606.0
+margin_bottom = 96.0
+
+[node name="Icon" type="TextureRect" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/OldFashioned/HotToddy"]
+margin_right = 96.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 96, 96 )
+texture = ExtResource( 25 )
+expand = true
+stretch_mode = 6
+
+[node name="Name" type="Label" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/OldFashioned/HotToddy"]
+margin_left = 100.0
+margin_top = 25.0
+margin_right = 387.0
+margin_bottom = 70.0
+custom_fonts/font = SubResource( 34 )
+custom_colors/font_color = Color( 0.329412, 0.831373, 0.52549, 1 )
+text = "Old Fashioned:"
+align = 1
+
+[node name="recepie" type="HBoxContainer" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/OldFashioned"]
+margin_top = 100.0
+margin_right = 606.0
+margin_bottom = 196.0
+
+[node name="ingrenient" type="TextureRect" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/OldFashioned/recepie"]
+margin_right = 96.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 96, 96 )
+texture = ExtResource( 3 )
+expand = true
+stretch_mode = 6
+
+[node name="sign" type="TextureRect" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/OldFashioned/recepie"]
+margin_left = 100.0
+margin_right = 132.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 32, 96 )
+texture = ExtResource( 18 )
+expand = true
+stretch_mode = 6
+
+[node name="ingrenient2" type="TextureRect" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/OldFashioned/recepie"]
+margin_left = 136.0
+margin_right = 232.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 96, 96 )
+texture = ExtResource( 10 )
+expand = true
+stretch_mode = 6
+
+[node name="sign2" type="TextureRect" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/OldFashioned/recepie"]
+margin_left = 236.0
+margin_right = 268.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 32, 96 )
+texture = ExtResource( 18 )
+expand = true
+stretch_mode = 6
+
+[node name="ingrenient3" type="TextureRect" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/OldFashioned/recepie"]
+margin_left = 272.0
+margin_right = 368.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 96, 96 )
+texture = ExtResource( 13 )
+expand = true
+stretch_mode = 6
+
+[node name="HSeparator3" type="HSeparator" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails"]
+margin_top = 420.0
+margin_right = 606.0
+margin_bottom = 424.0
+custom_styles/separator = SubResource( 33 )
+
+[node name="Mangattan" type="VBoxContainer" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails"]
+margin_top = 429.0
+margin_right = 606.0
+margin_bottom = 625.0
+
+[node name="HotToddy" type="HBoxContainer" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/Mangattan"]
+margin_right = 606.0
+margin_bottom = 96.0
+
+[node name="Icon" type="TextureRect" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/Mangattan/HotToddy"]
+margin_right = 96.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 96, 96 )
+texture = ExtResource( 27 )
+expand = true
+stretch_mode = 6
+
+[node name="Name" type="Label" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/Mangattan/HotToddy"]
+margin_left = 100.0
+margin_top = 25.0
+margin_right = 310.0
+margin_bottom = 70.0
+custom_fonts/font = SubResource( 34 )
+custom_colors/font_color = Color( 0.329412, 0.831373, 0.52549, 1 )
+text = "Manhattan:"
+align = 1
+
+[node name="recepie" type="HBoxContainer" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/Mangattan"]
+margin_top = 100.0
+margin_right = 606.0
+margin_bottom = 196.0
+
+[node name="ingrenient" type="TextureRect" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/Mangattan/recepie"]
+margin_right = 96.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 96, 96 )
+texture = ExtResource( 16 )
+expand = true
+stretch_mode = 6
+
+[node name="sign" type="TextureRect" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/Mangattan/recepie"]
+margin_left = 100.0
+margin_right = 132.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 32, 96 )
+texture = ExtResource( 18 )
+expand = true
+stretch_mode = 6
+
+[node name="ingrenient2" type="TextureRect" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/Mangattan/recepie"]
+margin_left = 136.0
+margin_right = 232.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 96, 96 )
+texture = ExtResource( 15 )
+expand = true
+stretch_mode = 6
+
+[node name="sign2" type="TextureRect" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/Mangattan/recepie"]
+margin_left = 236.0
+margin_right = 268.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 32, 96 )
+texture = ExtResource( 18 )
+expand = true
+stretch_mode = 6
+
+[node name="ingrenient3" type="TextureRect" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/Mangattan/recepie"]
+margin_left = 272.0
+margin_right = 368.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 96, 96 )
+texture = ExtResource( 11 )
+expand = true
+stretch_mode = 6
+
+[node name="HSeparator4" type="HSeparator" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails"]
+margin_top = 630.0
+margin_right = 606.0
+margin_bottom = 634.0
+custom_styles/separator = SubResource( 33 )
+
+[node name="Boulevardier" type="VBoxContainer" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails"]
+margin_top = 639.0
+margin_right = 606.0
+margin_bottom = 835.0
+
+[node name="HotToddy" type="HBoxContainer" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/Boulevardier"]
+margin_right = 606.0
+margin_bottom = 96.0
+
+[node name="Icon" type="TextureRect" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/Boulevardier/HotToddy"]
+margin_right = 96.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 96, 96 )
+texture = ExtResource( 28 )
+expand = true
+stretch_mode = 6
+
+[node name="Name" type="Label" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/Boulevardier/HotToddy"]
+margin_left = 100.0
+margin_top = 25.0
+margin_right = 356.0
+margin_bottom = 70.0
+custom_fonts/font = SubResource( 34 )
+custom_colors/font_color = Color( 0.329412, 0.831373, 0.52549, 1 )
+text = "Boulevardier:"
+align = 1
+
+[node name="recepie" type="HBoxContainer" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/Boulevardier"]
+margin_top = 100.0
+margin_right = 606.0
+margin_bottom = 196.0
+
+[node name="ingrenient" type="TextureRect" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/Boulevardier/recepie"]
+margin_right = 96.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 96, 96 )
+texture = ExtResource( 3 )
+expand = true
+stretch_mode = 6
+
+[node name="sign" type="TextureRect" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/Boulevardier/recepie"]
+margin_left = 100.0
+margin_right = 132.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 32, 96 )
+texture = ExtResource( 18 )
+expand = true
+stretch_mode = 6
+
+[node name="ingrenient2" type="TextureRect" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/Boulevardier/recepie"]
+margin_left = 136.0
+margin_right = 232.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 96, 96 )
+texture = ExtResource( 15 )
+expand = true
+stretch_mode = 6
+
+[node name="sign2" type="TextureRect" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/Boulevardier/recepie"]
+margin_left = 236.0
+margin_right = 268.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 32, 96 )
+texture = ExtResource( 18 )
+expand = true
+stretch_mode = 6
+
+[node name="ingrenient3" type="TextureRect" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails/Boulevardier/recepie"]
+margin_left = 272.0
+margin_right = 368.0
+margin_bottom = 96.0
+rect_min_size = Vector2( 96, 96 )
+texture = ExtResource( 12 )
+expand = true
+stretch_mode = 6
+
+[node name="HSeparator5" type="HSeparator" parent="PanelContainer/HBoxContainer/RecepiesContainer/VBoxContainer/Cocktails"]
+margin_top = 840.0
+margin_right = 606.0
+margin_bottom = 844.0
+custom_styles/separator = SubResource( 33 )
+
+[node name="ResultContainer" type="PanelContainer" parent="."]
+visible = false
+margin_left = 389.533
+margin_top = 157.49
+margin_right = 918.533
+margin_bottom = 713.49
+rect_min_size = Vector2( 529, 556 )
+custom_styles/panel = SubResource( 35 )
+script = ExtResource( 29 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ResultContainer"]
+margin_left = 10.0
+margin_top = 20.0
+margin_right = 519.0
+margin_bottom = 531.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Title" type="Label" parent="ResultContainer/VBoxContainer"]
+margin_right = 509.0
+margin_bottom = 54.0
+custom_fonts/font = SubResource( 7 )
+custom_colors/font_color = Color( 1, 1, 1, 1 )
+text = "REWARDS"
+align = 1
+
+[node name="HSeparator" type="HSeparator" parent="ResultContainer/VBoxContainer"]
+modulate = Color( 1, 1, 1, 0 )
+margin_top = 58.0
+margin_right = 509.0
+margin_bottom = 117.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MoneyCounter" type="HBoxContainer" parent="ResultContainer/VBoxContainer"]
+margin_top = 121.0
+margin_right = 509.0
+margin_bottom = 249.0
+alignment = 1
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="MoneyIcon" type="TextureRect" parent="ResultContainer/VBoxContainer/MoneyCounter"]
+margin_left = 148.0
+margin_right = 276.0
+margin_bottom = 128.0
+rect_min_size = Vector2( 128, 128 )
+texture = ExtResource( 30 )
+expand = true
+stretch_mode = 6
+
+[node name="MoneyAmmount" type="Label" parent="ResultContainer/VBoxContainer/MoneyCounter"]
+margin_left = 280.0
+margin_top = 24.0
+margin_right = 360.0
+margin_bottom = 104.0
+custom_fonts/font = SubResource( 36 )
+custom_colors/font_color = Color( 1, 1, 1, 1 )
+text = "48"
+align = 1
+
+[node name="EnergyCounter" type="HBoxContainer" parent="ResultContainer/VBoxContainer"]
+margin_top = 253.0
+margin_right = 509.0
+margin_bottom = 381.0
+alignment = 1
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="MoneyIcon" type="TextureRect" parent="ResultContainer/VBoxContainer/EnergyCounter"]
+margin_left = 148.0
+margin_right = 276.0
+margin_bottom = 128.0
+rect_min_size = Vector2( 128, 128 )
+texture = ExtResource( 31 )
+expand = true
+stretch_mode = 6
+
+[node name="EnergyAmmount" type="Label" parent="ResultContainer/VBoxContainer/EnergyCounter"]
+margin_left = 280.0
+margin_top = 24.0
+margin_right = 360.0
+margin_bottom = 104.0
+custom_fonts/font = SubResource( 36 )
+custom_colors/font_color = Color( 1, 1, 1, 1 )
+text = "48"
+align = 1
+
+[node name="HSeparator2" type="HSeparator" parent="ResultContainer/VBoxContainer"]
+modulate = Color( 1, 1, 1, 0 )
+margin_top = 385.0
+margin_right = 509.0
+margin_bottom = 445.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Okay" type="Button" parent="ResultContainer/VBoxContainer"]
+margin_left = 154.0
+margin_top = 449.0
+margin_right = 354.0
+margin_bottom = 511.0
+rect_min_size = Vector2( 200, 0 )
+size_flags_horizontal = 4
+custom_styles/hover = ExtResource( 21 )
+custom_styles/pressed = ExtResource( 22 )
+custom_styles/normal = ExtResource( 20 )
+custom_fonts/font = SubResource( 37 )
+custom_colors/font_color = Color( 0.184314, 0.847059, 0.168627, 1 )
+text = "OK"
+
+[node name="Indexer" type="Node2D" parent="."]
+position = Vector2( 366.276, 60.6496 )
+scale = Vector2( 0.5, 0.5 )
+
+[node name="current_indexer" type="Sprite" parent="Indexer"]
+position = Vector2( -1.03493, 22.3255 )
+texture = ExtResource( 2 )
+offset = Vector2( 2.68709, 52.3 )
+
+[node name="WeedIndexer" type="Node2D" parent="."]
+visible = false
+position = Vector2( 366.276, 41.9618 )
+rotation = 0.0459032
+scale = Vector2( 0.343464, 0.343464 )
+
+[node name="current_indexer" type="TextureRect" parent="WeedIndexer"]
+margin_left = -8.909
+margin_right = -8.909
+texture = ExtResource( 32 )
+expand = true
+stretch_mode = 4
+__meta__ = {
+"_edit_use_anchors_": false
+}
+[connection signal="pressed" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Mixer/VBoxContainer/ClearButton" to="." method="clear"]
+[connection signal="pressed" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Mixer/VBoxContainer/EndButton" to="." method="_on_EndButton_pressed"]
+[connection signal="pressed" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Mixer/ServeButton" to="." method="_on_ServeButton_pressed"]
+[connection signal="gui_input" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Whiskey" to="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Whiskey" method="_on_Ingredient_gui_input"]
+[connection signal="mouse_entered" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Whiskey" to="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Whiskey" method="_on_Ingredient_mouse_entered"]
+[connection signal="mouse_exited" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Whiskey" to="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Whiskey" method="_on_Ingredient_mouse_exited"]
+[connection signal="gui_input" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Vermouth" to="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Vermouth" method="_on_Ingredient_gui_input"]
+[connection signal="mouse_entered" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Vermouth" to="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Vermouth" method="_on_Ingredient_mouse_entered"]
+[connection signal="mouse_exited" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Vermouth" to="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Vermouth" method="_on_Ingredient_mouse_exited"]
+[connection signal="gui_input" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Bourbon" to="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Bourbon" method="_on_Ingredient_gui_input"]
+[connection signal="mouse_entered" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Bourbon" to="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Bourbon" method="_on_Ingredient_mouse_entered"]
+[connection signal="mouse_exited" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Bourbon" to="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Bourbon" method="_on_Ingredient_mouse_exited"]
+[connection signal="gui_input" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Honey" to="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Honey" method="_on_Ingredient_gui_input"]
+[connection signal="mouse_entered" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Honey" to="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Honey" method="_on_Ingredient_mouse_entered"]
+[connection signal="mouse_exited" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Honey" to="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Honey" method="_on_Ingredient_mouse_exited"]
+[connection signal="gui_input" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Sugar" to="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Sugar" method="_on_Ingredient_gui_input"]
+[connection signal="mouse_entered" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Sugar" to="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Sugar" method="_on_Ingredient_mouse_entered"]
+[connection signal="mouse_exited" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Sugar" to="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Sugar" method="_on_Ingredient_mouse_exited"]
+[connection signal="gui_input" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Lemon" to="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Lemon" method="_on_Ingredient_gui_input"]
+[connection signal="mouse_entered" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Lemon" to="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Lemon" method="_on_Ingredient_mouse_entered"]
+[connection signal="mouse_exited" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Lemon" to="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Lemon" method="_on_Ingredient_mouse_exited"]
+[connection signal="gui_input" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Orange" to="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Orange" method="_on_Ingredient_gui_input"]
+[connection signal="mouse_entered" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Orange" to="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Orange" method="_on_Ingredient_mouse_entered"]
+[connection signal="mouse_exited" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Orange" to="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Orange" method="_on_Ingredient_mouse_exited"]
+[connection signal="gui_input" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Cherry" to="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Cherry" method="_on_Ingredient_gui_input"]
+[connection signal="mouse_entered" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Cherry" to="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Cherry" method="_on_Ingredient_mouse_entered"]
+[connection signal="mouse_exited" from="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Cherry" to="PanelContainer/HBoxContainer/GameScreen/Vbox/IngredientsMixer/VBoxContainer/Ingredients/Cherry" method="_on_Ingredient_mouse_exited"]
+[connection signal="pressed" from="ResultContainer/VBoxContainer/Okay" to="ResultContainer" method="_on_Okay_pressed"]

@@ -1,0 +1,59 @@
+[gd_resource type="Theme" load_steps=11 format=2]
+
+[ext_resource path="res://Theme/Fonts/CARLITO-REGULAR.TTF" type="DynamicFontData" id=1]
+[ext_resource path="res://Theme/RXG-Theme/gfx/Hover.png" type="Texture" id=2]
+[ext_resource path="res://Theme/RXG-Theme/gfx/Pressed.png" type="Texture" id=3]
+[ext_resource path="res://Theme/RXG-Theme/gfx/Normal.png" type="Texture" id=4]
+[ext_resource path="res://Theme/RXG-Theme/gfx/PanelFlat.png" type="Texture" id=5]
+
+[sub_resource type="StyleBoxTexture" id=1]
+texture = ExtResource( 2 )
+region_rect = Rect2( -2, 0, 201, 60 )
+margin_left = 12.0
+margin_right = 12.0
+margin_top = 10.0
+margin_bottom = 12.0
+
+[sub_resource type="StyleBoxTexture" id=2]
+texture = ExtResource( 4 )
+region_rect = Rect2( 0, 0, 198, 58 )
+margin_left = 7.0
+margin_right = 8.0
+margin_top = 8.0
+margin_bottom = 6.0
+
+[sub_resource type="StyleBoxTexture" id=3]
+texture = ExtResource( 3 )
+region_rect = Rect2( 0, 0, 198, 58 )
+margin_left = 10.0
+margin_right = 12.0
+margin_top = 11.0
+margin_bottom = 11.0
+
+[sub_resource type="StyleBoxTexture" id=4]
+texture = ExtResource( 5 )
+region_rect = Rect2( 0, 0, 432, 397 )
+margin_left = 25.0
+margin_right = 26.0
+margin_top = 27.0
+margin_bottom = 26.0
+
+[sub_resource type="DynamicFont" id=5]
+size = 38
+use_filter = true
+font_data = ExtResource( 1 )
+
+[resource]
+default_font = SubResource( 5 )
+Button/colors/font_color = Color( 0.141176, 0.141176, 0.141176, 1 )
+Button/colors/font_color_disabled = Color( 0.9, 0.9, 0.9, 0.2 )
+Button/colors/font_color_hover = Color( 0.235294, 0.235294, 0.235294, 1 )
+Button/colors/font_color_pressed = Color( 0, 0, 0, 1 )
+Button/constants/hseparation = 2
+Button/fonts/font = null
+Button/styles/disabled = null
+Button/styles/focus = null
+Button/styles/hover = SubResource( 1 )
+Button/styles/normal = SubResource( 2 )
+Button/styles/pressed = SubResource( 3 )
+PanelContainer/styles/panel = SubResource( 4 )

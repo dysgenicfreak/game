@@ -1,0 +1,17 @@
+[gd_scene load_steps=2 format=2]
+
+[sub_resource type="ButtonGroup" id=1]
+resource_name = "ShopGroup"
+
+[node name="ShopCategoryButton" type="Button"]
+margin_right = 280.0
+margin_bottom = 100.0
+rect_min_size = Vector2( 280, 100 )
+toggle_mode = true
+keep_pressed_outside = true
+group = SubResource( 1 )
+text = "  Food"
+align = 0
+__meta__ = {
+"_edit_use_anchors_": false
+}

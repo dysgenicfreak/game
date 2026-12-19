@@ -1,0 +1,15 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+path="res://.import/AppleButtonMask.png-a335ce005b16a8db03bb29b6023467a7.res"
+
+[deps]
+
+source_file="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/GroceriesIcons/Buttons/AppleButtonMask.png"
+dest_files=[ "res://.import/AppleButtonMask.png-a335ce005b16a8db03bb29b6023467a7.res" ]
+
+[params]
+
+create_from=1
+threshold=0.5

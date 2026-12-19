@@ -1,0 +1,279 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/PhotoStudioEntranceBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=smile1"
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "Default",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=thinking face=smile1"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I want to take a professional full body picture."
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=smile1"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=smile1"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "You’re in the right place!"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=concerned"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Is it possible to get the picture digitally?"
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=neutral"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "Ofcourse, I can send it directly to your phone once I take it!"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=smile"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Perfect! and how much would that cost me?"
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=smile1"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "That would be [color=lime]250$.[/color]"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=thinking face=smile "
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Does a pretty girl like me get a discount?"
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scratch_head face=smile1"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "Haha… I’m sorry but I can’t charge any lower."
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scratch_head face=smile2"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "Altough I would agree that you are very beautiful!"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=smile "
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Aw, Thank you!"
+		},
+		{
+			"character": "",
+			"event_id": "dialogic_010",
+			"options": [
+
+			],
+			"portrait": "",
+			"question": ""
+		},
+		{
+			"choice": "\"Where can I take the picture?\"",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=concerned"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Where can I take the picture?"
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=point_back face=neutral"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "Just go inside the studio, I’ll be right behind you."
+		},
+		{
+			"choice": "\"I’ll come back later\"",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=neutral"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I’ll come back later."
+		},
+		{
+			"definition": "1629384624-787",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=wave face=smile2"
+		},
+		{
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "-Alright, Hope to see you again!"
+		},
+		{
+			"event_id": "dialogic_013"
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1629331864.json",
+		"name": "asking_for_picture_0"
+	}
+}

@@ -1,0 +1,72 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/PhotoStudioEntranceBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "You're fucking disgusting...."
+		},
+		{
+			"action": "leaveall",
+			"character": "character-1629315684.json",
+			"event_id": "dialogic_003"
+		},
+		{
+			"event_id": "dialogic_023",
+			"wait_seconds": 0.3
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Uhhhh\nI need to leave this place"
+		},
+		{
+			"call_node": {
+				"arguments": [
+
+				],
+				"method_name": "after_boob_fuck",
+				"target_node_path": "/root/Game/Entities/Characters/Matt"
+			},
+			"event_id": "dialogic_042"
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1630766826.json",
+		"name": "studio_after_boob_fuck"
+	}
+}

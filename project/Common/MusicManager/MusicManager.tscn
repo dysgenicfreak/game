@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://Common/MusicManager/MusicManager.gd" type="Script" id=1]
+[ext_resource path="res://Common/MusicManager/SFXPlayer.tscn" type="PackedScene" id=3]
+
+[node name="MusicManager" type="Node"]
+pause_mode = 2
+script = ExtResource( 1 )
+sfx_player = ExtResource( 3 )
+
+[node name="AudioStreamPlayer1" type="AudioStreamPlayer" parent="."]
+bus = "music"
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="."]
+bus = "music"
+
+[node name="Tween" type="Tween" parent="."]

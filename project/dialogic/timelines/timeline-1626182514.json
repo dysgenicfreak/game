@@ -1,0 +1,145 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/HomeEntranceBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_001",
+			"portrait": "IDLE_ANGRY",
+			"text": "I only get a blowjob for a month of free rent? Are you kdding me?"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Maybe next month you will get something better!"
+		},
+		{
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_001",
+			"portrait": "BLAME_ANGRY",
+			"text": "No, next month I'll get paid in cash So you better start working!"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Okay okay, it was only a joke, no need to snap!"
+		},
+		{
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_001",
+			"portrait": "BLAME_NORMAL",
+			"text": "Oh and one more thing...Expect a new roommate to come this week."
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "What ?"
+		},
+		{
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_001",
+			"portrait": "IDLE_NORMAL",
+			"text": "Yeah...Your blondie friend doesn't live here anymore, You have a spare room upstairs and someone already contacted me to share the house with you.\nYou'll be paying half the rent, You're already struggling on your own."
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Why didn't you say that earlier?"
+		},
+		{
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_001",
+			"portrait": "IDLE_ANGRY",
+			"text": "I Forgot, Sue me."
+		},
+		{
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_001",
+			"portrait": "IDLE_NORMAL",
+			"text": "Now..... I have some stuff to do so... \nHave a good day, or don't ...I dont care."
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "...\nA new roommate...that could be a good thing I guess."
+		},
+		{
+			"action": "leaveall",
+			"character": "[All]",
+			"event_id": "dialogic_003"
+		},
+		{
+			"character": "",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "[b]You took a break for couple of time[/b]"
+		},
+		{
+			"action": "leaveall",
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_003"
+		},
+		{
+			"definition": "1626656643-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "1"
+		},
+		{
+			"call_node": {
+				"arguments": [
+
+				],
+				"method_name": "end_rent_payment",
+				"target_node_path": "/root/Game/Entities/Characters/Landlord"
+			},
+			"event_id": "dialogic_042"
+		},
+		{
+			"event_id": "dialogic_022",
+			"transition_duration": 0.3
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1626182514.json",
+		"name": "after_rent_payment"
+	}
+}

@@ -1,0 +1,419 @@
+[gd_scene load_steps=36 format=2]
+
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/SpeekBubble.png" type="Texture" id=1]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Customer/Body.png" type="Texture" id=2]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/SupermarketCustomer.gd" type="Script" id=3]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/ItemsBubble.gd" type="Script" id=4]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Customer/Arms/point.png" type="Texture" id=5]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Customer/Arms/idle.png" type="Texture" id=6]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Customer/Arms/Thumb.png" type="Texture" id=7]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Customer/Faces/2.png" type="Texture" id=8]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Customer/Faces/Ear.png" type="Texture" id=9]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Customer/Faces/1.png" type="Texture" id=10]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Customer/hair/8.png" type="Texture" id=11]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Customer/hair/1.png" type="Texture" id=12]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Customer/hair/2.png" type="Texture" id=13]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Customer/hair/7.png" type="Texture" id=14]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Customer/hair/4.png" type="Texture" id=15]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Customer/hair/3.png" type="Texture" id=16]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Customer/hair/6.png" type="Texture" id=17]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Customer/hair/5.png" type="Texture" id=18]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Customer/Faces/Nose.png" type="Texture" id=19]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/CustomerEyes.tscn" type="PackedScene" id=20]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Customer/Faces/Mouths/MouthIdle.png" type="Texture" id=21]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Customer/Faces/Eye/Happy.png" type="Texture" id=22]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Customer/Faces/Brows/Brows_Idle.png" type="Texture" id=23]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Customer/Faces/Brows/happy.png" type="Texture" id=24]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Customer/Faces/Brows/angry.png" type="Texture" id=25]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Customer/Faces/Mouths/Happy.png" type="Texture" id=26]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Customer/Faces/Mouths/Angry.png" type="Texture" id=27]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Customer/Faces/Mouths/Lewd.png" type="Texture" id=28]
+[ext_resource path="res://Dialogues/Characters/_COMMON/SkinSetter.gd" type="Script" id=29]
+[ext_resource path="res://Scenes/Areas/Supermarket/SupermarketShift/GFX/Customer/Faces/HeartEyes.png" type="Texture" id=30]
+
+[sub_resource type="Animation" id=1]
+resource_name = "pulse"
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.3, 0.5, 0.7, 0.8, 1 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0, 0.0, 0.0, 0.0, 0.0 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:scale")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.3, 0.5, 0.7, 0.8, 1 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1.19096, 1.19096 ), Vector2( 1, 1 ), Vector2( 1.1273, 1.1273 ), Vector2( 0.952262, 0.952262 ), Vector2( 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=2]
+resource_name = "pulse"
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.3, 0.5, 0.7, 0.8, 1 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1, 1 ),
+"update": 0,
+"values": [ 0.0, 0.0, 0.0, 0.0, 0.0, 0.0 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:scale")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.3, 0.5, 0.7, 0.8, 1 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1.19096, 1.19096 ), Vector2( 1, 1 ), Vector2( 1.1273, 1.1273 ), Vector2( 0.952262, 0.952262 ), Vector2( 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=3]
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ true ]
+}
+
+[sub_resource type="Animation" id=4]
+length = 0.8
+tracks/0/type = "value"
+tracks/0/path = NodePath("Graphics:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.8 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Graphics:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 661.791, 620.065 ) ]
+}
+
+[sub_resource type="Animation" id=5]
+length = 0.9
+tracks/0/type = "value"
+tracks/0/path = NodePath("Graphics:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.9 ),
+"transitions": PoolRealArray( -2, 1 ),
+"update": 0,
+"values": [ Vector2( 661.791, 620.065 ), Vector2( 1622.62, 620.065 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Graphics:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0.5, 0.7 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0 ) ]
+}
+
+[node name="SupermarketCustomer" type="Node2D"]
+position = Vector2( 732.733, 621.384 )
+script = ExtResource( 3 )
+
+[node name="Graphics" type="Node2D" parent="."]
+position = Vector2( 661.791, 620.065 )
+scale = Vector2( 0.70612, 0.70612 )
+
+[node name="Arms" type="Node2D" parent="Graphics"]
+script = ExtResource( 29 )
+
+[node name="idle" type="Sprite" parent="Graphics/Arms" groups=[
+"male_skin",
+]]
+visible = false
+position = Vector2( -871.889, -688.232 )
+texture = ExtResource( 6 )
+
+[node name="point" type="Sprite" parent="Graphics/Arms" groups=[
+"male_skin",
+]]
+visible = false
+position = Vector2( -948.036, -855.373 )
+texture = ExtResource( 5 )
+
+[node name="thumb" type="Sprite" parent="Graphics/Arms" groups=[
+"male_skin",
+]]
+position = Vector2( -965.744, -826.926 )
+texture = ExtResource( 7 )
+
+[node name="Body" type="Sprite" parent="Graphics" groups=[
+"male_skin",
+]]
+position = Vector2( -687.469, -755.614 )
+texture = ExtResource( 2 )
+
+[node name="Head" type="Node2D" parent="Graphics"]
+position = Vector2( -6.34961, 12.6992 )
+
+[node name="Shape" type="Node2D" parent="Graphics/Head"]
+script = ExtResource( 29 )
+
+[node name="1" type="Sprite" parent="Graphics/Head/Shape" groups=[
+"male_skin",
+]]
+position = Vector2( -717.308, -1137.4 )
+texture = ExtResource( 10 )
+
+[node name="2" type="Sprite" parent="Graphics/Head/Shape" groups=[
+"male_skin",
+]]
+visible = false
+position = Vector2( -718.99, -1136.56 )
+texture = ExtResource( 8 )
+
+[node name="Ear" type="Sprite" parent="Graphics/Head" groups=[
+"male_skin",
+]]
+position = Vector2( -652.438, -1117.17 )
+z_index = 1
+texture = ExtResource( 9 )
+
+[node name="Nose" type="Sprite" parent="Graphics/Head" groups=[
+"male_skin",
+]]
+position = Vector2( -756.004, -1102.74 )
+texture = ExtResource( 19 )
+
+[node name="HairCOntainer" type="Node2D" parent="Graphics/Head"]
+script = ExtResource( 29 )
+
+[node name="1" type="Sprite" parent="Graphics/Head/HairCOntainer" groups=[
+"male_hair",
+]]
+visible = false
+position = Vector2( -711.668, -1185.02 )
+texture = ExtResource( 12 )
+
+[node name="2" type="Sprite" parent="Graphics/Head/HairCOntainer" groups=[
+"male_hair",
+]]
+visible = false
+position = Vector2( -715.43, -1186.43 )
+texture = ExtResource( 13 )
+
+[node name="3" type="Sprite" parent="Graphics/Head/HairCOntainer" groups=[
+"male_hair",
+]]
+position = Vector2( -725.896, -1193.56 )
+texture = ExtResource( 16 )
+
+[node name="4" type="Sprite" parent="Graphics/Head/HairCOntainer" groups=[
+"male_hair",
+]]
+visible = false
+position = Vector2( -720.918, -1240.68 )
+texture = ExtResource( 15 )
+
+[node name="5" type="Sprite" parent="Graphics/Head/HairCOntainer" groups=[
+"male_hair",
+]]
+visible = false
+position = Vector2( -713.912, -1178.18 )
+texture = ExtResource( 18 )
+
+[node name="6" type="Sprite" parent="Graphics/Head/HairCOntainer" groups=[
+"male_hair",
+]]
+visible = false
+position = Vector2( -716.617, -1201.93 )
+texture = ExtResource( 17 )
+
+[node name="7" type="Sprite" parent="Graphics/Head/HairCOntainer" groups=[
+"male_hair",
+]]
+visible = false
+position = Vector2( -722.503, -1213.5 )
+texture = ExtResource( 14 )
+
+[node name="8" type="Sprite" parent="Graphics/Head/HairCOntainer" groups=[
+"male_hair",
+]]
+visible = false
+position = Vector2( -707.713, -1223.69 )
+texture = ExtResource( 11 )
+
+[node name="Expression" type="Node2D" parent="Graphics/Head"]
+
+[node name="idle" type="Node2D" parent="Graphics/Head/Expression"]
+visible = false
+
+[node name="MouthIdle" type="Sprite" parent="Graphics/Head/Expression/idle" groups=[
+"male_skin",
+]]
+position = Vector2( -743.39, -1064.43 )
+texture = ExtResource( 21 )
+
+[node name="CustomerEyes" parent="Graphics/Head/Expression/idle" instance=ExtResource( 20 )]
+
+[node name="Brows_Idle" type="Sprite" parent="Graphics/Head/Expression/idle" groups=[
+"male_hair",
+]]
+position = Vector2( -743.501, -1157.3 )
+texture = ExtResource( 23 )
+
+[node name="lewd" type="Node2D" parent="Graphics/Head/Expression"]
+
+[node name="MouthIdle" type="Sprite" parent="Graphics/Head/Expression/lewd" groups=[
+"male_skin",
+]]
+position = Vector2( -743.39, -1064.43 )
+texture = ExtResource( 28 )
+
+[node name="Brows_Idle" type="Sprite" parent="Graphics/Head/Expression/lewd" groups=[
+"male_hair",
+]]
+position = Vector2( -743.501, -1157.3 )
+texture = ExtResource( 24 )
+
+[node name="Eyes" type="Node2D" parent="Graphics/Head/Expression/lewd"]
+
+[node name="HeartEyes" type="Sprite" parent="Graphics/Head/Expression/lewd/Eyes"]
+modulate = Color( 0.901961, 0.270588, 0.270588, 1 )
+position = Vector2( -718.532, -1138.52 )
+texture = ExtResource( 30 )
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Graphics/Head/Expression/lewd/Eyes/HeartEyes"]
+autoplay = "pulse"
+anims/pulse = SubResource( 1 )
+
+[node name="HeartEyes2" type="Sprite" parent="Graphics/Head/Expression/lewd/Eyes"]
+modulate = Color( 0.901961, 0.270588, 0.270588, 1 )
+position = Vector2( -775.308, -1138.52 )
+texture = ExtResource( 30 )
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Graphics/Head/Expression/lewd/Eyes/HeartEyes2"]
+autoplay = "pulse"
+anims/pulse = SubResource( 2 )
+
+[node name="angry" type="Node2D" parent="Graphics/Head/Expression"]
+visible = false
+
+[node name="MouthIdle" type="Sprite" parent="Graphics/Head/Expression/angry" groups=[
+"male_skin",
+]]
+position = Vector2( -739.153, -1064.96 )
+texture = ExtResource( 27 )
+
+[node name="CustomerEyes" parent="Graphics/Head/Expression/angry" instance=ExtResource( 20 )]
+
+[node name="Brows_Idle" type="Sprite" parent="Graphics/Head/Expression/angry" groups=[
+"male_hair",
+]]
+position = Vector2( -747.209, -1157.3 )
+texture = ExtResource( 25 )
+
+[node name="happy" type="Node2D" parent="Graphics/Head/Expression"]
+visible = false
+
+[node name="MouthIdle" type="Sprite" parent="Graphics/Head/Expression/happy" groups=[
+"male_skin",
+]]
+position = Vector2( -743.39, -1064.43 )
+texture = ExtResource( 26 )
+
+[node name="Brows_Idle" type="Sprite" parent="Graphics/Head/Expression/happy" groups=[
+"male_hair",
+]]
+position = Vector2( -743.501, -1157.3 )
+texture = ExtResource( 24 )
+
+[node name="HappyEyes" type="Sprite" parent="Graphics/Head/Expression/happy" groups=[
+"male_skin",
+]]
+position = Vector2( -745.268, -1138.51 )
+texture = ExtResource( 22 )
+
+[node name="ItemsBubble" type="Node2D" parent="."]
+position = Vector2( 499.388, -275.356 )
+script = ExtResource( 4 )
+
+[node name="PanelContainer" type="Sprite" parent="ItemsBubble"]
+position = Vector2( -223.126, -0.67215 )
+texture = ExtResource( 1 )
+centered = false
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ItemsBubble/PanelContainer"]
+anchor_left = 0.009
+anchor_top = 0.354
+anchor_right = 0.009
+anchor_bottom = 0.354
+margin_left = 45.182
+margin_top = -33.9953
+margin_right = 445.182
+margin_bottom = 66.0047
+rect_min_size = Vector2( 400, 100 )
+size_flags_horizontal = 0
+size_flags_vertical = 0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="ItemsBubble"]
+anims/FadeIn = SubResource( 3 )
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+autoplay = "FadeIn"
+anims/FadeIn = SubResource( 4 )
+anims/FadeOut = SubResource( 5 )

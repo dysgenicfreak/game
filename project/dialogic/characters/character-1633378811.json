@@ -1,0 +1,20 @@
+{
+	"color": "#ffeed4b6",
+	"description": "",
+	"display_name": "",
+	"display_name_bool": false,
+	"id": "character-1633378811.json",
+	"mirror_portraits": false,
+	"name": "Amber",
+	"nickname": "",
+	"nickname_bool": false,
+	"offset_x": 0,
+	"offset_y": 0,
+	"portraits": [
+		{
+			"name": "Default",
+			"path": "res://Dialogues/Characters/Amber/AmberDialogueCharacter.tscn"
+		}
+	],
+	"scale": 100
+}

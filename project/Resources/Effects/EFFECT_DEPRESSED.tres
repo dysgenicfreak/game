@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=2]
+
+[ext_resource path="res://Scripts/Classes/Effects.gd" type="Script" id=1]
+
+[resource]
+script = ExtResource( 1 )
+effect_id = 5
+good_effect = false
+effect_name = "Depressed"
+effect_description = "-You lose 10 Happiness points every day.
+-You recover less energy."
+effect_condition = "Your Happiness points are too low."
+notification_message = "You are Depressed."

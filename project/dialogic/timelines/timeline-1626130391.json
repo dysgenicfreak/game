@@ -1,0 +1,98 @@
+{
+	"events": [
+		{
+			"background": "res://Interface/BGs/Street.png",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1626130412.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"character": "character-1626130412.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Where do you think you're going ?"
+		},
+		{
+			"character": "character-1626130412.json",
+			"event_id": "dialogic_010",
+			"options": [
+
+			],
+			"portrait": "",
+			"question": "Give me some money and you wont get hurt"
+		},
+		{
+			"choice": "Give him 25$ (you have[PlayerMoney]$)",
+			"condition": ">=",
+			"definition": "1626130510-429",
+			"event_id": "dialogic_011",
+			"value": "25"
+		},
+		{
+			"call_node": {
+				"arguments": [
+					"-25"
+				],
+				"method_name": "add_money",
+				"target_node_path": "/root/DialogueUil"
+			},
+			"event_id": "dialogic_042"
+		},
+		{
+			"event_id": "dialogic_022",
+			"transition_duration": 1
+		},
+		{
+			"choice": "Fight",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"choice": "Pepper Spray",
+			"condition": "",
+			"definition": "1626130630-922",
+			"event_id": "dialogic_011",
+			"value": "1"
+		},
+		{
+			"event_id": "dialogic_013"
+		},
+		{
+			"event_id": "dialogic_022",
+			"transition_duration": 1
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1626130391.json",
+		"name": "encounter_gangster"
+	}
+}

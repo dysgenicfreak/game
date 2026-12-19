@@ -1,0 +1,109 @@
+[gd_scene load_steps=17 format=2]
+
+[ext_resource path="res://Scripts/InteractiveTextureButton.gd" type="Script" id=1]
+[ext_resource path="res://Scenes/Areas/Home/HomeRoom/GFx/DoorButtonHover.png" type="Texture" id=2]
+[ext_resource path="res://Scenes/Areas/Home/HomeRoom/GFx/BG.png" type="Texture" id=3]
+[ext_resource path="res://Scenes/Areas/Home/HomeRoom/GFx/DeskButton.png" type="Texture" id=4]
+[ext_resource path="res://Scenes/Areas/Home/HomeRoom/GFx/DeskButtonHover.png" type="Texture" id=5]
+[ext_resource path="res://Scenes/Areas/Home/HomeRoom/GFx/ClosetButton.png" type="Texture" id=6]
+[ext_resource path="res://Scenes/Areas/Home/HomeRoom/GFx/ClosetButtonHover.png" type="Texture" id=7]
+[ext_resource path="res://Scenes/Areas/Home/HomeRoom/GFx/BedButto.png" type="Texture" id=8]
+[ext_resource path="res://Scenes/Areas/Home/HomeRoom/GFx/DoorButton.png" type="Texture" id=9]
+[ext_resource path="res://Scenes/Areas/Home/HomeRoom/GFx/BedButtonHover.png" type="Texture" id=10]
+[ext_resource path="res://Scenes/Areas/Home/HomeRoom/GFx/Counter.png" type="Texture" id=11]
+[ext_resource path="res://Scenes/Areas/Home/HomeRoom/HomeRoomScene.gd" type="Script" id=12]
+[ext_resource path="res://Scenes/Areas/Home/HomeRoom/GFx/BedButtonMask.png" type="BitMap" id=13]
+[ext_resource path="res://Scenes/Areas/Home/HomeRoom/GFx/DeskButtonMask.png" type="BitMap" id=14]
+[ext_resource path="res://Scenes/Areas/Common/OutsideDayGradient.tres" type="Gradient" id=15]
+[ext_resource path="res://Dialogues/Backgrounds/SceneIlluminator.gd" type="Script" id=16]
+
+[node name="HomeRoomScene" type="Node2D"]
+script = ExtResource( 12 )
+location_name = "PlayersRoom"
+
+[node name="Illuminator" type="Node2D" parent="."]
+script = ExtResource( 16 )
+light_gradient = ExtResource( 15 )
+
+[node name="Background" type="TextureRect" parent="Illuminator"]
+margin_right = 1920.0
+margin_bottom = 1080.0
+texture = ExtResource( 3 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="ButtonsContainer" type="Node2D" parent="Illuminator"]
+
+[node name="DoorButton" type="TextureButton" parent="Illuminator/ButtonsContainer"]
+margin_left = 846.233
+margin_top = 275.343
+margin_right = 1082.23
+margin_bottom = 681.343
+texture_normal = ExtResource( 9 )
+texture_pressed = ExtResource( 9 )
+texture_hover = ExtResource( 2 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Door"
+
+[node name="DeskButton" type="TextureButton" parent="Illuminator/ButtonsContainer"]
+margin_left = 61.4005
+margin_top = 579.202
+margin_right = 517.4
+margin_bottom = 959.202
+texture_normal = ExtResource( 4 )
+texture_pressed = ExtResource( 4 )
+texture_hover = ExtResource( 5 )
+texture_click_mask = ExtResource( 14 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Desk"
+
+[node name="ClosetButton" type="TextureButton" parent="Illuminator/ButtonsContainer"]
+margin_left = 1217.19
+margin_top = 281.765
+margin_right = 1676.19
+margin_bottom = 797.765
+texture_normal = ExtResource( 6 )
+texture_pressed = ExtResource( 6 )
+texture_hover = ExtResource( 7 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Closet"
+
+[node name="BedButton" type="TextureButton" parent="Illuminator/ButtonsContainer"]
+margin_left = 1057.46
+margin_top = 584.335
+margin_right = 1873.46
+margin_bottom = 989.335
+texture_normal = ExtResource( 8 )
+texture_pressed = ExtResource( 8 )
+texture_hover = ExtResource( 10 )
+texture_click_mask = ExtResource( 13 )
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Bed"
+
+[node name="Counter" type="TextureRect" parent="Illuminator"]
+margin_left = 1707.07
+margin_top = 792.043
+margin_right = 1997.07
+margin_bottom = 1104.04
+texture = ExtResource( 11 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[connection signal="pressed" from="Illuminator/ButtonsContainer/DoorButton" to="." method="_on_DoorButton_pressed"]
+[connection signal="pressed" from="Illuminator/ButtonsContainer/DeskButton" to="." method="_on_DeskButton_pressed"]
+[connection signal="pressed" from="Illuminator/ButtonsContainer/ClosetButton" to="." method="_on_ClosetButton_pressed"]
+[connection signal="pressed" from="Illuminator/ButtonsContainer/BedButton" to="." method="_on_BedButton_pressed"]

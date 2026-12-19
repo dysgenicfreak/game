@@ -1,0 +1,135 @@
+[gd_scene load_steps=19 format=2]
+
+[ext_resource path="res://Scenes/Areas/GNH/GNHFloor1/Gfx/Buttons/104.png" type="Texture" id=1]
+[ext_resource path="res://Scenes/Areas/GNH/GNHFloor1/Gfx/Buttons/102 Hover.png" type="Texture" id=2]
+[ext_resource path="res://Scenes/Areas/GNH/GNHFloor1/Gfx/Buttons/103.png" type="Texture" id=3]
+[ext_resource path="res://Scenes/Areas/GNH/GNHFloor1/Gfx/Buttons/105.png" type="Texture" id=4]
+[ext_resource path="res://Scenes/Areas/GNH/GNHFloor1/Gfx/Buttons/101.png" type="Texture" id=5]
+[ext_resource path="res://Scenes/Areas/GNH/GNHFloor1/Gfx/Buttons/101 Hover.png" type="Texture" id=6]
+[ext_resource path="res://Scenes/Areas/GNH/GNHFloor1/Gfx/Buttons/104 Hover.png" type="Texture" id=7]
+[ext_resource path="res://Scenes/Areas/GNH/GNHFloorsCommon/Stairss Hover.png" type="Texture" id=8]
+[ext_resource path="res://Scenes/Areas/GNH/GNHFloorsCommon/Stairss.png" type="Texture" id=9]
+[ext_resource path="res://Scenes/Areas/GNH/GNHFloor1/Gfx/Buttons/102.png" type="Texture" id=10]
+[ext_resource path="res://Scenes/Areas/GNH/GNHFloor1/Gfx/Buttons/105 Hover.png" type="Texture" id=11]
+[ext_resource path="res://Scenes/Areas/GNH/GNHFloor1/Gfx/Buttons/103 Hover.png" type="Texture" id=12]
+[ext_resource path="res://Scenes/Areas/GNH/GNHFloor1/GNHFloor1.gd" type="Script" id=13]
+[ext_resource path="res://Scripts/InteractiveTextureButton.gd" type="Script" id=14]
+[ext_resource path="res://Scenes/Areas/GNH/GNHFloor1/Background.tscn" type="PackedScene" id=15]
+[ext_resource path="res://Scenes/Areas/Common/DetailedActionButton.tscn" type="PackedScene" id=16]
+[ext_resource path="res://Scenes/Areas/GNH/GNHTimelineMaker/GnhTimelineMaker.tscn" type="PackedScene" id=17]
+[ext_resource path="res://Interface/TimeLineMaker/HotelScore.tscn" type="PackedScene" id=18]
+
+[node name="GNHFloor1" type="Node2D"]
+script = ExtResource( 13 )
+location_name = "GNHFloor1"
+music_themes = [ "sexy1_theme", "sexy1_theme" ]
+
+[node name="Background" parent="." instance=ExtResource( 15 )]
+
+[node name="DoorsContainer" type="Node2D" parent="Background"]
+
+[node name="Door101" type="TextureButton" parent="Background/DoorsContainer"]
+margin_left = 1474.38
+margin_top = 153.399
+margin_right = 1677.38
+margin_bottom = 1035.4
+texture_normal = ExtResource( 5 )
+texture_pressed = ExtResource( 5 )
+texture_hover = ExtResource( 6 )
+script = ExtResource( 14 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Room 101"
+
+[node name="Door102" type="TextureButton" parent="Background/DoorsContainer"]
+margin_left = 1277.89
+margin_top = 252.407
+margin_right = 1411.89
+margin_bottom = 826.407
+texture_normal = ExtResource( 10 )
+texture_pressed = ExtResource( 10 )
+texture_hover = ExtResource( 2 )
+script = ExtResource( 14 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Room 102"
+
+[node name="Door103" type="TextureButton" parent="Background/DoorsContainer"]
+margin_left = 459.586
+margin_top = 228.751
+margin_right = 588.586
+margin_bottom = 822.751
+texture_normal = ExtResource( 3 )
+texture_pressed = ExtResource( 3 )
+texture_hover = ExtResource( 12 )
+script = ExtResource( 14 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Room 103"
+
+[node name="Door104" type="TextureButton" parent="Background/DoorsContainer"]
+margin_left = 1064.25
+margin_top = 367.672
+margin_right = 1121.25
+margin_bottom = 593.672
+texture_normal = ExtResource( 1 )
+texture_pressed = ExtResource( 1 )
+texture_hover = ExtResource( 7 )
+script = ExtResource( 14 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Room 104"
+
+[node name="Door105" type="TextureButton" parent="Background/DoorsContainer"]
+margin_left = 742.141
+margin_top = 367.337
+margin_right = 791.141
+margin_bottom = 593.337
+texture_normal = ExtResource( 4 )
+texture_pressed = ExtResource( 4 )
+texture_hover = ExtResource( 11 )
+script = ExtResource( 14 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Room 105"
+
+[node name="StairsButton" type="TextureButton" parent="Background"]
+margin_top = 610.832
+margin_right = 337.0
+margin_bottom = 1080.83
+texture_normal = ExtResource( 9 )
+texture_pressed = ExtResource( 9 )
+texture_hover = ExtResource( 8 )
+script = ExtResource( 14 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+title = "Stairs"
+
+[node name="ElevatorButton" parent="." instance=ExtResource( 16 )]
+margin_left = 743.613
+margin_top = 969.383
+margin_right = 1143.61
+margin_bottom = 1029.38
+text = "Elevator"
+
+[node name="TimelineMaker" parent="." instance=ExtResource( 17 )]
+visible = false
+
+[node name="HotelScore" parent="." instance=ExtResource( 18 )]
+visible = false
+[connection signal="pressed" from="Background/DoorsContainer/Door101" to="." method="_on_Door101_pressed"]
+[connection signal="pressed" from="Background/DoorsContainer/Door102" to="." method="_on_Door102_pressed"]
+[connection signal="pressed" from="Background/DoorsContainer/Door103" to="." method="_on_Door103_pressed"]
+[connection signal="pressed" from="Background/DoorsContainer/Door104" to="." method="_on_Door104_pressed"]
+[connection signal="pressed" from="Background/DoorsContainer/Door105" to="." method="_on_Door105_pressed"]
+[connection signal="pressed" from="Background/StairsButton" to="." method="_on_StairsButton_pressed"]
+[connection signal="pressed" from="ElevatorButton" to="." method="_on_ElevatorButton_pressed"]
+[connection signal="okay_pressed" from="HotelScore" to="." method="_on_HotelScore_okay_pressed"]
+
+[editable path="Background"]

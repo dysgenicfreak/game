@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=4 format=2]
+
+[ext_resource path="res://Scripts/Classes/SexPosition.gd" type="Script" id=1]
+[ext_resource path="res://Interface/TimeLineMaker/GFX/SexIcons/Doggystyle_1_icon.png" type="Texture" id=2]
+[ext_resource path="res://Resources/SexPositions/Thumbnails/Catalogue_Doggy1.png" type="Texture" id=3]
+
+[resource]
+script = ExtResource( 1 )
+position_id = 1
+position_min_tier = 1
+min_fitness = 30
+scene_id = 202
+display_name = "Doggystyle"
+position_tags = [ 1 ]
+position_type = 0
+position_icon = ExtResource( 2 )
+position_thumbnail = ExtResource( 3 )

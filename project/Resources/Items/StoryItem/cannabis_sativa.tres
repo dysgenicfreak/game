@@ -1,0 +1,12 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://Scripts/Classes/StoryItem.gd" type="Script" id=1]
+[ext_resource path="res://Resources/Items/Icons/cannabis_sativa_icon.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+item_id = 6
+item_name = "Cannabis Sativa"
+item_texture = ExtResource( 2 )
+item_description = "I grew this plant in my home."
+item_price = 0

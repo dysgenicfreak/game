@@ -1,0 +1,30 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://Scenes/Areas/SexShop/SexShopEntrance/SexShopEntranceScene.gd" type="Script" id=1]
+[ext_resource path="res://Scenes/Areas/SexShop/SexShopEntrance/SexShopCore.tscn" type="PackedScene" id=2]
+[ext_resource path="res://Scenes/Areas/Common/DetailedActionButton.tscn" type="PackedScene" id=24]
+
+[node name="SexShopEntranceScene" type="Node2D"]
+script = ExtResource( 1 )
+location_name = "SexShopEntrance"
+
+[node name="illuminator" parent="." instance=ExtResource( 2 )]
+
+[node name="DetailedActionButton" parent="." instance=ExtResource( 24 )]
+margin_left = 1463.07
+margin_top = 996.296
+margin_right = 1863.07
+margin_bottom = 1056.3
+text = "Exit"
+
+[node name="ShopButton" parent="." instance=ExtResource( 24 )]
+margin_left = 1463.07
+margin_top = 922.296
+margin_right = 1863.07
+margin_bottom = 982.3
+text = "Shop"
+[connection signal="pressed" from="illuminator/MandyButton/idle" to="." method="_on_Mandy_pressed"]
+[connection signal="pressed" from="DetailedActionButton" to="." method="_on_DetailedActionButton_pressed"]
+[connection signal="pressed" from="ShopButton" to="." method="_on_ShopButton_pressed"]
+
+[editable path="illuminator"]

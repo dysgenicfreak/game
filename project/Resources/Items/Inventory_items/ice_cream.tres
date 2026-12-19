@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://Scripts/Classes/InventoryItem.gd" type="Script" id=1]
+[ext_resource path="res://Resources/Items/Icons/icecream_icon.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+item_id = 103
+item_name = "Ice Cream"
+item_texture = ExtResource( 2 )
+item_price = 80
+item_description = "+5 Happiness 
++5 Energy"
+hp_restored = 0
+happiness_restored = 5
+energy_restored = 5
+fitness_restored = 0

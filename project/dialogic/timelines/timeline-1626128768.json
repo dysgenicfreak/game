@@ -1,0 +1,439 @@
+{
+	"events": [
+		{
+			"background": "res://Dialogues/Backgrounds/HomeOutsideBG.tscn",
+			"event_id": "dialogic_021"
+		},
+		{
+			"action": "join",
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "",
+			"position": {
+				"0": true,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": false
+			}
+		},
+		{
+			"action": "join",
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_002",
+			"mirror": false,
+			"portrait": "Default",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=wave face=smile"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Hello, [b][CHAR_LANDLORD][/b]."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=neutral"
+		},
+		{
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "Hey [b][CHAR_PLAYER][/b] \nI think you know why I am here."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=concerned"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "It's the rent, isn't it?"
+		},
+		{
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "Well Duh, I told you i was coming to collect the money!"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=concerned eyes=away"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Isn't there a grace period though?"
+		},
+		{
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_001",
+			"portrait": "BLAME_NORMAL",
+			"text": "No, there is no grace period in the contract and you know that."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=thinking face=surprised eyes=away"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Well, the thing is ... I dont have the money yet."
+		},
+		{
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_001",
+			"portrait": "BLAME_ANGRY",
+			"text": "What do you mean you dont have the money? \nI made it very clear that I do not accept late payments."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=surprised eyes=down"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I'll have it ready next month.\nI got robbed last night and lost all my money!"
+		},
+		{
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_001",
+			"portrait": "IDLE_ANGRY",
+			"text": "That's not my problem."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=angry face=angry eyes=neutral"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Well, If I knew the neighberhood was dangerous, I wouldn't have agreed to the contract."
+		},
+		{
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_001",
+			"portrait": "IDLE_ANGRY",
+			"text": "And why do you think the rent is so cheap, smart ass?"
+		},
+		{
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_001",
+			"portrait": "BLAME_ANGRY",
+			"text": "Listen, I dont care if you got robbed or raped, I just want my money.\nSo you can either hand it to me right now or start packing your shit!"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=point face=angry"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "You can't kick me out like that!"
+		},
+		{
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_001",
+			"portrait": "IDLE_ANGRY",
+			"text": "I totally can. It's my property and since you are not paying for it, You can't be in it."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=sad"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Please wait."
+		},
+		{
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_001",
+			"portrait": "IDLE_ANGRY",
+			"text": "[wave amp=50 freq=10]WHAT?[/wave]"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=concerned"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Maybe I can pay you...differently this time."
+		},
+		{
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_010",
+			"options": [
+
+			],
+			"portrait": "Default",
+			"question": "What the fuck are you talking about?"
+		},
+		{
+			"choice": "Blowjob Offer",
+			"condition": "",
+			"definition": "1626698544-991",
+			"event_id": "dialogic_011",
+			"value": "78942648"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Your wife left you recently, right? You must be feeling lonely."
+		},
+		{
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_001",
+			"portrait": "IDLE_ANGRY",
+			"text": "She did not leave me, We both a greed to a divorce.\nAnd what has that to do with anything?"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I think you know what I mean!, why don't you come inside, it's your house after all."
+		},
+		{
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "Jeez, I did not know you were like that..."
+		},
+		{
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_001",
+			"portrait": "Default",
+			"text": "Okay, let 's see what you have to offer."
+		},
+		{
+			"call_node": {
+				"arguments": [
+
+				],
+				"method_name": "prepare_landlord_sex_event",
+				"target_node_path": "/root/DialogueUtil"
+			},
+			"event_id": "dialogic_042"
+		},
+		{
+			"change_scene": "res://Acts/03-BJ_Tip/BlowJob_Tip.tscn",
+			"event_id": "dialogic_041"
+		},
+		{
+			"event_id": "dialogic_022",
+			"transition_duration": 0.3
+		},
+		{
+			"choice": "Crypto",
+			"condition": "",
+			"definition": "",
+			"event_id": "dialogic_011",
+			"value": ""
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=thinking face=concerned"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Do you accept bitcoin?"
+		},
+		{
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_001",
+			"portrait": "IDLE_ANGRY",
+			"text": ". . .[speed=20]"
+		},
+		{
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_001",
+			"portrait": "BLAME_NORMAL",
+			"text": "You're a real pain in the ass!\nYou know what ... From now on you will share the house with a new roommate."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=concerned"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "Huh ?"
+		},
+		{
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_001",
+			"portrait": "BLAME_NORMAL",
+			"text": "Someone contacted me looking for a home, and you have a spare room upstairs.\nEach one of you will pay half the rent...And judging by your current state, I think you need help with that."
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=scared face=surprised"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I mean... sure, I hate being alone all the time anyway... Is it a girl ?"
+		},
+		{
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_001",
+			"portrait": "IDLE_NORMAL",
+			"text": "Irrelevant question\nNow, I have some stuff to do...So have a Good Day! And I hope we Wont have this conversation anymore!"
+		},
+		{
+			"action": "join",
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_002",
+			"mirror": true,
+			"portrait": "IDLE_ANGRY",
+			"position": {
+				"0": false,
+				"1": false,
+				"2": false,
+				"3": false,
+				"4": true
+			}
+		},
+		{
+			"event_id": "dialogic_023",
+			"wait_seconds": 1
+		},
+		{
+			"action": "leaveall",
+			"character": "character-1626128623.json",
+			"event_id": "dialogic_003"
+		},
+		{
+			"definition": "1629931290-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "body=idle face=neutral"
+		},
+		{
+			"character": "character-1626128681.json",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "I promise I ... \nHe left...\nA new roommate.... That could be a good thing!... I guess."
+		},
+		{
+			"action": "leaveall",
+			"character": "[All]",
+			"event_id": "dialogic_003"
+		},
+		{
+			"character": "",
+			"event_id": "dialogic_001",
+			"portrait": "",
+			"text": "[b]You took a break for couple of time[/b]"
+		},
+		{
+			"definition": "1626656643-648",
+			"event_id": "dialogic_014",
+			"operation": "=",
+			"random_upper_limit": 100,
+			"set_random": false,
+			"set_value": "1"
+		},
+		{
+			"call_node": {
+				"arguments": [
+
+				],
+				"method_name": "end_rent_payment",
+				"target_node_path": "/root/Game/Entities/Characters/Landlord"
+			},
+			"event_id": "dialogic_042"
+		},
+		{
+			"event_id": "dialogic_022",
+			"transition_duration": 0.5
+		},
+		{
+			"event_id": "dialogic_013"
+		}
+	],
+	"metadata": {
+		"dialogic-version": "1.2.4",
+		"file": "timeline-1626128768.json",
+		"name": "rent_payment_start"
+	}
+}

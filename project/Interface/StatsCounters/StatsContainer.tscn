@@ -1,0 +1,76 @@
+[gd_scene load_steps=8 format=2]
+
+[ext_resource path="res://Theme/Fonts/TT0468M_.TTF" type="DynamicFontData" id=1]
+[ext_resource path="res://Interface/StatsCounters/TotalJobsStatsCounter.tscn" type="PackedScene" id=2]
+[ext_resource path="res://Interface/StatsCounters/AveragePerformanceStatsCounter.tscn" type="PackedScene" id=3]
+[ext_resource path="res://Interface/StatsCounters/JobsCompletedStatsCounter.tscn" type="PackedScene" id=4]
+[ext_resource path="res://Interface/StatsCounters/HighestPaymentStatCounter.tscn" type="PackedScene" id=5]
+[ext_resource path="res://Interface/StatsCounters/DaysSkippedStatsCounter.tscn" type="PackedScene" id=6]
+
+[sub_resource type="DynamicFont" id=1]
+size = 62
+outline_size = 2
+outline_color = Color( 0.0862745, 0.0862745, 0.0862745, 1 )
+use_mipmaps = true
+use_filter = true
+font_data = ExtResource( 1 )
+
+[node name="StatsContainer" type="ColorRect"]
+margin_right = 1000.0
+margin_bottom = 550.0
+rect_min_size = Vector2( 1000, 550 )
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color( 0.129412, 0.129412, 0.129412, 0.458824 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_left = 40.0
+margin_top = 10.0
+margin_right = -40.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="StatsTitle" type="Label" parent="VBoxContainer"]
+margin_left = 279.0
+margin_right = 640.0
+margin_bottom = 75.0
+size_flags_horizontal = 4
+custom_fonts/font = SubResource( 1 )
+text = "Summary"
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="TotalJobsCounter" parent="VBoxContainer" instance=ExtResource( 2 )]
+margin_left = 0.0
+margin_right = 920.0
+
+[node name="JobsCompletedCounter" parent="VBoxContainer" instance=ExtResource( 4 )]
+margin_left = 0.0
+margin_top = 173.0
+margin_right = 920.0
+margin_bottom = 263.0
+
+[node name="AverageperformanceCounter" parent="VBoxContainer" instance=ExtResource( 3 )]
+margin_left = 0.0
+margin_top = 267.0
+margin_right = 920.0
+margin_bottom = 357.0
+
+[node name="HighestPaymentCounter" parent="VBoxContainer" instance=ExtResource( 5 )]
+margin_left = 0.0
+margin_top = 361.0
+margin_right = 920.0
+margin_bottom = 451.0
+
+[node name="DaysSkippedCounter" parent="VBoxContainer" instance=ExtResource( 6 )]
+margin_left = 0.0
+margin_top = 455.0
+margin_right = 920.0
+margin_bottom = 545.0

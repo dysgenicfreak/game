@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://Scripts/Classes/SexPosition.gd" type="Script" id=1]
+[ext_resource path="res://Resources/SexPositions/Icons/DoggyStylePussy.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+id = 3
+position_label = "Doggystyle Pussy [WIP]"
+position_name = 0
+position_category = [ 1 ]
+min_rating = 1
+price = 250
+icon = ExtResource( 2 )
+scene_path = "res://Acts/04-DoggyStylePussy/DoggyStylePussy.tscn"
