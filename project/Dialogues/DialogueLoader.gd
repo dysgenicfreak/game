@@ -13,8 +13,13 @@ func play_dialogue() -> void :
 
 static func load_dialogue(path: String) -> Dictionary:
 	var file = File.new()
-	assert (file.file_exists(path))
-	file.open(path, File.READ)
+	var err = file.open(path, File.READ)
+	if err != OK:
+		print("WARNING: could not open dialogue " + path + " (error " + str(err) + ")")
+		return {}
 	var dict = parse_json(file.get_as_text())
-	assert (dict.size() > 0)
+	file.close()
+	if not (dict is Dictionary) or dict.empty():
+		print("WARNING: dialogue " + path + " is empty or invalid")
+		return {}
 	return dict

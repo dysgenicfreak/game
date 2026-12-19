@@ -16,7 +16,8 @@ func _ready() -> void :
 	navigation.init()
 	var my_data = GameData.get_object_data(get_guid())
 	if my_data != null:
-		print(my_data)
+		if GameData.DEBUG_VERBOSE:
+			print(my_data)
 		self.load(my_data)
 
 

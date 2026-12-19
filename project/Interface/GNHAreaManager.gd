@@ -194,7 +194,8 @@ func load(data):
 	if clients.size() == 0:
 		generate_customers()
 
-	print(clients)
+	if GameData.DEBUG_VERBOSE:
+		print(clients)
 
 func remove_client_at_room(room: int):
 	for c in clients.duplicate():
@@ -273,7 +274,8 @@ func reward_calcualtor():
 	var chance = rand_range(0, 100)
 	if pl.has_effect(Effects.ID.WEAK):
 		chance -= 10
-	print("Sick Chance:" + str(chance) + "-Client:" + str(client.sick_chance))
+	if GameData.DEBUG_VERBOSE:
+		print("Sick Chance:" + str(chance) + "-Client:" + str(client.sick_chance))
 	if chance <= client.sick_chance:
 		sick = true
 		
