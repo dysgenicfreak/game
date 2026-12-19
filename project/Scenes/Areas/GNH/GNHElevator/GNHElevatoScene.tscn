@@ -30,7 +30,7 @@ __meta__ = {
 margin_left = 760.0
 margin_top = 456.0
 margin_right = 1160.0
-margin_bottom = 623.0
+margin_bottom = 680.0
 rect_min_size = Vector2( 400, 0 )
 alignment = 1
 
@@ -45,12 +45,19 @@ margin_right = 400.0
 margin_bottom = 110.0
 text = "2nd Floor"
 
-[node name="Floor 3" type="Button" parent="CenterContainer/VBoxContainer"]
+[node name="Floor 2A" type="Button" parent="CenterContainer/VBoxContainer"]
 margin_top = 114.0
 margin_right = 400.0
 margin_bottom = 167.0
+text = "Floor 2 (201)"
+
+[node name="Floor 3" type="Button" parent="CenterContainer/VBoxContainer"]
+margin_top = 171.0
+margin_right = 400.0
+margin_bottom = 224.0
 text = "3rd Floor"
 
 [connection signal="pressed" from="CenterContainer/VBoxContainer/Floor 1" to="." method="_on_Floor_1_pressed"]
 [connection signal="pressed" from="CenterContainer/VBoxContainer/Floor 2" to="." method="_on_Floor_2_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/Floor 2A" to="." method="_on_Floor_2A_pressed"]
 [connection signal="pressed" from="CenterContainer/VBoxContainer/Floor 3" to="." method="_on_Floor_3_pressed"]

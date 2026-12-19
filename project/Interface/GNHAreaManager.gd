@@ -27,7 +27,7 @@ signal show_score(money, tip, poits, sick)
 
 var rooms = {
 	0: [101, 102, 103, 104, 105], 
-	1: [], 
+	1: [201, 202, 203, 204, 205],
 	2: [301, 302, 303, 304, 305], 
 }
 
@@ -36,6 +36,25 @@ func _ready() -> void :
 	
 	GameData.connect("day_started", self, "generate_customers")
 	GameData.connect("day_started", self, "on_new_day")
+	if not GameData.is_connected("update_time", self, "spawn_hourly_clients"):
+		GameData.connect("update_time", self, "spawn_hourly_clients")
+
+
+func spawn_hourly_clients():
+	var spawned = false
+	for room in rooms[0]:
+		if not room_is_empty(room):
+			continue
+		if Player.sandbox_mode or randf() < 0.25:
+			var client = Customer.new()
+			client.generate(Customer.TIER.PASSENGER)
+			clients.append({
+				"client_data": client.export_data(),
+				"room": room,
+			})
+			spawned = true
+	if spawned:
+		GameData.save_game()
 
 
 func on_new_day():
@@ -139,7 +158,7 @@ func serve_client_at(room_number: int):
 	Player.sex_partner = Customer.new()
 	Player.sex_partner.build_data(client_data)
 	
-	if Player.sex_partner.tier > player_ranking:
+	if not Player.sandbox_mode and Player.sex_partner.tier > player_ranking:
 		print("Your rating is too low to work here")
 		DialogueManager._start_dialogue("hotelroom_cant_work")
 		return
@@ -178,7 +197,7 @@ func load(data):
 	print(clients)
 
 func remove_client_at_room(room: int):
-	for c in clients:
+	for c in clients.duplicate():
 		if c["room"] == room:
 			clients.erase(c)
 
@@ -239,14 +258,13 @@ func reward_calcualtor():
 			
 			promotion_points = 0
 		else:
-			player_ranking -= 1
+			player_ranking = clamp(player_ranking - 1, 0, 2)
 			
-			points_gained = - ceil(promotion_points[player_ranking] * (2 / 4))
-			promotion_points = ceil(promotion_points[player_ranking] * (2 / 4))
+			points_gained = - ceil(promotion_levels[player_ranking] * (2 / 4))
+			promotion_points = ceil(promotion_levels[player_ranking] * (2 / 4))
 			
 		
 		generate_customers()
-		player_ranking = clamp(player_ranking, 0, 2)
 		promotion_delay = 0
 		GameData.save_game()
 			
