@@ -16,7 +16,7 @@ func open_selector(target):
 
 func init(poss = 3):
 	GameData.emit_signal("show_ui", false)
-	self.max_poses = poss
+	self.max_poses = Player.sex_partner.MAXPOSES if Player.sandbox_mode else poss
 	$CenterContainer / Hbox / VBoxContainer / SexPositionsPicker.populate(max_poses)
 	
 
@@ -27,15 +27,21 @@ func _on_StartButton_pressed() -> void :
 	for button in $CenterContainer / Hbox / VBoxContainer / SexPositionsPicker.get_children():
 		if (button.is_valid()):
 			ids.append(button.get_scene())
-		else:
+		elif not Player.sandbox_mode:
 			return
-	
+	if ids.empty():
+		return
+	if Player.sandbox_mode:
+		Player.sex_partner.max_poses = ids.size()
 	_on_BackButton_pressed()
 	GameData.sex_scene_player().start_timeline(ids)
 	
 	var gnh_manager = GameData.get_area_manager("gnh")
 	if gnh_manager != null:
-		gnh_manager.current_sex_success_ratio = (total_rights / total_dems)
+		if Player.sandbox_mode or total_dems == 0:
+			gnh_manager.current_sex_success_ratio = 1.0
+		else:
+			gnh_manager.current_sex_success_ratio = total_rights / total_dems
 	
 	Player.energy -= 5
 	GameData.emit_signal("update_counters")

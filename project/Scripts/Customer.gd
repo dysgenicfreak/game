@@ -7,7 +7,7 @@ enum TIER{
 	PASSENGER = 0, 
 	VIP = 2
 }
-var skins = [
+const skins = [
 	
 	"#ffe4d5", 
 	"#f0c9a9", 
@@ -32,7 +32,11 @@ export var skin_index: = 0
 func generate(tier_index: int = - 1):
 	
 	self.customer_name = generate_customer_name()
-	self.skin_index = randi() % skins.size()
+	var player_node = Engine.get_main_loop().get_root().get_node_or_null("Player")
+	var weights = {}
+	if player_node != null:
+		weights = player_node.partner_weights
+	self.skin_index = pick_skin_index(weights)
 	self.tip = true if randi() % 2 == 0 else false
 	
 	"""
@@ -111,6 +115,29 @@ func generate_demands(custom_list = null):
 	
 	self.demands["types"] = types
 	self.demands["tags"] = tags
+
+
+static func pick_skin_index(weights: Dictionary) -> int:
+	var tone_weights = []
+	var total = 0.0
+	for i in range(skins.size()):
+		var key = str(i)
+		var weight = 1.0
+		if weights.has(key):
+			weight = float(weights[key])
+		if weight < 0.0:
+			weight = 0.0
+		tone_weights.append(weight)
+		total += weight
+	if total <= 0.0:
+		return randi() % skins.size()
+	var choice = randf() * total
+	var cumulative = 0.0
+	for i in range(tone_weights.size()):
+		cumulative += tone_weights[i]
+		if choice < cumulative:
+			return i
+	return tone_weights.size() - 1
 
 
 func get_skin_color():
