@@ -2,6 +2,7 @@ extends Node
 
 const MAX_DAYS = 6
 const conf_path = "user://settings.cfg"
+const DEBUG_VERBOSE = false
 
 
 signal transition_scene(scene, transition_type)
@@ -227,9 +228,12 @@ func _process(_delta: float) -> void :
 func read_json(path: String):
 	var names = []
 	var file = File.new()
-	assert (file.file_exists(path))
-	file.open(path, File.READ)
+	var err = file.open(path, File.READ)
+	if err != OK:
+		print("WARNING: could not open " + path + " (error " + str(err) + "), skipping")
+		return names
 	var data = file.get_as_text()
+	file.close()
 	for name in data.split("\n"):
 		names.append(name)
 	return names
@@ -266,7 +270,10 @@ func save_game(new_game = false):
 		savable_dict = {}
 		
 	game_file.close()
-	game_file.open(saved_files[load_index], File.WRITE)
+	var write_err = game_file.open(saved_files[load_index], File.WRITE)
+	if write_err != OK:
+		print("WARNING: could not open save file for writing (error " + str(write_err) + "), save skipped")
+		return
 	if not new_game:
 		savable_dict["player"] = Player.save_game()
 	else:
@@ -295,9 +302,12 @@ func load_game(index = - 1):
 	var data = {}
 	if err_code == OK:
 		data = parse_json(loaded_game_file.get_line())
+		if not (data is Dictionary):
+			data = {}
 		
 		if index == - 1:
-			Player.load_game(data["player"])
+			if data.has("player"):
+				Player.load_game(data["player"])
 		
 		
 		for savable in get_tree().get_nodes_in_group("savable"):
@@ -325,6 +335,8 @@ func get_object_data(guid: String):
 	var data = {}
 	if err_code == OK:
 		data = parse_json(loaded_game_file.get_line())
+		if not (data is Dictionary):
+			data = {}
 
 		if (guid in data.keys()):
 			return data[guid]

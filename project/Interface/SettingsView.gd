@@ -51,8 +51,11 @@ func _ready() -> void :
 func load_config():
 	var file = File.new()
 	if not file.file_exists(GameData.conf_path):
-		file.open(GameData.conf_path, File.WRITE)
-		file.close()
+		var write_err = file.open(GameData.conf_path, File.WRITE)
+		if write_err == OK:
+			file.close()
+		else:
+			print("WARNING: could not create settings file " + GameData.conf_path + " (error " + str(write_err) + ")")
 	var err = cnfg_file.load(GameData.conf_path)
 	if err == OK:
 		

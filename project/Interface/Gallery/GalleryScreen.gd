@@ -51,10 +51,13 @@ func _ready():
 	
 	if main_screen:
 		var g_file = File.new()
-		g_file.open(gallery_file, File.READ)
-		var data = parse_json(g_file.get_line())
-		self.load(data)
-		g_file.close()
+		var err = g_file.open(gallery_file, File.READ)
+		if err == OK:
+			var data = parse_json(g_file.get_line())
+			self.load(data)
+			g_file.close()
+		else:
+			print("WARNING: could not open gallery file " + gallery_file + " (error " + str(err) + "), using defaults")
 	
 	
 	set("z", 100)
@@ -63,7 +66,10 @@ func retrive_data():
 	if get_node("root/Game") != null:
 		return
 	var g_file = File.new()
-	g_file.open(gallery_file, File.READ)
+	var err = g_file.open(gallery_file, File.READ)
+	if err != OK:
+		print("WARNING: could not open gallery file " + gallery_file + " (error " + str(err) + "), keeping current data")
+		return
 	var data = parse_json(g_file.get_line())
 	self.load(data)
 	g_file.close()
@@ -137,7 +143,10 @@ func save():
 	
 	
 	var g_file = File.new()
-	g_file.open(gallery_file, File.WRITE)
+	var err = g_file.open(gallery_file, File.WRITE)
+	if err != OK:
+		print("WARNING: could not open gallery file for writing (error " + str(err) + "), gallery not saved")
+		return data
 	g_file.store_line(to_json(data))
 	g_file.close()
 	return data

@@ -750,7 +750,7 @@ func load_game(save_dict):
 		char_names[key]["name"] = temp_names[key]["name"]
 	
 	
-	var defs = GameData.read_dict(save_dict, "definitions", {})
+	var defs = save_dict.get("definitions", {})
 	if "variables" in defs.keys():
 		for dict in defs["variables"]:
 			Dialogic.set_variable(dict["name"], dict["value"])
