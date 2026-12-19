@@ -25,7 +25,7 @@ func start_flow():
 	if not is_available():
 		OkayDialgue.render("Alley", "The alley is empty right now.")
 		return
-	if Player.energy < ENERGY_COST:
+	if not Player.sandbox_mode and Player.energy < ENERGY_COST:
 		OkayDialgue.render("Alley", "You are too tired to work the street.")
 		return
 	_generate_client()
@@ -86,7 +86,8 @@ func _on_service_finished(money, tip, points, sick):
 	if pl != null:
 		performance = pl.performance_multiplier
 	var hotel_total = (money + tip) * performance
-	Player.money -= hotel_total - street_pay(hotel_total)
+	if not Player.sandbox_mode:
+		Player.money -= hotel_total - street_pay(hotel_total)
 	_maybe_fine()
 	_free_picker()
 	var gnh_manager = GameData.get_area_manager("gnh")
